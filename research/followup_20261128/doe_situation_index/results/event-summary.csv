@@ -1,0 +1,14 @@
+event,cohort,index_pages,unique_urls,numbered_labels,numbered_url_only,unresolved_numbers,distinct_number_values,numbers_with_multiple_urls,explicit_index_issue_clocks,weekday_date_conflict,date_only,no_index_issue_clock,first_index_issue_utc,last_index_issue_utc
+hurricane-barry-situation-reports,archive,2,8,8,0,0,4,4,0,0,4,4,,
+hurricane-delta-situation-reports,archive,2,8,8,0,0,4,4,0,0,4,4,,
+hurricane-dorian-situation-reports,archive,3,17,17,0,0,13,4,0,0,4,13,,
+hurricane-fiona-situation-reports,archive,1,10,10,0,0,10,0,0,0,0,10,,
+hurricane-helene-situation-reports,supplemental,1,15,15,0,0,15,0,13,2,0,0,2024-09-27T20:00Z,2024-10-15T18:00Z
+hurricane-ian-situation-reports,archive,1,21,21,0,0,21,0,0,0,0,21,,
+hurricane-ida-situation-reports,archive,1,20,0,20,0,20,0,0,0,0,20,,
+hurricane-idalia-situation-reports,archive,1,5,5,0,0,5,0,0,0,0,5,,
+hurricane-laura-situation-reports,archive,4,30,17,4,9,21,0,0,0,13,17,,
+hurricane-nicholas-situation-reports,archive,1,6,0,6,0,6,0,0,0,0,6,,
+hurricane-sally-situation-reports,archive,2,13,0,4,9,4,0,0,0,13,0,,
+hurricane-zeta-situation-reports,archive,2,12,12,0,0,6,6,0,0,0,12,,
+tropical-storm-isaias-situation-reports,archive,3,15,15,0,0,11,4,0,0,4,11,,

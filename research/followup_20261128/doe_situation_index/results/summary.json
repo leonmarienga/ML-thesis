@@ -1,0 +1,12 @@
+{
+  "archive_event_pages": 12,
+  "supplemental_event_pages": 1,
+  "archive_event_url_rows": 165,
+  "distinct_link_urls": 161,
+  "archive_distinct_link_urls": 146,
+  "shared_cross_event_urls": 19,
+  "explicit_archive_index_issue_clocks": 0,
+  "archive_date_only": 42,
+  "archive_weekday_date_conflict": 0,
+  "archive_no_index_issue_clock": 123
+}

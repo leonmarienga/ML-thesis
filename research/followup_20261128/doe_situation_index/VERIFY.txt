@@ -1,0 +1,3 @@
+SQL aggregate verification, explicit timezone rollover, conflict and number guards passed.
+Two fresh output directories from the complete captured index set are byte-identical.
+Capture: 25 public index HTML pages; no report bodies fetched.
