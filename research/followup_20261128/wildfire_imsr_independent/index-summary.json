@@ -1,0 +1,28 @@
+[
+  {
+    "ambiguous_date_links": [],
+    "date_grid": 94,
+    "index_sha256": "2d42dad952f67cf20a14bf1b0daa53717257b7bd70a111054e3e299e7e78e44b",
+    "index_url": "https://www.nifc.gov/nicc/incident-information/imsr?page=2",
+    "maximum_target_days_for_matched_report_triple": 85,
+    "no_index_link": [
+      "2022-10-22",
+      "2022-10-23",
+      "2022-10-29",
+      "2022-10-30",
+      "2022-10-31"
+    ],
+    "one_link_days": 89,
+    "season": 2022
+  },
+  {
+    "ambiguous_date_links": [],
+    "date_grid": 94,
+    "index_sha256": "d7ccd6cf3650b56929d8ac152c406cd479a3adaef858a2637c7999d740586eaa",
+    "index_url": "https://www.nifc.gov/nicc/incident-information/imsr?page=1",
+    "maximum_target_days_for_matched_report_triple": 92,
+    "no_index_link": [],
+    "one_link_days": 94,
+    "season": 2024
+  }
+]
