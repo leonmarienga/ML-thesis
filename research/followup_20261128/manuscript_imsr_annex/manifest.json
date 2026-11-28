@@ -1,0 +1,32 @@
+{
+  "base_retained_by_exact_reverse_check": true,
+  "editorial_insertions": 6,
+  "inputs": {
+    "base": {
+      "commit": "7edb63624f35e6181d813f2abba956d4bc024cb6",
+      "path": "research/submission_review/THESIS.md",
+      "sha256": "c405dae275515c71042dab6ba819f672183b275c5c88ebae630a7e760ad5e7ff",
+      "url": "https://github.com/leonmarienga/ML-thesis/blob/7edb63624f35e6181d813f2abba956d4bc024cb6/research/submission_review/THESIS.md"
+    },
+    "discovery": {
+      "commit": "3b46f9d1514bb7c13776bc844bf7bb5c14c2d50b",
+      "path": "research/followup_20261128/wildfire_imsr_personnel/result.json",
+      "sha256": "f9d4cdfe3a1d5f663c5570d814a89783173987f3d15fec9f371e71354a84b298",
+      "url": "https://github.com/leonmarienga/ML-thesis/blob/3b46f9d1514bb7c13776bc844bf7bb5c14c2d50b/research/followup_20261128/wildfire_imsr_personnel/result.json"
+    },
+    "held": {
+      "commit": "c48eb035ba31e79234f57a76d53d5765cf23b50c",
+      "path": "research/followup_20261128/wildfire_imsr_validation/result.json",
+      "sha256": "5059f776d65a9b7a7a5d5eb92d9d427665bc5b53ea402aa1174d9ac48e8ff609",
+      "url": "https://github.com/leonmarienga/ML-thesis/blob/c48eb035ba31e79234f57a76d53d5765cf23b50c/research/followup_20261128/wildfire_imsr_validation/result.json"
+    },
+    "sensitivity": {
+      "commit": "f381ddc33071aa26dbf253be09429fa088c7374a",
+      "path": "research/followup_20261128/wildfire_imsr_page_sensitivity/result.json",
+      "sha256": "0ad98586c9c6bffe8f2bb583b7a64bf419188fd8ce49d9f4cbb098cfc6172718",
+      "url": "https://github.com/leonmarienga/ML-thesis/blob/f381ddc33071aa26dbf253be09429fa088c7374a/research/followup_20261128/wildfire_imsr_page_sensitivity/result.json"
+    }
+  },
+  "manuscript_sha256": "855eea25bb4bae6421c623ea90d5cd8008fc59587852201880e4cfa43cae3de0",
+  "scope": "Editor source variant only; no changes to delivered package or formatted Word/PDF."
+}
