@@ -1,0 +1,47 @@
+{
+  "by_year": [
+    {
+      "audit": {
+        "duplicate_fire_ids": 0,
+        "missing_date_triplet": 1234,
+        "shared_id_excluded": 0,
+        "source_fire_ids": 621,
+        "source_rows": 21717,
+        "unreconciled_archive_areas": 6385
+      },
+      "day_better": 2912,
+      "day_worse": 3220,
+      "equal_fire_mae_persistence_ha": 596.856975302147,
+      "equal_fire_mae_radial_ha": 714.7607996739603,
+      "explicit_zero_targets": 7966,
+      "pooled_mae_persistence_ha": 807.3748829621223,
+      "pooled_mae_radial_ha": 922.5895079450935,
+      "reduction": -0.1975411685724654,
+      "scored_days": 14098,
+      "scored_fires": 582,
+      "year": 2023
+    },
+    {
+      "audit": {
+        "duplicate_fire_ids": 0,
+        "missing_date_triplet": 736,
+        "shared_id_excluded": 0,
+        "source_fire_ids": 372,
+        "source_rows": 12525,
+        "unreconciled_archive_areas": 4152
+      },
+      "day_better": 1863,
+      "day_worse": 1771,
+      "equal_fire_mae_persistence_ha": 528.0782233073247,
+      "equal_fire_mae_radial_ha": 728.9821592619247,
+      "explicit_zero_targets": 4003,
+      "pooled_mae_persistence_ha": 463.3552127798874,
+      "pooled_mae_radial_ha": 548.0030492211627,
+      "reduction": -0.38044351591767933,
+      "scored_days": 7637,
+      "scored_fires": 340,
+      "year": 2024
+    }
+  ],
+  "passed": false
+}

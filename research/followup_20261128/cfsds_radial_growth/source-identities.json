@@ -1,0 +1,14 @@
+{
+  "publisher_project_doi": "10.17605/OSF.IO/F48RY",
+  "primary_method_doi": "10.1038/s41597-024-03436-4",
+  "source_subfolder": "https://api.osf.io/v2/nodes/f48ry/files/osfstorage/690a34e60e2a0a648996cde8/",
+  "version_notice": {
+    "source": "https://osf.io/download/8fe4u/",
+    "sha256": "f531a0a8447fad69cd336521d015061eb5624e8746c8cfb4501d708556d74789",
+    "scope": "The June v1.1 series is described as beta. Actual archived series-file dates below are distinct from the release announcement, field observation times, and first operational availability."
+  },
+  "edition_files": [
+    {"year": 2023, "source": "https://osf.io/download/tdw2p/", "file": "Firegrowth_groups_v1_1_2023.zip", "bytes": 6802010, "osf_file_revision": "1", "osf_modified_raw": "2025-11-05T17:29:15.715690", "sha256": "fb3418a7bda42df7c208310ab75eb3c34da1322190934afbf728889fe287941a"},
+    {"year": 2024, "source": "https://osf.io/download/wmuhs/", "file": "Firegrowth_groups_v1_1_2024.zip", "bytes": 3972006, "osf_file_revision": "1", "osf_modified_raw": "2025-11-05T17:29:15.904522", "sha256": "99cdecc243640a24da4ae996e77a367662e9dcdb15001114e3f4396a94f7e8d0"}
+  ]
+}
