@@ -1,0 +1,34 @@
+{
+  "archive_url": "https://prod-west-nhc.woc.noaa.gov/archive/2019/DORIAN.shtml",
+  "archive_sha256": "e7a95da7ea4912904ca68ebd193ce65df537e31a5b323dc198004310ac99b5d1",
+  "products": [
+    {
+      "product": "public_a.016",
+      "nominal_utc": "2019-08-28T12:00Z",
+      "corrected_label": true,
+      "url": "https://prod-west-nhc.woc.noaa.gov/archive/2019/al05/al052019.public_a.016.shtml",
+      "sha256": "23b13f7c8e94847021d0df2528b2a4059af4580c7259f139ff04d810a61e9123"
+    },
+    {
+      "product": "public.017",
+      "nominal_utc": "2019-08-28T15:00Z",
+      "corrected_label": false,
+      "url": "https://prod-west-nhc.woc.noaa.gov/archive/2019/al05/al052019.public.017.shtml",
+      "sha256": "f4a6d04a0528a3df6978e517344a480fb51c0d83a7522af1c6eb4553052b5679"
+    },
+    {
+      "product": "fstadv.017",
+      "nominal_utc": "2019-08-28T15:00Z",
+      "corrected_label": true,
+      "url": "https://prod-west-nhc.woc.noaa.gov/archive/2019/al05/al052019.fstadv.017.shtml",
+      "sha256": "c86bc1aee4a47dbd6bebfb49d1ecc8dd3ba4a493241bd6074e106588a004b6c6"
+    },
+    {
+      "product": "public_a.017",
+      "nominal_utc": "2019-08-28T18:00Z",
+      "corrected_label": false,
+      "url": "https://prod-west-nhc.woc.noaa.gov/archive/2019/al05/al052019.public_a.017.shtml",
+      "sha256": "a8fff9589ff321bab689dcc5c10a81ccbcd486c4eb8c29e7e72b1469fa47c6d2"
+    }
+  ]
+}
