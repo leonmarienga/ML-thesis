@@ -1,0 +1,82 @@
+{
+  "2013": {
+    "bytes": 1901648,
+    "info": "https://api.osf.io/v2/files/690b896cd4d2e7bf94be3afd/",
+    "name": "Firegrowth_groups_v1_1_2013.zip",
+    "revision": 1,
+    "sha256": "912abfd34a4301df860daa12370789866908d50ccddc6162302b4858f9031bc7",
+    "url": "https://osf.io/download/jk9z5/"
+  },
+  "2014": {
+    "bytes": 2115149,
+    "info": "https://api.osf.io/v2/files/690b896c096f7cf0d5e0475c/",
+    "name": "Firegrowth_groups_v1_1_2014.zip",
+    "revision": 1,
+    "sha256": "91883309f14f51a3dfbf732e16cecf5357301d1ca4129916ca6360e1cc875ca0",
+    "url": "https://osf.io/download/8wytv/"
+  },
+  "2015": {
+    "bytes": 2054648,
+    "info": "https://api.osf.io/v2/files/690b896cde7c92a5d5be3084/",
+    "name": "Firegrowth_groups_v1_1_2015.zip",
+    "revision": 1,
+    "sha256": "55d0bb773866faf0f596a013925896055754ba40ed29dc91362ceeeea4c88326",
+    "url": "https://osf.io/download/phx3v/"
+  },
+  "2016": {
+    "bytes": 606948,
+    "info": "https://api.osf.io/v2/files/690b896df2eba9cee8c19024/",
+    "name": "Firegrowth_groups_v1_1_2016.zip",
+    "revision": 1,
+    "sha256": "7a8c28e1e1a20f1b0368a8080cbbc5339b3fb155f2224c734b90f8db25110c34",
+    "url": "https://osf.io/download/3vk8j/"
+  },
+  "2017": {
+    "bytes": 2537170,
+    "info": "https://api.osf.io/v2/files/690b896bf2eba9cee8c19016/",
+    "name": "Firegrowth_groups_v1_1_2017.zip",
+    "revision": 1,
+    "sha256": "46348459f37b22e68b0473146d858a096512652f3e47401ef6db425cd6f8dd63",
+    "url": "https://osf.io/download/46kbz/"
+  },
+  "2018": {
+    "bytes": 1723159,
+    "info": "https://api.osf.io/v2/files/690b896b164d193e0996cbf6/",
+    "name": "Firegrowth_groups_v1_1_2018.zip",
+    "revision": 1,
+    "sha256": "5cd96e243bb3bec6adf0db819f080ed7462baf1aea38a2aefe180793acd6ed16",
+    "url": "https://osf.io/download/j2esd/"
+  },
+  "2019": {
+    "bytes": 775877,
+    "info": "https://api.osf.io/v2/files/690b896b3b7fa18c189c3f86/",
+    "name": "Firegrowth_groups_v1_1_2019.zip",
+    "revision": 1,
+    "sha256": "55a97b20655b8ba6a3c83817b898ebfc3664c0119854365fe31e2a149d8bbfea",
+    "url": "https://osf.io/download/dqvfb/"
+  },
+  "2020": {
+    "bytes": 127760,
+    "info": "https://api.osf.io/v2/files/690b896be4e0e9629ee03c0b/",
+    "name": "Firegrowth_groups_v1_1_2020.zip",
+    "revision": 1,
+    "sha256": "289654c15cbbf61e2e3932bc0a8b639399ef7c8352a6f0880731f1bae03cfd35",
+    "url": "https://osf.io/download/ajd3q/"
+  },
+  "2021": {
+    "bytes": 3116550,
+    "info": "https://api.osf.io/v2/files/690b896bb195fcc7ccc18541/",
+    "name": "Firegrowth_groups_v1_1_2021.zip",
+    "revision": 1,
+    "sha256": "62631aad5a2350cf1caed72f97c4503f322bcd81b4367825c77ffc24f8724fb9",
+    "url": "https://osf.io/download/my5np/"
+  },
+  "2022": {
+    "bytes": 1925517,
+    "info": "https://api.osf.io/v2/files/690b896d5b473ed27096c911/",
+    "name": "Firegrowth_groups_v1_1_2022.zip",
+    "revision": 1,
+    "sha256": "7049f56da221fd2f57392a2edd86a4d381a769a6c89d32d6e7ee0cf69c149797",
+    "url": "https://osf.io/download/7fbm6/"
+  }
+}
