@@ -1,0 +1,14 @@
+event,cohort,storm_id,anchor_utc,jurisdiction,place,pdf_page,wind_kt,local_label
+Barry,archive,AL022019,2019-07-13T15:00Z,Louisiana,Near Pecan Island,9,65,Pecan Island
+Dorian,archive,AL052019,2019-08-28T15:30Z,U.S. Virgin Islands,St. Croix,17,65,St. Croix
+Isaias,archive,AL092020,2020-08-04T03:10Z,North Carolina,Near Ocean Isle Beach,22,80,Ocean Isle Beach
+Laura,archive,AL132020,2020-08-27T06:00Z,Louisiana,Near Cameron,16,130,Cameron
+Sally,archive,AL192020,2020-09-12T06:00Z,Florida,Near Cutler Bay,18,30,Cutler Bay
+Delta,archive,AL262020,2020-10-09T23:00Z,Louisiana,Near Creole,13,85,Creole
+Zeta,archive,AL282020,2020-10-28T21:00Z,Louisiana,Near Cocodrie,16,100,Cocodrie
+Ida,archive,AL092021,2021-08-29T16:55Z,Louisiana,Port Fourchon,18,130,Fourchon
+Nicholas,archive,AL142021,2021-09-14T05:30Z,Texas,Matagorda Peninsula,14,65,Matagorda
+Fiona,archive,AL072022,2022-09-18T19:20Z,Puerto Rico,Near Punta Tocon,16,75,Tocon
+Ian,archive,AL092022,2022-09-28T02:00Z,Florida,Dry Tortugas,21,110,Dry
+Idalia,archive,AL102023,2023-08-30T11:45Z,Florida,Near Keaton Beach,17,100,Keaton
+Helene,supplemental,AL092024,2024-09-27T03:10Z,Florida,Southwest of Perry,34,120,Perry

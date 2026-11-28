@@ -1,0 +1,4 @@
+Independent SQLite clock arithmetic: all 39 rows pass.
+Separate Helene nominal-index-only demo: matched editions 1, 2, 3.
+Two clean anchor/cutoff builds byte-identical.
+13 local PDFs checked on selected Table 1 physical-landfall pages; no DOE bulletin values acquired.

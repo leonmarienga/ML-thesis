@@ -1,0 +1,7 @@
+# Boundary cases for first U.S. landfall
+
+The parent rule was early eligible landfall, not earliest Category 1+ landfall or first continental-mainland landfall. Use the first landfall explicitly identified by NHC in a U.S. state or inhabited U.S. territory regardless of then-current tropical cyclone intensity. A state includes explicitly identified state islands, not only the contiguous mainland. Here "inhabited U.S. territory" refers to the territory as a jurisdiction, not the settlement status of the exact crossing point.
+
+This means St. Croix rather than North Carolina for Dorian, Cutler Bay as a depression rather than Gulf Shores as a hurricane for Sally, and the Dry Tortugas rather than Cayo Costa for Ian. Fiona's Puerto Rico landfall qualifies without any continental U.S. crossing. Do not use later landfalls because they received more prominent response coverage. If an event's initial landfall does not match the state reported in a bulletin, that is a design/scope issue; leave the geography uncovered or prespecify a separate regional anchor before acquiring measured outage fields.
+
+The known-clock Helene demonstration picks any prior internally consistent DOE index clock for that event. It does not prove those PDFs were yet public, that any geography had data, that observations were recent or that the page covers all editions. No unparseable clock may be silently imputed.

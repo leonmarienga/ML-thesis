@@ -1,0 +1,13 @@
+/data/tcr/AL022019_Barry.pdf
+/data/tcr/AL052019_Dorian.pdf
+/data/tcr/AL072022_Fiona.pdf
+/data/tcr/AL092020_Isaias.pdf
+/data/tcr/AL092021_Ida.pdf
+/data/tcr/AL092022_Ian.pdf
+/data/tcr/AL092024_Helene.pdf
+/data/tcr/AL102023_Idalia.pdf
+/data/tcr/AL132020_Laura.pdf
+/data/tcr/AL142021_Nicholas.pdf
+/data/tcr/AL192020_Sally.pdf
+/data/tcr/AL262020_Delta.pdf
+/data/tcr/AL282020_Zeta.pdf

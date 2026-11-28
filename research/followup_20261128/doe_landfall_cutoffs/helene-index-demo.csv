@@ -1,0 +1,4 @@
+event,research_cutoff_utc,latest_index_issue_utc,edition_number,status,index_url,report_url
+Helene,2024-09-28T03:10Z,2024-09-27T20:00Z,1,nominal_index_only,https://www.energy.gov/ceser/hurricane-helene-situation-reports,https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_092724-%20CLEAN_PDF.pdf
+Helene,2024-09-29T03:10Z,2024-09-28T20:00Z,2,nominal_index_only,https://www.energy.gov/ceser/hurricane-helene-situation-reports,https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_092824_PDF.pdf
+Helene,2024-09-30T03:10Z,2024-09-29T20:00Z,3,nominal_index_only,https://www.energy.gov/ceser/hurricane-helene-situation-reports,https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_092924.pdf
