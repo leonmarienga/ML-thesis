@@ -1,0 +1,30 @@
+{
+  "by_season": [
+    {
+      "delta": -5.904225352112675,
+      "fractional_improvement": 0.05996452480402814,
+      "n_gacc": 10,
+      "n_scored": 710,
+      "p0_mae_equal_gacc": 98.46197183098592,
+      "p1_mae_equal_gacc": 92.55774647887324,
+      "season": 2022
+    },
+    {
+      "delta": -17.277717391304336,
+      "fractional_improvement": 0.13110015093156935,
+      "n_gacc": 10,
+      "n_scored": 920,
+      "p0_mae_equal_gacc": 131.79021739130434,
+      "p1_mae_equal_gacc": 114.5125,
+      "season": 2024
+    }
+  ],
+  "equal_season_delta": -11.590971371708505,
+  "n_planned": 1840,
+  "passes_advance": true,
+  "pooled_row": {
+    "n_scored": 1630,
+    "p0_mae": 117.27300613496932,
+    "p1_mae": 104.94938650306749
+  }
+}
