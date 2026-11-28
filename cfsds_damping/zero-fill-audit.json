@@ -1,0 +1,14 @@
+{
+  "2018": {
+    "all_zero_rows_equal_subsequent_restart_cumulative": 429,
+    "previous_growth_field_equals_prior_positive": 369,
+    "restart_cumulative_delta_from_prior_positive_matches_restart_increment": 364,
+    "restart_with_previous_positive": 429
+  },
+  "2019": {
+    "all_zero_rows_equal_subsequent_restart_cumulative": 187,
+    "previous_growth_field_equals_prior_positive": 155,
+    "restart_cumulative_delta_from_prior_positive_matches_restart_increment": 156,
+    "restart_with_previous_positive": 187
+  }
+}
