@@ -1,0 +1,604 @@
+{
+  "coverage": {
+    "2013": {
+      "days": 3478,
+      "duplicate_fires": 0,
+      "fires": 210,
+      "missing_triplet": 480,
+      "shared_fires": 0,
+      "source_fires": 241,
+      "source_rows": 5978,
+      "unreconciled": 2020
+    },
+    "2014": {
+      "days": 3886,
+      "duplicate_fires": 0,
+      "fires": 215,
+      "missing_triplet": 464,
+      "shared_fires": 0,
+      "source_fires": 234,
+      "source_rows": 6513,
+      "unreconciled": 2163
+    },
+    "2015": {
+      "days": 3955,
+      "duplicate_fires": 0,
+      "fires": 306,
+      "missing_triplet": 693,
+      "shared_fires": 0,
+      "source_fires": 351,
+      "source_rows": 6509,
+      "unreconciled": 1861
+    },
+    "2016": {
+      "days": 1164,
+      "duplicate_fires": 0,
+      "fires": 95,
+      "missing_triplet": 228,
+      "shared_fires": 0,
+      "source_fires": 116,
+      "source_rows": 1947,
+      "unreconciled": 555
+    },
+    "2017": {
+      "days": 4868,
+      "duplicate_fires": 0,
+      "fires": 298,
+      "missing_triplet": 634,
+      "shared_fires": 0,
+      "source_fires": 322,
+      "source_rows": 8065,
+      "unreconciled": 2563
+    },
+    "2018": {
+      "days": 3327,
+      "duplicate_fires": 0,
+      "fires": 248,
+      "missing_triplet": 551,
+      "shared_fires": 0,
+      "source_fires": 278,
+      "source_rows": 5313,
+      "unreconciled": 1435
+    },
+    "2019": {
+      "days": 1642,
+      "duplicate_fires": 0,
+      "fires": 112,
+      "missing_triplet": 244,
+      "shared_fires": 0,
+      "source_fires": 125,
+      "source_rows": 2502,
+      "unreconciled": 616
+    },
+    "2020": {
+      "days": 149,
+      "duplicate_fires": 0,
+      "fires": 24,
+      "missing_triplet": 73,
+      "shared_fires": 0,
+      "source_fires": 38,
+      "source_rows": 372,
+      "unreconciled": 150
+    },
+    "2021": {
+      "days": 6194,
+      "duplicate_fires": 0,
+      "fires": 371,
+      "missing_triplet": 805,
+      "shared_fires": 0,
+      "source_fires": 406,
+      "source_rows": 10051,
+      "unreconciled": 3052
+    },
+    "2022": {
+      "days": 4207,
+      "duplicate_fires": 0,
+      "fires": 241,
+      "missing_triplet": 552,
+      "shared_fires": 0,
+      "source_fires": 278,
+      "source_rows": 6501,
+      "unreconciled": 1742
+    }
+  },
+  "fit_audit": [
+    {
+      "age_bin": 0,
+      "fires": 1092,
+      "losses": {
+        "radial_hybrid": [
+          714.6229972619223,
+          675.6479095736032,
+          641.9861364371975,
+          611.4144234595536,
+          583.1924430151914,
+          558.0513130509787,
+          536.5021358539603,
+          519.9269061066796,
+          506.51069871522606,
+          496.5919228360039,
+          490.5190441601298,
+          487.8471687702565,
+          488.9156070799938,
+          495.3814087157742,
+          507.70275203761486,
+          525.413341990797,
+          549.1125811851947,
+          577.3972288512767,
+          610.9699926847424,
+          650.5785086808082,
+          694.3021070211433
+        ],
+        "radial_real": [
+          709.1871181318681,
+          671.2195220783046,
+          640.6490013629893,
+          614.5112167950534,
+          591.8190648738566,
+          573.5473695285563,
+          560.3776004752119,
+          554.152417290548,
+          552.4519198493507,
+          555.7273203601588,
+          564.4432397444613,
+          578.0064861124619,
+          594.8452296216834,
+          614.4624435559133,
+          637.6017646511366,
+          663.792051054129,
+          692.7596679687047,
+          723.3987430061496,
+          756.1841534537929,
+          791.6328283678813,
+          829.991309179224
+        ],
+        "scale": [
+          709.1871181318681,
+          679.5537855082417,
+          654.1814559065933,
+          631.8758330357143,
+          612.3374085164835,
+          595.2117393543956,
+          580.0292962912089,
+          567.0001316620879,
+          556.3697983516483,
+          547.6284673763737,
+          542.485415521978,
+          539.8895194368131,
+          539.4833728021978,
+          541.3646738324176,
+          544.9115929945056,
+          550.5412283653847,
+          557.5091587912087,
+          566.4617981456043,
+          576.8344668956045,
+          588.2162742445055,
+          600.2357266483517
+        ]
+      },
+      "rows": 3673
+    },
+    {
+      "age_bin": 1,
+      "fires": 833,
+      "losses": {
+        "radial_hybrid": [
+          560.3581466589375,
+          528.512965631596,
+          501.5923349656025,
+          479.0040895263447,
+          459.496439620366,
+          442.33540122743227,
+          427.16867359743446,
+          414.35415161763194,
+          406.42645496901144,
+          402.5328389884449,
+          402.1353804266861,
+          405.31298884399666,
+          412.4092703941933,
+          423.4434080467699,
+          438.8756121731787,
+          458.7274303785355,
+          481.2472366895969,
+          504.8559209548131,
+          529.9515222478186,
+          556.4891111937507,
+          584.3081329866498
+        ],
+        "radial_real": [
+          610.8270487066955,
+          580.1374375085965,
+          556.1325552523587,
+          538.022848425166,
+          524.1392641024091,
+          513.5031569237764,
+          505.64479255578874,
+          501.0413641814589,
+          501.61187110250484,
+          504.30213759712456,
+          508.5441991371958,
+          514.5993105200943,
+          522.2217682888771,
+          532.0242051377659,
+          544.3459768134145,
+          558.9347797945404,
+          575.4106311366397,
+          593.2196579575482,
+          612.8925790221118,
+          634.36948849718,
+          657.4363133081404
+        ],
+        "scale": [
+          610.8270487066955,
+          582.8671573979742,
+          560.5603081094175,
+          542.2558434067734,
+          528.0059089524522,
+          516.3467910830167,
+          506.62935796130637,
+          498.6116592099077,
+          492.88499458218854,
+          492.0018615812159,
+          492.99898768278535,
+          495.15158672482977,
+          498.30832235189774,
+          502.5750381268791,
+          508.2136579555498,
+          515.4109947420527,
+          524.1480723801409,
+          534.2500497817908,
+          545.2754711228148,
+          557.35238457287,
+          570.4954675261713
+        ]
+      },
+      "rows": 6258
+    },
+    {
+      "age_bin": 2,
+      "fires": 489,
+      "losses": {
+        "radial_hybrid": [
+          560.534352907322,
+          528.5735759395297,
+          501.07565222349774,
+          474.8877070586482,
+          452.9201557920458,
+          439.5371033501972,
+          429.53138554413533,
+          422.37920670954577,
+          418.6626994671537,
+          418.44811510092063,
+          421.8182157884329,
+          429.1587394101817,
+          439.1443531102571,
+          450.3714857032952,
+          463.58078531321803,
+          478.6149793496386,
+          495.12606952674975,
+          513.0025473628857,
+          531.5392782695503,
+          550.7274065467944,
+          570.8357117824652
+        ],
+        "radial_real": [
+          664.3384902338657,
+          633.3613481940738,
+          608.401502323643,
+          585.2551196884693,
+          566.4316967379611,
+          555.9650606458594,
+          547.0747534752389,
+          539.2286243673939,
+          532.5713734560564,
+          527.7570416548742,
+          524.6631610402533,
+          523.5674155804572,
+          524.5092630928054,
+          527.0396439620898,
+          532.1460890202064,
+          539.6189014799726,
+          548.9940836269789,
+          560.1229574856708,
+          572.0653436047204,
+          584.8094343841951,
+          598.7136026078912
+        ],
+        "scale": [
+          664.3384902338657,
+          635.0718702507385,
+          611.1611619047651,
+          589.303808020209,
+          569.2665483558026,
+          557.066917028157,
+          547.9011774598506,
+          539.7853309383536,
+          532.5363647001766,
+          526.6290016416965,
+          521.7979286563597,
+          518.4134192486142,
+          517.4576310011873,
+          517.7011044287116,
+          519.2130862426343,
+          522.363699302769,
+          526.7333205284513,
+          533.6720817512141,
+          542.2903556888928,
+          551.3505566273101,
+          560.8423769424627
+        ]
+      },
+      "rows": 7420
+    }
+  ],
+  "q": {
+    "radial_hybrid": [
+      0.55,
+      0.5,
+      0.45
+    ],
+    "radial_real": [
+      0.4,
+      0.35,
+      0.55
+    ],
+    "scale": [
+      0.6,
+      0.45,
+      0.6
+    ]
+  },
+  "scores": {
+    "2018": {
+      "days": 3327,
+      "fires": 248,
+      "positive_targets_after_zero_lag": 0,
+      "risks": {
+        "persistence": {
+          "equal_fire_mae_ha": 452.65444055903225,
+          "pooled_mae_ha": 377.5325518485122,
+          "positive_equal_fire_mae_ha": 692.3286120398044,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_fixed": {
+          "equal_fire_mae_ha": 584.9807004544645,
+          "pooled_mae_ha": 462.2766156559856,
+          "positive_equal_fire_mae_ha": 900.3403230425505,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_hybrid": {
+          "equal_fire_mae_ha": 409.2769565814374,
+          "pooled_mae_ha": 341.5712680682171,
+          "positive_equal_fire_mae_ha": 624.3488012906761,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_real": {
+          "equal_fire_mae_ha": 389.88124973431445,
+          "pooled_mae_ha": 340.87557072318197,
+          "positive_equal_fire_mae_ha": 593.4288154911187,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "scale": {
+          "equal_fire_mae_ha": 388.86750640672835,
+          "pooled_mae_ha": 331.1869057709648,
+          "positive_equal_fire_mae_ha": 588.6610065704384,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "zero": {
+          "equal_fire_mae_ha": 469.0829936971649,
+          "pooled_mae_ha": 406.22899909828675,
+          "positive_equal_fire_mae_ha": 717.0429386660703,
+          "zero_target_mean_prediction_ha": 0.0
+        }
+      },
+      "zero_targets": 1591
+    },
+    "2019": {
+      "days": 1642,
+      "fires": 112,
+      "positive_targets_after_zero_lag": 0,
+      "risks": {
+        "persistence": {
+          "equal_fire_mae_ha": 759.3322482970017,
+          "pooled_mae_ha": 763.3169671132766,
+          "positive_equal_fire_mae_ha": 1080.3220424900792,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_fixed": {
+          "equal_fire_mae_ha": 971.0961326210843,
+          "pooled_mae_ha": 938.1427315278978,
+          "positive_equal_fire_mae_ha": 1378.7759653566477,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_hybrid": {
+          "equal_fire_mae_ha": 689.816132339649,
+          "pooled_mae_ha": 669.3938888476564,
+          "positive_equal_fire_mae_ha": 981.1918815322706,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_real": {
+          "equal_fire_mae_ha": 662.0094834948585,
+          "pooled_mae_ha": 656.6745159804154,
+          "positive_equal_fire_mae_ha": 946.0615434021203,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "scale": {
+          "equal_fire_mae_ha": 653.1778409114846,
+          "pooled_mae_ha": 646.5022152862364,
+          "positive_equal_fire_mae_ha": 931.7345551153827,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "zero": {
+          "equal_fire_mae_ha": 773.914654165798,
+          "pooled_mae_ha": 805.1765042630938,
+          "positive_equal_fire_mae_ha": 1129.4881604534887,
+          "zero_target_mean_prediction_ha": 0.0
+        }
+      },
+      "zero_targets": 990
+    },
+    "2020": {
+      "checks": {
+        "paired_upper_below_zero": false,
+        "positive_guard": true,
+        "strictly_beats_zero_real_scale": true,
+        "vs_persistence_5pct": true
+      },
+      "days": 149,
+      "fires": 24,
+      "hybrid_minus_real_fire_bootstrap_95_ha": [
+        -96.15298909054376,
+        97.9645663423745
+      ],
+      "positive_targets_after_zero_lag": 0,
+      "risks": {
+        "persistence": {
+          "equal_fire_mae_ha": 1082.7976126575631,
+          "pooled_mae_ha": 855.7187919463089,
+          "positive_equal_fire_mae_ha": 1624.008813356922,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_fixed": {
+          "equal_fire_mae_ha": 1317.4536494674412,
+          "pooled_mae_ha": 1047.9484615968965,
+          "positive_equal_fire_mae_ha": 2022.645756797176,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_hybrid": {
+          "equal_fire_mae_ha": 960.9143829926471,
+          "pooled_mae_ha": 743.27182657917,
+          "positive_equal_fire_mae_ha": 1429.4565481776583,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_real": {
+          "equal_fire_mae_ha": 961.5806280877375,
+          "pooled_mae_ha": 720.6304149294319,
+          "positive_equal_fire_mae_ha": 1422.0387024575118,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "scale": {
+          "equal_fire_mae_ha": 999.2322119353993,
+          "pooled_mae_ha": 740.840677852349,
+          "positive_equal_fire_mae_ha": 1467.4941147279965,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "zero": {
+          "equal_fire_mae_ha": 1158.5054436712185,
+          "pooled_mae_ha": 830.0706040268457,
+          "positive_equal_fire_mae_ha": 1737.5632125165855,
+          "zero_target_mean_prediction_ha": 0.0
+        }
+      },
+      "zero_targets": 67
+    },
+    "2021": {
+      "checks": {
+        "paired_upper_below_zero": false,
+        "positive_guard": true,
+        "strictly_beats_zero_real_scale": false,
+        "vs_persistence_5pct": true
+      },
+      "days": 6194,
+      "fires": 371,
+      "hybrid_minus_real_fire_bootstrap_95_ha": [
+        6.879545186955356,
+        37.90133302096798
+      ],
+      "positive_targets_after_zero_lag": 0,
+      "risks": {
+        "persistence": {
+          "equal_fire_mae_ha": 425.0539748154841,
+          "pooled_mae_ha": 392.1630561834033,
+          "positive_equal_fire_mae_ha": 743.9477107877544,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_fixed": {
+          "equal_fire_mae_ha": 583.7908047535168,
+          "pooled_mae_ha": 466.83723490802856,
+          "positive_equal_fire_mae_ha": 1002.4548351427463,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_hybrid": {
+          "equal_fire_mae_ha": 395.5481769609286,
+          "pooled_mae_ha": 362.3196269742667,
+          "positive_equal_fire_mae_ha": 683.4388004876362,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_real": {
+          "equal_fire_mae_ha": 373.26872491297075,
+          "pooled_mae_ha": 358.2483918454051,
+          "positive_equal_fire_mae_ha": 648.7700503787936,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "scale": {
+          "equal_fire_mae_ha": 362.47703645664933,
+          "pooled_mae_ha": 350.21640062964156,
+          "positive_equal_fire_mae_ha": 631.0253970842174,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "zero": {
+          "equal_fire_mae_ha": 440.2264859160499,
+          "pooled_mae_ha": 472.639184694866,
+          "positive_equal_fire_mae_ha": 783.3142246667343,
+          "zero_target_mean_prediction_ha": 0.0
+        }
+      },
+      "zero_targets": 3631
+    },
+    "2022": {
+      "checks": {
+        "paired_upper_below_zero": false,
+        "positive_guard": true,
+        "strictly_beats_zero_real_scale": false,
+        "vs_persistence_5pct": true
+      },
+      "days": 4207,
+      "fires": 241,
+      "hybrid_minus_real_fire_bootstrap_95_ha": [
+        2.6904579061038234,
+        30.770734205540112
+      ],
+      "positive_targets_after_zero_lag": 0,
+      "risks": {
+        "persistence": {
+          "equal_fire_mae_ha": 351.93811510244404,
+          "pooled_mae_ha": 197.27071547420965,
+          "positive_equal_fire_mae_ha": 585.9816230666294,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_fixed": {
+          "equal_fire_mae_ha": 478.6047822630764,
+          "pooled_mae_ha": 242.277323058695,
+          "positive_equal_fire_mae_ha": 789.7987202739617,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_hybrid": {
+          "equal_fire_mae_ha": 334.04984921684047,
+          "pooled_mae_ha": 182.37694637130727,
+          "positive_equal_fire_mae_ha": 555.0436430274345,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "radial_real": {
+          "equal_fire_mae_ha": 317.7112080218785,
+          "pooled_mae_ha": 184.94398881807894,
+          "positive_equal_fire_mae_ha": 536.0887987529115,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "scale": {
+          "equal_fire_mae_ha": 314.4244350889895,
+          "pooled_mae_ha": 179.49640432612313,
+          "positive_equal_fire_mae_ha": 523.6864645823018,
+          "zero_target_mean_prediction_ha": 0.0
+        },
+        "zero": {
+          "equal_fire_mae_ha": 382.2220527284153,
+          "pooled_mae_ha": 221.74342048966008,
+          "positive_equal_fire_mae_ha": 624.5381466753354,
+          "zero_target_mean_prediction_ha": 0.0
+        }
+      },
+      "zero_targets": 2855
+    }
+  },
+  "synthetic_passed": false
+}

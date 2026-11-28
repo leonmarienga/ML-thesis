@@ -1,0 +1,17 @@
+{
+  "2020": {
+    "neither_reconciles": 20,
+    "positive_after_published_zero_prior": 47,
+    "target_only_does_not_reconcile": 27
+  },
+  "2021": {
+    "neither_reconciles": 279,
+    "positive_after_published_zero_prior": 904,
+    "target_only_does_not_reconcile": 625
+  },
+  "2022": {
+    "neither_reconciles": 177,
+    "positive_after_published_zero_prior": 519,
+    "target_only_does_not_reconcile": 342
+  }
+}
