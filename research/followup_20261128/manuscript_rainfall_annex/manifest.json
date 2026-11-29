@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "a4_or_word_render_verified": false,
+    "base_exactly_restored": true,
+    "figures": 11,
+    "headings_added": 4,
+    "insertions": 6,
+    "relative_dependencies": 26,
+    "rendered_tables": 17
+  },
+  "inputs": {
+    "prior.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/THESIS_ALLOCATION_ARRIVAL_FOLLOWUP.md",
+      "sha256": "bc5c1071d9845567b728a3391e5b34b6943fa73d6d30479bc72bc25b429083b7"
+    },
+    "prior_checks.json": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/source_checks.json",
+      "sha256": "deab7cc2c2f3979fba9a389eb81733704f5dd9760bcf8f3625381ae75003b6c4"
+    },
+    "roster.csv": {
+      "path": "research/followup_20261128/hrrr_areal_cohort/roster.csv",
+      "sha256": "aa2bd3ab61e9aba5852e74e6e24c501f41680e411b7f71d65f2e1b5a4e18dc42"
+    },
+    "scores.json": {
+      "path": "research/followup_20261128/hrrr_areal_cohort/scores.json",
+      "sha256": "102e4ecbe44f5235889b7110939da7d470813e17e33e97db43e77b8a049624bc"
+    },
+    "verification.json": {
+      "path": "research/followup_20261128/hrrr_areal_cohort/verification.json",
+      "sha256": "4a4b837cac324de2121d5a795539b2184e3000176b8dc2947c24c9574815e5f4"
+    }
+  },
+  "outputs": {
+    "APPENDIX_H.md": "4de88fb23fc7262cddecc587ca0d4d63f5118cec2cadf3cbb82cb6a55b3c1411",
+    "THESIS_PHYSICAL_ALLOCATION_FOLLOWUP.md": "a5ac3b2e4b94faf981d4769811834692fd507c7d2c858ddaf8af50b984c15872"
+  },
+  "source_commit": "175e84637895e9c189915037ac20a120feffa0ad"
+}

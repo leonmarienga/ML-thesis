@@ -54,6 +54,8 @@ The **fixed six-chapter package is ready for supervisor review**. Formal submiss
 
 | RQ3 locked areal rainfall comparison | [Eight named storm families, same-window Stage IV and common land centers](research/followup_20261128/hrrr_areal_cohort/RESULTS.md): HRRR second-day MAE 39.14 mm versus forecast persistence 80.24 mm, seven of eight closer. Ian was 89.53 mm worse. Both computations agreed on all eight families. | Small purposive retrospective case series with a simple comparator and nominal clocks only. Not operational receipt, hydrological performance, comparable FEMA evidence or a promoted feature. |
 
+| Optional source integration of RQ3 rainfall | [Appendix H, T18 and Chapter 3–6 integration](research/followup_20261128/manuscript_rainfall_annex/README.md) rebuilt twice from five pinned inputs; six chapters, eight appendices, 17 rendered tables, and prior figures/dependencies preserved. | Markdown only. The fixed Word/PDF package stays unchanged; no operational evidence or promoted FEMA feature. |
+
 ## Status and release rules
 
 - **Drafted** = text exists; **Implemented** = runnable source exists; **Tested** = scoped execution passed; **Independently verified** = finding reproduced or checked independently within its stated scope; **Submission-ready** = integrated, formatted, independently checked, and cleared for the applicable academic review. An item can have several statuses; an independently verified historical result is not prospective validation.
