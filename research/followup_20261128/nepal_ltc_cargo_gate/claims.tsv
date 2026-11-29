@@ -1,0 +1,24 @@
+id	report_as_of_or_period	metric	value	unit	source_locator	url
+sep25-air-count	2026-09-25	air_deliveries_completed	32	deliveries	Air transport	https://logcluster.org/en/documents/nepal-meeting-minutes-25-september-2026
+sep25-air-mass	2026-09-25	air_cargo	65	metric_ton	Air transport	https://logcluster.org/en/documents/nepal-meeting-minutes-25-september-2026
+sep25-road-total	2026-09-25	road_cargo	55	metric_ton	Road Operations	https://logcluster.org/en/documents/nepal-meeting-minutes-25-september-2026
+sep25-road-dhunche	2026-09-25	road_cargo_dhunche	27	metric_ton	Road Operations	https://logcluster.org/en/documents/nepal-meeting-minutes-25-september-2026
+monthly-overview-head-air-count	2026-09-04/2026-10-04	helicopter_rotations	68	rotations	page 1 Highlights	https://logcluster.org/system/files/2026-10/ltc-rasuwa-response-overview-04-sep-04-oct-2026v3web.pdf
+monthly-overview-head-air-mass	2026-09-04/2026-10-04	air_cargo	129.5	metric_ton	page 1 Highlights	https://logcluster.org/system/files/2026-10/ltc-rasuwa-response-overview-04-sep-04-oct-2026v3web.pdf
+monthly-overview-body-air-count	2026-09-15/2026-10-04	helicopter_rotations	53	rotations	page 6 Transport Services	https://logcluster.org/system/files/2026-10/ltc-rasuwa-response-overview-04-sep-04-oct-2026v3web.pdf
+monthly-overview-body-air-mass	2026-09-15/2026-10-04	air_cargo	129	metric_ton	page 6 Transport Services	https://logcluster.org/system/files/2026-10/ltc-rasuwa-response-overview-04-sep-04-oct-2026v3web.pdf
+monthly-overview-body-road-dhunche	2026-09-04/2026-10-04	road_cargo_dhunche	17.8	metric_ton	page 6 Transport Services; period from report title	https://logcluster.org/system/files/2026-10/ltc-rasuwa-response-overview-04-sep-04-oct-2026v3web.pdf
+monthly-overview-road	2026-09-04/2026-10-04	road_cargo	206.6	metric_ton	page 1 Highlights	https://logcluster.org/system/files/2026-10/ltc-rasuwa-response-overview-04-sep-04-oct-2026v3web.pdf
+monthly-overview-total	2026-09-04/2026-10-04	all_modes_cargo	336.1	metric_ton	page 1 Highlights	https://logcluster.org/system/files/2026-10/ltc-rasuwa-response-overview-04-sep-04-oct-2026v3web.pdf
+monthly-overview-consignments	2026-09-04/2026-10-04	consignments_facilitated	50	consignments	page 1 Highlights	https://logcluster.org/system/files/2026-10/ltc-rasuwa-response-overview-04-sep-04-oct-2026v3web.pdf
+monthly-overview-requests	2026-09-04/2026-10-04	service_requests_received	50	service_requests	Common Logistics Services	https://logcluster.org/en/documents/logistics-operation-overview-one-month-activation-4-sept-4-oct
+oct06-count	2026-10-06	air_deliveries_completed	68	deliveries	Air Operations	https://logcluster.org/en/documents/nepal-meeting-minutes-06-october-2026
+oct06-air	2026-10-06	air_cargo	129.5	metric_ton	Air Operations	https://logcluster.org/en/documents/nepal-meeting-minutes-06-october-2026
+infographic-total	2026-08-26/2026-10-31	all_modes_cargo	846.4	metric_ton	page 1; period printed on PDF	https://logcluster.org/system/files/2026-11/infographicnepal30102026final.pdf
+infographic-air	2026-08-26/2026-10-31	air_cargo	179.8	metric_ton	page 1	https://logcluster.org/system/files/2026-11/infographicnepal30102026final.pdf
+infographic-road	2026-08-26/2026-10-31	road_cargo	661.6	metric_ton	page 1	https://logcluster.org/system/files/2026-11/infographicnepal30102026final.pdf
+infographic-drone	2026-08-26/2026-10-31	drone_cargo	5	metric_ton	page 1	https://logcluster.org/system/files/2026-11/infographicnepal30102026final.pdf
+nov03-air-count	2026-11-03	air_deliveries_completed	115	deliveries	Air Operations	https://logcluster.org/system/files/2026-11/nepalltcmeeting-minutes20261103-final.pdf
+nov03-air-mass	2026-11-03	air_cargo	179.8	metric_ton	Air Operations	https://logcluster.org/system/files/2026-11/nepalltcmeeting-minutes20261103-final.pdf
+nov17-air-count	2026-11-17	air_deliveries_completed	154	deliveries	Air Operations	https://logcluster.org/en/documents/nepal-meeting-minutes-kathmandu-17-november-2026
+nov17-air-mass	2026-11-17	air_cargo	220.2	metric_ton	Air Operations	https://logcluster.org/en/documents/nepal-meeting-minutes-kathmandu-17-november-2026

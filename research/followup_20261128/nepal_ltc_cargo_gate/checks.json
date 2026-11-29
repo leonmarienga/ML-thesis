@@ -1,0 +1,11 @@
+{
+  "printed_claims": 23,
+  "matched_arithmetic_totals": 2,
+  "do_not_join": [
+    "request_and_consignment_counts",
+    "overview_air_scopes",
+    "dhunche_road_scopes",
+    "october_november_air_totals"
+  ],
+  "unit_of_record": "published_summary_claim"
+}
