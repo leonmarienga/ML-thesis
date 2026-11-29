@@ -1,0 +1,9 @@
+case_id,name,anchor_utc,latitude,longitude,bulletin_url
+AL052021,Elsa,2021-07-07T15:00:00Z,29.9,-83.6,https://www.nhc.noaa.gov/archive/2021/al05/al052021.public.030.shtml
+AL092021,Ida,2021-08-29T16:55:00Z,29.1,-90.2,https://www.nhc.noaa.gov/archive/2021/al09/al092021.update.08291653.shtml
+AL092022,Ian,2022-09-28T19:10:00Z,26.7,-82.2,https://www.nhc.noaa.gov/archive/2022/al09/al092022.update.09281909.shtml
+AL172022,Nicole,2022-11-10T08:00:00Z,27.6,-80.4,https://www.nhc.noaa.gov/archive/2022/al17/al172022.update.11100759.shtml
+AL102023,Idalia,2023-08-30T11:45:00Z,29.8,-83.6,https://www.nhc.noaa.gov/archive/2023/al10/al102023.update.08301145.shtml
+AL162023,Ophelia,2023-09-23T10:20:00Z,34.7,-77.0,https://www.nhc.noaa.gov/archive/2023/al16/al162023.update.09231019.shtml
+AL042024,Debby,2024-08-05T11:00:00Z,29.7,-83.5,https://www.nhc.noaa.gov/archive/2024/al04/al042024.update.08051056.shtml
+AL062024,Francine,2024-09-11T22:00:00Z,29.3,-91.3,https://www.nhc.noaa.gov/archive/2024/al06/al062024.update.09112157.shtml
