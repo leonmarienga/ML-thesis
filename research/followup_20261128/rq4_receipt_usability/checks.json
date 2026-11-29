@@ -1,0 +1,40 @@
+{
+  "day4": {
+    "A": {
+      "dispatch": 100,
+      "physical_arrived_retrospective": 90,
+      "physically_reported_as_of": 90,
+      "usable_arrived_but_not_yet_verified": 10,
+      "usable_arrived_retrospective": 30,
+      "usable_verified_as_of": 20
+    },
+    "B": {
+      "dispatch": 100,
+      "physical_arrived_retrospective": 80,
+      "physically_reported_as_of": 80,
+      "usable_arrived_but_not_yet_verified": 30,
+      "usable_arrived_retrospective": 80,
+      "usable_verified_as_of": 50
+    }
+  },
+  "day6_snapshot_same_horizon": {
+    "A": {
+      "dispatch": 100,
+      "physical_arrived_retrospective": 90,
+      "physically_reported_as_of": 90,
+      "usable_arrived_but_not_yet_verified": 0,
+      "usable_arrived_retrospective": 30,
+      "usable_verified_as_of": 30
+    },
+    "B": {
+      "dispatch": 100,
+      "physical_arrived_retrospective": 80,
+      "physically_reported_as_of": 80,
+      "usable_arrived_but_not_yet_verified": 0,
+      "usable_arrived_retrospective": 80,
+      "usable_verified_as_of": 80
+    }
+  },
+  "fixture_only": true,
+  "horizon": 4
+}
