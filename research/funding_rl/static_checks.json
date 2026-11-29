@@ -1,0 +1,8 @@
+{
+  "all_and_tail_checks": 64,
+  "held_rows": 376,
+  "paired_mean_checks": 12,
+  "policies": 32,
+  "rows": 12032,
+  "scope": "Independent aggregations; not a separate held cohort"
+}
