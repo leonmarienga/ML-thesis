@@ -1,0 +1,44 @@
+[
+  {
+    "path": "research/continuous/transport_pareto/REPORT.md",
+    "filename": "BATCH14_REPORT.md",
+    "sha": "203157b0ad6c782a492b0d3165f3fb63f25ea3a6",
+    "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6"
+  },
+  {
+    "path": "research/continuous/BATCH14_PROTOCOL.md",
+    "filename": "BATCH14_PROTOCOL.md",
+    "sha": "c8938693e12123a59e4252b51000425baee85782",
+    "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6"
+  },
+  {
+    "path": "research/continuous/transport_pareto/results/scenario_registry.csv",
+    "filename": "scenario_registry.csv",
+    "sha": "14c9011e6d20deef497847f04b16ba32f8c0068f",
+    "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6"
+  },
+  {
+    "path": "research/continuous/transport_pareto/results/preference_choices.csv",
+    "filename": "preference_choices.csv",
+    "sha": "67b552bcb3fdda4bf4cf841cecee9dd0b2713fb5",
+    "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6"
+  },
+  {
+    "path": "analysis/thesis_service_scenarios.py",
+    "filename": "thesis_service_scenarios.py",
+    "sha": "9f318dd564e0ce0bf4e797c5b06bde4bc03deeba",
+    "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6"
+  },
+  {
+    "path": "analysis/thesis_transport_pareto.py",
+    "filename": "thesis_transport_pareto.py",
+    "sha": "6775505be32542eaee0c4fa2c8f4865b39efb0c8",
+    "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6"
+  },
+  {
+    "path": "research/continuous/transport_pareto/results/case_metrics.csv",
+    "filename": "case_metrics.csv",
+    "sha": "3931cf72ad4458fa158496935e39f7dc005134b5",
+    "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6"
+  }
+]

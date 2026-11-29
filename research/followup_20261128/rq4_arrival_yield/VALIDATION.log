@@ -1,0 +1,3 @@
+PASS: Second execution reproduced all six evidence files byte for byte.
+PASS: 11,520 immutable cell rows; independently recomputed 432 outcomes with stage shipments and least-zone ties; no ranking reversal in 24 shocked comparisons.
+PASS: supplementary within-world strict-ranking comparisons reproduced.

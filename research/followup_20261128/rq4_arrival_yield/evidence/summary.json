@@ -1,0 +1,76 @@
+{
+  "pinned_commit": "b0b6edb229d112dd6d11896a512bf1112414e4f6",
+  "checks": {
+    "all_144_archive_case_policy_baselines_match": true,
+    "candidate_effect_only_after_exact_fixed_decisions": true,
+    "all_uniform_yield_identities_pass": true,
+    "funding_protected_or_participant_outcomes_read": false,
+    "worlds": 48,
+    "policies": 3
+  },
+  "observed_local_packages": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "absolute_baseline_parity_max": {
+    "overall_absolute_error": 1.1102230246251565e-16,
+    "high_vulnerability_absolute_error": 2.220446049250313e-16,
+    "least_served_absolute_error": 2.220446049250313e-16,
+    "unfilled_units_absolute_error": 9.094947017729282e-13,
+    "stage1_sent_absolute_error": 4.547473508864641e-13,
+    "stage2_sent_absolute_error": 9.094947017729282e-13
+  },
+  "inputs": [
+    {
+      "path": "research/continuous/transport_pareto/REPORT.md",
+      "filename": "BATCH14_REPORT.md",
+      "sha": "203157b0ad6c782a492b0d3165f3fb63f25ea3a6",
+      "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6",
+      "sha256": "f8ebd015c650d102e5b2dcc3ecbfcc9fd411f7fdda22fde0170afa3d6aa0d1dc"
+    },
+    {
+      "path": "research/continuous/BATCH14_PROTOCOL.md",
+      "filename": "BATCH14_PROTOCOL.md",
+      "sha": "c8938693e12123a59e4252b51000425baee85782",
+      "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6",
+      "sha256": "8bdb26fea13f9f48fd3e7cb60a93485b7f15d2d8a833408e87d5380ab12f952e"
+    },
+    {
+      "path": "research/continuous/transport_pareto/results/scenario_registry.csv",
+      "filename": "scenario_registry.csv",
+      "sha": "14c9011e6d20deef497847f04b16ba32f8c0068f",
+      "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6",
+      "sha256": "0e79b62d0d6de6cc33032851f9ccb7f7c68e25292b9fe3abf510766beb8c7c9e"
+    },
+    {
+      "path": "research/continuous/transport_pareto/results/preference_choices.csv",
+      "filename": "preference_choices.csv",
+      "sha": "67b552bcb3fdda4bf4cf841cecee9dd0b2713fb5",
+      "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6",
+      "sha256": "603092e3e624d34fa0543ae7ee076ebe94f9e091f187837af1a92c2921508eee"
+    },
+    {
+      "path": "analysis/thesis_service_scenarios.py",
+      "filename": "thesis_service_scenarios.py",
+      "sha": "9f318dd564e0ce0bf4e797c5b06bde4bc03deeba",
+      "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6",
+      "sha256": "b1551182fa87c293ecef36c9f512b51065201d3c98ca8f03adbd820f6a429f7f"
+    },
+    {
+      "path": "analysis/thesis_transport_pareto.py",
+      "filename": "thesis_transport_pareto.py",
+      "sha": "6775505be32542eaee0c4fa2c8f4865b39efb0c8",
+      "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6",
+      "sha256": "1d0710838a9d630682176bca0481a5392c4a6bd304d025c76bfce22b9e2ccbee"
+    },
+    {
+      "path": "research/continuous/transport_pareto/results/case_metrics.csv",
+      "filename": "case_metrics.csv",
+      "sha": "3931cf72ad4458fa158496935e39f7dc005134b5",
+      "ref": "b0b6edb229d112dd6d11896a512bf1112414e4f6",
+      "sha256": "96ab5f3a5d7f4f1a6f46b9d3ce3279260bdd2af9cac250946b2b5fe481802828"
+    }
+  ]
+}
