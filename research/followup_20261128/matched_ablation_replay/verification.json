@@ -1,0 +1,49 @@
+{
+  "allocation": {
+    "case_numeric_differences": 6554,
+    "matched_rows": 5400,
+    "max_case_abs_difference": 8.881784197001252e-15,
+    "metric_difference_counts_and_maxima": [
+      18,
+      1.7763568394002505e-15
+    ],
+    "replay_sha256": "0ce818e6a984c2a7993fe119b3441272d740aef61c6ce84a2e0d06ab6f2e3c7a"
+  },
+  "counterfactual_FY2024": {
+    "changed_oracle_routes": 176,
+    "labels_changed": 88,
+    "unchanged_nonoracle_rows": 1760
+  },
+  "ml": {
+    "fold_metric_paired_difference_counts_and_maxima": {
+      "folds": [
+        0,
+        0
+      ],
+      "metrics": [
+        0,
+        0
+      ],
+      "paired": [
+        2,
+        2.9103830456733704e-11
+      ]
+    },
+    "matched_rows": 8272,
+    "max_prediction_abs_difference_usd": 1.862645149230957e-09,
+    "prediction_numeric_differences": 264,
+    "prediction_replay_sha256": "f6c088a14549047d9ae47ad880ef8b22248d446eb5c9e6eb10473a3e7a0407c4",
+    "summary_replay_sha256": "bacc8b9ddb17260236618d2da41c784086a124d87ffda01fcb4aeab741944c46"
+  },
+  "node": "v24.22.3",
+  "scope": "Numerical, not byte-for-byte replay; no new held cohort or participants",
+  "upstream_git_blobs": {
+    "pins/allocation.mjs": "ad59c7977343697d7a08b9d8347d9b261f18ac46",
+    "pins/allocation_cases.csv": "a0ee5d3db7a3554a7d2234197d9416f4b4803ba2",
+    "pins/allocation_summary.json": "6bac0b53acb77e2b0b9cf99444fa78760801224d",
+    "pins/predictions.csv": "5cf23b8efaf14e03aa455540d95bf022ef94b5fb",
+    "pins/run.mjs": "e54908432e9cc7dd3a2e24d3c08b651994d88538",
+    "pins/summary.json": "68b9b4fcb0daedc05097b8200f28a257cbcd2a92",
+    "source.csv": "1274fa8381abc34032b55bba4d78e71999f515a9"
+  }
+}

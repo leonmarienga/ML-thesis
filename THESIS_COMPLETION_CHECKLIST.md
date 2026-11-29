@@ -56,6 +56,8 @@ The **fixed six-chapter package is ready for supervisor review**. Formal submiss
 
 | Optional source integration of RQ3 rainfall | [Appendix H, T18 and Chapter 3–6 integration](research/followup_20261128/manuscript_rainfall_annex/README.md) rebuilt twice from five pinned inputs; six chapters, eight appendices, 17 rendered tables, and prior figures/dependencies preserved. | Markdown only. The fixed Word/PDF package stays unchanged; no operational evidence or promoted FEMA feature. |
 
+| Companion funding and allocation ablations | [Independent Node replay and interpretation](research/followup_20261128/matched_ablation_replay/REPORT.md): 8,272 historical prediction rows, 5,400 simulation rows and all core aggregations matched numerically. FY2024 target perturbation left all 1,760 non-oracle amount predictions and routes unchanged. | Numerical replay only; ancillary KNN and tabular Q-learning, not the frozen router, original DQN or an independent historical test. No evidence that six bands improve monetary accuracy; the human study remains prospective. |
+
 ## Status and release rules
 
 - **Drafted** = text exists; **Implemented** = runnable source exists; **Tested** = scoped execution passed; **Independently verified** = finding reproduced or checked independently within its stated scope; **Submission-ready** = integrated, formatted, independently checked, and cleared for the applicable academic review. An item can have several statuses; an independently verified historical result is not prospective validation.
