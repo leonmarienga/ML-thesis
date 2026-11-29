@@ -1,0 +1,18 @@
+# Tadi crossing at Devighat: a dated source conflict and map-update lag
+
+One non-US bridge crossing in the August 2026 Bhote Koshi flood, studied retrospectively as a logistics data example, not as a FEMA feature, a new calibration set or a whole-corridor reopening.
+
+| Evidence | Scope and interpretation |
+| --- | --- |
+| [NDRRMA report, 8 September](https://ndrrma.gov.np/mediafiles/publications/SitRep_ENG_08_08092026_compressed.pdf) | The original Tadi River bridge at Debighat/Devighat was reported washed away; replacement was under construction. This is a finding for the named crossing, not its exact destruction time. |
+| [Foreign ministry, 9 September](https://mofa.gov.np/content/1882/daily-update-9-september-2026/) | As labeled 14:00 NPT (08:15 UTC), the Acrow replacement was still described as under installation. The report did not establish public passability of that incomplete bridge. |
+| [Foreign ministry, 10 September](https://www.mofa.gov.np/content/1883/daily-/) | As labeled 14:00 NPT, the replacement was reported complete and open to the public. Neither exact opening time, admissible freight weight nor independently timestamped first public availability of the report was recovered. |
+
+Crossing identity is corroborated by a unique exact compound-name match in the [HOT/OSM corridor bridge snapshot](https://production-raw-data-api.s3.amazonaws.com/ISO3/NPL_CORRIDOR/bridges/hot_flood_npl_corridor_bridges_osm_item.json), the NH42 route reference, and versioned node coordinates on the [OSM way history](https://api.openstreetmap.org/api/0.6/way/168199206/history.json). © OpenStreetMap contributors, ODbL 1.0 for OSM data. This identifies the mapped crossing, not proof of the steel structure's exact alignment. At the nominal 10 September report time, way version 8 still recorded destruction. The next way edit, version 9, restored ordinary bridge tags on 15 September at 09:05:42 UTC, **5 days, 50 minutes and 42 seconds after the positive report's nominal time**. The October HOT snapshot reports a standing structure. Its timestamp and the OSM edit clock date records, not bridge observations. This is a discrepancy of source labels and timing, not evidence that road users waited five extra days or that anyone could access the ministry text exactly when labeled.
+
+The [Copernicus rapid mapping metadata](https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR927) shows that only AOI 03, Bidur, and its two grading product extents contain the entire mapped line. Neither Phosretar nor the other four AOIs do. Spatial inclusion is not a match to a feature-level damage observation and does not verify September road access. No raster or feature-level damage label was ingested.
+
+**Operational gate:** keep mapped geometry, dated reported condition, condition's stated time, public vintage, route scope and capacity distinct. Do not assign zero from an outdated destroyed tag, unlimited capacity from public opening, nor a precise duration from two reports. A single crossing does not verify approach roads, freight admissibility, humanitarian need, or shipment fulfillment. No simulator weights, labels or policy selections changed.
+
+## Reproduce
+Use the nine URLs in `sources.tsv`, downloaded under their listed filenames. Run `python audit.py local_capture` with Shapely 2.2.0 and Poppler's `pdftotext`; compare to `audit.json`. The verifier fails if the captured source bytes differ. Future HTML wrappers/API metadata can change; do not pass changed bytes off as this capture. The checked sources themselves are not redistributed here. This archive retains exact digests, versioned source pointers and a minimal derived result without mapping contributor personal metadata.

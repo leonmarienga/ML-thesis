@@ -1,0 +1,36 @@
+{
+  "capacity": null,
+  "cems_extent_covering_aois": [
+    [
+      3,
+      "Bidur"
+    ]
+  ],
+  "cems_extent_covering_product_id_version_delivery": [
+    [
+      2868,
+      1,
+      "2026-08-31T01:07:28.157651"
+    ],
+    [
+      2855,
+      1,
+      "2026-08-29T02:57:09.641898"
+    ]
+  ],
+  "corridor_status": null,
+  "entity": "Tadi River road crossing at Devighat, Galchhi\u2013Trishuli section",
+  "exact_opening_utc": null,
+  "hot_snapshot": "2026-10-20T11:24:26Z",
+  "hot_status": "Standing",
+  "osm_at_open_report_version": 8,
+  "osm_feature": "way/168199206",
+  "osm_version8_timestamp": "2026-08-29T00:15:07Z",
+  "osm_version9_timestamp": "2026-09-15T09:05:42Z",
+  "report_2026_09_08": "original bridge washed away; replacement in progress",
+  "report_2026_09_09_0815z": "replacement still reported under construction; public passability not stated",
+  "report_2026_09_10_0815z": "replacement installation complete and public passage reported open",
+  "report_to_osm_tag_change_seconds": 435042,
+  "training_or_operational_use": false,
+  "verified_public_first_seen_utc": null
+}

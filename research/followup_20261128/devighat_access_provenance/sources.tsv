@@ -1,0 +1,9 @@
+08.pdf	https://ndrrma.gov.np/mediafiles/publications/SitRep_ENG_08_08092026_compressed.pdf
+09.html	https://mofa.gov.np/content/1882/daily-update-9-september-2026/
+10.html	https://www.mofa.gov.np/content/1883/daily-/
+bridges.stac.json	https://production-raw-data-api.s3.amazonaws.com/ISO3/NPL_CORRIDOR/bridges/hot_flood_npl_corridor_bridges_osm_item.json
+bridges.geojson	https://production-raw-data-api.s3.amazonaws.com/ISO3/NPL_CORRIDOR/bridges/hot_flood_npl_corridor_bridges_osm.geojson
+way.history.json	https://api.openstreetmap.org/api/0.6/way/168199206/history.json
+node-1794867192.json	https://api.openstreetmap.org/api/0.6/node/1794867192/history.json
+node-1794867437.json	https://api.openstreetmap.org/api/0.6/node/1794867437/history.json
+emsr927.json	https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR927
