@@ -1,0 +1,499 @@
+{
+  "archive_keys": {
+    "AL042024": {
+      "cycle": "2024-08-03T12:00:00Z",
+      "end": "2024-08-05T12:00:00Z",
+      "f24": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240803/conus/hrrr.t12z.wrfsfcf24.grib2",
+      "f48": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240803/conus/hrrr.t12z.wrfsfcf48.grib2",
+      "stage_end": "https://water.noaa.gov/resources/downloads/precip/stageIV/2024/08/05/ncep_stage_iv_source_files_20240805.tar",
+      "start": "2024-08-04T12:00:00Z"
+    },
+    "AL052021": {
+      "cycle": "2021-07-06T12:00:00Z",
+      "end": "2021-07-08T12:00:00Z",
+      "f24": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20210706/conus/hrrr.t12z.wrfsfcf24.grib2",
+      "f48": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20210706/conus/hrrr.t12z.wrfsfcf48.grib2",
+      "stage_end": "https://water.noaa.gov/resources/downloads/precip/stageIV/2021/07/08/ncep_stage_iv_source_files_20210708.tar",
+      "start": "2021-07-07T12:00:00Z"
+    },
+    "AL062024": {
+      "cycle": "2024-09-10T12:00:00Z",
+      "end": "2024-09-12T12:00:00Z",
+      "f24": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240910/conus/hrrr.t12z.wrfsfcf24.grib2",
+      "f48": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240910/conus/hrrr.t12z.wrfsfcf48.grib2",
+      "stage_end": "https://water.noaa.gov/resources/downloads/precip/stageIV/2024/09/12/ncep_stage_iv_source_files_20240912.tar",
+      "start": "2024-09-11T12:00:00Z"
+    },
+    "AL092021": {
+      "cycle": "2021-08-28T12:00:00Z",
+      "end": "2021-08-30T12:00:00Z",
+      "f24": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20210828/conus/hrrr.t12z.wrfsfcf24.grib2",
+      "f48": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20210828/conus/hrrr.t12z.wrfsfcf48.grib2",
+      "stage_end": "https://water.noaa.gov/resources/downloads/precip/stageIV/2021/08/30/ncep_stage_iv_source_files_20210830.tar",
+      "start": "2021-08-29T12:00:00Z"
+    },
+    "AL092022": {
+      "cycle": "2022-09-27T12:00:00Z",
+      "end": "2022-09-29T12:00:00Z",
+      "f24": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20220927/conus/hrrr.t12z.wrfsfcf24.grib2",
+      "f48": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20220927/conus/hrrr.t12z.wrfsfcf48.grib2",
+      "stage_end": "https://water.noaa.gov/resources/downloads/precip/stageIV/2022/09/29/ncep_stage_iv_source_files_20220929.tar",
+      "start": "2022-09-28T12:00:00Z"
+    },
+    "AL102023": {
+      "cycle": "2023-08-28T12:00:00Z",
+      "end": "2023-08-30T12:00:00Z",
+      "f24": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20230828/conus/hrrr.t12z.wrfsfcf24.grib2",
+      "f48": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20230828/conus/hrrr.t12z.wrfsfcf48.grib2",
+      "stage_end": "https://water.noaa.gov/resources/downloads/precip/stageIV/2023/08/30/ncep_stage_iv_source_files_20230830.tar",
+      "start": "2023-08-29T12:00:00Z"
+    },
+    "AL162023": {
+      "cycle": "2023-09-21T12:00:00Z",
+      "end": "2023-09-23T12:00:00Z",
+      "f24": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20230921/conus/hrrr.t12z.wrfsfcf24.grib2",
+      "f48": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20230921/conus/hrrr.t12z.wrfsfcf48.grib2",
+      "stage_end": "https://water.noaa.gov/resources/downloads/precip/stageIV/2023/09/23/ncep_stage_iv_source_files_20230923.tar",
+      "start": "2023-09-22T12:00:00Z"
+    },
+    "AL172022": {
+      "cycle": "2022-11-08T12:00:00Z",
+      "end": "2022-11-10T12:00:00Z",
+      "f24": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20221108/conus/hrrr.t12z.wrfsfcf24.grib2",
+      "f48": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20221108/conus/hrrr.t12z.wrfsfcf48.grib2",
+      "stage_end": "https://water.noaa.gov/resources/downloads/precip/stageIV/2022/11/10/ncep_stage_iv_source_files_20221110.tar",
+      "start": "2022-11-09T12:00:00Z"
+    }
+  },
+  "cases": [
+    {
+      "case_id": "AL052021",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"e2474b43138f59bed67d83b6a1373f83\"",
+        "last_modified": "2021-07-06T13:24:44Z",
+        "length": 165292003,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 64942466,
+        "index_label": "0-1 day acc fcst",
+        "message_index": "84",
+        "sha256": "f3b7d204ed042b28027fc6265e2c6a755e4314c9afe3aac6240359a76bb827b8",
+        "start": 63701684
+      },
+      "key": "f24",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20210706/conus/hrrr.t12z.wrfsfcf24.grib2"
+    },
+    {
+      "case_id": "AL052021",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"faabf5ca50480c8ab97518f469e91660\"",
+        "last_modified": "2021-07-06T13:53:36Z",
+        "length": 168722179,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 66879936,
+        "index_label": "0-2 day acc fcst",
+        "message_index": "84",
+        "sha256": "d8787e2df97bea7c4744f7c1b64bcc430753540d37f82f9da331506cb06181a1",
+        "start": 65136426
+      },
+      "key": "f48",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20210706/conus/hrrr.t12z.wrfsfcf48.grib2"
+    },
+    {
+      "case_id": "AL052021",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"110800-5c729139a0200\"",
+        "last_modified": "2021-07-15T13:02:00Z",
+        "length": 1116160,
+        "status": 200
+      },
+      "key": "stage_end",
+      "status": "metadata_candidate",
+      "url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2021/07/08/ncep_stage_iv_source_files_20210708.tar"
+    },
+    {
+      "case_id": "AL092021",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"286b211e8e93c90fec71591a977e8f80\"",
+        "last_modified": "2021-08-28T13:24:14Z",
+        "length": 163238262,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 65177241,
+        "index_label": "0-1 day acc fcst",
+        "message_index": "84",
+        "sha256": "005841dade3a7c3314b3a60684c8191a208b121cae3362cbb455763e2856693f",
+        "start": 64032643
+      },
+      "key": "f24",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20210828/conus/hrrr.t12z.wrfsfcf24.grib2"
+    },
+    {
+      "case_id": "AL092021",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"85d005e222b8dd49112a19aa4c3d9fe4\"",
+        "last_modified": "2021-08-28T13:51:58Z",
+        "length": 164064337,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 65857694,
+        "index_label": "0-2 day acc fcst",
+        "message_index": "84",
+        "sha256": "d44e4e636648a8b4a1f4b69714c3866ef1612fac338d063398273979cb3490f2",
+        "start": 64244029
+      },
+      "key": "f48",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20210828/conus/hrrr.t12z.wrfsfcf48.grib2"
+    },
+    {
+      "case_id": "AL092021",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"af000-5cbe477c5ff80\"",
+        "last_modified": "2021-09-13T18:16:46Z",
+        "length": 716800,
+        "status": 200
+      },
+      "key": "stage_end",
+      "status": "metadata_candidate",
+      "url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2021/08/30/ncep_stage_iv_source_files_20210830.tar"
+    },
+    {
+      "case_id": "AL092022",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"b0d1fa2f23b4cca19598caf7e160f1f7\"",
+        "last_modified": "2022-09-27T13:24:12Z",
+        "length": 157653262,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 65236528,
+        "index_label": "0-1 day acc fcst",
+        "message_index": "84",
+        "sha256": "172eaa4d470939b2fc7ef97b45b5226cad7eebe6b1e710548accad90a70456db",
+        "start": 64321703
+      },
+      "key": "f24",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20220927/conus/hrrr.t12z.wrfsfcf24.grib2"
+    },
+    {
+      "case_id": "AL092022",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"15165837a757b3cbf09037e3a8eb87f8\"",
+        "last_modified": "2022-09-27T13:52:00Z",
+        "length": 155280604,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 64247391,
+        "index_label": "0-2 day acc fcst",
+        "message_index": "84",
+        "sha256": "6f9be9a16134e80dfcac27c0c7e760e6b8f45f0220d49c3202e82b9426e0f62f",
+        "start": 63052308
+      },
+      "key": "f48",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20220927/conus/hrrr.t12z.wrfsfcf48.grib2"
+    },
+    {
+      "case_id": "AL092022",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"a2800-5ea5d51653a80\"",
+        "last_modified": "2022-10-06T13:03:22Z",
+        "length": 665600,
+        "status": 200
+      },
+      "key": "stage_end",
+      "status": "metadata_candidate",
+      "url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2022/09/29/ncep_stage_iv_source_files_20220929.tar"
+    },
+    {
+      "case_id": "AL172022",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"2a7c3c262db3d7c681718ac4639d5876\"",
+        "last_modified": "2022-11-08T13:24:50Z",
+        "length": 166893270,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 68497125,
+        "index_label": "0-1 day acc fcst",
+        "message_index": "84",
+        "sha256": "1c69d4eab1bd331dcad02e52fc7829dfa1f65c2f6d2e1ecf09ad3930d36b1c4c",
+        "start": 67369299
+      },
+      "key": "f24",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20221108/conus/hrrr.t12z.wrfsfcf24.grib2"
+    },
+    {
+      "case_id": "AL172022",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"f35c7b9957f07b2b08ad2a7c362fb890\"",
+        "last_modified": "2022-11-08T13:49:50Z",
+        "length": 162800930,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 67768433,
+        "index_label": "0-2 day acc fcst",
+        "message_index": "84",
+        "sha256": "7cd273a1ae867cc3f2a462a4f757bdcf5154df115a2931521bb4c12c8da15338",
+        "start": 66252378
+      },
+      "key": "f48",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20221108/conus/hrrr.t12z.wrfsfcf48.grib2"
+    },
+    {
+      "case_id": "AL172022",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"cd000-5edaa34f13700\"",
+        "last_modified": "2022-11-17T13:02:52Z",
+        "length": 839680,
+        "status": 200
+      },
+      "key": "stage_end",
+      "status": "metadata_candidate",
+      "url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2022/11/10/ncep_stage_iv_source_files_20221110.tar"
+    },
+    {
+      "case_id": "AL102023",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"9bbb014a15147f4ac1f3685337038440\"",
+        "last_modified": "2023-08-28T13:26:33Z",
+        "length": 160877977,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 65391569,
+        "index_label": "0-1 day acc fcst",
+        "message_index": "84",
+        "sha256": "0067ef16449da9fe1462c14a7c9437f15be9e60249932932fd5c0412c06e4c89",
+        "start": 64402956
+      },
+      "key": "f24",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20230828/conus/hrrr.t12z.wrfsfcf24.grib2"
+    },
+    {
+      "case_id": "AL102023",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"f07fc76efc73598b19c3971cb002f6db\"",
+        "last_modified": "2023-08-28T13:53:30Z",
+        "length": 160068316,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 66887466,
+        "index_label": "0-2 day acc fcst",
+        "message_index": "84",
+        "sha256": "98c45b02a7b46ac51634e54665c13e6e2ae3480f48ae4e0bff047fd8b578d63b",
+        "start": 65373235
+      },
+      "key": "f48",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20230828/conus/hrrr.t12z.wrfsfcf48.grib2"
+    },
+    {
+      "case_id": "AL102023",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"e6000-604b05714cc80\"",
+        "last_modified": "2023-09-06T13:01:22Z",
+        "length": 942080,
+        "status": 200
+      },
+      "key": "stage_end",
+      "status": "metadata_candidate",
+      "url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2023/08/30/ncep_stage_iv_source_files_20230830.tar"
+    },
+    {
+      "case_id": "AL162023",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"9d3e7c772805a95623921168a1b17652\"",
+        "last_modified": "2023-09-21T13:32:04Z",
+        "length": 166398250,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 66543647,
+        "index_label": "0-1 day acc fcst",
+        "message_index": "84",
+        "sha256": "2436961ba9467d35e479297adadc5b2321c0d8d74f259ff57b6478f96442e58d",
+        "start": 65504575
+      },
+      "key": "f24",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20230921/conus/hrrr.t12z.wrfsfcf24.grib2"
+    },
+    {
+      "case_id": "AL162023",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"4477702f563d84a80dd5a08f9c39b932\"",
+        "last_modified": "2023-09-21T13:59:23Z",
+        "length": 165671768,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 68245631,
+        "index_label": "0-2 day acc fcst",
+        "message_index": "84",
+        "sha256": "07afbd06c68ec134f43716aacdd9290ffb0e85f4c942cb9773c4907400649725",
+        "start": 66752050
+      },
+      "key": "f48",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20230921/conus/hrrr.t12z.wrfsfcf48.grib2"
+    },
+    {
+      "case_id": "AL162023",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"d4800-6069326ca1140\"",
+        "last_modified": "2023-09-30T13:02:21Z",
+        "length": 870400,
+        "status": 200
+      },
+      "key": "stage_end",
+      "status": "metadata_candidate",
+      "url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2023/09/23/ncep_stage_iv_source_files_20230923.tar"
+    },
+    {
+      "case_id": "AL042024",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"90a653ccc3835fc1c3a8fc8b99bb0993\"",
+        "last_modified": "2024-08-03T13:23:43Z",
+        "length": 167946078,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 65998115,
+        "index_label": "0-1 day acc fcst",
+        "message_index": "84",
+        "sha256": "3f4b0e15130bd7de4947e4354e7b502c8faf8e2bb400c5837637ff07ff862d8f",
+        "start": 64807131
+      },
+      "key": "f24",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240803/conus/hrrr.t12z.wrfsfcf24.grib2"
+    },
+    {
+      "case_id": "AL042024",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"482950787359a28df2abae66b4a15383\"",
+        "last_modified": "2024-08-03T13:51:42Z",
+        "length": 168725317,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 66780793,
+        "index_label": "0-2 day acc fcst",
+        "message_index": "84",
+        "sha256": "eff9d04825408b034c405cfabe41954ae067166eb2f604cdb860e45b815c2255",
+        "start": 65154963
+      },
+      "key": "f48",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240803/conus/hrrr.t12z.wrfsfcf48.grib2"
+    },
+    {
+      "case_id": "AL042024",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"e6000-61f7c352525e8\"",
+        "last_modified": "2024-08-12T13:09:48Z",
+        "length": 942080,
+        "status": 200
+      },
+      "key": "stage_end",
+      "status": "metadata_candidate",
+      "url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2024/08/05/ncep_stage_iv_source_files_20240805.tar"
+    },
+    {
+      "case_id": "AL062024",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"a9b483f6a6c77cdf189baaf829fef7a9\"",
+        "last_modified": "2024-09-10T13:22:44Z",
+        "length": 158725547,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 65077152,
+        "index_label": "0-1 day acc fcst",
+        "message_index": "84",
+        "sha256": "ee793372a430c9cfdfc65cd6cf28647e64fe1240eb2e702100ea379629fc517c",
+        "start": 64259887
+      },
+      "key": "f24",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240910/conus/hrrr.t12z.wrfsfcf24.grib2"
+    },
+    {
+      "case_id": "AL062024",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"edf6a6826cdcde4911baf1e6f887ce34\"",
+        "last_modified": "2024-09-10T13:49:31Z",
+        "length": 159817192,
+        "status": 200
+      },
+      "index": {
+        "end_inclusive": 66210187,
+        "index_label": "0-2 day acc fcst",
+        "message_index": "84",
+        "sha256": "a6b4c59297da163a60b1c04c0235aa6fee079eb106a5e33e67282c4b13c26a47",
+        "start": 64935949
+      },
+      "key": "f48",
+      "status": "metadata_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240910/conus/hrrr.t12z.wrfsfcf48.grib2"
+    },
+    {
+      "case_id": "AL062024",
+      "head": {
+        "accept_ranges": "bytes",
+        "etag": "\"d7000-622789e29b903\"",
+        "last_modified": "2024-09-19T13:08:25Z",
+        "length": 880640,
+        "status": 200
+      },
+      "key": "stage_end",
+      "status": "metadata_candidate",
+      "url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2024/09/12/ncep_stage_iv_source_files_20240912.tar"
+    }
+  ],
+  "metadata_candidate_families": 8,
+  "protocol_sha256": "0b2499bfdf3103af28c2846d2c93838f279ad375075d4e3f3e6019d255702c93",
+  "roster_count": 8,
+  "roster_sha256": "aa2bd3ab61e9aba5852e74e6e24c501f41680e411b7f71d65f2e1b5a4e18dc42",
+  "scope": "HEAD and forecast index only; no GRIB bytes, outcome scores or receipt verification"
+}

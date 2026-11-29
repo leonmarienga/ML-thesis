@@ -1,0 +1,104 @@
+{
+  "archive_bytes": 149157845,
+  "archive_etag": "\"8e3f7d5-55205ac34aa40\"",
+  "input_files": {
+    "GSHHS_i_L1.dbf": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L1.dbf",
+      "bytes": 6960186,
+      "crc32": "60a563d7",
+      "sha256": "30bee08808e808857a5a6d20f8613cf7a45ba41c52dd8d2088a2eeacaf1af5ca"
+    },
+    "GSHHS_i_L1.prj": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L1.prj",
+      "bytes": 143,
+      "crc32": "6a51c1e3",
+      "sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb"
+    },
+    "GSHHS_i_L1.shp": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L1.shp",
+      "bytes": 7284324,
+      "crc32": "2206edb4",
+      "sha256": "98dab0526dfd8d37f060eeb07a47d6b5291fac41cf9394ab70c8e694c9b097d9"
+    },
+    "GSHHS_i_L1.shx": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L1.shx",
+      "bytes": 262740,
+      "crc32": "c5466dd1",
+      "sha256": "b9ccd9674cfb2157f1f03ce8583f01bbb0085fbdddf3071b21d1545fe5c8562a"
+    },
+    "GSHHS_i_L2.dbf": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L2.dbf",
+      "bytes": 1390734,
+      "crc32": "2cee1886",
+      "sha256": "011665e60c235c7254f27407b97c315ae3dddb95a0486948a7af4c99a0975bcd"
+    },
+    "GSHHS_i_L2.prj": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L2.prj",
+      "bytes": 143,
+      "crc32": "6a51c1e3",
+      "sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb"
+    },
+    "GSHHS_i_L2.shp": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L2.shp",
+      "bytes": 1870268,
+      "crc32": "1e6dac6f",
+      "sha256": "8810400d8fe358c1cc2e493a9b537ea936b6f4dfaeed26c7039d5842f3e20113"
+    },
+    "GSHHS_i_L2.shx": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L2.shx",
+      "bytes": 52572,
+      "crc32": "5b6c8bc8",
+      "sha256": "59b5be5014ca827495ed6df111eea162b48fd1b1911a752963ad155f9c8326be"
+    },
+    "GSHHS_i_L3.dbf": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L3.dbf",
+      "bytes": 298722,
+      "crc32": "99569b06",
+      "sha256": "76b8a5b55df5b4ee3b20537cc7f0aabf78c64992fdc72f44ad12c30b61032043"
+    },
+    "GSHHS_i_L3.prj": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L3.prj",
+      "bytes": 143,
+      "crc32": "6a51c1e3",
+      "sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb"
+    },
+    "GSHHS_i_L3.shp": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L3.shp",
+      "bytes": 229396,
+      "crc32": "fd2693c8",
+      "sha256": "f0b28230cd4db6619f596096082b951817e6c8afd2cf94ab00df5e7e2a1803f5"
+    },
+    "GSHHS_i_L3.shx": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L3.shx",
+      "bytes": 11364,
+      "crc32": "de8378ef",
+      "sha256": "90abeb84f6ebcb2f883bb9ea4f02d6fd84105a30d9033e720f1e7c86c422f677"
+    },
+    "GSHHS_i_L4.dbf": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L4.dbf",
+      "bytes": 2558,
+      "crc32": "8a7c7016",
+      "sha256": "4674d62e8881ce574fa920f13665ecdbec4132fb6e6ac09c3bbc1e7426d55598"
+    },
+    "GSHHS_i_L4.prj": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L4.prj",
+      "bytes": 143,
+      "crc32": "6a51c1e3",
+      "sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb"
+    },
+    "GSHHS_i_L4.shp": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L4.shp",
+      "bytes": 2124,
+      "crc32": "3b50656d",
+      "sha256": "899ad1af9ce88b662450ffd103941c94237e3d153b669e933f962737a29615ce"
+    },
+    "GSHHS_i_L4.shx": {
+      "archive_member": "GSHHS_shp/i/GSHHS_i_L4.shx",
+      "bytes": 188,
+      "crc32": "36fcbd45",
+      "sha256": "aa64262b83e35c2b0fab149bef4f2e6e6ab78dcd113eb0862a1d5399af46eca7"
+    }
+  },
+  "ranges_total_bytes": 5502933,
+  "url": "https://www.soest.hawaii.edu/pwessel/gshhg/gshhg-shp-2.3.7.zip"
+}

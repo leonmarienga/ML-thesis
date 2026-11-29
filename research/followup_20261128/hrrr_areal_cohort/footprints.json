@@ -1,0 +1,72 @@
+{
+  "GDAL": "3.10.3",
+  "PROJ": "9.6.0",
+  "cases": [
+    {
+      "GSHHG_land_centers": 1199,
+      "boundary_ties": 0,
+      "case_id": "AL052021",
+      "csv_sha256": "e014e6c80d28f41db9ce4de88f949ef57ce305ad296577a5ef39ea518aa7b7e9",
+      "disk_centers": 1963,
+      "land_gate": true
+    },
+    {
+      "GSHHG_land_centers": 489,
+      "boundary_ties": 0,
+      "case_id": "AL092021",
+      "csv_sha256": "e9f022c5776a5714b246bb698af3581c973de46eea106df8af857b6e39021453",
+      "disk_centers": 1963,
+      "land_gate": true
+    },
+    {
+      "GSHHG_land_centers": 820,
+      "boundary_ties": 0,
+      "case_id": "AL092022",
+      "csv_sha256": "d044cebf28da9fa7d4bdf5169f94f1964754fae549717af77fe82128c633f33f",
+      "disk_centers": 1960,
+      "land_gate": true
+    },
+    {
+      "GSHHG_land_centers": 1063,
+      "boundary_ties": 0,
+      "case_id": "AL172022",
+      "csv_sha256": "028fd3f5c269cfe94e23626008695d691f2b2295f713936229e2550369bd33d0",
+      "disk_centers": 1963,
+      "land_gate": true
+    },
+    {
+      "GSHHG_land_centers": 1010,
+      "boundary_ties": 0,
+      "case_id": "AL102023",
+      "csv_sha256": "0811c8ca36969d62c4cb00f747469684483adb16294e1378561362a142f4ac09",
+      "disk_centers": 1964,
+      "land_gate": true
+    },
+    {
+      "GSHHG_land_centers": 1039,
+      "boundary_ties": 0,
+      "case_id": "AL162023",
+      "csv_sha256": "3da0cd91ac55297183a4f63acc8c13fe2cf0db9ed92b235c0c44bd8a9217a28b",
+      "disk_centers": 1962,
+      "land_gate": true
+    },
+    {
+      "GSHHG_land_centers": 993,
+      "boundary_ties": 0,
+      "case_id": "AL042024",
+      "csv_sha256": "a747ff30ac9641ee006e227b676744661a7684ee56b8fa53ea55b88d40586fb4",
+      "disk_centers": 1962,
+      "land_gate": true
+    },
+    {
+      "GSHHG_land_centers": 731,
+      "boundary_ties": 0,
+      "case_id": "AL062024",
+      "csv_sha256": "35c0bd15592d9e37fdb5d8ad67f8295baead64e1a6e91094193a163b376629a6",
+      "disk_centers": 1963,
+      "land_gate": true
+    }
+  ],
+  "scope": "Deterministic land support, no rainfall accessed",
+  "shoreline_receipt_sha256": "72156718d561279b4febeecab8bdfcb2e9b462f4ebdfa01764a2e89c91c2c6b4"
+}
