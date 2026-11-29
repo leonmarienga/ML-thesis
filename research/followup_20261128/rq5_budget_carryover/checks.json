@@ -1,0 +1,66 @@
+{
+  "scope": "two-block scripted counterexample; no people, data or predictions",
+  "block_fields": [
+    "opening_budget",
+    "allocation"
+  ],
+  "hybrid_final_trajectory": [
+    [
+      10,
+      6
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "hybrid_drafts": [
+    4,
+    3
+  ],
+  "recommendations_on_hybrid_state": [
+    7,
+    4
+  ],
+  "standalone_automated_trajectory": [
+    [
+      10,
+      7
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "standalone_unexposed_possible_trajectories": [
+    [
+      [
+        10,
+        4
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    [
+      [
+        10,
+        4
+      ],
+      [
+        6,
+        6
+      ]
+    ]
+  ],
+  "hybrid_minus_unexposed_weighted_score": [
+    2,
+    -2
+  ],
+  "first_block_observed_revision": 2,
+  "first_block_advice_effect_if_unadvised_second_look_is_4_or_6": [
+    2,
+    0
+  ]
+}
