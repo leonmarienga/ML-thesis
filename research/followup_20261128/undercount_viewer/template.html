@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>When incomplete requests hide unmet need</title>
+<style>
+:root{font:100%/1.55 system-ui,sans-serif;color:#172538;background:#f4f7fa}*{box-sizing:border-box}body{margin:0}main{width:min(100% - 2rem,60rem);margin:2rem auto}h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.1;margin:.3rem 0 .85rem}h2{font-size:1.25rem}p{margin:.65rem 0}a{color:#154c8d}small{color:#41546a}.tag{color:#10594f;font-weight:bold;letter-spacing:.09em;text-transform:uppercase;font-size:.78rem}.notice{border-left:4px solid #88531a;background:#fffaef;padding:.7rem 1rem}.controls{display:flex;flex-wrap:wrap;gap:.7rem 1rem;margin:1rem 0}label{display:grid;font-weight:650}select{font:inherit;padding:.38rem;background:white;color:#172538;border:1px solid #657788;border-radius:4px;max-width:100%}:focus-visible{outline:3px solid #145896;outline-offset:3px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.65rem}article{background:white;padding:.65rem .85rem;border:1px solid #afc2d0;border-radius:8px}h3{font-size:1rem;margin:0 0 .65rem}dl{margin:0}dt{color:#41546a;font-size:.9rem}dd{font-size:1.22rem;color:#154c8d;font-weight:bold;margin:0 0 .5rem}details{margin-top:1.2rem}
+</style></head>
+<body><main>
+<p class="tag">Synthetic logistics stress test</p>
+<h1>When incomplete requests hide unmet need</h1>
+<p>The service floor is the share of need met in the least-served zone. Compare coverage calculated from reported requests with coverage calculated from underlying simulated need.</p>
+<p class="notice"><strong>Simulation only.</strong> Underlying need is visible to the evaluator, never to the dispatch policy. This viewer does not estimate real reporting gaps or recommend allocations.</p>
+<h2>Compare equal reporting losses</h2>
+<div class="controls">
+<label>Policy and floor setting<select id="policy"></select></label>
+<label>Reporting loss<select id="severity"><option value="0.1">10%</option><option value="0.25" selected>25%</option><option value="0.4">40%</option></select></label>
+<label>Road conditions<select id="regime"><option value="all">All worlds</option><option value="normal">Normal</option><option value="delay">Delay</option><option value="closure">Stage-2 closure</option></select></label>
+</div>
+<p id="sample"></p>
+<section class="cards" id="cards" aria-label="Coverage by reporting mechanism"></section>
+<p id="contrast" role="status"></p>
+<p id="bootstrap"></p>
+<h2>Can it reverse a policy comparison?</h2>
+<p id="reversals"></p>
+<p><small>Pairs share worlds and are not independent trials. Ties are not reversals. Counts span all ten policy/floor settings regardless of the policy selected above.</small></p>
+<details><summary>Definitions and evidence</summary>
+<p>Uniform and access-concentrated loss remove the same total simulated request volume at each stage. Access-concentrated loss removes more on lower-capacity routes. Dispatch is recomputed for each pattern. Every positive-need zone is reachable in at least one stage in this fixture; this is not a whole-period inaccessibility test.</p>
+<p>Percentages are means of world-level ratios, not pooled population shares. A floor setting of zero imposes no additional minimum service constraint; it does not disable the max-min objective. These are the original Batch 14 floor settings.</p>
+<p><a href="https://github.com/leonmarienga/ML-thesis/tree/5bfb52550c8264cc1e1fc4229f1d0c5813070e0a/research/followup_20261128/request_undercount">Protocol, evidence and reproduction instructions</a></p>
+</details><noscript>Enable JavaScript to display the offline evidence tables.</noscript>
+</main>
+<script id="evidence" type="application/json">__VERIFIED_REPLAY__</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const data = JSON.parse(el("evidence").textContent);
+const policy = el("policy"), severity = el("severity"), regime = el("regime");
+const names = {expected:"Expected", proportional:"Proportional", vulnerability:"Vulnerability-weighted", maxmin:"Max-min", robust:"Robust"};
+for (const key of data.labels) {
+  const [name, floor] = key.split(":");
+  policy.add(new Option((names[name] ?? name) + " · floor " + floor, key));
+}
+const pc = v => (100*v).toFixed(2) + "%";
+const pp = v => (v < 0 ? "−" : "+") + (100*Math.abs(v)).toFixed(2);
+function render(){
+  const [r,p,s] = [regime.value,policy.value,severity.value];
+  const rows = data.views[r], full = rows[p+":full:0"], u = rows[p+":uniform:"+s], a = rows[p+":access:"+s];
+  const cards = el("cards");
+  cards.replaceChildren();
+  el("sample").textContent = full[0] + " matched synthetic worlds. Full reporting is the unmasked comparator.";
+  for (const [title,[,overall,vulnerable,latent,reported]] of [["Full reporting",full],["Uniform loss",u],["Access-concentrated loss",a]]) {
+    const card = document.createElement("article"), heading = document.createElement("h3"), list = document.createElement("dl");
+    heading.textContent = title;
+    for (const [label,v] of [["Least-served · underlying need",latent],["Least-served · reported requests",reported],["Overall · underlying need",overall],["High vulnerability · underlying need",vulnerable]]) {
+      const dt = document.createElement("dt"), dd = document.createElement("dd");
+      dt.textContent = label; dd.textContent = pc(v); list.append(dt,dd);
+    }
+    card.append(heading,list); cards.append(card);
+  }
+  el("contrast").textContent = "Access-concentrated minus uniform: underlying-need floor " + pp(a[3]-u[3]) + " pp; reported-request floor " + pp(a[4]-u[4]) + " pp.";
+  el("bootstrap").textContent = r === "all" && p === "maxmin:0" && s === "0.25"
+    ? "Descriptive 95% paired scenario interval for the underlying-need difference: " + data.bootstrap.map(pp).join(" to ") + " pp. Conditional on this simulation design." : "";
+  const [rev,n] = data.ranks[r+":access:"+s], [ur,un] = data.ranks[r+":uniform:"+s];
+  el("reversals").textContent = "Strict reversals when the denominator changes: " + rev + " / " + n.toLocaleString("en-US") + " with access-concentrated loss; " + ur + " / " + un.toLocaleString("en-US") + " with uniform loss.";
+}
+for(const c of [policy,severity,regime]) c.addEventListener("change",render);
+render();
+</script></body></html>
