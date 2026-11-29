@@ -1,0 +1,25 @@
+{
+  "inputs": {
+    "base": {
+      "origin": "https://github.com/leonmarienga/ML-thesis/tree/0bba4b3bc28af52ce9b17fe80eeba236b73bcab0/research/followup_20261128/manuscript_physical_annex",
+      "sha256": "c71dc52aab2f17fb24456448ff14c25fef81758583bd6b4e1536ae026c0d9470"
+    },
+    "bounds.csv": {
+      "origin": "https://github.com/leonmarienga/ML-thesis/blob/5808624be458cc2d85c4754a516fce30312bb1d7/research/followup_20261128/completeness_bounds/summary.csv",
+      "sha256": "f330eb115543688732de0b85d7fd315bf07e8b6cd31f157da4d156c5a7b7db5e"
+    },
+    "cases.csv": {
+      "method": "regenerated cases.csv",
+      "origin": "https://github.com/leonmarienga/ML-thesis/tree/5bfb52550c8264cc1e1fc4229f1d0c5813070e0a/research/followup_20261128/request_undercount",
+      "sha256": "0a70752065401259fbc4b2b8020aef28bf4709f5add17ea6d269d80a00db12f7"
+    },
+    "summary.json": {
+      "origin": "https://github.com/leonmarienga/ML-thesis/blob/5bfb52550c8264cc1e1fc4229f1d0c5813070e0a/research/followup_20261128/request_undercount/summary.json",
+      "sha256": "adb436c8937e2d05884ec5721b1fc4031567caa262fe248691284f1d394cc8cc"
+    }
+  },
+  "outputs": {
+    "APPENDIX_F.md": "988cc02dd4e7f40e2f2b38421bf2587414230738f014373b9cef50968aec9031",
+    "THESIS_ALLOCATION_FOLLOWUP.md": "34d3340996542888f2119a8435850468c2390ad73b83131cd8924168150bc672"
+  }
+}
