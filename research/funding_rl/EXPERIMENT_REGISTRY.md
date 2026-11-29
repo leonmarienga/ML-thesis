@@ -26,7 +26,7 @@ This branch is separate from frozen Track A, the companion nearest-neighbor/tabu
 
 **Archived-router extension blocked at the declared parity gate.** [Nested router diagnostics](NESTED_ROUTER_GATE.md) matched five of six folds under CI numeric pins and all classification decisions, but the FY2022 probability difference exceeded the fixed tolerance. No alternate controller result was generated.
 
-The separate three/four/six/eight/data-driven band comparison stays queued with fold-local cutpoints and shared tuning budgets. The companion KNN result is not an implementation of these original specialists.
+The three/four/six/eight/data-driven [band-count check](BAND_COUNT_RESULTS.md) is completed on a common target-blind Extra Trees recipe. Several arms improved on that fixed-six comparator, but this does not supersede the original nested router or prove a general architectural advantage. The simple global hurdle had the lowest observed overall MAE.
 
 ## Gates for new comparisons
 

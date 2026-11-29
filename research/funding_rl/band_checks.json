@@ -1,0 +1,9 @@
+{
+  "arms": 13,
+  "cases": 376,
+  "common_matrix_checks": 13,
+  "influence_checks": 44,
+  "mae_checks": 26,
+  "paired_mean_checks": 4,
+  "prediction_rows": 4888
+}
