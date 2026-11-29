@@ -1,0 +1,26 @@
+{
+  "a4_or_word_render_verified": false,
+  "appendix_count": 7,
+  "chapter_count": 6,
+  "figure_count": 11,
+  "internal_anchors": [
+    "abstract",
+    "appendix-a-reproduction-and-claim-tracing",
+    "appendix-b-allocation-frontier",
+    "appendix-c-prospective-tabletop-evaluation",
+    "appendix-d-implemented-formulations",
+    "appendix-e-retrospective-physical-records-and-decision-time-provenance",
+    "appendix-f-incomplete-requests-and-simulated-minimum-service",
+    "appendix-g-conditional-service-loss-after-dispatch",
+    "chapter-1-introduction",
+    "chapter-2-literature-and-conceptual-framework",
+    "chapter-3-methodology",
+    "chapter-4-results",
+    "chapter-5-discussion-and-limitations",
+    "chapter-6-conclusion",
+    "references"
+  ],
+  "relative_dependencies": 26,
+  "scope": "Link inventory parity against the audited edition; no automatic validation of external links.",
+  "staged_markdown_sha256": "ef51971b1a9c7b896be8798a263d3a6e7bf10941e4c19babf2741819878965c2"
+}
