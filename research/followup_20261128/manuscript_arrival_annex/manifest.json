@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "case_rankings_exploratory.csv": "89b9fbb50230b5d971a32d7408f7a02edd6f0727da4249070c1c36ff6f2bd380",
+    "evidence/rankings.csv": "e6e58827890951822f90a0e61403a1f18e928e13501fef2e5a468c3f9a8c784a",
+    "evidence/regime_summary.csv": "30cd64a7e57b4de1feffb47df7ce6683186560b185f5bdaaed53e6886ead77b9",
+    "evidence/summary.json": "344f82e1c7811aaeb750b2c2f90b35661c567250898d0d090bb9c87c94de90ce"
+  },
+  "outputs": {
+    "APPENDIX_G.md": "8e0594159f85ef124b59294f72362a647bf41f755e6bcba777961bfa2a56d636",
+    "INTEGRATION.md": "97b6b183d760e9c1c84eb4960a492ab8e4a3dd53e84d31c579e031f7fdb06e3d"
+  },
+  "source_commit": "8b2028f3e5f1d68b4920405430fe4bfe89349edd"
+}

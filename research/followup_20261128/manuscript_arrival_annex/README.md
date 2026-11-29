@@ -1,0 +1,5 @@
+# Optional RQ4 manuscript appendix: in-horizon delivery
+
+This is the next source-only supplement after [Appendix F](../manuscript_allocation_annex/README.md). It contains [Appendix G and Table T17](APPENDIX_G.md) plus [Chapter 3–6 integration notes](INTEGRATION.md). It is not a replacement manuscript, a new release, or a revision to the delivered supervisor copy.
+
+Run `python -I -S build.py ../rq4_arrival_yield fresh_output` from this directory. The four input paths and SHA-256 digests are in [manifest.json](manifest.json). They are pinned to the verified [arrival-yield result](https://github.com/leonmarienga/ML-thesis/tree/8b2028f3e5f1d68b4920405430fe4bfe89349edd/research/followup_20261128/rq4_arrival_yield). Compare all three generated files to the tracked versions. Two fresh generations matched byte for byte; altering a rankings input caused rejection before output creation. The builder does not train a model or rerun allocations and requires no protected outcomes. Neither the complete source manuscript nor Word/PDF was regenerated here.
