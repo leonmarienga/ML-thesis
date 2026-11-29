@@ -20,6 +20,8 @@ This branch is separate from frozen Track A, the companion nearest-neighbor/tabu
 | RL-14 | Misclassification sensitivity | Actual-band diagnostic reproduced for RL-01; subsequent models use predicted routing first and report true-band diagnostic separately. |
 | RL-15 | Physical severity | Queued; a retrospective enriched arm must remain separate from any clock-admissible arm. |
 
+**Controller input gate passed.** See [OOF_LEDGER.md](OOF_LEDGER.md) for 910 nested inner OOF rows and 376 held candidate rows, fixed feature boundaries, and full membership. [STATIC_PROTOCOL.md](STATIC_PROTOCOL.md) is locked before static controller scoring. Upper predicted bands 4–6 have fewer than ten distinct inner OOF episodes in every outer year and cannot have independent agents under this design.
+
 The separate three/four/six/eight/data-driven band comparison stays queued with fold-local cutpoints and shared tuning budgets. The companion KNN result is not an implementation of these original specialists.
 
 ## Gates for new comparisons

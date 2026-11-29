@@ -1,0 +1,1033 @@
+{
+  "candidate_actions": [
+    "specialist",
+    "band_median",
+    "global_median",
+    "global_extra_trees",
+    "global_ridge"
+  ],
+  "exact_held_label_mutation_cases": 376,
+  "feature_allowlist": [
+    "incidentType",
+    "state",
+    "declarationType",
+    "incident_month",
+    "declaration_delay_days",
+    "ihProgramDeclared",
+    "iaProgramDeclared",
+    "paProgramDeclared",
+    "hmProgramDeclared"
+  ],
+  "fold_support": {
+    "2019": {
+      "held_count": 68,
+      "held_routed_counts": {
+        "0": 42,
+        "1": 7,
+        "2": 15,
+        "3": 1,
+        "4": 2,
+        "5": 1
+      },
+      "inner": {
+        "2016": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 335,
+              "training_groups": 314
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 27,
+              "training_groups": 27
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 15,
+              "training_groups": 15
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 1,
+              "training_groups": 1
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 1,
+              "training_groups": 1
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 0,
+              "training_groups": 0
+            }
+          ],
+          "oof_rows": 41,
+          "train_rows": 379
+        },
+        "2017": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 363,
+              "training_groups": 342
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 33,
+              "training_groups": 33
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 21,
+              "training_groups": 21
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 1,
+              "training_groups": 1
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 0,
+              "training_groups": 0
+            }
+          ],
+          "oof_rows": 60,
+          "train_rows": 420
+        },
+        "2018": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 387,
+              "training_groups": 366
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 41,
+              "training_groups": 39
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 25,
+              "training_groups": 24
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 1,
+              "training_groups": 1
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 0,
+              "training_groups": 0
+            }
+          ],
+          "oof_rows": 33,
+          "train_rows": 456
+        }
+      },
+      "oof_count": 134,
+      "oof_groups": 122,
+      "oof_predicted_groups_by_band": {
+        "0": 77,
+        "1": 15,
+        "2": 27,
+        "3": 4,
+        "4": 2
+      }
+    },
+    "2020": {
+      "held_count": 43,
+      "held_routed_counts": {
+        "0": 19,
+        "1": 11,
+        "2": 6,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "inner": {
+        "2017": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 363,
+              "training_groups": 342
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 33,
+              "training_groups": 33
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 21,
+              "training_groups": 21
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 1,
+              "training_groups": 1
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 0,
+              "training_groups": 0
+            }
+          ],
+          "oof_rows": 60,
+          "train_rows": 420
+        },
+        "2018": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 387,
+              "training_groups": 366
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 41,
+              "training_groups": 39
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 25,
+              "training_groups": 24
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 1,
+              "training_groups": 1
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 0,
+              "training_groups": 0
+            }
+          ],
+          "oof_rows": 55,
+          "train_rows": 456
+        },
+        "2019": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 419,
+              "training_groups": 396
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 54,
+              "training_groups": 52
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 32,
+              "training_groups": 29
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 3,
+              "training_groups": 3
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 4,
+              "training_groups": 4
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            }
+          ],
+          "oof_rows": 57,
+          "train_rows": 514
+        }
+      },
+      "oof_count": 172,
+      "oof_groups": 148,
+      "oof_predicted_groups_by_band": {
+        "0": 88,
+        "1": 22,
+        "2": 38,
+        "3": 4,
+        "4": 3,
+        "5": 1
+      }
+    },
+    "2021": {
+      "held_count": 57,
+      "held_routed_counts": {
+        "0": 12,
+        "1": 29,
+        "2": 7,
+        "3": 2,
+        "4": 5,
+        "5": 2
+      },
+      "inner": {
+        "2018": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 387,
+              "training_groups": 366
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 41,
+              "training_groups": 39
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 25,
+              "training_groups": 24
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 1,
+              "training_groups": 1
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 0,
+              "training_groups": 0
+            }
+          ],
+          "oof_rows": 55,
+          "train_rows": 456
+        },
+        "2019": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 419,
+              "training_groups": 396
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 54,
+              "training_groups": 52
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 32,
+              "training_groups": 29
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 3,
+              "training_groups": 3
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 4,
+              "training_groups": 4
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            }
+          ],
+          "oof_rows": 68,
+          "train_rows": 514
+        },
+        "2020": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 469,
+              "training_groups": 441
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 67,
+              "training_groups": 65
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 43,
+              "training_groups": 40
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 8,
+              "training_groups": 7
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 4,
+              "training_groups": 4
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            }
+          ],
+          "oof_rows": 34,
+          "train_rows": 593
+        }
+      },
+      "oof_count": 157,
+      "oof_groups": 139,
+      "oof_predicted_groups_by_band": {
+        "0": 85,
+        "1": 25,
+        "2": 31,
+        "3": 4,
+        "4": 2,
+        "5": 1
+      }
+    },
+    "2022": {
+      "held_count": 52,
+      "held_routed_counts": {
+        "0": 25,
+        "1": 9,
+        "2": 10,
+        "3": 3,
+        "4": 3,
+        "5": 2
+      },
+      "inner": {
+        "2019": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 419,
+              "training_groups": 396
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 54,
+              "training_groups": 52
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 32,
+              "training_groups": 29
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 3,
+              "training_groups": 3
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 4,
+              "training_groups": 4
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            }
+          ],
+          "oof_rows": 68,
+          "train_rows": 514
+        },
+        "2020": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 469,
+              "training_groups": 441
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 67,
+              "training_groups": 65
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 43,
+              "training_groups": 40
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 8,
+              "training_groups": 7
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 4,
+              "training_groups": 4
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            }
+          ],
+          "oof_rows": 43,
+          "train_rows": 593
+        },
+        "2021": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 504,
+              "training_groups": 475
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 73,
+              "training_groups": 70
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 47,
+              "training_groups": 44
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 8,
+              "training_groups": 7
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 4,
+              "training_groups": 4
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            }
+          ],
+          "oof_rows": 45,
+          "train_rows": 638
+        }
+      },
+      "oof_count": 156,
+      "oof_groups": 133,
+      "oof_predicted_groups_by_band": {
+        "0": 64,
+        "1": 39,
+        "2": 27,
+        "3": 5,
+        "4": 4,
+        "5": 2
+      }
+    },
+    "2023": {
+      "held_count": 68,
+      "held_routed_counts": {
+        "0": 34,
+        "1": 18,
+        "2": 8,
+        "3": 1,
+        "4": 4,
+        "5": 3
+      },
+      "inner": {
+        "2020": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 469,
+              "training_groups": 441
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 67,
+              "training_groups": 65
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 43,
+              "training_groups": 40
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 8,
+              "training_groups": 7
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 4,
+              "training_groups": 4
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            }
+          ],
+          "oof_rows": 43,
+          "train_rows": 593
+        },
+        "2021": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 504,
+              "training_groups": 475
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 73,
+              "training_groups": 70
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 47,
+              "training_groups": 44
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 8,
+              "training_groups": 7
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 4,
+              "training_groups": 4
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            }
+          ],
+          "oof_rows": 57,
+          "train_rows": 638
+        },
+        "2022": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 541,
+              "training_groups": 508
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 80,
+              "training_groups": 77
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 56,
+              "training_groups": 52
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 9,
+              "training_groups": 8
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 4,
+              "training_groups": 4
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            }
+          ],
+          "oof_rows": 42,
+          "train_rows": 692
+        }
+      },
+      "oof_count": 142,
+      "oof_groups": 123,
+      "oof_predicted_groups_by_band": {
+        "0": 53,
+        "1": 40,
+        "2": 19,
+        "3": 7,
+        "4": 6,
+        "5": 3
+      }
+    },
+    "2024": {
+      "held_count": 88,
+      "held_routed_counts": {
+        "0": 32,
+        "1": 25,
+        "2": 22,
+        "3": 5,
+        "4": 4
+      },
+      "inner": {
+        "2021": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 504,
+              "training_groups": 475
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 73,
+              "training_groups": 70
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 47,
+              "training_groups": 44
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 8,
+              "training_groups": 7
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 4,
+              "training_groups": 4
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            }
+          ],
+          "oof_rows": 57,
+          "train_rows": 638
+        },
+        "2022": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 541,
+              "training_groups": 508
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 80,
+              "training_groups": 77
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 56,
+              "training_groups": 52
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 9,
+              "training_groups": 8
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 4,
+              "training_groups": 4
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            }
+          ],
+          "oof_rows": 52,
+          "train_rows": 692
+        },
+        "2023": {
+          "band_support": [
+            {
+              "band": 0,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 579,
+              "training_groups": 544
+            },
+            {
+              "band": 1,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 88,
+              "training_groups": 85
+            },
+            {
+              "band": 2,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": true,
+              "training_cases": 63,
+              "training_groups": 57
+            },
+            {
+              "band": 3,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 9,
+              "training_groups": 8
+            },
+            {
+              "band": 4,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 5,
+              "training_groups": 5
+            },
+            {
+              "band": 5,
+              "feature_scope": "metadata",
+              "has_dedicated_fit": false,
+              "training_cases": 2,
+              "training_groups": 2
+            }
+          ],
+          "oof_rows": 40,
+          "train_rows": 746
+        }
+      },
+      "oof_count": 149,
+      "oof_groups": 129,
+      "oof_predicted_groups_by_band": {
+        "0": 56,
+        "1": 42,
+        "2": 20,
+        "3": 5,
+        "4": 4,
+        "5": 6
+      }
+    }
+  },
+  "held_rows": 376,
+  "inner_oof_rows": 910,
+  "outputs": {
+    "candidate_rows.csv": "0fd8106f139351165b46216e74d3bbb1fb186f9029bf8575efb5008d1eeb3314",
+    "fold_membership.json": "63e838020d7cd052d2ded64125a9e44718a4add3762a57f78bad34d6b36e8ef0"
+  },
+  "router": "Fixed metadata ExtraTrees, 80 trees, min leaf 6, not archived nested selection",
+  "scope": "Exploratory historical workbook proxy; no controller fitted or scored here",
+  "seed": 20261117,
+  "source_commit": "ac0d631f2e130cd7020f1c6d249882afce198d74"
+}
