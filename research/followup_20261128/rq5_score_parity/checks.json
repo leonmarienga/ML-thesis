@@ -1,0 +1,177 @@
+{
+  "all_zero_demand": {
+    "toy": "undefined(no positive demand)",
+    "transport": "undefined(no positive demand)"
+  },
+  "common_fixtures": {
+    "delay_capacity_only": {
+      "feasible": 18,
+      "route": 18,
+      "stock": 0,
+      "zero_primary_feasible": 14
+    },
+    "hard_closure": {
+      "feasible": 9,
+      "route": 26,
+      "stock": 1,
+      "zero_primary_feasible": 9
+    },
+    "inactive_zero_demand": {
+      "feasible": 9,
+      "route": 0,
+      "stock": 0,
+      "zero_primary_feasible": 5
+    },
+    "no_stock_positive_need": {
+      "feasible": 1,
+      "route": 0,
+      "stock": 35,
+      "zero_primary_feasible": 1
+    },
+    "normal": {
+      "feasible": 35,
+      "route": 0,
+      "stock": 1,
+      "zero_primary_feasible": 24
+    },
+    "one_active": {
+      "feasible": 3,
+      "route": 0,
+      "stock": 0,
+      "zero_primary_feasible": 1
+    }
+  },
+  "distinct_feasibility_or_scoring_examples": {
+    "cargo_weighted_route": {
+      "pinned_transport": {
+        "least_served": null,
+        "status": "infeasible(assertion)"
+      },
+      "released_toy": {
+        "failure": null,
+        "feasible": true,
+        "primary": 0.6666666666666666
+      }
+    },
+    "fractional": {
+      "pinned_transport": {
+        "least_served": 0.5,
+        "status": "feasible"
+      },
+      "released_toy": {
+        "failure": "invalid_quantity",
+        "feasible": false,
+        "primary": 0
+      }
+    },
+    "handling_limit": {
+      "pinned_transport": {
+        "least_served": null,
+        "status": "infeasible(assertion)"
+      },
+      "released_toy": {
+        "failure": null,
+        "feasible": true,
+        "primary": 0.6666666666666666
+      }
+    },
+    "in_horizon_arrival_loss": {
+      "pinned_transport": {
+        "least_served": 0.3333333333333333,
+        "status": "feasible"
+      },
+      "released_toy": {
+        "failure": null,
+        "feasible": true,
+        "primary": 0.6666666666666666
+      }
+    },
+    "negative_tolerance": {
+      "pinned_transport": {
+        "least_served": -1.6666666666666665e-07,
+        "status": "feasible"
+      },
+      "released_toy": {
+        "failure": "invalid_quantity",
+        "feasible": false,
+        "primary": 0
+      }
+    },
+    "over_demand": {
+      "pinned_transport": {
+        "least_served": null,
+        "status": "infeasible(assertion)"
+      },
+      "released_toy": {
+        "failure": null,
+        "feasible": true,
+        "primary": 1.0
+      }
+    }
+  },
+  "invalid_toy_envelopes": {
+    "boolean": {
+      "failure": "invalid_quantity",
+      "feasible": false,
+      "primary": 0
+    },
+    "negative": {
+      "failure": "invalid_quantity",
+      "feasible": false,
+      "primary": 0
+    },
+    "typed_string": {
+      "failure": "invalid_quantity",
+      "feasible": false,
+      "primary": 0
+    },
+    "vector_size": {
+      "failure": "invalid_shape",
+      "feasible": false,
+      "primary": 0
+    }
+  },
+  "missing_or_timeout": {
+    "observed_pinned_behavior": "not implemented in released toy (no record-level wrapper)",
+    "required_protocol": "unscored, not a submitted zero"
+  },
+  "participants": 0,
+  "runtime": {
+    "numpy": "2.3.5",
+    "python": "3.12.14"
+  },
+  "scope": "narrow synthetic score/acceptance parity only; full protocol feasibility gate remains open",
+  "sources": {
+    "PROTOCOL.md": {
+      "commit": "b346c2a7d467d0b1cce14a3870e55a932c81f94b",
+      "git_blob": "9947d4811ef60723da16ac3bba1bbd9c7673bc43",
+      "path": "research/submission_review/tabletop/PROTOCOL.md",
+      "sha256": "09a24c37036206840cc321083752accbf420517179f06287595719d94f2a9a6a"
+    },
+    "dry_run.py": {
+      "commit": "b346c2a7d467d0b1cce14a3870e55a932c81f94b",
+      "git_blob": "f9235e40173f8d77bb50f06aec193660c19ea3e1",
+      "path": "research/submission_review/tabletop/dry_run.py",
+      "sha256": "6b757dbe72441b60a28554fb010ab3d3c267427482bdf1b9329fc2c0e34a073e"
+    },
+    "thesis_allocation.py": {
+      "commit": "b0b6edb229d112dd6d11896a512bf1112414e4f6",
+      "git_blob": "cf9239e1b9ef407396861373facd1b7a9df713a6",
+      "path": "analysis/thesis_allocation.py",
+      "sha256": "1b1d3c93bcf416dac74aca0c9596f679fa6adf5d10670ec9f6cf921fd7b7a4a9"
+    },
+    "thesis_service_scenarios.py": {
+      "commit": "b0b6edb229d112dd6d11896a512bf1112414e4f6",
+      "git_blob": "9f318dd564e0ce0bf4e797c5b06bde4bc03deeba",
+      "path": "analysis/thesis_service_scenarios.py",
+      "sha256": "b1551182fa87c293ecef36c9f512b51065201d3c98ca8f03adbd820f6a429f7f"
+    },
+    "thesis_transport_pareto.py": {
+      "commit": "b0b6edb229d112dd6d11896a512bf1112414e4f6",
+      "git_blob": "6775505be32542eaee0c4fa2c8f4865b39efb0c8",
+      "path": "analysis/thesis_transport_pareto.py",
+      "sha256": "1d0710838a9d630682176bca0481a5392c4a6bd304d025c76bfce22b9e2ccbee"
+    }
+  },
+  "total_common_enumerated_plans": 156
+}
