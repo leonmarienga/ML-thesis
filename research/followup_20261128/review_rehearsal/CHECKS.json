@@ -1,0 +1,78 @@
+{
+  "kind": "fixed review rehearsal evidence locator audit; no scientific rerun",
+  "review_source_commit": "b346c2a7d467d0b1cce14a3870e55a932c81f94b",
+  "review_pdf_sha256": "62996a30af1983988a76674fd5b3a9ea76de3a6ac83b1a9de1e1a748ee78db67",
+  "guide_sha256": "e453fd0dd6c456acaa572ae321dbd3ee9d1c85505ac8a653cc1eb55681144005",
+  "pdf_pages": 33,
+  "pdf_page_checks": [
+    {
+      "page": 15,
+      "token": "Table T4"
+    },
+    {
+      "page": 15,
+      "token": "91.01%"
+    },
+    {
+      "page": 16,
+      "token": "Table T5"
+    },
+    {
+      "page": 17,
+      "token": "273"
+    },
+    {
+      "page": 17,
+      "token": "274"
+    },
+    {
+      "page": 18,
+      "token": "0.2229"
+    },
+    {
+      "page": 19,
+      "token": "Table T7"
+    },
+    {
+      "page": 20,
+      "token": "2.155"
+    },
+    {
+      "page": 20,
+      "token": "Table T8"
+    },
+    {
+      "page": 21,
+      "token": "Legacy sequential budget simulation"
+    },
+    {
+      "page": 22,
+      "token": "Table T9"
+    },
+    {
+      "page": 23,
+      "token": "5.24"
+    },
+    {
+      "page": 23,
+      "token": "9.06"
+    },
+    {
+      "page": 23,
+      "token": "F10"
+    },
+    {
+      "page": 27,
+      "token": "Table T11"
+    },
+    {
+      "page": 28,
+      "token": "Appendix C"
+    },
+    {
+      "page": 28,
+      "token": "Figure B1"
+    }
+  ],
+  "reserved_outcomes_accessed": false
+}
