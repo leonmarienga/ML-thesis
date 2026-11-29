@@ -1,0 +1,33 @@
+{
+  "event_id": "2016p858000",
+  "origin_utc": "2016-11-13T11:02:56.346Z",
+  "source_sha256": [
+    "121f2965b60eb4504a223522e97bb22a654bed1f7372dcdc02a599eb6eeae589",
+    "122b25cce0781a5d9caed652c44a5c244baed4f96bd79c65fe8c65fc4394de35"
+  ],
+  "old_component_pairs": 160,
+  "api_station_locations": 217,
+  "matched_station_locations": 145,
+  "coordinate_rejects": [
+    "20161113_110331_SEVS_21",
+    "20161113_110313_SMHS_20",
+    "20161113_110316_GOVS_20",
+    "20161113_110332_WHAS_20",
+    "20161113_110315_GODS_21"
+  ],
+  "flatfile_with_site_and_path": 160,
+  "api_vs_legacy_geomean": {
+    "within_1_percent": 9,
+    "within_5_percent": 40,
+    "median_absolute_relative_disagreement_percent": 10.430257
+  },
+  "api_vs_legacy_larger": {
+    "within_1_percent": 19,
+    "within_5_percent": 71,
+    "median_absolute_relative_disagreement_percent": 5.232849
+  },
+  "legacy_trigger_flags": {
+    "0": 160
+  },
+  "scope": "single examined event; summary comparison, not transfer or exact waveform identity"
+}
