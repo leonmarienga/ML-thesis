@@ -1,0 +1,38 @@
+{
+  "additions": 5,
+  "annex_sha256": "d2c08a3677cc09ec80e62f5eb27bf5ec037957bf0db7b99580c2ec712789430b",
+  "inputs": {
+    "base": {
+      "note": "URL pins build manifest; supply its reconstructed full THESIS_FOLLOWUP.md, not the manifest.",
+      "sha256": "855eea25bb4bae6421c623ea90d5cd8008fc59587852201880e4cfa43cae3de0",
+      "url": "https://github.com/leonmarienga/ML-thesis/blob/dec3eafa1d8acc965f54917854769e4cb424da7a/research/followup_20261128/manuscript_imsr_annex/manifest.json"
+    },
+    "damping": {
+      "sha256": "953b7f6c3ff88e7ff621f091a3be164087694b26a1ba4aabec264e1c24920b11",
+      "url": "https://github.com/leonmarienga/ML-thesis/blob/ae8f78d4b795a5d2ad4647ddad454c2e20bc3505/cfsds_damping/result.json"
+    },
+    "nhc": {
+      "sha256": "63f9dd45862def97b1e785e9a46ba450bfd6125eca81efde75b72bf3aa5fabae",
+      "url": "https://github.com/leonmarienga/ML-thesis/blob/5205fa05169de0e42489e34ba8c401aa87b474f4/nhc_as_issued/ledger.csv"
+    },
+    "radial": {
+      "sha256": "829392b292614a3d4a2eb8088e0a71fbf5995c830414370ae1e903ee59a9a55a",
+      "url": "https://github.com/leonmarienga/ML-thesis/blob/638f8419f8ca655d082a2699b696ca929f9ac18c/research/followup_20261128/cfsds_radial_growth/result.json"
+    },
+    "restarts": {
+      "sha256": "b1f8fbbfb35f9ca7146fe51b4c22d9f2b9d55831876e8adccb1d27cba731c974",
+      "url": "https://github.com/leonmarienga/ML-thesis/blob/ae8f78d4b795a5d2ad4647ddad454c2e20bc3505/cfsds_damping/restart-audit.json"
+    },
+    "wpc": {
+      "sha256": "d06b71e126115c2f77488b76f14eb2c1d01eb2b3c68c106b6ebd5c4c53d9d1a8",
+      "url": "https://github.com/leonmarienga/ML-thesis/blob/a3bc617991f5c2d732b417ff8ef76d786747d4cc/nhc_handoff_fixtures/result.json"
+    },
+    "zero_rows": {
+      "sha256": "5fe9e6464af0e89435ab4a82c6493654a421a0ecd862769eba7ffc2c160ad1d0",
+      "url": "https://github.com/leonmarienga/ML-thesis/blob/655e5de024a4c3bc78ca14b4692428005db4ef07/cfsds_damping/zero-fill-audit.json"
+    }
+  },
+  "manuscript_sha256": "c71dc52aab2f17fb24456448ff14c25fef81758583bd6b4e1536ae026c0d9470",
+  "scope": "Editorial source only; no changes to original or private package",
+  "source_exactly_restored_after_removing_insertions": true
+}
