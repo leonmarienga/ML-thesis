@@ -1,0 +1,194 @@
+{
+  "a4_or_word_render_verified": false,
+  "git_source_commit": "b346c2a7d467d0b1cce14a3870e55a932c81f94b",
+  "image_paths": [
+    "figures/B1-archived-transport-frontier.png",
+    "figures/F1-evidence-decision-framework.svg",
+    "figures/F2-frozen-router-lineage.svg",
+    "figures/F3-forward-split-audit.svg",
+    "figures/F4-hazard-source-gates.svg",
+    "figures/F5-reviewer-replay-paths.svg",
+    "figures/F6-track-a.svg",
+    "figures/F7-matched-forward.svg",
+    "figures/F8-matched-intervals.svg",
+    "figures/F9-simulated-transport.svg",
+    "figures/prototype/F10-offline-decision-viewer.png"
+  ],
+  "input_manuscript_sha256": "34d3340996542888f2119a8435850468c2390ad73b83131cd8924168150bc672",
+  "relative_dependencies": [
+    {
+      "origin": "research/submission_review/DESIGN_AND_DATA_LINEAGE.md",
+      "path": "DESIGN_AND_DATA_LINEAGE.md",
+      "sha256": "b50d4ee55adc91135f88237b42e5dfc4c0df6efe8d4e478ef74bef4d0a6fc870",
+      "size": 3055
+    },
+    {
+      "origin": "research/submission_review/REVIEWER_START_HERE.md",
+      "path": "REVIEWER_START_HERE.md",
+      "sha256": "22b97f27d15373410427e9adbfd13713c1e5742330155ff4c8406330e6b685ee",
+      "size": 10541
+    },
+    {
+      "origin": "research/submission_review/SIX_BAND_METHODOLOGY.md",
+      "path": "SIX_BAND_METHODOLOGY.md",
+      "sha256": "428f244fc861ae03f620c2695ac467c0112f2b120bf64dc5ef48c59f507ad9e6",
+      "size": 13207
+    },
+    {
+      "origin": "research/submission_review/decision_support_v2/README.md",
+      "path": "decision_support_v2/README.md",
+      "sha256": "100da81b99c167dd97b11d22bcbd466d65c64a32be1af0079ac2207e95134cc1",
+      "size": 3589
+    },
+    {
+      "origin": "research/submission_review/decision_support_v2/browser_qa/REPORT.md",
+      "path": "decision_support_v2/browser_qa/REPORT.md",
+      "sha256": "2df7ed0010d5e359670f052682550b9a49511b1b0a24df37febb85fdf093ee6c",
+      "size": 1667
+    },
+    {
+      "origin": "research/continuous/transport_pareto/results/pareto_frontiers.png",
+      "path": "figures/B1-archived-transport-frontier.png",
+      "sha256": "fcd99867eed0b0541e1d140bd08ac55962e84a4ce51ef86b8a6c2df3a971b4fb",
+      "size": 140493
+    },
+    {
+      "origin": "research/submission_review/figures/F1-evidence-decision-framework.svg",
+      "path": "figures/F1-evidence-decision-framework.svg",
+      "sha256": "c437bfa19703e7ea33d520320a4b7431c31c7458aeff4604ecf945262d875685",
+      "size": 4243
+    },
+    {
+      "origin": "research/submission_review/figures/F2-frozen-router-lineage.svg",
+      "path": "figures/F2-frozen-router-lineage.svg",
+      "sha256": "c08691ae2f1293b059bfc6dce2827407ae948845234abe7c47be039755aeef52",
+      "size": 6934
+    },
+    {
+      "origin": "research/submission_review/figures/F3-forward-split-audit.svg",
+      "path": "figures/F3-forward-split-audit.svg",
+      "sha256": "ca3d465d04da228afb4fb2c6661cb85d720d9c0164a292c286abe6205e553310",
+      "size": 8857
+    },
+    {
+      "origin": "research/submission_review/figures/F4-hazard-source-gates.svg",
+      "path": "figures/F4-hazard-source-gates.svg",
+      "sha256": "3a37386c708c745aef568dbf06224f265096d37cb05c98b9d0bda727cd1f0180",
+      "size": 7230
+    },
+    {
+      "origin": "research/submission_review/figures/F5-reviewer-replay-paths.svg",
+      "path": "figures/F5-reviewer-replay-paths.svg",
+      "sha256": "3084dbc38d2967c204d494b3883f29a19a25e1ffb00da6488d168de82db79347",
+      "size": 4492
+    },
+    {
+      "origin": "research/submission_review/figures/F6-track-a.svg",
+      "path": "figures/F6-track-a.svg",
+      "sha256": "65b1e8a6a4dde7c751bf7d6915db94a122ded2394b3a70039213e943c87b7cb9",
+      "size": 108794
+    },
+    {
+      "origin": "research/submission_review/figures/F7-matched-forward.svg",
+      "path": "figures/F7-matched-forward.svg",
+      "sha256": "078600e0e4cc15670fb0fb6e6fac0025691701eb8cf771ee2995663ab421c57a",
+      "size": 8617
+    },
+    {
+      "origin": "research/submission_review/figures/F8-matched-intervals.svg",
+      "path": "figures/F8-matched-intervals.svg",
+      "sha256": "ca092a783c3719ca054c710ea4b7d194c6ad8f0a36f0c0a41d726dd12b50f0cc",
+      "size": 111089
+    },
+    {
+      "origin": "research/submission_review/figures/F9-simulated-transport.svg",
+      "path": "figures/F9-simulated-transport.svg",
+      "sha256": "d79a8cbb186028f61e53b707f307693e86b9f81e64a813e3c081dec9e751a6f5",
+      "size": 12289
+    },
+    {
+      "origin": "research/submission_review/figures/prototype/F10-offline-decision-viewer.png",
+      "path": "figures/prototype/F10-offline-decision-viewer.png",
+      "sha256": "944f38dfbad6ef27af164837e486e7b78d33880de88e46c516589ca84d3b1247",
+      "size": 247889
+    },
+    {
+      "origin": "research/submission_review/figures/prototype/README.md",
+      "path": "figures/prototype/README.md",
+      "sha256": "f397eac6827edabfdd4eeba1ec21e7e90173880310aaf5c6d8ce0796f76a02bd",
+      "size": 2908
+    },
+    {
+      "origin": "research/submission_review/figures/transport/REPORT.md",
+      "path": "figures/transport/REPORT.md",
+      "sha256": "e250691c58db9a959eb0401dafcca3c55defcb106cb1034649327d486f8e62f4",
+      "size": 2387
+    },
+    {
+      "origin": "research/submission_review/figures/uncertainty/REPORT.md",
+      "path": "figures/uncertainty/REPORT.md",
+      "sha256": "cfe5f31019f2911fddbaf16eb8c963a6aeac38df279894ee9ddf312ed4a85378",
+      "size": 2041
+    },
+    {
+      "origin": "research/submission_review/handoff/REPORT.md",
+      "path": "handoff/REPORT.md",
+      "sha256": "76424435316f76666f76192e4c7c3f68e80d8fe3b0411d75f98aa1e1824825a0",
+      "size": 4372
+    },
+    {
+      "origin": "research/submission_review/reviewer_notebook/README.md",
+      "path": "reviewer_notebook/README.md",
+      "sha256": "75f5d73b895b3daf1c2c73e8356abdd8a6f162c436c89d6620a9d7a762739698",
+      "size": 3262
+    },
+    {
+      "origin": "research/submission_review/tables/T1_T2_EVIDENCE.md",
+      "path": "tables/T1_T2_EVIDENCE.md",
+      "sha256": "b9c06f5460bf45676c05fc306da0dc77600fc64ab322472c3dc1146edeaf77af",
+      "size": 2075
+    },
+    {
+      "origin": "research/submission_review/tables/model_gates/README.md",
+      "path": "tables/model_gates/README.md",
+      "sha256": "8829adaaabd30d1c3ae2074277aece38c2a01551aac1cd7e627b29c043ec98af",
+      "size": 1104
+    },
+    {
+      "origin": "research/submission_review/tables/model_gates/T3_T7_MANUSCRIPT_BLOCKS.md",
+      "path": "tables/model_gates/T3_T7_MANUSCRIPT_BLOCKS.md",
+      "sha256": "88e219df18cde0010bbf7eba4f31a70e7624d81262d6aefee54753a0cf10a4d6",
+      "size": 8180
+    },
+    {
+      "origin": "research/submission_review/tables/physical_timing/T6_AUTHENTIC_PHYSICAL_TIMING.md",
+      "path": "tables/physical_timing/T6_AUTHENTIC_PHYSICAL_TIMING.md",
+      "sha256": "329616c5da76bc85783d670d0560764741a37ddada142fff6dc2edcad84e1c72",
+      "size": 4597
+    },
+    {
+      "origin": "research/submission_review/tabletop/PROTOCOL.md",
+      "path": "tabletop/PROTOCOL.md",
+      "sha256": "09a24c37036206840cc321083752accbf420517179f06287595719d94f2a9a6a",
+      "size": 6750
+    }
+  ],
+  "scope": "Direct dependencies only; linked documents, external sites and target section fragments not recursively packaged or validated.",
+  "staged_markdown_sha256": "6f9f9e54159424df89884039b49be55e84c162e62c6aaef8aaf2d32ef4a4f476",
+  "verified_current_document_anchors": [
+    "abstract",
+    "appendix-a-reproduction-and-claim-tracing",
+    "appendix-b-allocation-frontier",
+    "appendix-c-prospective-tabletop-evaluation",
+    "appendix-d-implemented-formulations",
+    "appendix-e-retrospective-physical-records-and-decision-time-provenance",
+    "appendix-f-incomplete-requests-and-simulated-minimum-service",
+    "chapter-1-introduction",
+    "chapter-2-literature-and-conceptual-framework",
+    "chapter-3-methodology",
+    "chapter-4-results",
+    "chapter-5-discussion-and-limitations",
+    "chapter-6-conclusion",
+    "references"
+  ]
+}
