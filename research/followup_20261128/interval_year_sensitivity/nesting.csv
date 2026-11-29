@@ -1,0 +1,3 @@
+method,n,lower_endpoint_above_80_by_gt_cent,upper_endpoint_below_80_by_gt_cent,lost_coverage
+cqr,308,0,0,0
+residual,308,0,0,0
