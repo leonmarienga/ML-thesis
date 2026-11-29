@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "commit before reveal",
+    "same-vector accept and reject remain different actions",
+    "exact retry and conflicting retry",
+    "closed zone retained",
+    "infeasible final retained",
+    "missing or withdrawn final remains unscored"
+  ],
+  "order_traces": 18,
+  "participants": 0,
+  "status": "synthetic instrument reference only",
+  "terminal_non_submission_cases": 6
+}
