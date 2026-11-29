@@ -1,0 +1,41 @@
+{
+  "events": [
+    {
+      "catalog_origin_utc": "2016-11-13T11:02:56.346Z",
+      "event_id": "2016p858000",
+      "feature_rows": 217,
+      "horizontal_pga_missing_stations": [],
+      "pga_max_g": 1.275002517545,
+      "pga_max_percent_g": 127.5002517545,
+      "positive_horizontal_pga_rows": 217,
+      "prior_usgs_manifest_origins_within_two_minutes": [],
+      "processed_version_id": "5e55d02f-057e-11ec-857e-0242ac11000c",
+      "site_or_rupture_columns_in_payload": []
+    },
+    {
+      "catalog_origin_utc": "2020-09-03T10:13:00.607Z",
+      "event_id": "2020p666015",
+      "feature_rows": 217,
+      "horizontal_pga_missing_stations": [
+        "THOB"
+      ],
+      "pga_max_g": 0.023054800121999997,
+      "pga_max_percent_g": 2.3054800122,
+      "positive_horizontal_pga_rows": 216,
+      "prior_usgs_manifest_origins_within_two_minutes": [],
+      "processed_version_id": "00c897f0-05c6-11ec-857e-0242ac11000c",
+      "site_or_rupture_columns_in_payload": []
+    }
+  ],
+  "prior_manifest_events": 28,
+  "scope": "retrospective discovery only; no transfer or decision-time validation",
+  "shared_network_station_locations": 157,
+  "shared_network_stations": 171,
+  "source_sha256": {
+    "2016p858000.event": "79ae3c62e66eca59977cf5fff3087497000ba0d04174e072e9c6fea566214982",
+    "2016p858000.json": "122b25cce0781a5d9caed652c44a5c244baed4f96bd79c65fe8c65fc4394de35",
+    "2020p666015.event": "744268c1bb4801eddedeee717bf27a12f1c43b9d738de5d220f6fa73a28806ee",
+    "2020p666015.json": "4f62a1866313acba2b2ff81bf7d4be177d4fdbc2051d5799c735e9b6ab7fdba5",
+    "usgs_manifest.csv": "cbdaf3c116e402d1b27e0ed040d2e77abdda0cdfd0c96e11cfbda5592a6a9c72"
+  }
+}
