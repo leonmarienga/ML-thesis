@@ -1,0 +1,76 @@
+{
+  "bootstrap_95": [
+    -0.15348186285663173,
+    -0.10332842527669091
+  ],
+  "control_error": {
+    "high_vulnerability": 1.9984014443252818e-15,
+    "least_served": 6.661338147750939e-16,
+    "overall": 6.661338147750939e-16,
+    "stage1_sent": 4.547473508864641e-13,
+    "stage2_sent": 3.637978807091713e-12,
+    "unfilled_units": 4.547473508864641e-12
+  },
+  "full_control_cases": 480,
+  "primary_access_minus_uniform_reachable_floor": -0.12819681060194257,
+  "primary_n": 48,
+  "rank_summary": [
+    {
+      "latent_ties": 193,
+      "mechanism": "access",
+      "rank_pairs": 2160,
+      "reported_ties": 188,
+      "reversals": 37,
+      "severity": 0.1
+    },
+    {
+      "latent_ties": 239,
+      "mechanism": "access",
+      "rank_pairs": 2160,
+      "reported_ties": 233,
+      "reversals": 108,
+      "severity": 0.25
+    },
+    {
+      "latent_ties": 361,
+      "mechanism": "access",
+      "rank_pairs": 2160,
+      "reported_ties": 342,
+      "reversals": 253,
+      "severity": 0.4
+    },
+    {
+      "latent_ties": 156,
+      "mechanism": "full",
+      "rank_pairs": 2160,
+      "reported_ties": 156,
+      "reversals": 0,
+      "severity": 0.0
+    },
+    {
+      "latent_ties": 193,
+      "mechanism": "uniform",
+      "rank_pairs": 2160,
+      "reported_ties": 193,
+      "reversals": 0,
+      "severity": 0.1
+    },
+    {
+      "latent_ties": 225,
+      "mechanism": "uniform",
+      "rank_pairs": 2160,
+      "reported_ties": 225,
+      "reversals": 0,
+      "severity": 0.25
+    },
+    {
+      "latent_ties": 329,
+      "mechanism": "uniform",
+      "rank_pairs": 2160,
+      "reported_ties": 329,
+      "reversals": 0,
+      "severity": 0.4
+    }
+  ],
+  "rows": 3360
+}
