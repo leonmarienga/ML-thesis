@@ -32,6 +32,10 @@ def main():
     if source.count("[FIGURE:transport]") != 1:
         raise ValueError("Expected the inherited frontier marker")
     source = source.replace("[FIGURE:transport]", "![Figure B1. Tested transport allocation frontier](figures/B1-archived-transport-frontier.png)")
+    obsolete = "https://github.com/leonmarienga/ML-thesis/tree/5bfb52550c8264cc1e1fc4229f1d0c5813070e0a/research/followup_20261128/request_undercount"
+    if source.count(obsolete) != 1:
+        raise ValueError("Expected the inherited undercount path")
+    source = source.replace(obsolete, obsolete.replace("/research/followup_20261128", ""))
     ast = json.loads(subprocess.check_output(["pandoc","-f","gfm","-t","json"], input=source.encode()))
     paths, images, local = set(), set(), set()
     headings = []

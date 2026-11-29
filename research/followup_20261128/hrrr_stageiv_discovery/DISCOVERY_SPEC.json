@@ -1,0 +1,11 @@
+{
+  "scope": "One familiar Helene discovery case; no training or skill estimate",
+  "coordinate_rule": "A fixed rounded Asheville city-centre vicinity; sample the containing raster cells on each native grid without interpolating or claiming catchment or station support.",
+  "point_wgs84_longitude_latitude": [-82.55, 35.60],
+  "hrrr_cycle": "2024-09-25T12:00:00Z",
+  "comparison_start": "2024-09-26T12:00:00Z",
+  "comparison_end": "2024-09-27T12:00:00Z",
+  "comparison": "Forecast cumulative F48 minus cumulative F24 versus same-window Stage IV daily analysis; Stage IV preceding daily file is a header-only negative control.",
+  "units": "kg/m^2, numerically millimetres water equivalent",
+  "inference": "No case-level skill claim, no public-first issue time inferred from Last-Modified, no funding or humanitarian outcome."
+}

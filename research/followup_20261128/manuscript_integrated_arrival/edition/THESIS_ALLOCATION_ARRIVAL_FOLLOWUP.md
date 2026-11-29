@@ -680,7 +680,7 @@ An out-of-cohort Dorian correction shared nominal 15:00 UTC with its earlier edi
 
 ### F.1 Matched request-undercount stress test
 
-The [matched test](https://github.com/leonmarienga/ML-thesis/tree/5bfb52550c8264cc1e1fc4229f1d0c5813070e0a/research/followup_20261128/request_undercount) held the 48 two-stage synthetic worlds and the ten tested policy/floor settings fixed. Uniform and access-concentrated loss removed the same volume at each stage and in planning branches. The latter assigns more missing requests to lower-capacity routes. The optimizer used masked requests; only the evaluator knew underlying need. Initial stock, transport and loss constraints did not change. The no-undercount control matched all 480 frozen world-policy scores on six outputs. No zone with positive need was closed for every relevant stage.
+The [matched test](https://github.com/leonmarienga/ML-thesis/tree/5bfb52550c8264cc1e1fc4229f1d0c5813070e0a/request_undercount) held the 48 two-stage synthetic worlds and the ten tested policy/floor settings fixed. Uniform and access-concentrated loss removed the same volume at each stage and in planning branches. The latter assigns more missing requests to lower-capacity routes. The optimizer used masked requests; only the evaluator knew underlying need. Initial stock, transport and loss constraints did not change. The no-undercount control matched all 480 frozen world-policy scores on six outputs. No zone with positive need was closed for every relevant stage.
 
 **Table T15.** Unchanged max-min objective without an added floor constraint, 48 matched synthetic worlds; entries average the world-level ratios.
 

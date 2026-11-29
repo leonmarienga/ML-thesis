@@ -1,0 +1,99 @@
+{
+  "forecast_minus_stage_iv_mm": -63.5900039672849,
+  "gdal_version": "GDAL 3.10.3, released 2025/04/01",
+  "headers": {
+    "f24": {
+      "duration_hours": 24,
+      "end": "2024-09-26T12:00:00Z",
+      "generating_process": 83,
+      "grid_sha256": "a3d66291c0a46d57625377318f0404bc2cea9837bf49ae59e28a23a1f8884558",
+      "grid_template_number": 30,
+      "grid_xy": [
+        1799,
+        1059
+      ],
+      "kind": 1,
+      "reference": "2024-09-25T12:00:00Z",
+      "reference_significance": 1,
+      "start": "2024-09-25T12:00:00Z"
+    },
+    "f48": {
+      "duration_hours": 48,
+      "end": "2024-09-27T12:00:00Z",
+      "generating_process": 83,
+      "grid_sha256": "a3d66291c0a46d57625377318f0404bc2cea9837bf49ae59e28a23a1f8884558",
+      "grid_template_number": 30,
+      "grid_xy": [
+        1799,
+        1059
+      ],
+      "kind": 1,
+      "reference": "2024-09-25T12:00:00Z",
+      "reference_significance": 1,
+      "start": "2024-09-25T12:00:00Z"
+    },
+    "stage26": {
+      "duration_hours": 24,
+      "end": "2024-09-26T12:00:00Z",
+      "generating_process": 182,
+      "grid_sha256": "23bcbc8d26a2a33e98324d4747843bdb7d923fcd4db3dec8996f3dee5422ac9b",
+      "grid_template_number": 20,
+      "grid_xy": [
+        1121,
+        881
+      ],
+      "kind": 0,
+      "reference": "2024-09-25T12:00:00Z",
+      "reference_significance": 0,
+      "start": "2024-09-25T12:00:00Z"
+    },
+    "stage27": {
+      "duration_hours": 24,
+      "end": "2024-09-27T12:00:00Z",
+      "generating_process": 182,
+      "grid_sha256": "23bcbc8d26a2a33e98324d4747843bdb7d923fcd4db3dec8996f3dee5422ac9b",
+      "grid_template_number": 20,
+      "grid_xy": [
+        1121,
+        881
+      ],
+      "kind": 0,
+      "reference": "2024-09-26T12:00:00Z",
+      "reference_significance": 0,
+      "start": "2024-09-26T12:00:00Z"
+    }
+  },
+  "hours24_forecast_mm": 47.4099960327151,
+  "hours24_stage_iv_mm": 111.0,
+  "inputs": {
+    "f24": "3d4520369a8c20dd65ce2339594487f36aadafbe766aeae41f3fa4792633d09c",
+    "f48": "bdde18824b2239f63317cdfb1c380cdb9a25d484a293a188393638ba6a5a7519",
+    "stage26": "adf8e5837956aa7463f4be4e6fbd16eb5ed707d6463b647d619d68b468d4463d",
+    "stage27": "ef727305463d03a393cf072725f4f53eb4b6eb3a4c87ad6af9eb0ec7e266c039"
+  },
+  "preceding_observation_day_rejected": true,
+  "samples": {
+    "f24": {
+      "cell_zero_based": [
+        1348,
+        600
+      ],
+      "value_mm": 61.0299987792969
+    },
+    "f48": {
+      "cell_zero_based": [
+        1348,
+        600
+      ],
+      "value_mm": 108.439994812012
+    },
+    "stage27": {
+      "cell_zero_based": [
+        889,
+        466
+      ],
+      "value_mm": 111.0
+    }
+  },
+  "scope": "One familiar Helene discovery case; no training or skill estimate"
+}

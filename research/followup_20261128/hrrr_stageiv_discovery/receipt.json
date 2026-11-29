@@ -1,0 +1,12 @@
+{
+  "fetch_date_utc": "2026-11-29",
+  "hrrr": {
+    "f24": {"inventory_index": 84, "full_object_bytes": 158571911, "range_zero_based_inclusive": [64903066,66045648], "archive_last_modified": "2024-09-25T13:25:23Z", "archive_etag": "7fba667835acca18b83ffbc0d7d6d862", "inventory_sha256": "2f96574b06a0efb44d88554e759dd02e4c1c1e0a0bd94aa3da20282f094e0f03"},
+    "f48": {"inventory_index": 84, "full_object_bytes": 153190174, "range_zero_based_inclusive": [63936402,65312004], "archive_last_modified": "2024-09-25T13:52:39Z", "archive_etag": "087703733a07c935476e87ca3a6fd54a", "inventory_sha256": "3f4b1d179a552741e68e11ab45c500bab3695ae33b66967d73c6b86112e9569f"}
+  },
+  "stage_iv_tar": {
+    "20240926": {"bytes": 911360, "archive_last_modified": "2024-10-03T13:11:46Z", "sha256": "c183407a310bc40fbe656f18e5f73c3828d7cb909ceeb8f63c56ccf1ee3cce41"},
+    "20240927": {"bytes": 808960, "archive_last_modified": "2024-10-04T13:07:06Z", "sha256": "f571fedf4b3598337cf52a5206e30773807be178b1947ab300799072a8460de9"}
+  },
+  "timing_scope": "HTTP archive object metadata only; no exact first-public issue or recipient receipt clock."
+}

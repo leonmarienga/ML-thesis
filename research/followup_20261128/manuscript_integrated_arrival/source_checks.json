@@ -22,5 +22,5 @@
   ],
   "relative_dependencies": 26,
   "scope": "Link inventory parity against the audited edition; no automatic validation of external links.",
-  "staged_markdown_sha256": "ef51971b1a9c7b896be8798a263d3a6e7bf10941e4c19babf2741819878965c2"
+  "staged_markdown_sha256": "bc5c1071d9845567b728a3391e5b34b6943fa73d6d30479bc72bc25b429083b7"
 }
