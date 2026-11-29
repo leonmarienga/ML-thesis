@@ -1,0 +1,74 @@
+{
+  "cutoff_utc": "2024-09-28T03:10:00Z",
+  "http_range": [
+    2683909,
+    2685210
+  ],
+  "index_rows": 25436,
+  "indexes": [
+    {
+      "bytes": 225840,
+      "rows": 3958,
+      "sha256": "63d94266472497e3cf9abf305d98a160faf049ba12cb9891c608835b9cf6533f",
+      "url": "https://www.ncei.noaa.gov/data/service-records-retention-system/access/anx/2024/09/28/02/2024092802_SRRS0250.ANX.scan"
+    },
+    {
+      "bytes": 189436,
+      "rows": 3305,
+      "sha256": "72ccea51c7d3b5749fc0eacb43acc46282237b123d45417878b2f12706068934",
+      "url": "https://www.ncei.noaa.gov/data/service-records-retention-system/access/anx/2024/09/28/02/2024092802_SRRS0251.ANX.scan"
+    },
+    {
+      "bytes": 195037,
+      "rows": 3424,
+      "sha256": "c25241deb7ad669e068d3e0b6ca9f911ef0b63e4fcacb01c6b2764f1a939462a",
+      "url": "https://www.ncei.noaa.gov/data/service-records-retention-system/access/anx/2024/09/28/02/2024092802_SRRS0252.ANX.scan"
+    },
+    {
+      "bytes": 108018,
+      "rows": 1905,
+      "sha256": "1bab073a4d8ee399880b7a8144154f1130707648caead844f9b9f1c0dfcb1cb0",
+      "url": "https://www.ncei.noaa.gov/data/service-records-retention-system/access/anx/2024/09/28/03/2024092803_SRRS0253.ANX.scan"
+    },
+    {
+      "bytes": 125060,
+      "rows": 2181,
+      "sha256": "b089dcb18712f53ec84009d77fd01f7495acbb218fbd3da685c4d39c88721c4a",
+      "url": "https://www.ncei.noaa.gov/data/service-records-retention-system/access/anx/2024/09/28/03/2024092803_SRRS0254.ANX.scan"
+    },
+    {
+      "bytes": 212629,
+      "rows": 3710,
+      "sha256": "6c566660b81c9ec7bf8ccc9124d4cf3e791399b25feddc8a01d84606c4ad159d",
+      "url": "https://www.ncei.noaa.gov/data/service-records-retention-system/access/anx/2024/09/28/03/2024092803_SRRS0255.ANX.scan"
+    },
+    {
+      "bytes": 224170,
+      "rows": 3906,
+      "sha256": "f63068bfe8521521a95aa97055d43cb85637580fd377966f6bc39405c748a6b6",
+      "url": "https://www.ncei.noaa.gov/data/service-records-retention-system/access/anx/2024/09/28/03/2024092803_SRRS0256.ANX.scan"
+    },
+    {
+      "bytes": 148207,
+      "rows": 2602,
+      "sha256": "20df02893db480b4ab3d4aa57f0b7cff65de98ab7745e260c97c7a654c7342c0",
+      "url": "https://www.ncei.noaa.gov/data/service-records-retention-system/access/anx/2024/09/28/03/2024092803_SRRS0257.ANX.scan"
+    },
+    {
+      "bytes": 24917,
+      "rows": 445,
+      "sha256": "718b704513dedda3edd8594eb10d6a770386f0e1568e7ace234f0f54240a5f11",
+      "url": "https://www.ncei.noaa.gov/data/service-records-retention-system/access/anx/2024/09/28/03/2024092803_SRRS0258.ANX.scan"
+    }
+  ],
+  "issue_utc": "2024-09-28T02:49:00Z",
+  "message_length": 1283,
+  "message_offset": 2683928,
+  "nominal_utc": "2024-09-28T03:00:00Z",
+  "normalized_bulletin_sha256": "4c51ae2ed03ac9f90e34f32251e307b56d7c9a24c57f1f3655c9264d5326a7ab",
+  "provenance": "separate NOAA retention copy with same WMO identity and whitespace-normalized WPC body; no independent message receipt clock",
+  "receipt_utc": null,
+  "record_sha256": "a761a8c9ca93c1bd91dffbde9a29fdf9a350191bf5410e1afec371b1a19fc583",
+  "scan_csv_line": 797,
+  "source": "https://www.ncei.noaa.gov/data/service-records-retention-system/access/anx/2024/09/28/03/2024092803_SRRS0253.ANX"
+}
