@@ -1,0 +1,89 @@
+{
+  "groups_before_support_and_window_masks": 3093,
+  "independently_verified_orientation_groups": null,
+  "missing_record_fields": {},
+  "projected_events_with_origin": 6090,
+  "provisional_windows": {
+    "2000-2017": {
+      "geometry_site_only": {
+        "events": 6,
+        "groups": 3,
+        "unambiguous_station_rows": 87
+      },
+      "orthogonal_azimuth_proxy": {
+        "events": 6,
+        "groups": 3,
+        "unambiguous_station_rows": 87
+      },
+      "proxy_and_measured_vs30": {
+        "events": 6,
+        "groups": 3,
+        "unambiguous_station_rows": 87
+      }
+    },
+    "2018-2020": {
+      "geometry_site_only": {
+        "events": 0,
+        "groups": 0,
+        "unambiguous_station_rows": 0
+      },
+      "orthogonal_azimuth_proxy": {
+        "events": 0,
+        "groups": 0,
+        "unambiguous_station_rows": 0
+      },
+      "proxy_and_measured_vs30": {
+        "events": 0,
+        "groups": 0,
+        "unambiguous_station_rows": 0
+      }
+    },
+    "2021-2024": {
+      "geometry_site_only": {
+        "events": 4,
+        "groups": 3,
+        "unambiguous_station_rows": 103
+      },
+      "orthogonal_azimuth_proxy": {
+        "events": 4,
+        "groups": 3,
+        "unambiguous_station_rows": 103
+      },
+      "proxy_and_measured_vs30": {
+        "events": 3,
+        "groups": 2,
+        "unambiguous_station_rows": 45
+      }
+    }
+  },
+  "row_cascade_before_group_masks": {
+    "2000-2017": {
+      "all_rows_with_origin": 35102,
+      "preferred_mw_depth_and_mechanism": 5167,
+      "rjb_in_range": 1479,
+      "site_and_processed_metadata": 287,
+      "source_segment_reference": 722
+    },
+    "2018-2020": {
+      "all_rows_with_origin": 9940,
+      "preferred_mw_depth_and_mechanism": 1056,
+      "rjb_in_range": 4,
+      "site_and_processed_metadata": 4,
+      "source_segment_reference": 4
+    },
+    "2021-2024": {
+      "all_rows_with_origin": 14387,
+      "preferred_mw_depth_and_mechanism": 1557,
+      "rjb_in_range": 130,
+      "site_and_processed_metadata": 109,
+      "source_segment_reference": 130
+    },
+    "other": {
+      "all_rows_with_origin": 4784,
+      "preferred_mw_depth_and_mechanism": 483,
+      "rjb_in_range": 254,
+      "site_and_processed_metadata": 115,
+      "source_segment_reference": 191
+    }
+  }
+}

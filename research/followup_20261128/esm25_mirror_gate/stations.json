@@ -1,0 +1,59 @@
+{
+  "esm_csv_sha256": "4247ab3056b69e2b380e1bf3cd4153a960c2280817cdafb6f0175d4279a29c68",
+  "event_epoch_utc": "2016-10-30 06:40:18",
+  "fixtures": {
+    "AMT": {
+      "channels": {
+        "HGE": {
+          "azimuth": 90.0,
+          "dip": 0.0,
+          "end": "2016-11-03T23:59:59.99900",
+          "location": "",
+          "start": "2009-04-09T00:00:00"
+        },
+        "HGN": {
+          "azimuth": 0.0,
+          "dip": 0.0,
+          "end": "2016-11-03T23:59:59.99900",
+          "location": "",
+          "start": "2009-04-09T00:00:00"
+        },
+        "HGZ": {
+          "azimuth": 0.0,
+          "dip": -90.0,
+          "end": "2016-11-03T23:59:59.99900",
+          "location": "",
+          "start": "2009-04-09T00:00:00"
+        }
+      },
+      "xml_sha256": "a61e6a167cd5f26dd8bdabb7bf83fb310f8b04b3d3f07f40a301bd1deb60f738"
+    },
+    "NRC": {
+      "channels": {
+        "HGE": {
+          "azimuth": 270.0,
+          "dip": 0.0,
+          "end": "2599-12-31T23:59:59.999",
+          "location": "",
+          "start": "2009-11-03T00:00:00"
+        },
+        "HGN": {
+          "azimuth": 180.0,
+          "dip": 0.0,
+          "end": "2599-12-31T23:59:59.999",
+          "location": "",
+          "start": "2009-11-03T00:00:00"
+        },
+        "HGZ": {
+          "azimuth": 0.0,
+          "dip": 90.0,
+          "end": "2599-12-31T23:59:59.999",
+          "location": "",
+          "start": "2009-11-03T00:00:00"
+        }
+      },
+      "xml_sha256": "d1c6911feafbdedd31267d4f2dc40de839eef3e1c342792d27abd329086e2cff"
+    }
+  },
+  "station_bundle_sha256": "aae5a97e0a00a89c64184e79bb747ada7f503c30ba9695ed7bdee9af041eadb8"
+}
