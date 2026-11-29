@@ -1,0 +1,283 @@
+[
+  {
+    "candidates": {
+      "201809160300-KNHC-WTNT21-TCMAT1": [
+        1,
+        1
+      ],
+      "201809160300-KNHC-WTNT23-TCMAT3": [
+        1,
+        1
+      ],
+      "201809160300-KNHC-WTNT25-TCMAT5": [
+        1,
+        1
+      ]
+    },
+    "edition": 67,
+    "match": true,
+    "matching_identity_rows": [
+      {
+        "body_sha256": "ed0f80cd7ce88f3081646d47b421c04e254fdc04210e6b13bb2782ed61bb194b",
+        "corrected": false,
+        "delegated": false,
+        "id": "201809160300-KNHC-WTNT21-TCMAT1",
+        "iem_clock": "2018-09-16T03:00:00Z",
+        "issuer": "KNHC",
+        "nominal": "2018-09-16T03:00:00Z",
+        "number": 67,
+        "storm": "AL062018",
+        "wmo": "2018-09-16T02:33:00Z"
+      }
+    ],
+    "nominal": "2018-09-16T03:00:00Z",
+    "official_source_sha256": "a1158817c26ca065bb377978c18e0d2603a7fd1d5585143f517412fed84c60ba",
+    "reasons": [],
+    "storm": "Florence",
+    "storm_id": "AL062018",
+    "url": "https://prod-west-nhc.woc.noaa.gov/archive/2018/al06/al062018.fstadv.067.shtml"
+  },
+  {
+    "candidates": {
+      "201809160900-KNHC-WTNT21-TCMAT1": [
+        1,
+        2
+      ],
+      "201809160900-KNHC-WTNT21-TCMAT1-CCA": [
+        1,
+        1
+      ],
+      "201809160900-KNHC-WTNT23-TCMAT3": [
+        1,
+        1
+      ],
+      "201809160900-KNHC-WTNT25-TCMAT5": [
+        1,
+        1
+      ]
+    },
+    "edition": 68,
+    "match": false,
+    "matching_identity_rows": [
+      {
+        "body_sha256": "d289ac35f3ac1e1d58395968cd8e759bc647de88d8187b25cf403a77e5f5f2ef",
+        "corrected": false,
+        "delegated": false,
+        "id": "201809160900-KNHC-WTNT21-TCMAT1",
+        "iem_clock": "2018-09-16T09:00:00Z",
+        "issuer": "KNHC",
+        "nominal": "2018-09-16T09:00:00Z",
+        "number": 68,
+        "storm": "AL062018",
+        "wmo": "2018-09-16T08:43:00Z"
+      },
+      {
+        "body_sha256": "823d363c873953a77705232bdddf92a396627711019b20db1077d733dd60644b",
+        "corrected": true,
+        "delegated": false,
+        "id": "201809160900-KNHC-WTNT21-TCMAT1",
+        "iem_clock": "2018-09-16T09:00:00Z",
+        "issuer": "KNHC",
+        "nominal": "2018-09-16T09:00:00Z",
+        "number": 68,
+        "storm": "AL062018",
+        "wmo": "2018-09-16T08:52:00Z"
+      },
+      {
+        "body_sha256": "823d363c873953a77705232bdddf92a396627711019b20db1077d733dd60644b",
+        "corrected": true,
+        "delegated": false,
+        "id": "201809160900-KNHC-WTNT21-TCMAT1-CCA",
+        "iem_clock": "2018-09-16T09:00:00Z",
+        "issuer": "KNHC",
+        "nominal": "2018-09-16T09:00:00Z",
+        "number": 68,
+        "storm": "AL062018",
+        "wmo": "2018-09-16T08:52:00Z"
+      }
+    ],
+    "nominal": "2018-09-16T09:00:00Z",
+    "official_source_sha256": "69e5a5013b0a52a6eb4cd02f5a265e3ebb95143bee22cb6aa51275947d042883",
+    "reasons": [
+      "inventory_incomplete:201809160900-KNHC-WTNT21-TCMAT1",
+      "correction_or_divergent_versions"
+    ],
+    "storm": "Florence",
+    "storm_id": "AL062018",
+    "url": "https://prod-west-nhc.woc.noaa.gov/archive/2018/al06/al062018.fstadv.068.shtml"
+  },
+  {
+    "candidates": {
+      "202006080900-KNHC-WTNT23-TCMAT3": [
+        1,
+        1
+      ]
+    },
+    "edition": 27,
+    "match": true,
+    "matching_identity_rows": [
+      {
+        "body_sha256": "1ec659c8dce329a069de22036a8d9b838678c3c05e518dec1d0daa2c85f08ba8",
+        "corrected": false,
+        "delegated": false,
+        "id": "202006080900-KNHC-WTNT23-TCMAT3",
+        "iem_clock": "2020-06-08T09:00:00Z",
+        "issuer": "KNHC",
+        "nominal": "2020-06-08T09:00:00Z",
+        "number": 27,
+        "storm": "AL032020",
+        "wmo": "2020-06-08T08:35:00Z"
+      }
+    ],
+    "nominal": "2020-06-08T09:00:00Z",
+    "official_source_sha256": "30a0059c15f3409bd7f271c9fa93f5a6bb1738ae9365b910b0a5fd717a0673c3",
+    "reasons": [],
+    "storm": "Cristobal",
+    "storm_id": "AL032020",
+    "url": "https://prod-west-nhc.woc.noaa.gov/archive/2020/al03/al032020.fstadv.027.shtml"
+  },
+  {
+    "candidates": {
+      "202006081500-KNHC-WTNT23-TCMAT3": [
+        1,
+        1
+      ]
+    },
+    "edition": 28,
+    "match": true,
+    "matching_identity_rows": [
+      {
+        "body_sha256": "3f38a2ba03ba7e9e88b46121d32aa9b3b4e58a853ebfa119d1807b971ea698b5",
+        "corrected": false,
+        "delegated": false,
+        "id": "202006081500-KNHC-WTNT23-TCMAT3",
+        "iem_clock": "2020-06-08T15:00:00Z",
+        "issuer": "KNHC",
+        "nominal": "2020-06-08T15:00:00Z",
+        "number": 28,
+        "storm": "AL032020",
+        "wmo": "2020-06-08T14:41:00Z"
+      }
+    ],
+    "nominal": "2020-06-08T15:00:00Z",
+    "official_source_sha256": "fdb122a968fac5c2301653b1aebc14ca090c7ac55db3b52abc06f913262d0b8b",
+    "reasons": [],
+    "storm": "Cristobal",
+    "storm_id": "AL032020",
+    "url": "https://prod-west-nhc.woc.noaa.gov/archive/2020/al03/al032020.fstadv.028.shtml"
+  },
+  {
+    "candidates": {
+      "202108222100-KNHC-WTNT23-TCMAT3": [
+        1,
+        1
+      ]
+    },
+    "edition": 28,
+    "match": true,
+    "matching_identity_rows": [
+      {
+        "body_sha256": "7091ac2c89bd1bf3940e8ab0ce33109a4ffbafb9df28a7204e20577bb4739874",
+        "corrected": false,
+        "delegated": false,
+        "id": "202108222100-KNHC-WTNT23-TCMAT3",
+        "iem_clock": "2021-08-22T21:00:00Z",
+        "issuer": "KNHC",
+        "nominal": "2021-08-22T21:00:00Z",
+        "number": 28,
+        "storm": "AL082021",
+        "wmo": "2021-08-22T20:39:00Z"
+      }
+    ],
+    "nominal": "2021-08-22T21:00:00Z",
+    "official_source_sha256": "e72b4b06f7e37ab0e96fa97ce05081014c24d12d761cdc4d202992acba6c34fb",
+    "reasons": [],
+    "storm": "Henri",
+    "storm_id": "AL082021",
+    "url": "https://prod-west-nhc.woc.noaa.gov/archive/2021/al08/al082021.fstadv.028.shtml"
+  },
+  {
+    "candidates": {
+      "202108230300-KNHC-WTNT23-TCMAT3": [
+        1,
+        1
+      ]
+    },
+    "edition": 29,
+    "match": true,
+    "matching_identity_rows": [
+      {
+        "body_sha256": "b6b12dcb235bde9d72eb406a01cce040048b3002d33beb5e3248b124f7a1a96d",
+        "corrected": false,
+        "delegated": false,
+        "id": "202108230300-KNHC-WTNT23-TCMAT3",
+        "iem_clock": "2021-08-23T03:00:00Z",
+        "issuer": "KNHC",
+        "nominal": "2021-08-23T03:00:00Z",
+        "number": 29,
+        "storm": "AL082021",
+        "wmo": "2021-08-23T02:42:00Z"
+      }
+    ],
+    "nominal": "2021-08-23T03:00:00Z",
+    "official_source_sha256": "80c2334e811070805232a06341d93ecca7fa05c5649590e1b26f7e1c2043f4ef",
+    "reasons": [],
+    "storm": "Henri",
+    "storm_id": "AL082021",
+    "url": "https://prod-west-nhc.woc.noaa.gov/archive/2021/al08/al082021.fstadv.029.shtml"
+  },
+  {
+    "candidates": {
+      "202309240300-KNHC-WTNT21-TCMAT1": [
+        1,
+        1
+      ],
+      "202309240300-KNHC-WTNT22-TCMAT2": [
+        1,
+        1
+      ]
+    },
+    "edition": 11,
+    "match": true,
+    "matching_identity_rows": [
+      {
+        "body_sha256": "4e325297e414d35f067fe286d1c1cbe33a0dab7d21df6a34fb0859b7c9d04145",
+        "corrected": false,
+        "delegated": false,
+        "id": "202309240300-KNHC-WTNT21-TCMAT1",
+        "iem_clock": "2023-09-24T03:00:00Z",
+        "issuer": "KNHC",
+        "nominal": "2023-09-24T03:00:00Z",
+        "number": 11,
+        "storm": "AL162023",
+        "wmo": "2023-09-24T02:40:00Z"
+      }
+    ],
+    "nominal": "2023-09-24T03:00:00Z",
+    "official_source_sha256": "dde55da653d825eeaf1af3804ac0ac7038fcedc232691503b575d7afa138f86c",
+    "reasons": [],
+    "storm": "Ophelia",
+    "storm_id": "AL162023",
+    "url": "https://prod-west-nhc.woc.noaa.gov/archive/2023/al16/al162023.fstadv.011.shtml"
+  },
+  {
+    "candidates": {
+      "202309240900-KNHC-WTNT22-TCMAT2": [
+        1,
+        1
+      ]
+    },
+    "edition": 12,
+    "match": false,
+    "matching_identity_rows": [],
+    "nominal": "2023-09-24T09:00:00Z",
+    "official_source_sha256": "4afd939f32630d02463a9e1506b2ff8ed9e6cf41120dcf8b83ce02a8d56d2f52",
+    "reasons": [
+      "no_body_match",
+      "no_matching_issuer_clock"
+    ],
+    "storm": "Ophelia",
+    "storm_id": "AL162023",
+    "url": "https://prod-west-nhc.woc.noaa.gov/archive/2023/al16/al162023.fstadv.012.shtml"
+  }
+]
