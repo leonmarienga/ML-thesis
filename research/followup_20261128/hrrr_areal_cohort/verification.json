@@ -1,0 +1,46 @@
+{
+  "checked_complete_cases": [
+    {
+      "case_id": "AL052021",
+      "checked_common_centers": 1199,
+      "max_mean_discrepancy_mm": 0.0
+    },
+    {
+      "case_id": "AL092021",
+      "checked_common_centers": 489,
+      "max_mean_discrepancy_mm": 0.0
+    },
+    {
+      "case_id": "AL092022",
+      "checked_common_centers": 820,
+      "max_mean_discrepancy_mm": 0.0
+    },
+    {
+      "case_id": "AL172022",
+      "checked_common_centers": 1063,
+      "max_mean_discrepancy_mm": 0.0
+    },
+    {
+      "case_id": "AL102023",
+      "checked_common_centers": 1010,
+      "max_mean_discrepancy_mm": 0.0
+    },
+    {
+      "case_id": "AL162023",
+      "checked_common_centers": 1039,
+      "max_mean_discrepancy_mm": 0.0
+    },
+    {
+      "case_id": "AL042024",
+      "checked_common_centers": 993,
+      "max_mean_discrepancy_mm": 0.0
+    },
+    {
+      "case_id": "AL062024",
+      "checked_common_centers": 731,
+      "max_mean_discrepancy_mm": 0.0
+    }
+  ],
+  "method": "Independent GDAL exact nearest warp versus native containing cell mapping",
+  "primary_aggregate_checked": true
+}
