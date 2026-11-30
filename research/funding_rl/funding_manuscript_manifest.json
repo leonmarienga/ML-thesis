@@ -1,0 +1,22 @@
+{
+  "appendices": 9,
+  "base_commit": "e3e0700c9ef6106afc29ce0dc3ff344c61de67d6",
+  "base_sha256": "a5ac3b2e4b94faf981d4769811834692fd507c7d2c858ddaf8af50b984c15872",
+  "chapters": 6,
+  "funding_evidence_commit": "3fa278db947db4f2df1ae414e6b5a0483b7f0ce1",
+  "funding_insert_sha256": "191fc4924ac51b8e7aea9740ca0c81fc5880d84764c55735ce1f81b303c410d7",
+  "new_relative_evidence": [
+    "BAND_COUNT_RESULTS.md",
+    "MATCHED_SCREEN_RESULTS.md",
+    "OOF_LEDGER.md",
+    "PHYSICAL_CONTROLLER_RESULTS.md",
+    "README.md",
+    "REWARD_ACTION_RESULTS.md",
+    "STATIC_RESULTS.md"
+  ],
+  "new_tables": [
+    "T19"
+  ],
+  "output_sha256": "078369bddb98879ea271579a22f49ec4c2d8342f991b1d9d116c3ad68b128447",
+  "status": "Optional complete Markdown source. No new formatted release or institutional clearance."
+}
