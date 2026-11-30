@@ -1,0 +1,2 @@
+1000x900: offline pass; 19 tables; 106 MathML; 11 rendered graphics; zero page errors or HTTP attempts
+390x844: offline pass; 19 tables; 106 MathML; 11 rendered graphics; zero page errors or HTTP attempts

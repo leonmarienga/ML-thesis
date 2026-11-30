@@ -1,0 +1,20 @@
+<style>
+html { line-height: 1.58; background: #f4f6fa; color: #192337; }
+body { background: white; max-width: 70rem; padding: 3rem clamp(1rem,5vw,4rem); }
+p, li { overflow-wrap: anywhere; }
+h2, h3, h4 { line-height: 1.2; color: #132a4a; }
+svg, img { max-width: 100%; height: auto; }
+table { font-variant-numeric: tabular-nums; margin: 1.3rem 0; }
+th, td { padding: .35em .5em; }
+math[display=block] { max-width: 100%; overflow: auto; padding: .2rem 0; }
+a { text-underline-offset: .15em; }
+@media screen { table { display: block; overflow-x: auto; } }
+@media print {
+@page { size: A4; margin: 20mm; }
+html, body { background: white; padding: 0; margin: 0; font-size: 10pt; color: #111; max-width: none; }
+p { widows: 3; orphans: 3; }
+h2, h3, h4 { break-after: avoid; }
+img, svg, tr { break-inside: avoid; }
+thead { display: table-header-group; }
+}
+</style>
