@@ -408,4 +408,4 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 ### Reviewer prototype and route eligibility
 
-- **Implemented; tested in the Node adapter; browser QA pending:** [I-40 vehicle eligibility case](research/prototype_i40/REPORT.md) extends the pinned offline viewer using three reported access snapshots and fictional loads. The case verifies class-specific eligibility and reclosure; it adds no measured capacity, time or delivery data. The base viewer is unchanged byte-for-byte outside the additive panel. This is not a new fixed release or a participant validation.
+- **Implemented; tested in Node and native Chromium at two viewport sizes:** [I-40 vehicle eligibility case](research/prototype_i40/REPORT.md) extends the pinned offline viewer using three reported access snapshots and fictional loads. The case verifies class-specific eligibility and reclosure; it adds no measured capacity, time or delivery data. The base viewer is unchanged byte-for-byte outside the additive panel. This is not a new fixed release or a participant validation.
