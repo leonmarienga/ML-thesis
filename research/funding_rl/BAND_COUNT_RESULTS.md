@@ -32,7 +32,7 @@ The fixed six oracle had $12.063M pooled MAE, versus $18.617M under the fixed th
 
 The source guard admits only FY2010–24. Held labels for 376 cases were replaced in a test fixture without changing any predicted probabilities or values. The independent aggregation checks all 4,888 case–arm predictions, 26 all/tail MAEs, all 13 common-dollar confusion matrices, four primary paired means, and all 44 catastrophic episode deletion checks. The 13 arms include five evaluator-only oracles. Full metrics, raw probabilities, fiscal-year metrics, fold membership, training support and fallback counts are retained.
 
-Use the same pinned numerical stack as the [nested replay](NESTED_ROUTER_GATE.md), and the three prescribed inputs from the archived OOF recipe. Then:
+Use the local scope Python 3.12.14, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0 and scikit-learn 1.8.0 (not the isolated CI-wheel diagnostic environment), and the three prescribed inputs from the archived OOF recipe. Then:
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python band_count.py pins BAND_COUNT_PROTOCOL.md rebuilt
     python -I -S verify_band_count.py rebuilt/band_predictions.csv rebuilt/band_results.json

@@ -1,0 +1,694 @@
+{
+  "held_mutation_cases": 376,
+  "max_archive_score_delta": 2.220446049250313e-16,
+  "positive_cases": 13,
+  "primary_contrasts": {
+    "binary_logit": {
+      "bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "delta_recall": 0.0,
+      "delta_tp": 0,
+      "discarded_zero_positive": 0,
+      "leave_positive_episode_out_range": [
+        0.0,
+        0.0
+      ],
+      "positive_episodes": 11
+    },
+    "binary_trees": {
+      "bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "delta_recall": 0.0,
+      "delta_tp": 0,
+      "discarded_zero_positive": 0,
+      "leave_positive_episode_out_range": [
+        0.0,
+        0.0
+      ],
+      "positive_episodes": 11
+    }
+  },
+  "protocol_sha256": "17f97f6c591c731ef3c507123b3864de9cdc2ac9fb0d10ed3640a1a586af603a",
+  "results": {
+    "5": {
+      "binary_logit": {
+        "alerts": 22,
+        "fn": 4,
+        "fp": 13,
+        "n": 376,
+        "per_year": {
+          "2019": {
+            "alerts": 4,
+            "fn": 0,
+            "fp": 0,
+            "n": 68,
+            "positives": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 4
+          },
+          "2020": {
+            "alerts": 3,
+            "fn": 0,
+            "fp": 2,
+            "n": 43,
+            "positives": 1,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2021": {
+            "alerts": 3,
+            "fn": 0,
+            "fp": 2,
+            "n": 57,
+            "positives": 1,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2022": {
+            "alerts": 3,
+            "fn": 2,
+            "fp": 2,
+            "n": 52,
+            "positives": 3,
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "tp": 1
+          },
+          "2023": {
+            "alerts": 4,
+            "fn": 1,
+            "fp": 3,
+            "n": 68,
+            "positives": 2,
+            "precision": 0.25,
+            "recall": 0.5,
+            "tp": 1
+          },
+          "2024": {
+            "alerts": 5,
+            "fn": 1,
+            "fp": 4,
+            "n": 88,
+            "positives": 2,
+            "precision": 0.2,
+            "recall": 0.5,
+            "tp": 1
+          }
+        },
+        "positives": 13,
+        "precision": 0.4090909090909091,
+        "recall": 0.6923076923076923,
+        "tp": 9
+      },
+      "binary_trees": {
+        "alerts": 22,
+        "fn": 5,
+        "fp": 14,
+        "n": 376,
+        "per_year": {
+          "2019": {
+            "alerts": 4,
+            "fn": 0,
+            "fp": 0,
+            "n": 68,
+            "positives": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 4
+          },
+          "2020": {
+            "alerts": 3,
+            "fn": 1,
+            "fp": 3,
+            "n": 43,
+            "positives": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "2021": {
+            "alerts": 3,
+            "fn": 0,
+            "fp": 2,
+            "n": 57,
+            "positives": 1,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2022": {
+            "alerts": 3,
+            "fn": 2,
+            "fp": 2,
+            "n": 52,
+            "positives": 3,
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "tp": 1
+          },
+          "2023": {
+            "alerts": 4,
+            "fn": 1,
+            "fp": 3,
+            "n": 68,
+            "positives": 2,
+            "precision": 0.25,
+            "recall": 0.5,
+            "tp": 1
+          },
+          "2024": {
+            "alerts": 5,
+            "fn": 1,
+            "fp": 4,
+            "n": 88,
+            "positives": 2,
+            "precision": 0.2,
+            "recall": 0.5,
+            "tp": 1
+          }
+        },
+        "positives": 13,
+        "precision": 0.36363636363636365,
+        "recall": 0.6153846153846154,
+        "tp": 8
+      },
+      "fixed6": {
+        "alerts": 22,
+        "fn": 5,
+        "fp": 14,
+        "n": 376,
+        "per_year": {
+          "2019": {
+            "alerts": 4,
+            "fn": 1,
+            "fp": 1,
+            "n": 68,
+            "positives": 4,
+            "precision": 0.75,
+            "recall": 0.75,
+            "tp": 3
+          },
+          "2020": {
+            "alerts": 3,
+            "fn": 0,
+            "fp": 2,
+            "n": 43,
+            "positives": 1,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2021": {
+            "alerts": 3,
+            "fn": 0,
+            "fp": 2,
+            "n": 57,
+            "positives": 1,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2022": {
+            "alerts": 3,
+            "fn": 2,
+            "fp": 2,
+            "n": 52,
+            "positives": 3,
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "tp": 1
+          },
+          "2023": {
+            "alerts": 4,
+            "fn": 1,
+            "fp": 3,
+            "n": 68,
+            "positives": 2,
+            "precision": 0.25,
+            "recall": 0.5,
+            "tp": 1
+          },
+          "2024": {
+            "alerts": 5,
+            "fn": 1,
+            "fp": 4,
+            "n": 88,
+            "positives": 2,
+            "precision": 0.2,
+            "recall": 0.5,
+            "tp": 1
+          }
+        },
+        "positives": 13,
+        "precision": 0.36363636363636365,
+        "recall": 0.6153846153846154,
+        "tp": 8
+      }
+    },
+    "10": {
+      "binary_logit": {
+        "alerts": 40,
+        "fn": 2,
+        "fp": 29,
+        "n": 376,
+        "per_year": {
+          "2019": {
+            "alerts": 7,
+            "fn": 0,
+            "fp": 3,
+            "n": 68,
+            "positives": 4,
+            "precision": 0.5714285714285714,
+            "recall": 1.0,
+            "tp": 4
+          },
+          "2020": {
+            "alerts": 5,
+            "fn": 0,
+            "fp": 4,
+            "n": 43,
+            "positives": 1,
+            "precision": 0.2,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2021": {
+            "alerts": 6,
+            "fn": 0,
+            "fp": 5,
+            "n": 57,
+            "positives": 1,
+            "precision": 0.16666666666666666,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2022": {
+            "alerts": 6,
+            "fn": 2,
+            "fp": 5,
+            "n": 52,
+            "positives": 3,
+            "precision": 0.16666666666666666,
+            "recall": 0.3333333333333333,
+            "tp": 1
+          },
+          "2023": {
+            "alerts": 7,
+            "fn": 0,
+            "fp": 5,
+            "n": 68,
+            "positives": 2,
+            "precision": 0.2857142857142857,
+            "recall": 1.0,
+            "tp": 2
+          },
+          "2024": {
+            "alerts": 9,
+            "fn": 0,
+            "fp": 7,
+            "n": 88,
+            "positives": 2,
+            "precision": 0.2222222222222222,
+            "recall": 1.0,
+            "tp": 2
+          }
+        },
+        "positives": 13,
+        "precision": 0.275,
+        "recall": 0.8461538461538461,
+        "tp": 11
+      },
+      "binary_trees": {
+        "alerts": 40,
+        "fn": 2,
+        "fp": 29,
+        "n": 376,
+        "per_year": {
+          "2019": {
+            "alerts": 7,
+            "fn": 0,
+            "fp": 3,
+            "n": 68,
+            "positives": 4,
+            "precision": 0.5714285714285714,
+            "recall": 1.0,
+            "tp": 4
+          },
+          "2020": {
+            "alerts": 5,
+            "fn": 0,
+            "fp": 4,
+            "n": 43,
+            "positives": 1,
+            "precision": 0.2,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2021": {
+            "alerts": 6,
+            "fn": 0,
+            "fp": 5,
+            "n": 57,
+            "positives": 1,
+            "precision": 0.16666666666666666,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2022": {
+            "alerts": 6,
+            "fn": 2,
+            "fp": 5,
+            "n": 52,
+            "positives": 3,
+            "precision": 0.16666666666666666,
+            "recall": 0.3333333333333333,
+            "tp": 1
+          },
+          "2023": {
+            "alerts": 7,
+            "fn": 0,
+            "fp": 5,
+            "n": 68,
+            "positives": 2,
+            "precision": 0.2857142857142857,
+            "recall": 1.0,
+            "tp": 2
+          },
+          "2024": {
+            "alerts": 9,
+            "fn": 0,
+            "fp": 7,
+            "n": 88,
+            "positives": 2,
+            "precision": 0.2222222222222222,
+            "recall": 1.0,
+            "tp": 2
+          }
+        },
+        "positives": 13,
+        "precision": 0.275,
+        "recall": 0.8461538461538461,
+        "tp": 11
+      },
+      "fixed6": {
+        "alerts": 40,
+        "fn": 2,
+        "fp": 29,
+        "n": 376,
+        "per_year": {
+          "2019": {
+            "alerts": 7,
+            "fn": 0,
+            "fp": 3,
+            "n": 68,
+            "positives": 4,
+            "precision": 0.5714285714285714,
+            "recall": 1.0,
+            "tp": 4
+          },
+          "2020": {
+            "alerts": 5,
+            "fn": 0,
+            "fp": 4,
+            "n": 43,
+            "positives": 1,
+            "precision": 0.2,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2021": {
+            "alerts": 6,
+            "fn": 0,
+            "fp": 5,
+            "n": 57,
+            "positives": 1,
+            "precision": 0.16666666666666666,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2022": {
+            "alerts": 6,
+            "fn": 2,
+            "fp": 5,
+            "n": 52,
+            "positives": 3,
+            "precision": 0.16666666666666666,
+            "recall": 0.3333333333333333,
+            "tp": 1
+          },
+          "2023": {
+            "alerts": 7,
+            "fn": 0,
+            "fp": 5,
+            "n": 68,
+            "positives": 2,
+            "precision": 0.2857142857142857,
+            "recall": 1.0,
+            "tp": 2
+          },
+          "2024": {
+            "alerts": 9,
+            "fn": 0,
+            "fp": 7,
+            "n": 88,
+            "positives": 2,
+            "precision": 0.2222222222222222,
+            "recall": 1.0,
+            "tp": 2
+          }
+        },
+        "positives": 13,
+        "precision": 0.275,
+        "recall": 0.8461538461538461,
+        "tp": 11
+      }
+    },
+    "15": {
+      "binary_logit": {
+        "alerts": 60,
+        "fn": 2,
+        "fp": 49,
+        "n": 376,
+        "per_year": {
+          "2019": {
+            "alerts": 11,
+            "fn": 0,
+            "fp": 7,
+            "n": 68,
+            "positives": 4,
+            "precision": 0.36363636363636365,
+            "recall": 1.0,
+            "tp": 4
+          },
+          "2020": {
+            "alerts": 7,
+            "fn": 0,
+            "fp": 6,
+            "n": 43,
+            "positives": 1,
+            "precision": 0.14285714285714285,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2021": {
+            "alerts": 9,
+            "fn": 0,
+            "fp": 8,
+            "n": 57,
+            "positives": 1,
+            "precision": 0.1111111111111111,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2022": {
+            "alerts": 8,
+            "fn": 2,
+            "fp": 7,
+            "n": 52,
+            "positives": 3,
+            "precision": 0.125,
+            "recall": 0.3333333333333333,
+            "tp": 1
+          },
+          "2023": {
+            "alerts": 11,
+            "fn": 0,
+            "fp": 9,
+            "n": 68,
+            "positives": 2,
+            "precision": 0.18181818181818182,
+            "recall": 1.0,
+            "tp": 2
+          },
+          "2024": {
+            "alerts": 14,
+            "fn": 0,
+            "fp": 12,
+            "n": 88,
+            "positives": 2,
+            "precision": 0.14285714285714285,
+            "recall": 1.0,
+            "tp": 2
+          }
+        },
+        "positives": 13,
+        "precision": 0.18333333333333332,
+        "recall": 0.8461538461538461,
+        "tp": 11
+      },
+      "binary_trees": {
+        "alerts": 60,
+        "fn": 2,
+        "fp": 49,
+        "n": 376,
+        "per_year": {
+          "2019": {
+            "alerts": 11,
+            "fn": 0,
+            "fp": 7,
+            "n": 68,
+            "positives": 4,
+            "precision": 0.36363636363636365,
+            "recall": 1.0,
+            "tp": 4
+          },
+          "2020": {
+            "alerts": 7,
+            "fn": 0,
+            "fp": 6,
+            "n": 43,
+            "positives": 1,
+            "precision": 0.14285714285714285,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2021": {
+            "alerts": 9,
+            "fn": 0,
+            "fp": 8,
+            "n": 57,
+            "positives": 1,
+            "precision": 0.1111111111111111,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2022": {
+            "alerts": 8,
+            "fn": 2,
+            "fp": 7,
+            "n": 52,
+            "positives": 3,
+            "precision": 0.125,
+            "recall": 0.3333333333333333,
+            "tp": 1
+          },
+          "2023": {
+            "alerts": 11,
+            "fn": 0,
+            "fp": 9,
+            "n": 68,
+            "positives": 2,
+            "precision": 0.18181818181818182,
+            "recall": 1.0,
+            "tp": 2
+          },
+          "2024": {
+            "alerts": 14,
+            "fn": 0,
+            "fp": 12,
+            "n": 88,
+            "positives": 2,
+            "precision": 0.14285714285714285,
+            "recall": 1.0,
+            "tp": 2
+          }
+        },
+        "positives": 13,
+        "precision": 0.18333333333333332,
+        "recall": 0.8461538461538461,
+        "tp": 11
+      },
+      "fixed6": {
+        "alerts": 60,
+        "fn": 2,
+        "fp": 49,
+        "n": 376,
+        "per_year": {
+          "2019": {
+            "alerts": 11,
+            "fn": 0,
+            "fp": 7,
+            "n": 68,
+            "positives": 4,
+            "precision": 0.36363636363636365,
+            "recall": 1.0,
+            "tp": 4
+          },
+          "2020": {
+            "alerts": 7,
+            "fn": 0,
+            "fp": 6,
+            "n": 43,
+            "positives": 1,
+            "precision": 0.14285714285714285,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2021": {
+            "alerts": 9,
+            "fn": 0,
+            "fp": 8,
+            "n": 57,
+            "positives": 1,
+            "precision": 0.1111111111111111,
+            "recall": 1.0,
+            "tp": 1
+          },
+          "2022": {
+            "alerts": 8,
+            "fn": 2,
+            "fp": 7,
+            "n": 52,
+            "positives": 3,
+            "precision": 0.125,
+            "recall": 0.3333333333333333,
+            "tp": 1
+          },
+          "2023": {
+            "alerts": 11,
+            "fn": 0,
+            "fp": 9,
+            "n": 68,
+            "positives": 2,
+            "precision": 0.18181818181818182,
+            "recall": 1.0,
+            "tp": 2
+          },
+          "2024": {
+            "alerts": 14,
+            "fn": 0,
+            "fp": 12,
+            "n": 88,
+            "positives": 2,
+            "precision": 0.14285714285714285,
+            "recall": 1.0,
+            "tp": 2
+          }
+        },
+        "positives": 13,
+        "precision": 0.18333333333333332,
+        "recall": 0.8461538461538461,
+        "tp": 11
+      }
+    }
+  },
+  "score_sha256": "fc8778089a43270f8006d20a90a4d6b0586a2cd5268bbf7e8d45d76cfe87ca9b",
+  "unique_episode_groups": 325
+}

@@ -28,6 +28,8 @@ This branch is separate from frozen Track A, the companion nearest-neighbor/tabu
 
 The three/four/six/eight/data-driven [band-count check](BAND_COUNT_RESULTS.md) is completed on a common target-blind Extra Trees recipe. Several arms improved on that fixed-six comparator, but this does not supersede the original nested router or prove a general architectural advantage. The simple global hurdle had the lowest observed overall MAE.
 
+A [matched-workload catastrophic screen](MATCHED_SCREEN_RESULTS.md) compared fixed six against direct binary Extra Trees and logistic regression. At the primary 40-review quota all three found the same 11 of 13 positives, with 29 false alerts each. This is a completed historical comparison, separate from dollar estimation and not evidence of prospective equivalence.
+
 ## Gates for new comparisons
 
 Use earlier-year episode-purged outer folds on the same declarations. Construct inner predictions strictly inside each purged outer training set using earlier years, refitting routers, feature transforms and candidate models for each inner fold. Do not simply pool archived inner predictions if their training included an outer-held episode. Preserve all fold memberships and run held-label mutation invariance. At inference, agents see neither actual funding nor actual band. Track apparent gain in each band with support and no automatic promotion from this previously examined historical cohort.
