@@ -14,6 +14,8 @@
 
 **Route confirmation under a one-check budget:** [Exact synthetic decision experiment](research/route_confirmation_budget/REPORT.md) verified all 240 policy-by-round rows independently. Targeting checks helped under nominal assumptions but lost to no check under degraded verification quality. Not field dispatch evidence or a change to the delivered viewer.
 
+**Saint Helena observation-clock feasibility:** [Raw NOAA HADS archive audit](research/streamflow_vintage/hads_clock/REPORT.md) found 192 quarter-hour stage observations with separate WMO headings, but no discharge and no authenticated receipt. Stage-only feasibility, no new forecast score or model change.
+
 | Item | Verified status now | Gate or next action |
 | --- | --- | --- |
 | Six chapters, review front/back matter and original methods | Drafted, integrated, rendered, and independently checked at supervisor-review scope. Private handoff includes editable Word and 33-page PDF, appendices A–D, 11 figures and 10 embedded numbered tables; T10 is a separate reviewer claim map. Nineteen displayed equations and 18 principal citations were checked. | Formal EUL format and language requirements, registered programme and supervisor details, author declarations and disclosure, and academic approval. Do not hold supervisor review for missing historic funds. |

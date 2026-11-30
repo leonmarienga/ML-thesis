@@ -1,0 +1,24 @@
+HADS-Data-6328_2024-035.dat.gz.headers
+HTTP/2 200 
+last-modified: Sun, 04 Feb 2024 11:01:16 GMT
+etag: "ecda1a-6108c439b9700"
+content-length: 15522330
+
+HADS-Data-6328_2024-036.dat.gz.headers
+HTTP/2 200 
+last-modified: Mon, 05 Feb 2024 09:27:41 GMT
+etag: "edcbc9-6109f12c4dd40"
+content-length: 15584201
+
+HADS-Metadata-6328_2024-035.dat.gz.headers
+HTTP/2 200 
+last-modified: Mon, 05 Feb 2024 09:27:42 GMT
+etag: "116bc0-6109f12d41f80"
+content-length: 1141696
+
+HADS-Metadata-6328_2024-036.dat.gz.headers
+HTTP/2 200 
+last-modified: Tue, 06 Feb 2024 09:53:16 GMT
+etag: "116bd8-610b38c1a7b00"
+content-length: 1141720
+
