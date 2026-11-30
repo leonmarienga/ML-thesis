@@ -371,3 +371,16 @@ Each entry needs metadata, identifier, primary-source and claim-to-citation chec
 - jason3_inverse_barometer · Jason-3 Products Handbook
 - wfp_road_logistics · Sending Goods by Road
 
+
+## 30 November 2026 research-branch completion delta: funding estimation
+
+This section belongs to the separate funding research branch. The fixed supervisor-review snapshot and released ZIP are unchanged. Work listed as verified below is scoped scientific checking, not institutional submission clearance.
+
+| Work item | Status | Evidence / remaining action |
+| --- | --- | --- |
+| RQ2: original forward specialist and earlier-year OOF router separation | Implemented, tested, independently verified within scope | [Original amount anchor](research/funding_rl/README.md), [OOF ledger](research/funding_rl/OOF_LEDGER.md). The archived nested-router transfer did not pass the strict probability gate; all six folds' numerical outcomes remain recorded. |
+| RQ2: fixed and adaptive model selection, supervised and one-step sampled correction, seed and support sensitivity | Implemented, tested, independently checked, not promoted | [Funding experiment registry](research/funding_rl/EXPERIMENT_REGISTRY.md), [v1](research/funding_rl/STATIC_RESULTS.md), [reward/action check](research/funding_rl/REWARD_ACTION_RESULTS.md). Upper-band separate agents lack episode support; the misrouting sensitivity remains diagnostic. Sequential correction is blocked by unavailable action-dependent, time-valid histories. |
+| RQ2: pooled dollar MAE versus catastrophic review workload | Implemented, tested, independently checked for historical cohort | [Band-count experiment](research/funding_rl/BAND_COUNT_RESULTS.md) and [matched review workload](research/funding_rl/MATCHED_SCREEN_RESULTS.md). Separate future prospective screening at a locked clock from batch ranking; no equivalence or model promotion. |
+| RQ2: retrospectively linked physical values beyond linkage availability | Implemented, tested, independently checked for historical cohort | [Amount-only physical comparison](research/funding_rl/PHYSICAL_CONTROLLER_RESULTS.md). No primary contrast established improvement; no authenticated decision-time arm. Do not read FY2025 outcomes to resolve the blocker. |
+| Chapters 3–6: funding estimate extension | Drafted and checked against versioned artifacts; not yet part of a new combined formatted release | [Optional manuscript insert](research/funding_rl/THESIS_FUNDING_RL_ADDENDUM.md). Insert into a separately versioned source/build if retained; update table/list numbering and claim links, review the resulting PDF and run the scoped reproduction. |
+| Combined reviewer workflow, EUL submission and real participant study | Outstanding or blocked as marked above | No change to the fixed handoff, complete all-model clean replay status, institutional front matter/author approvals, or requirement for ethics clearance before participant work. A credible submission should not wait for inaccessible FEMA records; keep those as explicitly documented scientific limitations. |

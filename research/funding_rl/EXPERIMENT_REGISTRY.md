@@ -18,7 +18,7 @@ This branch is separate from frozen Track A, the companion nearest-neighbor/tabu
 | RL-12 | Rewards and actions | Completed historical one-step sensitivity: [results](REWARD_ACTION_RESULTS.md). Sampled correction lost all six point comparisons; five adjusted descriptive intervals excluded zero. No promotion. |
 | RL-13 | Training seeds | Completed five v1 training seeds per sampled policy. Material variation in amount MAE; no seed selected from holdout. |
 | RL-14 | Misclassification sensitivity | Partial: RL-01 true-band oracle plus v1 descriptive correct/misroute strata; not causally identified. |
-| RL-15 | Physical severity | Queued; a retrospective enriched arm must remain separate from any clock-admissible arm. |
+| RL-15 | Physical severity | Completed [retrospective amount-only ablation](PHYSICAL_CONTROLLER_RESULTS.md) with fixed metadata router and coverage-only control; neither primary interval established a gain. No verified decision-time physical arm. |
 
 **Static v1 complete and verified:** see [STATIC_RESULTS.md](STATIC_RESULTS.md). No RL arm promoted.
 
