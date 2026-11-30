@@ -1,0 +1,10 @@
+{
+  "embedded_pngs": 2,
+  "html_sha256": "c98d299cc953824c2f07b28edf96c55fad56780a9a275c1ec9f495d3979ed77f",
+  "inline_svgs": 9,
+  "mathml_nodes": 106,
+  "pandoc": "pandoc 3.1.11.1",
+  "scope": "HTML generation and structural check only; no browser/print or EUL-format certification.",
+  "tables": 18,
+  "unresolved_anchors": 0
+}
