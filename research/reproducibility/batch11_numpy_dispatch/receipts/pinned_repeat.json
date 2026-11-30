@@ -1,0 +1,104 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pandas": "2.3.3",
+  "sklearn": "1.9.1",
+  "joblib": "1.6.0",
+  "machine": "x86_64",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "env": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_CORETYPE": "Haswell",
+    "NPY_DISABLE_CPU_FEATURES": "X86_V4,AVX512_ICL,AVX512_SPR"
+  },
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "version": "0.3.34.237.2",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "version": "0.3.31.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libgomp",
+      "version": null
+    }
+  ],
+  "choices": [
+    {
+      "endpoint": "eventual_proxy",
+      "outer": 2019,
+      "arm": "real_only"
+    },
+    {
+      "endpoint": "eventual_proxy",
+      "outer": 2020,
+      "arm": "real_only"
+    },
+    {
+      "endpoint": "eventual_proxy",
+      "outer": 2021,
+      "arm": "real_only"
+    },
+    {
+      "endpoint": "eventual_proxy",
+      "outer": 2022,
+      "arm": "weighted_20x"
+    },
+    {
+      "endpoint": "eventual_proxy",
+      "outer": 2023,
+      "arm": "real_only"
+    },
+    {
+      "endpoint": "eventual_proxy",
+      "outer": 2024,
+      "arm": "weighted_20x"
+    },
+    {
+      "endpoint": "signed_elapsed",
+      "outer": 2019,
+      "arm": "real_only"
+    },
+    {
+      "endpoint": "signed_elapsed",
+      "outer": 2020,
+      "arm": "real_only"
+    },
+    {
+      "endpoint": "signed_elapsed",
+      "outer": 2021,
+      "arm": "real_only"
+    },
+    {
+      "endpoint": "signed_elapsed",
+      "outer": 2022,
+      "arm": "real_only"
+    },
+    {
+      "endpoint": "signed_elapsed",
+      "outer": 2023,
+      "arm": "weighted_20x"
+    }
+  ],
+  "eligibility_flags_matched": 26,
+  "nonmatching_numeric_entries": 0,
+  "literal_geospatial_constants": true
+}
