@@ -1,0 +1,21 @@
+{
+  "package_integrity_passed": 6,
+  "pairs": {
+    "2019022612": {
+      "both_modifications_earlier_than_first_target": false,
+      "both_modifications_earlier_than_second_target": false,
+      "same_requested_valid_times": true
+    },
+    "2023010912": {
+      "both_modifications_earlier_than_first_target": true,
+      "both_modifications_earlier_than_second_target": true,
+      "same_requested_valid_times": true
+    },
+    "2024020412": {
+      "both_modifications_earlier_than_first_target": true,
+      "both_modifications_earlier_than_second_target": true,
+      "same_requested_valid_times": true
+    }
+  },
+  "provider_zip_byte_digests_match": 6
+}

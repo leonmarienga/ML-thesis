@@ -1,0 +1,53 @@
+{
+  "2019022612_RussianNapa_csv_export.headers": [
+    "HTTP/1.1 200 OK",
+    "date: Mon, 30 Nov 2026 17:15:38 GMT",
+    "HTTP/2 200 ",
+    "date: Mon, 30 Nov 2026 17:15:39 GMT",
+    "last-modified: Thu, 28 Feb 2019 22:41:03 GMT",
+    "content-length: 19302",
+    "content-type: application/zip"
+  ],
+  "2019022612_RussianNapa_hefs_csv_hourly.headers": [
+    "HTTP/1.1 200 OK",
+    "date: Mon, 30 Nov 2026 17:15:29 GMT",
+    "HTTP/2 200 ",
+    "date: Mon, 30 Nov 2026 17:15:30 GMT",
+    "last-modified: Thu, 28 Feb 2019 22:41:03 GMT",
+    "content-length: 1963177",
+    "content-type: application/zip"
+  ],
+  "2023010912_RussianNapa_csv_export.headers": [
+    "HTTP/1.1 200 OK",
+    "date: Mon, 30 Nov 2026 17:15:54 GMT",
+    "HTTP/2 200 ",
+    "last-modified: Mon, 09 Jan 2023 16:43:13 GMT",
+    "content-length: 41543",
+    "content-type: application/zip"
+  ],
+  "2023010912_RussianNapa_hefs_csv_hourly.headers": [
+    "HTTP/1.1 200 OK",
+    "date: Mon, 30 Nov 2026 17:15:44 GMT",
+    "HTTP/2 200 ",
+    "last-modified: Mon, 09 Jan 2023 17:16:12 GMT",
+    "content-length: 3085803",
+    "content-type: application/zip"
+  ],
+  "2024020412_RussianNapa_csv_export.headers": [
+    "HTTP/1.1 200 OK",
+    "date: Mon, 30 Nov 2026 17:16:09 GMT",
+    "HTTP/2 200 ",
+    "date: Mon, 30 Nov 2026 17:16:10 GMT",
+    "last-modified: Sun, 04 Feb 2024 16:05:33 GMT",
+    "content-length: 39281",
+    "content-type: application/zip"
+  ],
+  "2024020412_RussianNapa_hefs_csv_hourly.headers": [
+    "HTTP/1.1 200 OK",
+    "date: Mon, 30 Nov 2026 17:15:59 GMT",
+    "HTTP/2 200 ",
+    "last-modified: Sun, 04 Feb 2024 16:38:40 GMT",
+    "content-length: 3048188",
+    "content-type: application/zip"
+  ]
+}

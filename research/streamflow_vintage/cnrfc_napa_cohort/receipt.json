@@ -1,0 +1,191 @@
+{
+  "records": [
+    {
+      "archive_members": [
+        "2019022612_RussianNapa_hefs_csv_hourly.csv"
+      ],
+      "bytes": 1963177,
+      "cycle": "2019022612",
+      "decision": "passes archive/schema only; no numeric or issue-time claim",
+      "first_valid_utc": "2019-02-26T12:00:00+00:00",
+      "last_modified_utc": "2019-02-28T22:41:03+00:00",
+      "last_valid_utc": "2019-03-28T12:00:00+00:00",
+      "modified_minus_nominal_seconds": 211263,
+      "product": "ensemble",
+      "request": {
+        "curl_returncode": 0,
+        "http_code": "200"
+      },
+      "requested_valid_utc": [
+        "2019-02-27T12:00:00+00:00",
+        "2019-02-28T12:00:00+00:00"
+      ],
+      "sha256": "528e2931aa5e7e4804756daac44944288a207b3e494ff312b3e0e51b55259149",
+      "source_url": "https://www.cnrfc.noaa.gov/csv/2019022612_RussianNapa_hefs_csv_hourly.zip",
+      "station_parameter_counts": {
+        "QINE": 59
+      },
+      "timestamp_count": 721,
+      "valid_hours_found": [
+        24,
+        48
+      ]
+    },
+    {
+      "archive_members": [
+        "2019022612_RussianNapa_csv_export.csv"
+      ],
+      "bytes": 19302,
+      "cycle": "2019022612",
+      "decision": "passes archive/schema only; no numeric or issue-time claim",
+      "first_valid_utc": "2019-02-21T12:00:00+00:00",
+      "last_modified_utc": "2019-02-28T22:41:03+00:00",
+      "last_valid_utc": "2019-03-08T12:00:00+00:00",
+      "modified_minus_nominal_seconds": 211263,
+      "product": "deterministic",
+      "request": {
+        "curl_returncode": 0,
+        "http_code": "200"
+      },
+      "requested_valid_utc": [
+        "2019-02-27T12:00:00+00:00",
+        "2019-02-28T12:00:00+00:00"
+      ],
+      "sha256": "66ca812fe83ea453207e511ea96dca41c5d62c285923bb7c3ee7eec4130a1bf4",
+      "source_url": "https://www.cnrfc.noaa.gov/csv/2019022612_RussianNapa_csv_export.zip",
+      "station_parameter_counts": {
+        "QINE": 1
+      },
+      "timestamp_count": 361,
+      "valid_hours_found": [
+        24,
+        48
+      ]
+    },
+    {
+      "archive_members": [
+        "2023010912_RussianNapa_hefs_csv_hourly.csv"
+      ],
+      "bytes": 3085803,
+      "cycle": "2023010912",
+      "decision": "passes archive/schema only; no numeric or issue-time claim",
+      "first_valid_utc": "2023-01-09T12:00:00+00:00",
+      "last_modified_utc": "2023-01-09T17:16:12+00:00",
+      "last_valid_utc": "2023-02-08T12:00:00+00:00",
+      "modified_minus_nominal_seconds": 18972,
+      "product": "ensemble",
+      "request": {
+        "curl_returncode": 0,
+        "http_code": "200"
+      },
+      "requested_valid_utc": [
+        "2023-01-10T12:00:00+00:00",
+        "2023-01-11T12:00:00+00:00"
+      ],
+      "sha256": "2524f97d0d1a8621f9762463e6dbac239ca9fde15f7053c1e802445c7a663f46",
+      "source_url": "https://www.cnrfc.noaa.gov/csv/2023010912_RussianNapa_hefs_csv_hourly.zip",
+      "station_parameter_counts": {
+        "QINE": 42
+      },
+      "timestamp_count": 721,
+      "valid_hours_found": [
+        24,
+        48
+      ]
+    },
+    {
+      "archive_members": [
+        "2023010912_RussianNapa_csv_export.csv"
+      ],
+      "bytes": 41543,
+      "cycle": "2023010912",
+      "decision": "passes archive/schema only; no numeric or issue-time claim",
+      "first_valid_utc": "2023-01-04T12:00:00+00:00",
+      "last_modified_utc": "2023-01-09T16:43:13+00:00",
+      "last_valid_utc": "2023-01-19T12:00:00+00:00",
+      "modified_minus_nominal_seconds": 16993,
+      "product": "deterministic",
+      "request": {
+        "curl_returncode": 0,
+        "http_code": "200"
+      },
+      "requested_valid_utc": [
+        "2023-01-10T12:00:00+00:00",
+        "2023-01-11T12:00:00+00:00"
+      ],
+      "sha256": "89253fe80a3bfbd722cfdd4f833bd4d7c3d727bc40a5d4c11cbfe560180316c5",
+      "source_url": "https://www.cnrfc.noaa.gov/csv/2023010912_RussianNapa_csv_export.zip",
+      "station_parameter_counts": {
+        "QINE": 1
+      },
+      "timestamp_count": 361,
+      "valid_hours_found": [
+        24,
+        48
+      ]
+    },
+    {
+      "archive_members": [
+        "2024020412_RussianNapa_hefs_csv_hourly.csv"
+      ],
+      "bytes": 3048188,
+      "cycle": "2024020412",
+      "decision": "passes archive/schema only; no numeric or issue-time claim",
+      "first_valid_utc": "2024-02-04T12:00:00+00:00",
+      "last_modified_utc": "2024-02-04T16:38:40+00:00",
+      "last_valid_utc": "2024-03-05T12:00:00+00:00",
+      "modified_minus_nominal_seconds": 16720,
+      "product": "ensemble",
+      "request": {
+        "curl_returncode": 0,
+        "http_code": "200"
+      },
+      "requested_valid_utc": [
+        "2024-02-05T12:00:00+00:00",
+        "2024-02-06T12:00:00+00:00"
+      ],
+      "sha256": "378c715259ce05328a425a4b378b010f38d3db19effa54b8fa194a975764916b",
+      "source_url": "https://www.cnrfc.noaa.gov/csv/2024020412_RussianNapa_hefs_csv_hourly.zip",
+      "station_parameter_counts": {
+        "QINE": 43
+      },
+      "timestamp_count": 721,
+      "valid_hours_found": [
+        24,
+        48
+      ]
+    },
+    {
+      "archive_members": [
+        "2024020412_RussianNapa_csv_export.csv"
+      ],
+      "bytes": 39281,
+      "cycle": "2024020412",
+      "decision": "passes archive/schema only; no numeric or issue-time claim",
+      "first_valid_utc": "2024-01-30T12:00:00+00:00",
+      "last_modified_utc": "2024-02-04T16:05:33+00:00",
+      "last_valid_utc": "2024-02-14T12:00:00+00:00",
+      "modified_minus_nominal_seconds": 14733,
+      "product": "deterministic",
+      "request": {
+        "curl_returncode": 0,
+        "http_code": "200"
+      },
+      "requested_valid_utc": [
+        "2024-02-05T12:00:00+00:00",
+        "2024-02-06T12:00:00+00:00"
+      ],
+      "sha256": "0115ba1104f73760c6c96388668996a4640fd8fe2b06c8b2a7b5f53b4ac0f951",
+      "source_url": "https://www.cnrfc.noaa.gov/csv/2024020412_RussianNapa_csv_export.zip",
+      "station_parameter_counts": {
+        "QINE": 1
+      },
+      "timestamp_count": 361,
+      "valid_hours_found": [
+        24,
+        48
+      ]
+    }
+  ],
+  "scope": "archive metadata only; research outcomes and forecast values not accessed for scoring"
+}

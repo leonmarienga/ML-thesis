@@ -421,3 +421,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 - **Authentic road evidence provenance and conservative interpretation:** [NCDOT DriveNC banner audit](research/drivenc_banners/REPORT.md) preserves 12 issued banner headings, page and map-effective dates, two unordered same-day variants, and 14 teaching-only rule checks. It does not infer the completeness of closures or the travel status of unlisted edges.
 
 - **Independent archive route for flood forecast checks:** [CNRFC HEFS schema and clock audit](research/streamflow_vintage/cnrfc_ensemble_archive/REPORT.md) authenticated an archived mixed-quantity format, not an event, forecast score, or decision-time publication timestamp. Prelock a separate flood cohort before reading values.
+
+- **Napa forecast archive roster executed:** [Six precommitted deterministic/ensemble retrievals](research/streamflow_vintage/cnrfc_napa_cohort/REPORT.md) have exact Saint Helena discharge code and target hours; the 2019 object timestamps postdate both targets. Archive access and schema only, not observed performance; no first publication established.
