@@ -423,3 +423,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 - **Independent archive route for flood forecast checks:** [CNRFC HEFS schema and clock audit](research/streamflow_vintage/cnrfc_ensemble_archive/REPORT.md) authenticated an archived mixed-quantity format, not an event, forecast score, or decision-time publication timestamp. Prelock a separate flood cohort before reading values.
 
 - **Napa forecast archive roster executed:** [Six precommitted deterministic/ensemble retrievals](research/streamflow_vintage/cnrfc_napa_cohort/REPORT.md) have exact Saint Helena discharge code and target hours; the 2019 object timestamps postdate both targets. Archive access and schema only, not observed performance; no first publication established.
+
+- **Napa matched archival discharge diagnostic:** [Three event pairs, six approved exact hours, independently recomputed](research/streamflow_vintage/cnrfc_napa_cohort/SCORE_RESULTS.md). Deterministic export point error was lower than ensemble median at all six hours; neither the magnitude result nor the interval count is operational or independently validated. No funding change.

@@ -1,0 +1,194 @@
+{
+  "episodes": {
+    "2019022612": {
+      "archive_late": true,
+      "episode_mae_cfs": {
+        "det": 1134.5099999999998,
+        "ens": 1926.75
+      },
+      "matched": [
+        {
+          "central_80_contains_observed": true,
+          "det_absolute_error_cfs": 1351.8499999999995,
+          "det_cfs": 8168.150000000001,
+          "det_signed_error_cfs": -1351.8499999999995,
+          "ens_absolute_error_cfs": 2901.05,
+          "ens_median_cfs": 6618.95,
+          "ens_signed_error_cfs": -2901.05,
+          "max_cfs": 13754.73,
+          "members": 59,
+          "min_cfs": 1548.94,
+          "obs_approval": "Approved",
+          "obs_cfs": 9520.0,
+          "obs_last_modified": "2025-08-12T10:28:30.890491+00:00",
+          "obs_qualifier": null,
+          "obs_time_series_id": "2810d26d47694489a25f968b8a277696",
+          "p10_cfs": 3657.0460000000003,
+          "p90_cfs": 10854.920000000002,
+          "valid_time_utc": "2019-02-27T12:00:00+00:00"
+        },
+        {
+          "central_80_contains_observed": false,
+          "det_absolute_error_cfs": 917.1700000000001,
+          "det_cfs": 842.8299999999999,
+          "det_signed_error_cfs": -917.1700000000001,
+          "ens_absolute_error_cfs": 952.45,
+          "ens_median_cfs": 807.55,
+          "ens_signed_error_cfs": -952.45,
+          "max_cfs": 3466.22,
+          "members": 59,
+          "min_cfs": 675.91,
+          "obs_approval": "Approved",
+          "obs_cfs": 1760.0,
+          "obs_last_modified": "2025-08-12T10:28:30.890491+00:00",
+          "obs_qualifier": null,
+          "obs_time_series_id": "2810d26d47694489a25f968b8a277696",
+          "p10_cfs": 717.24,
+          "p90_cfs": 1595.67,
+          "valid_time_utc": "2019-02-28T12:00:00+00:00"
+        }
+      ],
+      "usgs_sha256": "4a2f0813e98cc234f5cd9323d81625d7fbef14dd01a8248cacbd1e93c19b310d",
+      "usgs_source": {
+        "exit_code": 0,
+        "source_url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-11456000&parameter_code=00060&datetime=2019-02-27T11%3A45%3A00%2B00%3A00%2F2019-02-28T12%3A15%3A00%2B00%3A00&limit=1000&f=json"
+      }
+    },
+    "2023010912": {
+      "archive_late": false,
+      "episode_mae_cfs": {
+        "det": 64.44999999999993,
+        "ens": 105.41250000000002
+      },
+      "matched": [
+        {
+          "central_80_contains_observed": true,
+          "det_absolute_error_cfs": 29.309999999999945,
+          "det_cfs": 1270.69,
+          "det_signed_error_cfs": -29.309999999999945,
+          "ens_absolute_error_cfs": 46.805000000000064,
+          "ens_median_cfs": 1253.195,
+          "ens_signed_error_cfs": -46.805000000000064,
+          "max_cfs": 2391.18,
+          "members": 42,
+          "min_cfs": 953.87,
+          "obs_approval": "Approved",
+          "obs_cfs": 1300.0,
+          "obs_last_modified": "2025-08-12T10:10:12.906745+00:00",
+          "obs_qualifier": null,
+          "obs_time_series_id": "2810d26d47694489a25f968b8a277696",
+          "p10_cfs": 1051.0710000000001,
+          "p90_cfs": 1565.118,
+          "valid_time_utc": "2023-01-10T12:00:00+00:00"
+        },
+        {
+          "central_80_contains_observed": true,
+          "det_absolute_error_cfs": 99.58999999999992,
+          "det_cfs": 1300.41,
+          "det_signed_error_cfs": -99.58999999999992,
+          "ens_absolute_error_cfs": 164.01999999999998,
+          "ens_median_cfs": 1235.98,
+          "ens_signed_error_cfs": -164.01999999999998,
+          "max_cfs": 4523.07,
+          "members": 42,
+          "min_cfs": 791.1899999999999,
+          "obs_approval": "Approved",
+          "obs_cfs": 1400.0,
+          "obs_last_modified": "2025-08-12T10:10:12.906745+00:00",
+          "obs_qualifier": null,
+          "obs_time_series_id": "2810d26d47694489a25f968b8a277696",
+          "p10_cfs": 922.164,
+          "p90_cfs": 2723.7839999999997,
+          "valid_time_utc": "2023-01-11T12:00:00+00:00"
+        }
+      ],
+      "usgs_sha256": "8bee59fa63b66f5d50fdadd2d78e5c5a7e66368a97edf8b5648dce27b28bf9b3",
+      "usgs_source": {
+        "exit_code": 0,
+        "source_url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-11456000&parameter_code=00060&datetime=2023-01-10T11%3A45%3A00%2B00%3A00%2F2023-01-11T12%3A15%3A00%2B00%3A00&limit=1000&f=json"
+      }
+    },
+    "2024020412": {
+      "archive_late": false,
+      "episode_mae_cfs": {
+        "det": 419.01500000000004,
+        "ens": 544.825
+      },
+      "matched": [
+        {
+          "central_80_contains_observed": true,
+          "det_absolute_error_cfs": 610.1500000000001,
+          "det_cfs": 2859.85,
+          "det_signed_error_cfs": -610.1500000000001,
+          "ens_absolute_error_cfs": 850.5,
+          "ens_median_cfs": 2619.5,
+          "ens_signed_error_cfs": -850.5,
+          "max_cfs": 10573.16,
+          "members": 43,
+          "min_cfs": 880.93,
+          "obs_approval": "Approved",
+          "obs_cfs": 3470.0,
+          "obs_last_modified": "2025-08-11T19:47:25.155280+00:00",
+          "obs_qualifier": null,
+          "obs_time_series_id": "2810d26d47694489a25f968b8a277696",
+          "p10_cfs": 1338.556,
+          "p90_cfs": 7524.3020000000015,
+          "valid_time_utc": "2024-02-05T12:00:00+00:00"
+        },
+        {
+          "central_80_contains_observed": true,
+          "det_absolute_error_cfs": 227.88,
+          "det_cfs": 782.12,
+          "det_signed_error_cfs": -227.88,
+          "ens_absolute_error_cfs": 239.14999999999998,
+          "ens_median_cfs": 770.85,
+          "ens_signed_error_cfs": -239.14999999999998,
+          "max_cfs": 1260.1599999999999,
+          "members": 43,
+          "min_cfs": 388.64,
+          "obs_approval": "Approved",
+          "obs_cfs": 1010.0,
+          "obs_last_modified": "2025-08-11T19:47:25.155280+00:00",
+          "obs_qualifier": null,
+          "obs_time_series_id": "2810d26d47694489a25f968b8a277696",
+          "p10_cfs": 534.71,
+          "p90_cfs": 1071.59,
+          "valid_time_utc": "2024-02-06T12:00:00+00:00"
+        }
+      ],
+      "usgs_sha256": "5bad8edc6c4388a3ecdf73a9e70e37b109481082fa339bdb8250f8ac6d3422be",
+      "usgs_source": {
+        "exit_code": 0,
+        "source_url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-11456000&parameter_code=00060&datetime=2024-02-05T11%3A45%3A00%2B00%3A00%2F2024-02-06T12%3A15%3A00%2B00%3A00&limit=1000&f=json"
+      }
+    }
+  },
+  "scope": "known episodes, retrospective archives; no operational or calibrated-performance claim",
+  "summary": {
+    "2023_2024": {
+      "central_80_count": 4,
+      "episodes": [
+        "2023010912",
+        "2024020412"
+      ],
+      "equal_episode_mae_cfs": {
+        "det": 241.7325,
+        "ens": 325.11875000000003
+      },
+      "matched_rows": 4
+    },
+    "all": {
+      "central_80_count": 5,
+      "episodes": [
+        "2019022612",
+        "2023010912",
+        "2024020412"
+      ],
+      "equal_episode_mae_cfs": {
+        "det": 539.3249999999999,
+        "ens": 858.9958333333334
+      },
+      "matched_rows": 6
+    }
+  }
+}
