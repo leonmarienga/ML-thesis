@@ -18,6 +18,8 @@
 
 **Consolidated academic review candidate:** [Verified build and packaged scope](research/manuscript_hydrology/consolidated/REPORT.md). Six chapters, 40-page A4 PDF, editable Word, unchanged offline viewer, and expanded archive notebook with all 61 allowlisted inputs included. Package rehearsed from fresh extraction; reserved for the next scheduled handoff. Not formal submission or full retraining.
 
+**Formal submission gates separated from review:** [EUL rules and exact review-copy inventory](research/manuscript_hydrology/submission_gates/EUL_SUBMISSION_GATES.md) confirms English for the published MSc track and the supervisor/department sequence. The current thesis template, registered title, exact supervisor details, disclosure wording and academic approval remain open. No institutional submission or outreach occurred.
+
 | Item | Verified status now | Gate or next action |
 | --- | --- | --- |
 | Six chapters, review front/back matter and original methods | Drafted, integrated, rendered, and independently checked at supervisor-review scope. Private handoff includes editable Word and 33-page PDF, appendices A–D, 11 figures and 10 embedded numbered tables; T10 is a separate reviewer claim map. Nineteen displayed equations and 18 principal citations were checked. | Formal EUL format and language requirements, registered programme and supervisor details, author declarations and disclosure, and academic approval. Do not hold supervisor review for missing historic funds. |

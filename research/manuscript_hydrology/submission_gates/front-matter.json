@@ -1,0 +1,20 @@
+{
+  "document_sha256": "cbe0272e921a7f3dde46e7a4b16c59b7bbe909697bdd04bc905048e06fad86ba",
+  "explicit_review_copy_marker": true,
+  "matching_front_matter_standalone_titles": {
+    "abbreviations_list": false,
+    "acknowledgments": false,
+    "ai_assistance_disclosure": false,
+    "approval_page": false,
+    "signed_declaration": false,
+    "turkish_abstract": false
+  },
+  "present_review_copy_structures": {
+    "contents_heading": true,
+    "english_abstract_heading": true,
+    "figure_list_heading": true,
+    "references_heading": true,
+    "table_list_heading": true
+  },
+  "scope": "Title presence inventory only; neither absence nor presence decides EUL requirements."
+}
