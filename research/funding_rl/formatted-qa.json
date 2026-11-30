@@ -1,0 +1,26 @@
+{
+  "docx_figures": 11,
+  "docx_ooxml_math_objects": 106,
+  "docx_sha256": "88b2517567b780d176b8dd537905e62c38f369c4e0eecadef08fe6a64277a3a0",
+  "docx_tables": 18,
+  "pdf_empty_or_clipped_pages": 0,
+  "pdf_page_size": "A4",
+  "pdf_pages": 37,
+  "pdf_sha256": "62a34a9f45f2ec69d6e29d884696245a45f92ae180e6947e2d1fd92be4c56b07",
+  "pinned_link_count": 22,
+  "printed_figure_count": 11,
+  "printed_images_by_page": {
+    "3": 1,
+    "7": 1,
+    "8": 1,
+    "11": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1,
+    "19": 1,
+    "20": 1,
+    "21": 1,
+    "28": 1
+  },
+  "scope": "Optional research edition; no EUL template clearance, no new analysis or validated model."
+}

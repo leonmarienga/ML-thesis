@@ -390,3 +390,9 @@ This section belongs to the separate funding research branch. The fixed supervis
 - **Tested within scope:** [Clean rehearsal](research/funding_rl/FUNDING_EDITION_REHEARSAL.md), 56 pinned artifacts, exact source rebuild, verified Table T19 wording and all included funding ledgers; scoped [executed Jupyter notebook](research/funding_rl/Funding_Edition_Offline_Review.executed.ipynb) with six in-process code cells. No re-fitting, embargoed data or tested separate kernel-server launch.
 - **Rendered, structurally checked:** reproducible [offline HTML preview](research/funding_rl/funding_html_preview_checks.json) with equations and currency preserved, 18 tables and 11 graphics.
 - **Still outstanding:** browser/print layout for this edition, Word/PDF and complete all-model clean run; see the rehearsal report for the exact local limitations. No institutional submission implied.
+
+### Formatted optional funding research edition
+
+- **Built and visually checked:** [Word/PDF review package record](research/funding_rl/FUNDING_FORMATTED_REVIEW.md). The editable Word and matching A4 PDF contain six chapters, Appendices A–I, 18 tables, 11 figures, and 106 native Word math objects. The PDF has 37 numbered pages. The prior offline funding notebook remains an arithmetic/source check, not full retraining.
+- **Unchanged:** fixed supervisor handoff; FY2025 embargo; frozen benchmark; separately noted Batch 5/11 tolerances. No verified new improvement or human study data.
+- **Before formal submission:** secure EUL-specific template/front matter and author approvals, resolve the chosen final document version with the supervisor, and complete the full clean workflow and examiner-facing evidence as scoped above.
