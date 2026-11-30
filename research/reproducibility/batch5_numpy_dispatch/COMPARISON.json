@@ -1,0 +1,115 @@
+{
+  "mask_off": {
+    "membership.csv.gz": {
+      "exact_csv_bytes": true,
+      "row_count": 3017,
+      "matched_original_ci_tolerance": true,
+      "csv_sha256": "34b981520e72c181eb227a87988e3e813cecce16ac2530d0672e82a039d73b92",
+      "reference_csv_sha256": "34b981520e72c181eb227a87988e3e813cecce16ac2530d0672e82a039d73b92",
+      "outside_tolerance": {}
+    },
+    "metrics.csv": {
+      "exact_csv_bytes": false,
+      "row_count": 35,
+      "matched_original_ci_tolerance": false,
+      "csv_sha256": "3f7c627a00e21ce3758b6e1062c44b4fdd6af66594ce8c1f4399ee73a841159b",
+      "reference_csv_sha256": "3d7fe9f50ad368502a50b11b37820d635f20b5d2515ee30788e71c4b3d374b83",
+      "outside_tolerance": {
+        "mae_usd": {
+          "count": 7,
+          "maximum_abs_difference": 12321.06772358017
+        },
+        "rmse_usd": {
+          "count": 7,
+          "maximum_abs_difference": 50732.12359401584
+        },
+        "median_ae_usd": {
+          "count": 5,
+          "maximum_abs_difference": 97.54470422935583
+        },
+        "r2": {
+          "count": 7,
+          "maximum_abs_difference": 0.004026505625528476
+        },
+        "log_mae": {
+          "count": 7,
+          "maximum_abs_difference": 0.00611469924407837
+        },
+        "tail_mae_usd": {
+          "count": 7,
+          "maximum_abs_difference": 295490.04200176895
+        }
+      }
+    },
+    "paired.csv": {
+      "exact_csv_bytes": false,
+      "row_count": 14,
+      "matched_original_ci_tolerance": false,
+      "csv_sha256": "f3afc3a3afea8fb0314463daddd556258a3710c694cacdd8223dba1b5309f100",
+      "reference_csv_sha256": "69315bd9d3571f81fd5617ee6403769d213dfe7924d9a8b27812af4f3320a3c4",
+      "outside_tolerance": {
+        "change": {
+          "count": 4,
+          "maximum_abs_difference": 50559.654680132866
+        },
+        "p025": {
+          "count": 4,
+          "maximum_abs_difference": 103105.16115451045
+        },
+        "p975": {
+          "count": 4,
+          "maximum_abs_difference": 60474.42204414634
+        }
+      },
+      "confidence_intervals_include_zero": 14
+    },
+    "predictions.csv.gz": {
+      "exact_csv_bytes": false,
+      "row_count": 1880,
+      "matched_original_ci_tolerance": false,
+      "csv_sha256": "638694199452279b5c1800de72bffe4bddec46e0368f199664fd3cf524e48569",
+      "reference_csv_sha256": "aae4de5141cb863826815c61c7006ea0bd827ca8454cefdae8fe85b6a25d1274",
+      "outside_tolerance": {
+        "amount": {
+          "count": 176,
+          "maximum_abs_difference": 391877.69902837276
+        }
+      }
+    }
+  },
+  "mask_on": {
+    "membership.csv.gz": {
+      "exact_csv_bytes": true,
+      "row_count": 3017,
+      "matched_original_ci_tolerance": true,
+      "csv_sha256": "34b981520e72c181eb227a87988e3e813cecce16ac2530d0672e82a039d73b92",
+      "reference_csv_sha256": "34b981520e72c181eb227a87988e3e813cecce16ac2530d0672e82a039d73b92",
+      "outside_tolerance": {}
+    },
+    "metrics.csv": {
+      "exact_csv_bytes": true,
+      "row_count": 35,
+      "matched_original_ci_tolerance": true,
+      "csv_sha256": "3d7fe9f50ad368502a50b11b37820d635f20b5d2515ee30788e71c4b3d374b83",
+      "reference_csv_sha256": "3d7fe9f50ad368502a50b11b37820d635f20b5d2515ee30788e71c4b3d374b83",
+      "outside_tolerance": {}
+    },
+    "paired.csv": {
+      "exact_csv_bytes": true,
+      "row_count": 14,
+      "matched_original_ci_tolerance": true,
+      "csv_sha256": "69315bd9d3571f81fd5617ee6403769d213dfe7924d9a8b27812af4f3320a3c4",
+      "reference_csv_sha256": "69315bd9d3571f81fd5617ee6403769d213dfe7924d9a8b27812af4f3320a3c4",
+      "outside_tolerance": {},
+      "confidence_intervals_include_zero": 14
+    },
+    "predictions.csv.gz": {
+      "exact_csv_bytes": true,
+      "row_count": 1880,
+      "matched_original_ci_tolerance": true,
+      "csv_sha256": "aae4de5141cb863826815c61c7006ea0bd827ca8454cefdae8fe85b6a25d1274",
+      "reference_csv_sha256": "aae4de5141cb863826815c61c7006ea0bd827ca8454cefdae8fe85b6a25d1274",
+      "outside_tolerance": {}
+    }
+  }
+}
