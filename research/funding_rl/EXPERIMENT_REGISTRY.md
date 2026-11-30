@@ -15,7 +15,7 @@ This branch is separate from frozen Track A, the companion nearest-neighbor/tabu
 | RL-09 | Fixed vs adaptive selection | Completed v1; fixed OOF-selected model slightly outperformed the full-information adaptive selector. |
 | RL-10 | Statistical baselines | Completed v1 against both medians and trained global controls; no promotion. |
 | RL-11 | Sequential time-valid correction | Blocked pending authentic feature snapshots and their independently verified availability clocks. Row order alone is not a sequential environment. This gate is not bypassed with fabricated repeated observations. |
-| RL-12 | Rewards and actions | Queued; predeclare variants; dollar MAE and log/cost-sensitive alternatives are separate metrics/objectives. |
+| RL-12 | Rewards and actions | Completed historical one-step sensitivity: [results](REWARD_ACTION_RESULTS.md). Sampled correction lost all six point comparisons; five adjusted descriptive intervals excluded zero. No promotion. |
 | RL-13 | Training seeds | Completed five v1 training seeds per sampled policy. Material variation in amount MAE; no seed selected from holdout. |
 | RL-14 | Misclassification sensitivity | Partial: RL-01 true-band oracle plus v1 descriptive correct/misroute strata; not causally identified. |
 | RL-15 | Physical severity | Queued; a retrospective enriched arm must remain separate from any clock-admissible arm. |
