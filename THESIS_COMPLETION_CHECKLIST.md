@@ -396,3 +396,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 - **Built and visually checked:** [Word/PDF review package record](research/funding_rl/FUNDING_FORMATTED_REVIEW.md). The editable Word and matching A4 PDF contain six chapters, Appendices A–I, 18 tables, 11 figures, and 106 native Word math objects. The PDF has 37 numbered pages. The prior offline funding notebook remains an arithmetic/source check, not full retraining.
 - **Unchanged:** fixed supervisor handoff; FY2025 embargo; frozen benchmark; separately noted Batch 5/11 tolerances. No verified new improvement or human study data.
 - **Before formal submission:** secure EUL-specific template/front matter and author approvals, resolve the chosen final document version with the supervisor, and complete the full clean workflow and examiner-facing evidence as scoped above.
+
+### Authentic hydrology and physical-model audit
+
+- **Implemented, tested and independently verified within scope:** [USGS peak vintage audit](research/streamflow_vintage/REPORT.md) and [locked NOAA streamflow pilot](research/streamflow_vintage/NWM_PILOT_RESULTS.md). Source manifest and gauge crosswalk are preserved with 16 annual-response receipts and two continuous-response receipts; a deterministic two-panel hydrograph figure and independent checks are included.
+- **Not a supported improvement:** two gauges in one event yielded lower retrospective level MAE than 24-hour lag but large early peak errors. Verified release clocks, independent episodes, forecasting, synthetic transfer and validated funding integration remain separate. Do not alter the submitted or fixed review drafts to imply those goals passed.

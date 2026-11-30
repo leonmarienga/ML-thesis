@@ -1,0 +1,87 @@
+{
+  "numpy": "2.3.5",
+  "pins": {
+    "NWM_PILOT_PROTOCOL.md": "f6a644b4321a6c56983e11a01771ec6a07dc29bc74549a67beafaad4c9a78aa9",
+    "crosswalk.json": "68ab3cf1d7430a66e633490e752434c41fd5d7bc4283e47486f51a217c5b5afa",
+    "nwm-zmetadata.json": "88d9c32df2d869331011b0bfb89307937ab2380403760a87021409d07bb0ccb6",
+    "pilot/07377500.json": "38f3dd2a1f2864910b9a7e2ba955566f35d7967ac0fd5c95d39e4ecffe740ffa",
+    "pilot/07378500.json": "4ebbfcfb707ff7ae6f34b2e0044d5b212d69810046190bf68b5866397e26109d",
+    "pilot/streamflow-489.65.zst": "9a650113353c1d63d2cfda7601557ba8881ed7bb1ecb349bf4ecfd9f0999dcca",
+    "pilot/time-489.zst": "7aa27b4b3abcf49581d4f6c3564d2c1b0bfcb82cdf3a9f571eabe3e600ade54a"
+  },
+  "scope": "One related historical event, archived open-loop simulation versus 24h persistence; not prospective forecasting.",
+  "sites": {
+    "07377500": {
+      "approved_observation_exact_hour_count": 284,
+      "archive_fetch_clock_not_first_release": "2026-11-30T05:07:48.859104Z",
+      "common": 280,
+      "common_days": 12,
+      "current_pair_rows_descriptive": 284,
+      "expected": 288,
+      "finite_nwm_exact_hour_count": 288,
+      "metrics": {
+        "nwm_cms": {
+          "mae_cms": 140.0059975863353,
+          "sampled_peak_cms": 1813.4899594653398,
+          "sampled_peak_timing_error_hours": -12.0,
+          "sampled_peak_utc": "2016-08-12T17:00:00Z",
+          "signed_bias_cms": -66.35124146985711
+        },
+        "observed_cms": {
+          "sampled_peak_cms": 2208.714034176,
+          "sampled_peak_utc": "2016-08-13T05:00:00Z"
+        },
+        "persistence_cms": {
+          "mae_cms": 242.5858131529333,
+          "sampled_peak_cms": 2208.714034176,
+          "sampled_peak_timing_error_hours": 24.0,
+          "sampled_peak_utc": "2016-08-14T05:00:00Z",
+          "signed_bias_cms": 19.053414982126082
+        }
+      },
+      "query_counts": {
+        "approved_all": 618,
+        "off_hour": 310,
+        "records_all": 618
+      },
+      "score_status": "scored"
+    },
+    "07378500": {
+      "approved_observation_exact_hour_count": 288,
+      "archive_fetch_clock_not_first_release": "2026-11-30T05:07:43.662646Z",
+      "common": 288,
+      "common_days": 12,
+      "current_pair_rows_descriptive": 288,
+      "expected": 288,
+      "finite_nwm_exact_hour_count": 288,
+      "metrics": {
+        "nwm_cms": {
+          "mae_cms": 1051.2411234519727,
+          "sampled_peak_cms": 7353.3498356398195,
+          "sampled_peak_timing_error_hours": -23.0,
+          "sampled_peak_utc": "2016-08-13T10:00:00Z",
+          "signed_bias_cms": -350.5006711350933
+        },
+        "observed_cms": {
+          "sampled_peak_cms": 7532.281193472,
+          "sampled_peak_utc": "2016-08-14T09:00:00Z"
+        },
+        "persistence_cms": {
+          "mae_cms": 1065.53344054176,
+          "sampled_peak_cms": 7532.281193472,
+          "sampled_peak_timing_error_hours": 24.0,
+          "sampled_peak_utc": "2016-08-15T09:00:00Z",
+          "signed_bias_cms": -5.193388322880005
+        }
+      },
+      "query_counts": {
+        "approved_all": 624,
+        "approved_hours_with_REVISED": 53,
+        "off_hour": 312,
+        "records_all": 624
+      },
+      "score_status": "scored"
+    }
+  },
+  "zstandard": "0.25.0"
+}
