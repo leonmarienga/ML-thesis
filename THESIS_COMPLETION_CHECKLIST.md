@@ -409,3 +409,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### Reviewer prototype and route eligibility
 
 - **Implemented; tested in Node and native Chromium at two viewport sizes:** [I-40 vehicle eligibility case](research/prototype_i40/REPORT.md) extends the pinned offline viewer using three reported access snapshots and fictional loads. The case verifies class-specific eligibility and reclosure; it adds no measured capacity, time or delivery data. The base viewer is unchanged byte-for-byte outside the additive panel. This is not a new fixed release or a participant validation.
+
+- **Chapters 3–6 integrated in a separate review source:** [hydrology and logistics manuscript](research/manuscript_hydrology/THESIS_RESEARCH_HYDROLOGY_LOGISTICS.md) adds Table T20, Appendix J, negative cross-episode physical findings, the short-range source audit, and browser-tested vehicle restrictions. [Rebuild and limits](research/manuscript_hydrology/README.md). No replacement of the formatted funding-only or fixed supervisor releases. Updated Word/PDF layout and all-model clean reproduction remain separate.
