@@ -1,0 +1,13 @@
+{
+  "archive_sha256": "3504b1506ae8bfef785760d09642b78c6d18f25be8cffb1336f35b2e9417c73a",
+  "docx_native_equations": 106,
+  "docx_tables": 19,
+  "notebook": {
+    "evidence_files_copied": 58,
+    "exact_stdout_cells": 6,
+    "scope": "six delivered code cells replayed with isolated CPython; archive checks, not retraining"
+  },
+  "pdf_pages": 38,
+  "verified_members": 7,
+  "viewer_sha256": "79267249b7ef9d1375ca72dac3a19a184ad32964864b6efcba9cad5732d5c8e0"
+}

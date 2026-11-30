@@ -1,0 +1,14 @@
+[
+  {
+    "rejected": true,
+    "test": "Delivered ZIP is not the fixed release"
+  },
+  {
+    "rejected": true,
+    "test": "Evidence digest: research/funding_rl/baseline_metrics.json"
+  },
+  {
+    "rejected": true,
+    "test": "funding_review_artifact_sha256.json"
+  }
+]

@@ -5,7 +5,7 @@
 
 ## Current release decision
 
-**Supervisor-review package: fixed baseline delivered privately on 28 November; revised six-chapter Hydrology and Logistics Review Edition delivered on 30 November. Formal submission: not cleared.** The fixed baseline remains preserved. The revised edition includes matching editable Word and 38-page PDF, an offline viewer, and a focused executed funding archive notebook. This living checklist retains the full [frozen section, model, data and reference inventory](https://github.com/leonmarienga/ML-thesis/blob/b346c2a7d467d0b1cce14a3870e55a932c81f94b/THESIS_COMPLETION_CHECKLIST.md). Historical status wording below represents the frozen inventory; use the current rows here for release decisions.
+**Supervisor-review package: fixed baseline delivered privately on 28 November; revised six-chapter Hydrology and Logistics Review Edition delivered on 30 November. Formal submission: not cleared.** The fixed baseline remains preserved. The revised edition includes matching editable Word and 38-page PDF, an offline viewer, and a focused executed funding archive notebook. A [clean reader-side rehearsal](research/manuscript_hydrology/reader_release/REPORT.md) checks the exact ZIP; the viewer is standalone, whereas the six notebook cells require the pinned funding evidence. This living checklist retains the full [frozen section, model, data and reference inventory](https://github.com/leonmarienga/ML-thesis/blob/b346c2a7d467d0b1cce14a3870e55a932c81f94b/THESIS_COMPLETION_CHECKLIST.md). Historical status wording below represents the frozen inventory; use the current rows here for release decisions.
 
 | Item | Verified status now | Gate or next action |
 | --- | --- | --- |

@@ -1,0 +1,28 @@
+{
+  "build_sha256": "79267249b7ef9d1375ca72dac3a19a184ad32964864b6efcba9cad5732d5c8e0",
+  "chromium": "158.0.8127.0",
+  "chromium_sha256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+  "playwright": "1.62.0",
+  "viewports": [
+    {
+      "fixture_rows": 24,
+      "height": 900,
+      "http_attempts": 0,
+      "keyboard_navigation": true,
+      "page_errors": 0,
+      "panel_has_no_overflow": true,
+      "screenshot_sha256": "b3ccb167b623624ef0340a1efd3cb765d302743488b88c35d5a0e321ba99b2bb",
+      "width": 1000
+    },
+    {
+      "fixture_rows": 24,
+      "height": 844,
+      "http_attempts": 0,
+      "keyboard_navigation": true,
+      "page_errors": 0,
+      "panel_has_no_overflow": true,
+      "screenshot_sha256": "cda5702df950ee997be9b4259a36f041cec94f8e18d983432224e11dca100337",
+      "width": 390
+    }
+  ]
+}
