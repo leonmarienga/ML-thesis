@@ -1,0 +1,29 @@
+{
+  "scope": "FY2022-only archived replay; no change to the six-fold transfer gate",
+  "probability_absolute_tolerance": 1e-12,
+  "matches_fixed_fold": false,
+  "outer_held_n": 52,
+  "max_abs_probability_error": 1.1870227023536017e-12,
+  "argmax_changes": 0,
+  "archive_config": [
+    "linear",
+    5
+  ],
+  "probability_bytes_sha256": "df820244d3bedeca18849069e851d19bcffea0504044c78221b12404a15728a2",
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pandas": "2.3.3",
+  "sklearn": "1.9.1",
+  "env": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_CORETYPE": null,
+    "NPY_DISABLE_CPU_FEATURES": "X86_V4,AVX512_ICL,AVX512_SPR"
+  },
+  "observed_blas_coretypes": [
+    "SkylakeX",
+    "SkylakeX"
+  ]
+}
