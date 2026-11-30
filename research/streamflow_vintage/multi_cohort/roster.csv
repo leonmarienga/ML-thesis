@@ -1,0 +1,5 @@
+episode,station,gauge,score_start_utc,score_end_exclusive_utc,source
+CO2013,South Platte River at Fort Morgan,06759500,2013-09-09T00:00:00Z,2013-09-21T00:00:00Z,https://pubs.usgs.gov/publication/sir20185114
+AR2019,Arkansas River near Muskogee,07194500,2019-05-24T00:00:00Z,2019-06-05T00:00:00Z,https://pubs.usgs.gov/publication/ofr20191129
+IDA2021,East Branch Brandywine Creek near Downingtown,01480700,2021-08-30T00:00:00Z,2021-09-11T00:00:00Z,https://pubs.usgs.gov/publication/sir20235086/full
+KY2022,North Fork Kentucky River at Whitesburg,03277300,2022-07-26T00:00:00Z,2022-08-07T00:00:00Z,https://water.usgs.gov/alerts/item_2022-07-29_09%3A35%3A12.html
