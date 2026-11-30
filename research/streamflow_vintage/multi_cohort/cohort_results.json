@@ -1,0 +1,189 @@
+{
+  "crosswalk_sha256": "11fc260c55b7f6ec1791f240082a49864a729f58a817068abb48a34dc3a59a3c",
+  "episodes": {
+    "AR2019": {
+      "common": 285,
+      "common_days": 12,
+      "current_model": 288,
+      "current_obs": 288,
+      "expected": 288,
+      "gauge": "07194500",
+      "metrics": {
+        "nwm": {
+          "mae_cms": 4873.533082164973,
+          "peak_timing_error_hours": 122.0,
+          "sampled_peak_cms": 11276.589747948572,
+          "sampled_peak_utc": "2019-05-31T16:00:00Z",
+          "signed_bias_cms": -3857.273958891065
+        },
+        "nwm_minus_persistence_mae_cms": 3370.852423016173,
+        "observed_sampled_peak_cms": 16990.1079552,
+        "observed_sampled_peak_utc": "2019-05-26T14:00:00Z",
+        "persistence": {
+          "mae_cms": 1502.6806591488,
+          "peak_timing_error_hours": 24.0,
+          "sampled_peak_cms": 16990.1079552,
+          "sampled_peak_utc": "2019-05-27T14:00:00Z",
+          "signed_bias_cms": 460.42198985027363
+        }
+      },
+      "score_status": "scored",
+      "source_issues": [],
+      "usgs_receipt": {
+        "archive_response_clock_not_release": "2026-11-30T06:11:38.092620Z",
+        "exact_hour_approved_including_lag": 309,
+        "excluded_exact_hour": {},
+        "raw_count": 1234,
+        "sha256": "72bb01f9f0b9bdab3accd318ede6c863b9f43ca07454a6ad07602feb1121b063"
+      }
+    },
+    "CO2013": {
+      "common": 282,
+      "common_days": 12,
+      "current_model": 288,
+      "current_obs": 285,
+      "expected": 288,
+      "gauge": "06759500",
+      "metrics": {
+        "nwm": {
+          "mae_cms": 344.17058114940437,
+          "peak_timing_error_hours": -24.0,
+          "sampled_peak_cms": 1774.7799603305757,
+          "sampled_peak_utc": "2013-09-14T06:00:00Z",
+          "signed_bias_cms": 322.65839717863713
+        },
+        "nwm_minus_persistence_mae_cms": 159.3821705375344,
+        "observed_sampled_peak_cms": 1696.1791108608,
+        "observed_sampled_peak_utc": "2013-09-15T06:00:00Z",
+        "persistence": {
+          "mae_cms": 184.78841061186998,
+          "peak_timing_error_hours": 24.0,
+          "sampled_peak_cms": 1696.1791108608,
+          "sampled_peak_utc": "2013-09-16T06:00:00Z",
+          "signed_bias_cms": -25.631666468891236
+        }
+      },
+      "score_status": "scored",
+      "source_issues": [],
+      "usgs_receipt": {
+        "archive_response_clock_not_release": "2026-11-30T06:11:32.630526Z",
+        "exact_hour_approved_including_lag": 309,
+        "excluded_exact_hour": {},
+        "raw_count": 1197,
+        "sha256": "81411bf6b0f83e32d5c6f44abd3f2c0b5ce28dda2c0dbbb4e9c49d7372f9baa0"
+      }
+    },
+    "IDA2021": {
+      "common": 288,
+      "common_days": 12,
+      "current_model": 288,
+      "current_obs": 288,
+      "expected": 288,
+      "gauge": "01480700",
+      "metrics": {
+        "nwm": {
+          "mae_cms": 7.693807446042525,
+          "peak_timing_error_hours": -1.0,
+          "sampled_peak_cms": 189.98999575339258,
+          "sampled_peak_utc": "2021-09-02T00:00:00Z",
+          "signed_bias_cms": -5.973300133063879
+        },
+        "nwm_minus_persistence_mae_cms": -8.638395941098276,
+        "observed_sampled_peak_cms": 421.92101422080003,
+        "observed_sampled_peak_utc": "2021-09-02T01:00:00Z",
+        "persistence": {
+          "mae_cms": 16.3322033871408,
+          "peak_timing_error_hours": 24.0,
+          "sampled_peak_cms": 421.92101422080003,
+          "sampled_peak_utc": "2021-09-03T01:00:00Z",
+          "signed_bias_cms": -0.1441111182288
+        }
+      },
+      "score_status": "scored",
+      "source_issues": [],
+      "usgs_receipt": {
+        "archive_response_clock_not_release": "2026-11-30T06:11:43.117126Z",
+        "exact_hour_approved_including_lag": 312,
+        "excluded_exact_hour": {},
+        "raw_count": 1249,
+        "sha256": "95f810e78f9208a40b90cef78f0c6b987888027957fbf4ee4bd73278b7d2dd17"
+      }
+    },
+    "KY2022": {
+      "common": 231,
+      "common_days": 11,
+      "current_model": 288,
+      "current_obs": 257,
+      "expected": 288,
+      "gauge": "03277300",
+      "metrics": null,
+      "score_status": "withheld_source_or_coverage",
+      "source_issues": [],
+      "usgs_receipt": {
+        "archive_response_clock_not_release": "2026-11-30T06:11:48.050896Z",
+        "exact_hour_approved_including_lag": 281,
+        "excluded_exact_hour": {},
+        "raw_count": 944,
+        "sha256": "6cdbe102e256536db191d80207bfe5a3803bd9e2331240d3e19d73dc5f9f099a"
+      }
+    }
+  },
+  "model_input_objects": {
+    "streamflow/451.11": {
+      "sha256": "696afe99238e44b2c1b745c9a6914eab37bb0c6628d25c38f38cd1cd2ebbc44e",
+      "size_bytes": 3860863,
+      "url": "https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/CONUS/zarr/chrtout.zarr/streamflow/451.11"
+    },
+    "streamflow/525.0": {
+      "sha256": "aa29209a8a30d40ec81fd736238463d2812066ac2925fb1c14d4d26278c45ec2",
+      "size_bytes": 12033797,
+      "url": "https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/CONUS/zarr/chrtout.zarr/streamflow/525.0"
+    },
+    "streamflow/526.0": {
+      "sha256": "2728dfe13c9e3d6f53a6aae1604676a5e850dcb28774508757f6a8ef5fc5d9e5",
+      "size_bytes": 11052499,
+      "url": "https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/CONUS/zarr/chrtout.zarr/streamflow/526.0"
+    },
+    "streamflow/555.15": {
+      "sha256": "17065a398299d547dd256c80d0a1138a21efd7f20f1a3f13ac14f9f2e1de96ef",
+      "size_bytes": 9797749,
+      "url": "https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/CONUS/zarr/chrtout.zarr/streamflow/555.15"
+    },
+    "streamflow/567.1": {
+      "sha256": "00f646bb8c1ecb39fbb403585fa1ffe32b16318bcc56aefdc2015aea7b683162",
+      "size_bytes": 6204370,
+      "url": "https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/CONUS/zarr/chrtout.zarr/streamflow/567.1"
+    },
+    "time/451": {
+      "sha256": "193723f937ff9bd523fa113f58978debd65fef420a74ad17709cb1820111100d",
+      "size_bytes": 729,
+      "url": "https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/CONUS/zarr/chrtout.zarr/time/451"
+    },
+    "time/525": {
+      "sha256": "896aca400cdfb3e723202974afd5628f5196ef7bd71d047ba22528349ee3f05a",
+      "size_bytes": 727,
+      "url": "https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/CONUS/zarr/chrtout.zarr/time/525"
+    },
+    "time/526": {
+      "sha256": "81b4cb0c8b35375b05250e4e547d43530976db5c525b8fdeaf8e8c63ab47b1f6",
+      "size_bytes": 729,
+      "url": "https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/CONUS/zarr/chrtout.zarr/time/526"
+    },
+    "time/555": {
+      "sha256": "d335115ac8e8e88d2aca9c91199f0c488d8bceabe461bacb00c8707267c32cd0",
+      "size_bytes": 729,
+      "url": "https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/CONUS/zarr/chrtout.zarr/time/555"
+    },
+    "time/567": {
+      "sha256": "30e893f7925fe71cf694933104f993d3893ec675c506f87a81d1f7482d775ad7",
+      "size_bytes": 727,
+      "url": "https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/CONUS/zarr/chrtout.zarr/time/567"
+    }
+  },
+  "roster_protocol_sha256": {
+    "MULTI_EVENT_PROTOCOL.md": "687f9cdec6452c2adcf6c59e51d7a13bdd15ee0016824068051ec6233cfd9c04",
+    "roster.csv": "0c6da999c67877823b0c22ce49543b1af2b917e8b65b086b502f283bca38d66d"
+  },
+  "scope": "Purposive four independent event windows, no model fit, archived retrospective not operational.",
+  "source_metadata_sha256": "88d9c32df2d869331011b0bfb89307937ab2380403760a87021409d07bb0ccb6"
+}

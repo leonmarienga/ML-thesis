@@ -1,0 +1,97 @@
+{
+  "AR2019": {
+    "archive_matches": [
+      {
+        "feature_chunk": 0,
+        "index": 24492,
+        "reach_id": 381670
+      }
+    ],
+    "current_nwps_crosscheck": {
+      "agrees": true,
+      "lid": "MKGO2",
+      "reach_id": "381670",
+      "sha256": "809f233962dd98fef30d7f128194eb9506118a7741f28b79f014d01fc2f77b54",
+      "usgs_id": "07194500"
+    },
+    "episode": "AR2019",
+    "gauge": "07194500",
+    "score_end_exclusive_utc": "2019-06-05T00:00:00Z",
+    "score_start_utc": "2019-05-24T00:00:00Z",
+    "source": "https://pubs.usgs.gov/publication/ofr20191129",
+    "station": "Arkansas River near Muskogee",
+    "time_chunks": [
+      525,
+      526
+    ]
+  },
+  "CO2013": {
+    "archive_matches": [
+      {
+        "feature_chunk": 11,
+        "index": 349159,
+        "reach_id": 3561878
+      }
+    ],
+    "current_nwps_crosscheck": {
+      "agrees": true,
+      "lid": "FOMC2",
+      "reach_id": "3561878",
+      "sha256": "20dbecdbc9567c9d86f8816f64f080a7a9928bd871e63a41ae57bfdead86ac1d",
+      "usgs_id": "06759500"
+    },
+    "episode": "CO2013",
+    "gauge": "06759500",
+    "score_end_exclusive_utc": "2013-09-21T00:00:00Z",
+    "score_start_utc": "2013-09-09T00:00:00Z",
+    "source": "https://pubs.usgs.gov/publication/sir20185114",
+    "station": "South Platte River at Fort Morgan",
+    "time_chunks": [
+      451
+    ]
+  },
+  "IDA2021": {
+    "archive_matches": [
+      {
+        "feature_chunk": 15,
+        "index": 478046,
+        "reach_id": 4648568
+      }
+    ],
+    "current_nwps_crosscheck": null,
+    "episode": "IDA2021",
+    "gauge": "01480700",
+    "score_end_exclusive_utc": "2021-09-11T00:00:00Z",
+    "score_start_utc": "2021-08-30T00:00:00Z",
+    "source": "https://pubs.usgs.gov/publication/sir20235086/full",
+    "station": "East Branch Brandywine Creek near Downingtown",
+    "time_chunks": [
+      555
+    ]
+  },
+  "KY2022": {
+    "archive_matches": [
+      {
+        "feature_chunk": 1,
+        "index": 33306,
+        "reach_id": 454926
+      }
+    ],
+    "current_nwps_crosscheck": {
+      "agrees": true,
+      "lid": "WHTK2",
+      "reach_id": "454926",
+      "sha256": "93e4d398bccf53a0fce1e6a0a84e7b5ff27d3d42657a9abe6dd219b1f3f17a24",
+      "usgs_id": "03277300"
+    },
+    "episode": "KY2022",
+    "gauge": "03277300",
+    "score_end_exclusive_utc": "2022-08-07T00:00:00Z",
+    "score_start_utc": "2022-07-26T00:00:00Z",
+    "source": "https://water.usgs.gov/alerts/item_2022-07-29_09%3A35%3A12.html",
+    "station": "North Fork Kentucky River at Whitesburg",
+    "time_chunks": [
+      567
+    ]
+  }
+}
