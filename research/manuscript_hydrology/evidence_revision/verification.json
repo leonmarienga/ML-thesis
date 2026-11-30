@@ -1,0 +1,10 @@
+{
+  "scope": "Markdown source and integrated HTML preview only",
+  "source_sha256": "375feb11d4c31f40f8c44d3fbc7dc8e3263a5987bfbff7b7c1ab02593331505d",
+  "relative_evidence_targets": 22,
+  "broken_internal_links": 0,
+  "mathml": 106,
+  "embedded_figures": 11,
+  "tabular_elements": 20,
+  "byte_identical_source_rebuilds": 2
+}
