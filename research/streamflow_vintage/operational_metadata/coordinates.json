@@ -1,0 +1,553 @@
+{
+  "bytes": 12610292,
+  "coordinates_read": {
+    "feature_id": {
+      "matching_zero_based_indices": [
+        33306
+      ],
+      "reach": 454926,
+      "total": 2776738
+    },
+    "reference_time": 27649440,
+    "time": 27650160
+  },
+  "global_attributes": {
+    "Conventions": {
+      "length": 6,
+      "text": "CF-1.6",
+      "type_id": 2
+    },
+    "NWM_version_number": {
+      "length": 4,
+      "text": "v2.2",
+      "type_id": 2
+    },
+    "TITLE": {
+      "length": 20,
+      "text": "OUTPUT FROM NWM v2.2",
+      "type_id": 2
+    },
+    "cdm_datatype": {
+      "length": 7,
+      "text": "Station",
+      "type_id": 2
+    },
+    "code_version": {
+      "length": 12,
+      "text": "v5.2.0-beta2",
+      "type_id": 2
+    },
+    "dev": {
+      "length": 52,
+      "text": "dev_ prefix indicates development/internal meta data",
+      "type_id": 2
+    },
+    "dev_NOAH_TIMESTEP": {
+      "length": 1,
+      "type_id": 4
+    },
+    "dev_OVRTSWCRT": {
+      "length": 1,
+      "type_id": 4
+    },
+    "dev_channelBucket_only": {
+      "length": 1,
+      "type_id": 4
+    },
+    "dev_channel_only": {
+      "length": 1,
+      "type_id": 4
+    },
+    "featureType": {
+      "length": 10,
+      "text": "timeSeries",
+      "type_id": 2
+    },
+    "model_configuration": {
+      "length": 11,
+      "text": "short_range",
+      "type_id": 2
+    },
+    "model_initialization_time": {
+      "length": 19,
+      "text": "2022-07-28_00:00:00",
+      "type_id": 2
+    },
+    "model_output_type": {
+      "length": 10,
+      "text": "channel_rt",
+      "type_id": 2
+    },
+    "model_output_valid_time": {
+      "length": 19,
+      "text": "2022-07-28_12:00:00",
+      "type_id": 2
+    },
+    "model_total_valid_times": {
+      "length": 1,
+      "type_id": 4
+    },
+    "proj4": {
+      "length": 128,
+      "text": "+proj=lcc +units=m +a=6370000.0 +b=6370000.0 +lat_1=30.0 +lat_2=60.0 +lat_0=40.0 +lon_0=-97.0 +x_0=0 +y_0=0 +k_0=1.0 +nadgrids=@",
+      "type_id": 2
+    },
+    "station_dimension": {
+      "length": 10,
+      "text": "feature_id",
+      "type_id": 2
+    },
+    "stream_order_output": {
+      "length": 1,
+      "type_id": 4
+    }
+  },
+  "scientific_values_read": 0,
+  "sha256": "f9909fb45a27fbe53e72f952cce893a890cd9f2498c150527012fa5390b1f443",
+  "variables": {
+    "crs": {
+      "attributes": {
+        "_CoordinateAxes": {
+          "length": 18,
+          "text": "latitude longitude",
+          "type_id": 2
+        },
+        "esri_pe_string": {
+          "length": 243,
+          "text": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 1000000000;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+          "type_id": 2
+        },
+        "grid_mapping_name": {
+          "length": 18,
+          "text": "latitude longitude",
+          "type_id": 2
+        },
+        "inverse_flattening": {
+          "length": 1,
+          "type_id": 5
+        },
+        "long_name": {
+          "length": 14,
+          "text": "CRS definition",
+          "type_id": 2
+        },
+        "longitude_of_prime_meridian": {
+          "length": 1,
+          "type_id": 5
+        },
+        "semi_major_axis": {
+          "length": 1,
+          "type_id": 5
+        },
+        "semi_minor_axis": {
+          "length": 1,
+          "type_id": 5
+        },
+        "spatial_ref": {
+          "length": 243,
+          "text": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 1000000000;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+          "type_id": 2
+        },
+        "transform_name": {
+          "length": 18,
+          "text": "latitude longitude",
+          "type_id": 2
+        }
+      },
+      "dimensions": [],
+      "type_id": 2
+    },
+    "feature_id": {
+      "attributes": {
+        "cf_role": {
+          "length": 13,
+          "text": "timeseries_id",
+          "type_id": 2
+        },
+        "comment": {
+          "length": 67,
+          "text": "NHDPlusv2 ComIDs within CONUS, arbitrary Reach IDs outside of CONUS",
+          "type_id": 2
+        },
+        "long_name": {
+          "length": 8,
+          "text": "Reach ID",
+          "type_id": 2
+        }
+      },
+      "dimensions": [
+        [
+          "feature_id",
+          2776738
+        ]
+      ],
+      "type_id": 4
+    },
+    "nudge": {
+      "attributes": {
+        "_FillValue": {
+          "length": 1,
+          "type_id": 4
+        },
+        "add_offset": {
+          "length": 1,
+          "type_id": 5
+        },
+        "coordinates": {
+          "length": 18,
+          "text": "latitude longitude",
+          "type_id": 2
+        },
+        "grid_mapping": {
+          "length": 3,
+          "text": "crs",
+          "type_id": 2
+        },
+        "long_name": {
+          "length": 32,
+          "text": "Amount of stream flow alteration",
+          "type_id": 2
+        },
+        "missing_value": {
+          "length": 1,
+          "type_id": 4
+        },
+        "scale_factor": {
+          "length": 1,
+          "type_id": 5
+        },
+        "units": {
+          "length": 6,
+          "text": "m3 s-1",
+          "type_id": 2
+        },
+        "valid_range": {
+          "length": 2,
+          "type_id": 4
+        }
+      },
+      "dimensions": [
+        [
+          "feature_id",
+          2776738
+        ]
+      ],
+      "type_id": 4
+    },
+    "qBtmVertRunoff": {
+      "attributes": {
+        "_FillValue": {
+          "length": 1,
+          "type_id": 4
+        },
+        "add_offset": {
+          "length": 1,
+          "type_id": 5
+        },
+        "coordinates": {
+          "length": 18,
+          "text": "latitude longitude",
+          "type_id": 2
+        },
+        "grid_mapping": {
+          "length": 3,
+          "text": "crs",
+          "type_id": 2
+        },
+        "long_name": {
+          "length": 36,
+          "text": "Runoff from bottom of soil to bucket",
+          "type_id": 2
+        },
+        "missing_value": {
+          "length": 1,
+          "type_id": 4
+        },
+        "scale_factor": {
+          "length": 1,
+          "type_id": 5
+        },
+        "units": {
+          "length": 2,
+          "text": "m3",
+          "type_id": 2
+        },
+        "valid_range": {
+          "length": 2,
+          "type_id": 4
+        }
+      },
+      "dimensions": [
+        [
+          "feature_id",
+          2776738
+        ]
+      ],
+      "type_id": 4
+    },
+    "qBucket": {
+      "attributes": {
+        "_FillValue": {
+          "length": 1,
+          "type_id": 4
+        },
+        "add_offset": {
+          "length": 1,
+          "type_id": 5
+        },
+        "coordinates": {
+          "length": 18,
+          "text": "latitude longitude",
+          "type_id": 2
+        },
+        "grid_mapping": {
+          "length": 3,
+          "text": "crs",
+          "type_id": 2
+        },
+        "long_name": {
+          "length": 19,
+          "text": "Flux from gw bucket",
+          "type_id": 2
+        },
+        "missing_value": {
+          "length": 1,
+          "type_id": 4
+        },
+        "scale_factor": {
+          "length": 1,
+          "type_id": 5
+        },
+        "units": {
+          "length": 6,
+          "text": "m3 s-1",
+          "type_id": 2
+        },
+        "valid_range": {
+          "length": 2,
+          "type_id": 4
+        }
+      },
+      "dimensions": [
+        [
+          "feature_id",
+          2776738
+        ]
+      ],
+      "type_id": 4
+    },
+    "qSfcLatRunoff": {
+      "attributes": {
+        "_FillValue": {
+          "length": 1,
+          "type_id": 4
+        },
+        "add_offset": {
+          "length": 1,
+          "type_id": 5
+        },
+        "coordinates": {
+          "length": 18,
+          "text": "latitude longitude",
+          "type_id": 2
+        },
+        "grid_mapping": {
+          "length": 3,
+          "text": "crs",
+          "type_id": 2
+        },
+        "long_name": {
+          "length": 27,
+          "text": "Runoff from terrain routing",
+          "type_id": 2
+        },
+        "missing_value": {
+          "length": 1,
+          "type_id": 4
+        },
+        "scale_factor": {
+          "length": 1,
+          "type_id": 5
+        },
+        "units": {
+          "length": 6,
+          "text": "m3 s-1",
+          "type_id": 2
+        },
+        "valid_range": {
+          "length": 2,
+          "type_id": 4
+        }
+      },
+      "dimensions": [
+        [
+          "feature_id",
+          2776738
+        ]
+      ],
+      "type_id": 4
+    },
+    "reference_time": {
+      "attributes": {
+        "long_name": {
+          "length": 25,
+          "text": "model initialization time",
+          "type_id": 2
+        },
+        "standard_name": {
+          "length": 23,
+          "text": "forecast_reference_time",
+          "type_id": 2
+        },
+        "units": {
+          "length": 37,
+          "text": "minutes since 1970-01-01 00:00:00 UTC",
+          "type_id": 2
+        }
+      },
+      "dimensions": [
+        [
+          "reference_time",
+          1
+        ]
+      ],
+      "type_id": 4
+    },
+    "streamflow": {
+      "attributes": {
+        "_FillValue": {
+          "length": 1,
+          "type_id": 4
+        },
+        "add_offset": {
+          "length": 1,
+          "type_id": 5
+        },
+        "coordinates": {
+          "length": 18,
+          "text": "latitude longitude",
+          "type_id": 2
+        },
+        "grid_mapping": {
+          "length": 3,
+          "text": "crs",
+          "type_id": 2
+        },
+        "long_name": {
+          "length": 10,
+          "text": "River Flow",
+          "type_id": 2
+        },
+        "missing_value": {
+          "length": 1,
+          "type_id": 4
+        },
+        "scale_factor": {
+          "length": 1,
+          "type_id": 5
+        },
+        "units": {
+          "length": 6,
+          "text": "m3 s-1",
+          "type_id": 2
+        },
+        "valid_range": {
+          "length": 2,
+          "type_id": 4
+        }
+      },
+      "dimensions": [
+        [
+          "feature_id",
+          2776738
+        ]
+      ],
+      "type_id": 4
+    },
+    "time": {
+      "attributes": {
+        "long_name": {
+          "length": 17,
+          "text": "valid output time",
+          "type_id": 2
+        },
+        "standard_name": {
+          "length": 4,
+          "text": "time",
+          "type_id": 2
+        },
+        "units": {
+          "length": 37,
+          "text": "minutes since 1970-01-01 00:00:00 UTC",
+          "type_id": 2
+        },
+        "valid_max": {
+          "length": 1,
+          "type_id": 4
+        },
+        "valid_min": {
+          "length": 1,
+          "type_id": 4
+        }
+      },
+      "dimensions": [
+        [
+          "time",
+          1
+        ]
+      ],
+      "type_id": 4
+    },
+    "velocity": {
+      "attributes": {
+        "_FillValue": {
+          "length": 1,
+          "type_id": 4
+        },
+        "add_offset": {
+          "length": 1,
+          "type_id": 5
+        },
+        "coordinates": {
+          "length": 18,
+          "text": "latitude longitude",
+          "type_id": 2
+        },
+        "grid_mapping": {
+          "length": 3,
+          "text": "crs",
+          "type_id": 2
+        },
+        "long_name": {
+          "length": 14,
+          "text": "River Velocity",
+          "type_id": 2
+        },
+        "missing_value": {
+          "length": 1,
+          "type_id": 4
+        },
+        "scale_factor": {
+          "length": 1,
+          "type_id": 5
+        },
+        "units": {
+          "length": 5,
+          "text": "m s-1",
+          "type_id": 2
+        },
+        "valid_range": {
+          "length": 2,
+          "type_id": 4
+        }
+      },
+      "dimensions": [
+        [
+          "feature_id",
+          2776738
+        ]
+      ],
+      "type_id": 4
+    }
+  }
+}
