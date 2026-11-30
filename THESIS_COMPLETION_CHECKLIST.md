@@ -10,6 +10,8 @@
 **Unreleased evidence revision:** [Integrated six-chapter source](research/followup_20261128/manuscript_integrated_arrival/edition/THESIS_RESEARCH_EVIDENCE_REVISION.md) updates Chapters 3–5 with the Saint Helena archive study and its clock limitations, Table T21, Appendix K, Batch 5/11 replay scope and the exact ZIP rehearsal. [Source rebuilt and checked](research/manuscript_hydrology/evidence_revision/README.md). Word/PDF formatting and delivery for this revision have not been performed; the delivered package is unchanged.
 
 
+**Broader clean archive replay, separate from releases:** [Executed notebook and instructions](research/manuscript_hydrology/expanded_notebook/README.md) add the exact-hour Saint Helena comparison and fictional road-notice trade-offs to funding ledger checks. Two isolated in-process kernels reproduced identical results on 61 pinned files with negative input checks. Full model training, optimizer/browser integration, and a standalone Jupyter server remain open.
+
 | Item | Verified status now | Gate or next action |
 | --- | --- | --- |
 | Six chapters, review front/back matter and original methods | Drafted, integrated, rendered, and independently checked at supervisor-review scope. Private handoff includes editable Word and 33-page PDF, appendices A–D, 11 figures and 10 embedded numbered tables; T10 is a separate reviewer claim map. Nineteen displayed equations and 18 principal citations were checked. | Formal EUL format and language requirements, registered programme and supervisor details, author declarations and disclosure, and academic approval. Do not hold supervisor review for missing historic funds. |
