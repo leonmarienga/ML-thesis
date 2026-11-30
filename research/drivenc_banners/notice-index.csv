@@ -1,0 +1,13 @@
+id,notice_start,notice_end,pdf_pages,map_effective,clock,interpretation
+b01,2024-09-27,2024-09-27,1,2024-09-27,day,regional closure presumption
+b02,2024-09-28,2024-09-29,1-2,,day_range,nonemergency prohibited and interstate warnings
+b03,2024-09-30,2024-09-30,2,,day,unlisted closed roads and nonemergency prohibition
+b04,2024-10-01,2024-10-03,2,2024-10-02,day_range,reporting gaps and purpose restriction separate from named crossing blocks
+b05,2024-10-04,2024-10-04,3,2024-10-05,day,essential travel and missing road reports
+b06,2024-10-08,2024-10-08,3,,day,essential travel and interstate state-line closures
+b07,2024-10-10,2024-10-10,4,2024-10-10,day,essential travel and added long-truck warning
+b08,2024-10-18,2024-10-18,5,,day,geographically scoped interstate closures and traffic restrictions
+b09,2024-10-22,2024-10-22,5,,day,interstate closures and limited truck routes
+b10,2024-10-30,2024-10-30,5-6,,day,under or over 30 feet on flagged roads; exactly 30 unresolved
+b11,2024-12-11,2024-12-11,6,,same_day_unordered,I-40 closure and truck flags; text variant 1
+b12,2024-12-11,2024-12-11,6,,same_day_unordered,I-40 closure and truck flags; text variant 2

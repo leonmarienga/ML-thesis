@@ -1,0 +1,15 @@
+case,notice,edge,purpose,length_ft,physical,rule,decision
+unlisted_ordinary,b03,unlisted,ordinary,,unknown,blocked,blocked
+unlisted_relief,b03,unlisted,response,,unknown,unresolved,hold
+local_purpose,b04,unlisted,local,,unknown,passes_this_rule,hold
+ordinary_purpose,b04,unlisted,ordinary,,unknown,blocked,blocked
+i40_response,b04,i40_nc_to_tn,response,,closed,passes_this_rule,blocked
+i26_response,b04,i26_nc_to_tn,response,,closed,passes_this_rule,blocked
+flag_29,b10,truck_flag,ordinary,29,unknown,passes_this_rule,hold
+flag_30,b10,truck_flag,ordinary,30,unknown,unresolved,hold
+flag_31,b10,truck_flag,ordinary,31,unknown,excluded_by_banner,hold
+unknown_length,b10,truck_flag,ordinary,,unknown,unresolved,hold
+unflagged,b10,unlisted,ordinary,29,unknown,unresolved,hold
+both_versions_one,b11,truck_flag,ordinary,30,unknown,unresolved,hold
+both_versions_two,b12,truck_flag,ordinary,30,unknown,unresolved,hold
+future_or_unknown,b13,truck_flag,ordinary,29,unknown,unresolved,hold

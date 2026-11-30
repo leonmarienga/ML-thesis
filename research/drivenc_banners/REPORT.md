@@ -1,0 +1,13 @@
+# DriveNC Helene banner archive and road-evidence acceptance checks
+
+Source: [official NCDOT preserved banner collection](https://www.ncdot.gov/TIMS/Helene%20Special%20Alerts%20and%20Affected%20Areas%20Final_Gov_Stein.pdf). Physical edge state, source policy, and a teaching-only decision are separate fields. This extends the I-40 example without modifying the current viewer or review ZIP.
+
+The six-page 715,966-byte PDF retains 12 banner headings for September 27 through December 11, 2024. Archive SHA-256: `0661e8cfe53a9af78193e955f9b6958f572eedafd4e28b41020d05215d323c87`. Server last-modified March 27, 2025 is the PDF archive clock, not the time an original banner appeared. Preserve date or date range precision, the four explicitly labeled map effective dates, and both December 11 versions without claiming within-day order. A map-date caption is not a new banner or exact edge change.
+
+- The September 30 and October 1–3 text explicitly identifies possible missing closures because affected communities could not report; October 4 again identifies missing closed roads. Missing entries do not identify physically open edges and do not provide a missingness rate.
+- October 1–3 access is restricted by purpose; a fictional local or response trip can pass that rule without proving access on an unlisted road. The NC-to-TN I-40 and I-26 crossings are separately blocked regardless of allowed purpose. September 30 has a broader non-emergency prohibition; unnamed physical edges remain unknown.
+- The banner treatment of truck-flagged roads distinguishes vehicles under 30 feet and trucks over 30 feet. Neither exactly 30 feet nor missing dimensions clear this rule. A fictional 29-foot vehicle passes this flag alone, but other permissions, physical state and road class are not established. A fictional 31-foot truck is excluded by the banner and remains on hold in this demonstration; neither outcome implies permission or generic legal classification. Other vehicle, sign and segment restrictions are not waived.
+
+## Check
+
+Download the linked archive, confirm the byte length and SHA-256 and run `python -I verify_banners.py banners.pdf` with Poppler's pdftotext. The script independently extracts the 12 notice headings and verifies phrases on pages 2 and 5–6. The [14 fixtures](fixtures.csv) include known blocks, unknown physical state, purpose, 29/30/31-foot boundaries, missing measurements, an unknown notice and unranked same-day variants. Two runs reproduced the same [receipt](verification.json) with no inferred eligible edge. This is source-specific acceptance testing, not authenticated release timing or live routing. No alternative road, measured traffic, aid-delivery observation, or FY2025 FEMA outcome entered.
