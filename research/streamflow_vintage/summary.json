@@ -1,0 +1,34 @@
+{
+  "denham_bridge": {
+    "2019_document_discharge_cfs": "266000",
+    "2019_matches_api_date_and_value": true,
+    "day": "2016-08-14",
+    "gage": "07378500",
+    "provisional_to_current_delta_cms": "1727.33"
+  },
+  "results": {
+    "discharge": {
+      "coverage_by_status": {
+        "event_day_differs": 7,
+        "same_event_day": 9
+      },
+      "nonzero_same_day_deltas": {
+        "07378500": "61000",
+        "08012150": "-100"
+      }
+    },
+    "stage": {
+      "coverage_by_status": {
+        "event_day_differs": 4,
+        "nonunique_retained_no_comparison": 5,
+        "same_event_day": 7
+      },
+      "nonzero_same_day_deltas": {
+        "07375800": "-0.11",
+        "07375960": "-0.20"
+      }
+    }
+  },
+  "scope": "Document vintages versus current annual API peaks, only exact day differences quantified. No validation of first public availability.",
+  "sites": 16
+}

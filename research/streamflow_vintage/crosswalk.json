@@ -1,0 +1,185 @@
+{
+  "chunks": [
+    672,
+    30000
+  ],
+  "gages": {
+    "07375000": {
+      "count": 1,
+      "raw_archive_matches": [
+        {
+          "index": 1953716,
+          "reach_id": 18928210,
+          "streamflow_feature_chunk": 65
+        }
+      ],
+      "verified_current_nwps_agreement": null
+    },
+    "07375500": {
+      "count": 1,
+      "raw_archive_matches": [
+        {
+          "index": 1959056,
+          "reach_id": 18975529,
+          "streamflow_feature_chunk": 65
+        }
+      ],
+      "verified_current_nwps_agreement": null
+    },
+    "07375800": {
+      "count": 1,
+      "raw_archive_matches": [
+        {
+          "index": 2095951,
+          "reach_id": 20089222,
+          "streamflow_feature_chunk": 69
+        }
+      ],
+      "verified_current_nwps_agreement": null
+    },
+    "07375960": {
+      "count": 1,
+      "raw_archive_matches": [
+        {
+          "index": 2096283,
+          "reach_id": 20089890,
+          "streamflow_feature_chunk": 69
+        }
+      ],
+      "verified_current_nwps_agreement": null
+    },
+    "07376000": {
+      "count": 1,
+      "raw_archive_matches": [
+        {
+          "index": 2096518,
+          "reach_id": 20090368,
+          "streamflow_feature_chunk": 69
+        }
+      ],
+      "verified_current_nwps_agreement": null
+    },
+    "07376500": {
+      "count": 1,
+      "raw_archive_matches": [
+        {
+          "index": 2096509,
+          "reach_id": 20090348,
+          "streamflow_feature_chunk": 69
+        }
+      ],
+      "verified_current_nwps_agreement": null
+    },
+    "07377000": {
+      "count": 1,
+      "raw_archive_matches": [
+        {
+          "index": 1960262,
+          "reach_id": 18985872,
+          "streamflow_feature_chunk": 65
+        }
+      ],
+      "verified_current_nwps_agreement": null
+    },
+    "07377500": {
+      "count": 1,
+      "nwps_lid": "OLVL1",
+      "nwps_metadata_sha256": "ac2d430df24fdc5748e293a53bc3d80fa58ef7edfdfbbcfbe93007d112ae7bfb",
+      "nwps_metadata_url": "https://api.water.noaa.gov/nwps/v1/gauges/07377500",
+      "raw_archive_matches": [
+        {
+          "index": 1961255,
+          "reach_id": 18988724,
+          "streamflow_feature_chunk": 65
+        }
+      ],
+      "verified_current_nwps_agreement": true
+    },
+    "07378500": {
+      "count": 1,
+      "nwps_lid": "DENL1",
+      "nwps_metadata_sha256": "9779e96aec11b97d45c55c980dc5611112f47d39a24a9d4596a1569a87734cdf",
+      "nwps_metadata_url": "https://api.water.noaa.gov/nwps/v1/gauges/07378500",
+      "raw_archive_matches": [
+        {
+          "index": 1961598,
+          "reach_id": 18990204,
+          "streamflow_feature_chunk": 65
+        }
+      ],
+      "verified_current_nwps_agreement": true
+    },
+    "07380120": {
+      "count": 0,
+      "raw_archive_matches": [],
+      "verified_current_nwps_agreement": null
+    },
+    "07385765": {
+      "count": 0,
+      "raw_archive_matches": [],
+      "verified_current_nwps_agreement": null
+    },
+    "07385790": {
+      "count": 0,
+      "raw_archive_matches": [],
+      "verified_current_nwps_agreement": null
+    },
+    "07386880": {
+      "count": 0,
+      "raw_archive_matches": [],
+      "verified_current_nwps_agreement": null
+    },
+    "07386980": {
+      "count": 0,
+      "raw_archive_matches": [],
+      "verified_current_nwps_agreement": null
+    },
+    "08010000": {
+      "count": 1,
+      "raw_archive_matches": [
+        {
+          "index": 1587826,
+          "reach_id": 15140365,
+          "streamflow_feature_chunk": 52
+        }
+      ],
+      "verified_current_nwps_agreement": null
+    },
+    "08012150": {
+      "count": 0,
+      "raw_archive_matches": [],
+      "verified_current_nwps_agreement": null
+    }
+  },
+  "model": "NOAA NWM v3 retrospective WRF-Hydro",
+  "model_archive_strictly_not_forecast": true,
+  "nonunique_archive_matches": 0,
+  "numpy": "2.3.5",
+  "shape": [
+    385704,
+    2776734
+  ],
+  "source_inputs": {
+    ".zmetadata": {
+      "bytes": 14027,
+      "sha256": "88d9c32df2d869331011b0bfb89307937ab2380403760a87021409d07bb0ccb6",
+      "url": "https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/CONUS/zarr/chrtout.zarr/.zmetadata"
+    },
+    "feature_id": {
+      "bytes": 2892888,
+      "sha256": "85122e43b8c0031a783235437c8789badba8f80f08e5aae71af5d964ebd88284",
+      "url": "https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/CONUS/zarr/chrtout.zarr/feature_id/0"
+    },
+    "gage_id": {
+      "bytes": 67678,
+      "sha256": "5274e890fa31839ca379bb86df2a44ab21a517c6931029f3902fe69a2a741d24",
+      "url": "https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/CONUS/zarr/chrtout.zarr/gage_id/0"
+    }
+  },
+  "streamflow_values_read": 0,
+  "time_calendar": "proleptic_gregorian",
+  "time_units": "hours since 1979-02-01T01:00:00",
+  "unique_archive_matches": 10,
+  "unmatched": 6,
+  "zstandard": "0.25.0"
+}
