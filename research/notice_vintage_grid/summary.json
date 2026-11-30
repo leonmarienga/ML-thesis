@@ -1,0 +1,287 @@
+{
+  "all": {
+    "fresh_report_class": {
+      "dispatch": 72,
+      "dispatch_rate": 0.125,
+      "eligible": 144,
+      "false_dispatch": 18,
+      "false_dispatch_rate": 0.041667,
+      "missed_eligible": 90,
+      "missed_eligible_rate": 0.625,
+      "slots": 576,
+      "true_eligible_dispatch": 54
+    },
+    "oracle": {
+      "dispatch": 144,
+      "dispatch_rate": 0.25,
+      "eligible": 144,
+      "false_dispatch": 0,
+      "false_dispatch_rate": 0.0,
+      "missed_eligible": 0,
+      "missed_eligible_rate": 0.0,
+      "slots": 576,
+      "true_eligible_dispatch": 144
+    },
+    "plan_binary": {
+      "dispatch": 332,
+      "dispatch_rate": 0.576389,
+      "eligible": 144,
+      "false_dispatch": 200,
+      "false_dispatch_rate": 0.462963,
+      "missed_eligible": 12,
+      "missed_eligible_rate": 0.083333,
+      "slots": 576,
+      "true_eligible_dispatch": 132
+    },
+    "plan_class": {
+      "dispatch": 166,
+      "dispatch_rate": 0.288194,
+      "eligible": 144,
+      "false_dispatch": 34,
+      "false_dispatch_rate": 0.078704,
+      "missed_eligible": 12,
+      "missed_eligible_rate": 0.083333,
+      "slots": 576,
+      "true_eligible_dispatch": 132
+    },
+    "report_class": {
+      "dispatch": 126,
+      "dispatch_rate": 0.21875,
+      "eligible": 144,
+      "false_dispatch": 18,
+      "false_dispatch_rate": 0.041667,
+      "missed_eligible": 36,
+      "missed_eligible_rate": 0.25,
+      "slots": 576,
+      "true_eligible_dispatch": 108
+    }
+  },
+  "delay_0": {
+    "fresh_report_class": {
+      "dispatch": 36,
+      "dispatch_rate": 0.125,
+      "eligible": 72,
+      "false_dispatch": 0,
+      "false_dispatch_rate": 0.0,
+      "missed_eligible": 36,
+      "missed_eligible_rate": 0.5,
+      "slots": 288,
+      "true_eligible_dispatch": 36
+    },
+    "oracle": {
+      "dispatch": 72,
+      "dispatch_rate": 0.25,
+      "eligible": 72,
+      "false_dispatch": 0,
+      "false_dispatch_rate": 0.0,
+      "missed_eligible": 0,
+      "missed_eligible_rate": 0.0,
+      "slots": 288,
+      "true_eligible_dispatch": 72
+    },
+    "plan_binary": {
+      "dispatch": 160,
+      "dispatch_rate": 0.555556,
+      "eligible": 72,
+      "false_dispatch": 88,
+      "false_dispatch_rate": 0.407407,
+      "missed_eligible": 0,
+      "missed_eligible_rate": 0.0,
+      "slots": 288,
+      "true_eligible_dispatch": 72
+    },
+    "plan_class": {
+      "dispatch": 80,
+      "dispatch_rate": 0.277778,
+      "eligible": 72,
+      "false_dispatch": 8,
+      "false_dispatch_rate": 0.037037,
+      "missed_eligible": 0,
+      "missed_eligible_rate": 0.0,
+      "slots": 288,
+      "true_eligible_dispatch": 72
+    },
+    "report_class": {
+      "dispatch": 72,
+      "dispatch_rate": 0.25,
+      "eligible": 72,
+      "false_dispatch": 0,
+      "false_dispatch_rate": 0.0,
+      "missed_eligible": 0,
+      "missed_eligible_rate": 0.0,
+      "slots": 288,
+      "true_eligible_dispatch": 72
+    }
+  },
+  "delay_2": {
+    "fresh_report_class": {
+      "dispatch": 36,
+      "dispatch_rate": 0.125,
+      "eligible": 72,
+      "false_dispatch": 18,
+      "false_dispatch_rate": 0.083333,
+      "missed_eligible": 54,
+      "missed_eligible_rate": 0.75,
+      "slots": 288,
+      "true_eligible_dispatch": 18
+    },
+    "oracle": {
+      "dispatch": 72,
+      "dispatch_rate": 0.25,
+      "eligible": 72,
+      "false_dispatch": 0,
+      "false_dispatch_rate": 0.0,
+      "missed_eligible": 0,
+      "missed_eligible_rate": 0.0,
+      "slots": 288,
+      "true_eligible_dispatch": 72
+    },
+    "plan_binary": {
+      "dispatch": 172,
+      "dispatch_rate": 0.597222,
+      "eligible": 72,
+      "false_dispatch": 112,
+      "false_dispatch_rate": 0.518519,
+      "missed_eligible": 12,
+      "missed_eligible_rate": 0.166667,
+      "slots": 288,
+      "true_eligible_dispatch": 60
+    },
+    "plan_class": {
+      "dispatch": 86,
+      "dispatch_rate": 0.298611,
+      "eligible": 72,
+      "false_dispatch": 26,
+      "false_dispatch_rate": 0.12037,
+      "missed_eligible": 12,
+      "missed_eligible_rate": 0.166667,
+      "slots": 288,
+      "true_eligible_dispatch": 60
+    },
+    "report_class": {
+      "dispatch": 54,
+      "dispatch_rate": 0.1875,
+      "eligible": 72,
+      "false_dispatch": 18,
+      "false_dispatch_rate": 0.083333,
+      "missed_eligible": 36,
+      "missed_eligible_rate": 0.5,
+      "slots": 288,
+      "true_eligible_dispatch": 36
+    }
+  },
+  "standard": {
+    "fresh_report_class": {
+      "dispatch": 72,
+      "dispatch_rate": 0.25,
+      "eligible": 144,
+      "false_dispatch": 18,
+      "false_dispatch_rate": 0.125,
+      "missed_eligible": 90,
+      "missed_eligible_rate": 0.625,
+      "slots": 288,
+      "true_eligible_dispatch": 54
+    },
+    "oracle": {
+      "dispatch": 144,
+      "dispatch_rate": 0.5,
+      "eligible": 144,
+      "false_dispatch": 0,
+      "false_dispatch_rate": 0.0,
+      "missed_eligible": 0,
+      "missed_eligible_rate": 0.0,
+      "slots": 288,
+      "true_eligible_dispatch": 144
+    },
+    "plan_binary": {
+      "dispatch": 166,
+      "dispatch_rate": 0.576389,
+      "eligible": 144,
+      "false_dispatch": 34,
+      "false_dispatch_rate": 0.236111,
+      "missed_eligible": 12,
+      "missed_eligible_rate": 0.083333,
+      "slots": 288,
+      "true_eligible_dispatch": 132
+    },
+    "plan_class": {
+      "dispatch": 166,
+      "dispatch_rate": 0.576389,
+      "eligible": 144,
+      "false_dispatch": 34,
+      "false_dispatch_rate": 0.236111,
+      "missed_eligible": 12,
+      "missed_eligible_rate": 0.083333,
+      "slots": 288,
+      "true_eligible_dispatch": 132
+    },
+    "report_class": {
+      "dispatch": 126,
+      "dispatch_rate": 0.4375,
+      "eligible": 144,
+      "false_dispatch": 18,
+      "false_dispatch_rate": 0.125,
+      "missed_eligible": 36,
+      "missed_eligible_rate": 0.25,
+      "slots": 288,
+      "true_eligible_dispatch": 108
+    }
+  },
+  "wide": {
+    "fresh_report_class": {
+      "dispatch": 0,
+      "dispatch_rate": 0.0,
+      "eligible": 0,
+      "false_dispatch": 0,
+      "false_dispatch_rate": 0.0,
+      "missed_eligible": 0,
+      "missed_eligible_rate": null,
+      "slots": 288,
+      "true_eligible_dispatch": 0
+    },
+    "oracle": {
+      "dispatch": 0,
+      "dispatch_rate": 0.0,
+      "eligible": 0,
+      "false_dispatch": 0,
+      "false_dispatch_rate": 0.0,
+      "missed_eligible": 0,
+      "missed_eligible_rate": null,
+      "slots": 288,
+      "true_eligible_dispatch": 0
+    },
+    "plan_binary": {
+      "dispatch": 166,
+      "dispatch_rate": 0.576389,
+      "eligible": 0,
+      "false_dispatch": 166,
+      "false_dispatch_rate": 0.576389,
+      "missed_eligible": 0,
+      "missed_eligible_rate": null,
+      "slots": 288,
+      "true_eligible_dispatch": 0
+    },
+    "plan_class": {
+      "dispatch": 0,
+      "dispatch_rate": 0.0,
+      "eligible": 0,
+      "false_dispatch": 0,
+      "false_dispatch_rate": 0.0,
+      "missed_eligible": 0,
+      "missed_eligible_rate": null,
+      "slots": 288,
+      "true_eligible_dispatch": 0
+    },
+    "report_class": {
+      "dispatch": 0,
+      "dispatch_rate": 0.0,
+      "eligible": 0,
+      "false_dispatch": 0,
+      "false_dispatch_rate": 0.0,
+      "missed_eligible": 0,
+      "missed_eligible_rate": null,
+      "slots": 288,
+      "true_eligible_dispatch": 0
+    }
+  }
+}
