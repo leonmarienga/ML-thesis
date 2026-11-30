@@ -1,0 +1,13 @@
+CONSOLIDATED THESIS RESEARCH EDITION
+Leon Marienga | 30 November 2026 | For academic review
+
+Open Consolidated_Research_Edition.pdf to read or the matching DOCX to comment.
+The six chapters include the historical six-band benchmark, chronological alternatives, archived physical evidence, simulated logistics, and limits on operational claims. Tables T21–T22 document the new discharge and limited-confirmation sensitivity results. The files are not an EUL submission and do not imply supervisor approval.
+
+Open viewer-i40.html locally for the offline routing demonstration. This is the same tested viewer as in the Hydrology and Logistics Review Edition. It illustrates evidence and class eligibility for fictional vehicles, not live access or proven delivery benefit.
+
+The notebook checks archived funding, Saint Helena discharge and fictional road-notice results. Its 61 required evidence and bootstrap files are included under evidence/. With Python 3.12 and the versions in notebook/observed-python312.constraints, run from this extracted folder:
+
+python -I -Xfrozen_modules=off notebook/run_notebook.py notebook/Thesis_Archive_Reproduction.ipynb evidence Archive_Replayed.ipynb
+
+The executed reference notebook is included. Running requires a compatible kernel environment; network access is not needed after installing it. This is not a training notebook, full Jupyter server test or optimizer reproduction. The newer HADS and route-confirmation receipts are linked in the manuscript. No FY2025 outcome records are included.

@@ -16,6 +16,8 @@
 
 **Saint Helena observation-clock feasibility:** [Raw NOAA HADS archive audit](research/streamflow_vintage/hads_clock/REPORT.md) found 192 quarter-hour stage observations with separate WMO headings, but no discharge and no authenticated receipt. Stage-only feasibility, no new forecast score or model change.
 
+**Consolidated academic review candidate:** [Verified build and packaged scope](research/manuscript_hydrology/consolidated/REPORT.md). Six chapters, 40-page A4 PDF, editable Word, unchanged offline viewer, and expanded archive notebook with all 61 allowlisted inputs included. Package rehearsed from fresh extraction; reserved for the next scheduled handoff. Not formal submission or full retraining.
+
 | Item | Verified status now | Gate or next action |
 | --- | --- | --- |
 | Six chapters, review front/back matter and original methods | Drafted, integrated, rendered, and independently checked at supervisor-review scope. Private handoff includes editable Word and 33-page PDF, appendices A–D, 11 figures and 10 embedded numbered tables; T10 is a separate reviewer claim map. Nineteen displayed equations and 18 principal citations were checked. | Formal EUL format and language requirements, registered programme and supervisor details, author declarations and disclosure, and academic approval. Do not hold supervisor review for missing historic funds. |

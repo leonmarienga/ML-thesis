@@ -1,0 +1,134 @@
+"""Build the exact optional manuscript as editable DOCX with local review styling."""
+import argparse
+import os
+from pathlib import Path
+import re
+import subprocess
+import tempfile
+from urllib.parse import quote
+import hashlib
+import json
+
+from docx import Document
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.shared import Inches, Pt, RGBColor
+
+SOURCE = "a06c1911ee586abbede96d258e1123c6f12ca370d8e6d513446dc62924db1ea3"
+REF = "38db2e465d025232c2841cda2473570e70cb4283"
+ED = Path("research/followup_20261128/manuscript_integrated_arrival/edition")
+REMOTE = "https://github.com/leonmarienga/ML-thesis/blob/"+REF+"/"
+DIALECT = "markdown-tex_math_dollars+tex_math_single_backslash+gfm_auto_identifiers-implicit_figures"
+TITLE_FILTER = """function Header(h)
+if h.level == 1 then
+return pandoc.Div({pandoc.Para(h.content)},pandoc.Attr('',{},{{'custom-style','Title'}}))
+end
+return h end
+"""
+
+
+def require(ok,msg):
+    if not ok: raise ValueError(msg)
+
+
+def style(base):
+    d=Document(base)
+    for s in d.sections:
+        s.page_width=Inches(8.27);s.page_height=Inches(11.69)
+        s.top_margin=Inches(.83);s.bottom_margin=Inches(.75)
+        s.left_margin=Inches(.94);s.right_margin=Inches(.86)
+        s.header_distance=Inches(.37);s.footer_distance=Inches(.36)
+    for n in ('Normal','Body Text','First Paragraph','Compact','Caption','Image Caption',
+              'Table Caption','Title','Subtitle','Heading 1','Heading 2','Heading 3','Heading 4'):
+        if n not in d.styles: continue
+        s=d.styles[n];s.font.name='Liberation Serif'
+        s.font.color.rgb=RGBColor(0,0,0) if n=="Title" else RGBColor(0x19,0x22,0x30)
+        s.font.size=Pt({'Title':22,'Subtitle':12,'Heading 1':18,'Heading 2':16,'Heading 3':12,'Heading 4':11,
+                        'Caption':10,'Image Caption':10,'Table Caption':10,'Compact':10}.get(n,11))
+        p=s.paragraph_format
+        p.space_before=Pt(10 if n.startswith('Heading') else 0)
+        p.space_after=Pt(5 if n!='Compact' else 2)
+        p.line_spacing=1.12 if n in ('Normal','Body Text','First Paragraph') else 1.05
+        if n in ('Title','Subtitle') or n.startswith('Heading'):p.keep_with_next=True
+        if n=="Title":
+            pPr=s._element.find(qn("w:pPr"))
+            for border in pPr.findall(qn("w:pBdr")):
+                pPr.remove(border)
+    d.save(base)
+
+
+def build(root,out):
+    ed=root/ED
+    source=ed/"THESIS_CONSOLIDATED_RESEARCH_EDITION.md"
+    raw=source.read_bytes()
+    require(hashlib.sha256(raw).hexdigest()==SOURCE,"Source identity mismatch")
+    src=raw.decode()
+    # Allow line breaks between, not inside, dollar values in the narrow T19 cell.
+    run_on="$30.118M/$30.689M/$88.095M/$86.683M"
+    require(src.count(run_on)==1,"T19 display token changed")
+    src=src.replace(run_on,run_on.replace("/"," / "),1)
+    with tempfile.TemporaryDirectory() as t:
+        d=Path(t)
+        factors={"svg_converted":0,"local_evidence_links_pinned":0}
+        def link(m):
+            u=m[2]; p,_,fragment=u.partition("#")
+            orig=(ed/p).resolve()
+            require(root in orig.parents and orig.is_file(),"Missing or unsafe resource: "+p)
+            if m[1]=="!":
+                dest=d/orig.name
+                if p.endswith(".svg"):
+                    dest=dest.with_suffix(".png")
+                    run=subprocess.run(["inkscape","--export-area-page","--export-width=2200",
+                        "--export-filename",str(dest),str(orig)],capture_output=True)
+                    require(run.returncode==0 and dest.stat().st_size>0,"Inkscape figure conversion: "+p)
+                    factors["svg_converted"]+=1
+                else:
+                    dest.write_bytes(orig.read_bytes())
+                return m[0].replace(u,dest.name)
+            factors["local_evidence_links_pinned"]+=1
+            target=REMOTE+quote(orig.relative_to(root).as_posix(),safe="/")+("#"+fragment if fragment else "")
+            return m[0].replace("]("+u,"]("+target)
+        src=re.sub(r"(!?)\[[^\]\n]*\]\((?!https?://|#)([^)]+)\)",link,src)
+        require(factors=={"svg_converted":9,"local_evidence_links_pinned":23},"Unexpected resource counts: "+str(factors))
+        (d/"source.md").write_text(src)
+        (d/"layout.lua").write_text(TITLE_FILTER)
+        default=subprocess.run(["pandoc","--print-default-data-file","reference.docx"],stdout=subprocess.PIPE,check=True)
+        reference=d/"reference.docx"
+        reference.write_bytes(default.stdout)
+        style(reference)
+        ans=subprocess.run(["pandoc","-f",DIALECT,"-t","docx","--reference-doc="+str(reference),
+                    "--lua-filter=layout.lua","source.md","-o","pandoc.docx"],cwd=d,capture_output=True,check=True)
+        require(not ans.stderr.strip(),ans.stderr.decode())
+        doc=Document(d/"pandoc.docx")
+        for para in doc.paragraphs:
+            if re.match(r"^(?:Chapter [136]|Appendix K)\b",para.text) and para.style.name=="Heading 2":
+                para.paragraph_format.page_break_before=True
+            if para.text.startswith(("Table ","Figure ")) and len(para.text)<1200:
+                para.paragraph_format.keep_with_next=para.text.startswith("Table ")
+        for table in doc.tables:
+            trPr=table.rows[0]._tr.get_or_add_trPr()
+            if trPr.find(qn("w:tblHeader")) is None:
+                trPr.append(OxmlElement("w:tblHeader"))
+            for row in table.rows:
+                row._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
+        for section in doc.sections:
+            footer=section.footer.paragraphs[0]
+            footer.alignment=2
+            f=OxmlElement("w:fldSimple")
+            f.set(qn("w:instr"),"PAGE")
+            footer._p.append(f)
+        require(len(doc.tables)==21 and len(doc.inline_shapes)==11 and doc.paragraphs[0].style.name=="Title","Unexpected Word structure")
+        doc.core_properties.author="Leon Marienga"
+        doc.core_properties.title=doc.paragraphs[0].text
+        doc.core_properties.subject="Consolidated research edition, not institutional submission"
+        doc.save(out)
+    print(json.dumps({**factors,"tables":21,"figures":11,"source_sha256":SOURCE,"remote_evidence_commit":REF},
+                     sort_keys=True,indent=2))
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("repo",type=Path)
+    p.add_argument("out",type=Path)
+    x=p.parse_args()
+    build(x.repo.resolve(),x.out.resolve())
