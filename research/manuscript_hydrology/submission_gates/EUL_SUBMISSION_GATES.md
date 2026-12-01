@@ -1,6 +1,6 @@
 # European University of Lefke submission gates
 
-**Checked 30 November 2026.** This records the public rules that can be verified for the Computer Engineering MSc and the specific gaps in the consolidated review copy. It is not an official checklist, a submission, a determination of ethics status, or confirmation of any student's record.
+**Public rules checked 30 November 2026; handoff questions refined 1 December 2026.** This records the public rules that can be verified for the Computer Engineering MSc and the specific gaps in the consolidated review copy. It is not an official checklist, a submission, a determination of ethics status, or confirmation of any student's record.
 
 ## What the university sources establish
 
@@ -11,6 +11,19 @@
 - The [EUL research ethics committee](https://www.eul.edu.tr/en/university-research-publication-ethics-committee/) handles ethics and data-protection review. The [Ethics Directive, item 2](https://www.eul.edu.tr/wp-content/uploads/2025/09/EUL-ETHICS-DIRECTIVE.pdf#page=2) describes field-specific prior-authorization review when required. No human-participant recruitment or experiment is part of the delivered evidence. Ask the supervisor to confirm whether a formal determination is needed for the archive/simulation scope and obtain an applicable determination **before** any prospective recruitment or use of participant data.
 
 A current official Word thesis template, detailed format manual and graduate submission packet were not located in the public programme, institute, regulations, handbook or public quality-assurance pages checked. This is a search limitation, not evidence no template exists. Do not adopt a third-party overview or an old thesis as the official template.
+
+## Questions to resolve with the current Institute packet
+
+A [third-party copy titled Thesis Directive 08-12-2021](https://www.scribd.com/document/616795810/Thesis-Directive-08-12-2021) displays an EUL Graduate Institute heading. The filename does not authenticate an effective date or revision. No matching current university-hosted manual or editable template was located on 1 December 2026. Its provisions below are leads for questions, not rules to apply to the review copy.
+
+| Ask for written confirmation | Why the question matters |
+| --- | --- |
+| Template identification and exact current format | Request the editable English Computer Engineering MSc template and dated instructions for the cover, page setup, preface and lists, approval and originality pages, and Roman/Arabic pagination. The historical articles 3–9 describe these separately. |
+| Turkish summary: document, deposit, or both? | The historical front-matter list names an abstract, while article 17 mentions summaries in both languages for deposit. That does not establish a Turkish front-matter requirement. Ask about placement, separate files, keywords and length. |
+| Citation, caption and declaration rules | The historical articles 13 and 16 point to author–year citations and chapter-based figure and table numbering. Request the applicable style, any signed originality page, approved AI disclosure language and official similarity workflow. Do not assume the public availability of similarity software establishes a procedure or threshold. |
+| Defence application and post-defence deposit | Ask separately for pre-defence copies/forms and the filing deadline, then post-defence copies, signatures, binding and electronic channel. The historical article 17 describes five bound and signed copies and CD files, whereas the university-hosted master's regulation article 20 lists three bound copies after examination. Do not order printing or prepare a CD from the historical copy. |
+
+The [official programme page](https://www.eul.edu.tr/en/academic/institue-of-graduate-studies-and-research/graduate-programs/computer-engineering-graduate-program/) lists the Institute contact. Request one current packet through the author or supervisor at institutional handoff rather than sending separate queries. If an example is useful, the [library's circulation policy](https://www.eul.edu.tr/en/life-in-eul/services/library/) excludes theses from checkout; ask about on-site consultation only if needed. An example is not a substitute for the current policy. No contact, printing, formal formatting pass or submission has been made.
 
 ## Decision and evidence matrix
 
@@ -31,7 +44,7 @@ A current official Word thesis template, detailed format manual and graduate sub
 
 ## Review-copy evidence
 
-The companion [front-matter inventory](front-matter.json) is bound to DOCX SHA-256 `cbe0272e921a7f3dde46e7a4b16c59b7bbe909697bdd04bc905048e06fad86ba`. It checks exact standalone headings only. A missing heading is not itself proof that EUL requires it, and a present heading is not proof of compliance. Reproduce with:
+The companion [front-matter inventory](front-matter.json) for the earlier consolidated review edition is bound to DOCX SHA-256 `cbe0272e921a7f3dde46e7a4b16c59b7bbe909697bdd04bc905048e06fad86ba`. It checks exact standalone headings only. A missing heading is not itself proof that EUL requires it, and a present heading is not proof of compliance. Reproduce with:
 
 ```bash
 python -I -S audit_front_matter.py /path/to/Consolidated_Research_Edition.docx | cmp - front-matter.json
