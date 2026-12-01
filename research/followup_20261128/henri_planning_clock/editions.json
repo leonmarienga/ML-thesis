@@ -1,0 +1,46 @@
+{
+  "storm_id": "AL082021",
+  "source_note": "Manually transcribed timing labels and planning totals from public federal archives. Source PDFs were not downloaded or hashed in this audit.",
+  "editions": [
+    {
+      "advisory": 18,
+      "nhc_url": "https://www.nhc.noaa.gov/archive/2021/al08/al082021.fstadv.018.shtml",
+      "nhc_issue_utc": "2021-08-20T09:00:00Z",
+      "usace_url": "https://www.usace.army.mil/Portals/2/docs/Emergency%20Ops/Disaster%20Impact%20Models/Current%20Season/2021/Henri_Adv_18.pdf",
+      "clock_dc": "2021-08-20T09:02:47-04:00",
+      "clock_chicago": "2021-08-20T08:02:47-05:00",
+      "clock_la": "2021-08-20T06:02:47-07:00",
+      "updated_label_chicago_minute": "2021-08-20T08:02-05:00",
+      "first_available_utc": null,
+      "mission_summary_page": 13,
+      "planning_counties": 29,
+      "planning_population": 12788019,
+      "planning_debris_cubic_yards": 1560473,
+      "planning_estimated_roofs": 6242
+    },
+    {
+      "advisory": 20,
+      "nhc_url": "https://www.nhc.noaa.gov/archive/2021/al08/al082021.fstadv.020.shtml",
+      "nhc_issue_utc": "2021-08-20T21:00:00Z",
+      "usace_url": "https://www.usace.army.mil/Portals/2/docs/Emergency%20Ops/Disaster%20Impact%20Models/Current%20Season/2021/Henri_Adv_20.pdf",
+      "clock_dc": "2021-08-20T18:19:17-04:00",
+      "clock_chicago": "2021-08-20T17:19:17-05:00",
+      "clock_la": "2021-08-20T15:19:17-07:00",
+      "updated_label_chicago_minute": "2021-08-20T17:19-05:00",
+      "first_available_utc": null,
+      "mission_summary_page": 11,
+      "planning_counties": 37,
+      "planning_population": 19567518,
+      "planning_debris_cubic_yards": 1759901,
+      "planning_estimated_roofs": 4388
+    }
+  ],
+  "teaching_cutoffs_utc": [
+    "2021-08-20T08:30:00Z",
+    "2021-08-20T09:30:00Z",
+    "2021-08-20T13:03:00Z",
+    "2021-08-20T21:30:00Z",
+    "2021-08-20T22:20:00Z",
+    "2021-08-21T00:00:00Z"
+  ]
+}
