@@ -20,6 +20,8 @@
 
 **Saint Helena hourly stage bulletins:** [Bounded RVFRN acquisition and clock gate](research/streamflow_vintage/rvf_bulletin/REPORT.md) decoded 545 authentic numeric stage forecasts from five overlapping issues. SHEF creation and graphical posting labels agree where matched; display and heading times are later. Same episode, no scoring, datum or user-receipt certification.
 
+**Saint Helena observed-stage reference:** [Datum and vintage witness](research/streamflow_vintage/shec1_datum/REPORT.md) found exact NAVD88-minus-approved local stage of 191.33 ft and HADS-minus-approved stage of 0.07 ft across 18 pre-bulletin timestamps; no archived forecast datum, future transfer rule or actual receipt certified.
+
 **Saint Helena observation-clock feasibility:** [Raw NOAA HADS archive audit](research/streamflow_vintage/hads_clock/REPORT.md) found 192 quarter-hour stage observations with separate WMO headings, but no discharge and no authenticated receipt. Stage-only feasibility, no new forecast score or model change.
 
 **Consolidated academic review candidate:** [Verified build and packaged scope](research/manuscript_hydrology/consolidated/REPORT.md). Six chapters, 40-page A4 PDF, editable Word, unchanged offline viewer, and expanded archive notebook with all 61 allowlisted inputs included. Package rehearsed from fresh extraction; reserved for the next scheduled handoff. Not formal submission or full retraining.

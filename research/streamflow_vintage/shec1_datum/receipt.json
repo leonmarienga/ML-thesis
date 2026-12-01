@@ -1,0 +1,210 @@
+{
+  "first_receipt_certified": false,
+  "forecast_scores": 0,
+  "hads_minus_approved_stage": {
+    "0.07": 18
+  },
+  "issue_vintage_datum_certified": false,
+  "navd88_minus_approved_stage": {
+    "191.33": 18
+  },
+  "navd88_series": "f27417fb152b444dbb05d38bc1bf95d3",
+  "nwps_datums": {
+    "horizontal": {
+      "value": []
+    },
+    "notes": {
+      "value": []
+    },
+    "vertical": {
+      "value": []
+    }
+  },
+  "nwps_zero_datum": null,
+  "physical_episode_count": 1,
+  "rows": [
+    {
+      "approved_navd88_ft": "195.56",
+      "approved_stage_ft": "4.23",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "4.30",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T11:45:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "195.66",
+      "approved_stage_ft": "4.33",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "4.40",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T12:00:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "195.76",
+      "approved_stage_ft": "4.43",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "4.50",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T12:15:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "195.85",
+      "approved_stage_ft": "4.52",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "4.59",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T12:30:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "195.95",
+      "approved_stage_ft": "4.62",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "4.69",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T12:45:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "196.03",
+      "approved_stage_ft": "4.70",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "4.77",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T13:00:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "196.13",
+      "approved_stage_ft": "4.80",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "4.87",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T13:15:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "196.25",
+      "approved_stage_ft": "4.92",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "4.99",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T13:30:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "196.34",
+      "approved_stage_ft": "5.01",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "5.08",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T13:45:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "196.45",
+      "approved_stage_ft": "5.12",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "5.19",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T14:00:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "196.63",
+      "approved_stage_ft": "5.30",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "5.37",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T14:15:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "196.79",
+      "approved_stage_ft": "5.46",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "5.53",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T14:30:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "196.99",
+      "approved_stage_ft": "5.66",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "5.73",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T14:45:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "197.22",
+      "approved_stage_ft": "5.89",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "5.96",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T15:00:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "197.45",
+      "approved_stage_ft": "6.12",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "6.19",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T15:15:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "197.72",
+      "approved_stage_ft": "6.39",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "6.46",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T15:30:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "197.99",
+      "approved_stage_ft": "6.66",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "6.73",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T15:45:00+00:00"
+    },
+    {
+      "approved_navd88_ft": "198.22",
+      "approved_stage_ft": "6.89",
+      "elevation_last_modified": "2026-11-06T22:35:04.446618+00:00",
+      "hads_minus_approved_stage_ft": "0.07",
+      "hads_stage_ft": "6.96",
+      "navd88_minus_approved_stage_ft": "191.33",
+      "stage_last_modified": "2025-08-13T08:36:38.461608+00:00",
+      "time": "2024-02-04T16:00:00+00:00"
+    }
+  ],
+  "stage_series": "ff7f21286d3642fe9c4079bbb14c837d",
+  "usgs_altitude": 191.33,
+  "usgs_vertical_datum": "NAVD88"
+}
