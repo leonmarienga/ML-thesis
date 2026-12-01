@@ -18,6 +18,8 @@
 
 **Saint Helena provider posting clock:** [Archived graphical RVF audit](research/streamflow_vintage/rvf_clock/REPORT.md) separates 12:00 nominal bucket, 16:05 provider posting label and the verification image built five days later. Matching HADS clock remains heading-only; the result is one previously examined episode and does not certify CSV issuance, numeric forecasts, first user receipt or funding outcomes.
 
+**Saint Helena hourly stage bulletins:** [Bounded RVFRN acquisition and clock gate](research/streamflow_vintage/rvf_bulletin/REPORT.md) decoded 545 authentic numeric stage forecasts from five overlapping issues. SHEF creation and graphical posting labels agree where matched; display and heading times are later. Same episode, no scoring, datum or user-receipt certification.
+
 **Saint Helena observation-clock feasibility:** [Raw NOAA HADS archive audit](research/streamflow_vintage/hads_clock/REPORT.md) found 192 quarter-hour stage observations with separate WMO headings, but no discharge and no authenticated receipt. Stage-only feasibility, no new forecast score or model change.
 
 **Consolidated academic review candidate:** [Verified build and packaged scope](research/manuscript_hydrology/consolidated/REPORT.md). Six chapters, 40-page A4 PDF, editable Word, unchanged offline viewer, and expanded archive notebook with all 61 allowlisted inputs included. Package rehearsed from fresh extraction; reserved for the next scheduled handoff. Not formal submission or full retraining.

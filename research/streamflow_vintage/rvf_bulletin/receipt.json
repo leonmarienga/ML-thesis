@@ -1,0 +1,67 @@
+{
+  "bulletin_count": 5,
+  "decoded_csv_sha256": "b61d3a6b8a1b899dc0e767c0c5874e3928bf7fec0828b9f123c751f2ac3cf7ac",
+  "graphical_receipt_sha256": "49dbc4a2a118dcf27986e167bcd6202a8898bd5d6a930cf538313f1a642cbddf",
+  "iem_zip_sha256": "1ae51bc7c9e608365749669375605aa08202eef293774b2ee787662276341023",
+  "receipt_proved": false,
+  "records": [
+    {
+      "bulletin_display_utc": "2024-02-04T16:09:00+00:00",
+      "first_valid_utc": "2024-02-04T17:00:00+00:00",
+      "graphic_posted_label_matches_shef_creation": "2024-02-04-12",
+      "last_valid_utc": "2024-02-09T12:00:00+00:00",
+      "member": "RVFRN _202402041609.txt",
+      "sha256": "1cdee2cb01f6fd15db3e3e7c235b9040dd72b5a5b363174140ea0410596f3d55",
+      "shef_created_utc": "2024-02-04T16:05:00+00:00",
+      "stage_values": 116,
+      "wmo_heading_utc": "2024-02-04T16:10:00+00:00"
+    },
+    {
+      "bulletin_display_utc": "2024-02-04T21:26:00+00:00",
+      "first_valid_utc": "2024-02-04T22:00:00+00:00",
+      "graphic_posted_label_matches_shef_creation": "2024-02-04-18",
+      "last_valid_utc": "2024-02-09T12:00:00+00:00",
+      "member": "RVFRN _202402042126.txt",
+      "sha256": "cc70cda2b08bcee4498c0b35346410cc9dc4a066bd8c9359441bc39bb2656f41",
+      "shef_created_utc": "2024-02-04T21:18:00+00:00",
+      "stage_values": 111,
+      "wmo_heading_utc": "2024-02-04T21:27:00+00:00"
+    },
+    {
+      "bulletin_display_utc": "2024-02-05T03:47:00+00:00",
+      "first_valid_utc": "2024-02-05T04:00:00+00:00",
+      "graphic_posted_label_matches_shef_creation": null,
+      "last_valid_utc": "2024-02-09T12:00:00+00:00",
+      "member": "RVFRN _202402050347.txt",
+      "sha256": "4e87d4af5a9e33c57af43f4086d84d3897a592fc9ca8324320da0c435b3f1b2e",
+      "shef_created_utc": "2024-02-05T03:26:00+00:00",
+      "stage_values": 105,
+      "wmo_heading_utc": "2024-02-05T03:48:00+00:00"
+    },
+    {
+      "bulletin_display_utc": "2024-02-05T10:40:00+00:00",
+      "first_valid_utc": "2024-02-05T11:00:00+00:00",
+      "graphic_posted_label_matches_shef_creation": null,
+      "last_valid_utc": "2024-02-09T12:00:00+00:00",
+      "member": "RVFRN _202402051040.txt",
+      "sha256": "0c61947e7f8782e936416c7b01793f393c8ef027f79b2a3ce88667bc962231ae",
+      "shef_created_utc": "2024-02-05T10:31:00+00:00",
+      "stage_values": 98,
+      "wmo_heading_utc": "2024-02-05T10:40:00+00:00"
+    },
+    {
+      "bulletin_display_utc": "2024-02-05T17:07:00+00:00",
+      "first_valid_utc": "2024-02-05T18:00:00+00:00",
+      "graphic_posted_label_matches_shef_creation": "2024-02-05-12",
+      "last_valid_utc": "2024-02-10T12:00:00+00:00",
+      "member": "RVFRN _202402051707.txt",
+      "sha256": "f564bd6df8298d512828549a68ff31608a8b96d87aec7fe233bdf56646108cbe",
+      "shef_created_utc": "2024-02-05T17:02:00+00:00",
+      "stage_values": 115,
+      "wmo_heading_utc": "2024-02-05T17:07:00+00:00"
+    }
+  ],
+  "stage_values": 545,
+  "station": "SHEC1",
+  "verification": false
+}

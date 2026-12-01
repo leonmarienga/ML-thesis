@@ -1,0 +1,3 @@
+Provider archive directory probe: https://www.cnrfc.noaa.gov/archive/2024/Feb/rvfrn/ -> HTTP 403
+https://www.cnrfc.noaa.gov/archive/2024/Feb/rvfrn/RNORVFRN.20240204.1610z -> timed out
+https://www.cnrfc.noaa.gov/archive/2024/Feb/rvfrn/RNORVFRN.20240204.1609z -> HTTP 404
