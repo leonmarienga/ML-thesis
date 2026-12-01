@@ -1,0 +1,128 @@
+{
+  "counts": {
+    "2012": {
+      "eligible": 89,
+      "expected": 90
+    },
+    "2013": {
+      "eligible": 88,
+      "expected": 90
+    },
+    "2014": {
+      "eligible": 88,
+      "expected": 90
+    },
+    "desmond": {
+      "eligible": 5,
+      "expected": 5
+    }
+  },
+  "daily_method_rows": 1080,
+  "largest_metric_error": "5e-13",
+  "metrics_mm_h_excluding_peak_hour": {
+    "2012": {
+      "cehgear": {
+        "end_abs": 0.054070972085,
+        "mae": 0.035896460472,
+        "peak_abs": 0.043599817608,
+        "peak_hour_abs": 5.348314606742
+      },
+      "gradgb": {
+        "end_abs": 0.055239462599,
+        "mae": 0.036352290828,
+        "peak_abs": 0.045088607807,
+        "peak_hour_abs": 5.258426966292
+      },
+      "persistence": {
+        "end_abs": 0.069213483146,
+        "mae": 0.042858817782,
+        "peak_abs": 0.052303370787,
+        "peak_hour_abs": 7.056179775281
+      },
+      "recession": {
+        "end_abs": 0.063527837586,
+        "mae": 0.040342574674,
+        "peak_abs": 0.052661348315,
+        "peak_hour_abs": 7.056179775281
+      }
+    },
+    "2013": {
+      "cehgear": {
+        "end_abs": 0.058620469851,
+        "mae": 0.045192065618,
+        "peak_abs": 0.050855747114,
+        "peak_hour_abs": 2.738636363636
+      },
+      "gradgb": {
+        "end_abs": 0.057810200028,
+        "mae": 0.044666791873,
+        "peak_abs": 0.051060963873,
+        "peak_hour_abs": 2.795454545455
+      },
+      "persistence": {
+        "end_abs": 0.075613636364,
+        "mae": 0.052062747036,
+        "peak_abs": 0.055875,
+        "peak_hour_abs": 5.977272727273
+      },
+      "recession": {
+        "end_abs": 0.066938151442,
+        "mae": 0.048111032604,
+        "peak_abs": 0.056253977273,
+        "peak_hour_abs": 5.977272727273
+      }
+    },
+    "2014": {
+      "cehgear": {
+        "end_abs": 0.05335923422,
+        "mae": 0.040919408657,
+        "peak_abs": 0.05098102995,
+        "peak_hour_abs": 4.75
+      },
+      "gradgb": {
+        "end_abs": 0.055403933595,
+        "mae": 0.041347428728,
+        "peak_abs": 0.053355996427,
+        "peak_hour_abs": 4.511363636364
+      },
+      "persistence": {
+        "end_abs": 0.076556818182,
+        "mae": 0.049649209486,
+        "peak_abs": 0.061715909091,
+        "peak_hour_abs": 8.443181818182
+      },
+      "recession": {
+        "end_abs": 0.07081027899,
+        "mae": 0.047051781381,
+        "peak_abs": 0.062164090909,
+        "peak_hour_abs": 8.443181818182
+      }
+    },
+    "desmond": {
+      "cehgear": {
+        "end_abs": 0.514970976984,
+        "mae": 0.310706452072,
+        "peak_abs": 0.394691117807,
+        "peak_hour_abs": 6.6
+      },
+      "gradgb": {
+        "end_abs": 0.530141937957,
+        "mae": 0.326673274665,
+        "peak_abs": 0.419334180421,
+        "peak_hour_abs": 6.8
+      },
+      "persistence": {
+        "end_abs": 0.7616,
+        "mae": 0.394226086957,
+        "peak_abs": 0.4942,
+        "peak_hour_abs": 11.2
+      },
+      "recession": {
+        "end_abs": 0.593341389905,
+        "mae": 0.385117476691,
+        "peak_abs": 0.498126,
+        "peak_hour_abs": 11.2
+      }
+    }
+  }
+}

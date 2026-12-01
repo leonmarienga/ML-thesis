@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "train": {
+      "eligible": 299,
+      "expected": 360
+    }
+  },
+  "parameters": {
+    "cehgear": {
+      "a": 0.99,
+      "c": 0.7,
+      "training_mae": 0.02850645137
+    },
+    "gradgb": {
+      "a": 0.99,
+      "c": 0.6,
+      "training_mae": 0.028494602232
+    },
+    "recession": {
+      "a": 0.99,
+      "c": 0,
+      "training_mae": 0.03177697572
+    }
+  },
+  "protocol_sha256": "da16e0485c3987c93eb300f466f86127adceac9d2df454a2744bcd21356393fb",
+  "source_hash": "a518584f87fc44d2f0fba23237013ab5769bb69e196309ea6fc1628ac825a30a"
+}
