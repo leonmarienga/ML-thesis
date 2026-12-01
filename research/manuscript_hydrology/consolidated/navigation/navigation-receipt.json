@@ -1,0 +1,249 @@
+{
+  "baseline": {
+    "failures": [
+      {
+        "destination_page": 24,
+        "expected_page": 14,
+        "heading_distance_pt": 465.897,
+        "label": "Chapter 4 Results",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "wrong_destination"
+      },
+      {
+        "expected_page": 24,
+        "label": "Chapter 5 Discussion and limitations",
+        "section": "contents",
+        "verdict": "missing_link"
+      },
+      {
+        "destination_page": 30,
+        "expected_page": 29,
+        "heading_distance_pt": 327.13,
+        "label": "Appendix A Reproduction and claim tracing",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "wrong_destination"
+      },
+      {
+        "expected_page": 30,
+        "label": "Appendix B Allocation frontier",
+        "section": "contents",
+        "verdict": "missing_link"
+      }
+    ],
+    "statuses": {
+      "correct": 17,
+      "missing_link": 2,
+      "wrong_destination": 2
+    }
+  },
+  "baseline_pdf_sha256": "0ef2d34d5f40132fe1dda2fe29ca708c0b7cc0dae4b653633fcc4553c20a0858",
+  "candidate": {
+    "destinations": [
+      {
+        "destination_page": 1,
+        "expected_page": 1,
+        "heading_distance_pt": 0.0,
+        "label": "Abstract",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 3,
+        "expected_page": 3,
+        "heading_distance_pt": 0.0,
+        "label": "Chapter 1 Introduction",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 4,
+        "expected_page": 4,
+        "heading_distance_pt": 0.0,
+        "label": "Chapter 2 Literature and conceptual framework",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 6,
+        "expected_page": 6,
+        "heading_distance_pt": 0.0,
+        "label": "Chapter 3 Methodology",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 14,
+        "expected_page": 14,
+        "heading_distance_pt": 0.0,
+        "label": "Chapter 4 Results",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 24,
+        "expected_page": 24,
+        "heading_distance_pt": 0.0,
+        "label": "Chapter 5 Discussion and limitations",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 27,
+        "expected_page": 27,
+        "heading_distance_pt": 0.0,
+        "label": "Chapter 6 Conclusion",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 27,
+        "expected_page": 27,
+        "heading_distance_pt": 0.0,
+        "label": "References",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 29,
+        "expected_page": 29,
+        "heading_distance_pt": 0.0,
+        "label": "Appendix A Reproduction and claim tracing",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 30,
+        "expected_page": 30,
+        "heading_distance_pt": 0.0,
+        "label": "Appendix D",
+        "link_page": 6,
+        "section": "body",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 30,
+        "expected_page": 30,
+        "heading_distance_pt": 0.0,
+        "label": "Appendix B Allocation frontier",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 30,
+        "expected_page": 30,
+        "heading_distance_pt": 0.0,
+        "label": "Appendix C Prospective tabletop evaluation",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 30,
+        "expected_page": 30,
+        "heading_distance_pt": 0.0,
+        "label": "Appendix D Implemented formulations",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 35,
+        "expected_page": 35,
+        "heading_distance_pt": 0.0,
+        "label": "Appendix E Retrospective physical records and decision-time provenance",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 36,
+        "expected_page": 36,
+        "heading_distance_pt": 0.0,
+        "label": "Appendix F Incomplete requests and simulated minimum service",
+        "link_page": 1,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 37,
+        "expected_page": 37,
+        "heading_distance_pt": 0.0,
+        "label": "Appendix G Conditional service loss after dispatch",
+        "link_page": 2,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 38,
+        "expected_page": 38,
+        "heading_distance_pt": 0.0,
+        "label": "Appendix H Archived cyclone rainfall on common land support",
+        "link_page": 2,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 39,
+        "expected_page": 39,
+        "heading_distance_pt": 0.0,
+        "label": "Appendix I",
+        "link_page": 17,
+        "section": "body",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 39,
+        "expected_page": 39,
+        "heading_distance_pt": 0.0,
+        "label": "Appendix I Funding research evidence map",
+        "link_page": 2,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 39,
+        "expected_page": 39,
+        "heading_distance_pt": 0.0,
+        "label": "Appendix J Hydrology and road evidence chain",
+        "link_page": 2,
+        "section": "contents",
+        "verdict": "correct"
+      },
+      {
+        "destination_page": 40,
+        "expected_page": 40,
+        "heading_distance_pt": 0.0,
+        "label": "Appendix K Archived Saint Helena forecasts and clean replay scope",
+        "link_page": 2,
+        "section": "contents",
+        "verdict": "correct"
+      }
+    ],
+    "statuses": {
+      "correct": 21
+    }
+  },
+  "candidate_pdf_sha256": "fcd7df405e74423540d3f372a7d9c2a25e876adc5d3a5804d71e4e85b9d62cd0",
+  "distinct_outgoing_urls": 103,
+  "external_annotation_count": 132,
+  "pages": 40,
+  "render_comparison": "72 dpi, entire page RGB including visible content; annotations compared separately",
+  "unchanged": {
+    "external": true,
+    "outline": true,
+    "pixels": true,
+    "texts": true
+  }
+}
