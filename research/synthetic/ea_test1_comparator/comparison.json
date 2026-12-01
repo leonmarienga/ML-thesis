@@ -1,0 +1,32 @@
+{
+  "minute_pairs_checked_per_probe": 1201,
+  "model_zip_members_hashed": 6,
+  "native_hourly_depth_agreements_east": 42,
+  "output_zip_members_hashed": 90,
+  "probes": {
+    "400": {
+      "final_signed_reduced_minus_fv1_m": "0.004696805555",
+      "fv1_first_min": 62,
+      "fv1_wet_minutes": 1139,
+      "joint_mae_m": "0.006260508499247359154929577465",
+      "joint_max_abs_m": "0.037535097155",
+      "joint_max_first_min": 167,
+      "joint_wet_minutes": 1136,
+      "reduced_first_min": 65,
+      "reduced_wet_minutes": 1136
+    },
+    "600": {
+      "final_signed_reduced_minus_fv1_m": "0.004696713980",
+      "fv1_first_min": 99,
+      "fv1_wet_minutes": 1102,
+      "joint_mae_m": "0.006434082431055758683729433272",
+      "joint_max_abs_m": "0.041927178912",
+      "joint_max_first_min": 108,
+      "joint_wet_minutes": 1094,
+      "reduced_first_min": 107,
+      "reduced_wet_minutes": 1094
+    }
+  },
+  "source_terrain_sha256": "96dc6541a3e53f6fcae5d1984452a87b3892a9f5f097bb2b86e9fa614104616a",
+  "web_hourly_depth_agreements_west": 42
+}
