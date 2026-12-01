@@ -1,0 +1,7 @@
+# Decision evidence revision: six-chapter source verification
+
+Appendix L is now integrated at the manuscript-source level. Chapters 3–6 and Appendices A and C describe the availability gate, fictional decision experiment and prospective human comparison at the appropriate scope. The previous PDF, editable Word, notebook and offline viewer are unchanged. No evaluation or model training was repeated.
+
+The new Markdown has six chapters, twelve appendices, eleven figures and 22 embedded tables (T10 remains linked). Pandoc HTML with MathML resolved the new Appendix L contents link. All 33 distinct prior repository-relative paths remained unchanged and resolved in the staged evidence tree. Two fresh integrations were byte-identical. The source SHA-256 is `ef0245be427bb93a28e3989027a099df415779f5139a2f0179c58db83dbca48c`. The build checks both parent Markdown and annex hashes, refuses to overwrite the parent, and requires an output alongside the base so relative links remain meaningful.
+
+From the repository root, pass `research/followup_20261128/manuscript_integrated_arrival/edition/THESIS_CONSOLIDATED_RESEARCH_EDITION.md` and a distinct file in that same directory to `python -I -B research/manuscript_hydrology/decision_evidence_annex/merge_annex.py`. No outside data or dependencies are used by the integration. The source remains separate from the Navigation Revision review package. A fresh rendering and offline ZIP rehearsal are required before distributing a formatted copy of this revision; the existing notebook's scope does not change.
