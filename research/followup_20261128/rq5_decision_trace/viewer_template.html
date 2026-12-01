@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Fictional dispatch trace | Thesis study design</title>
+<style>
+:root{color-scheme:light;--ink:#13352d;--muted:#37564e;--line:#b7c8bc;--paper:#edf4ef;--accent:#005746}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+main{max-width:50rem;margin:auto;padding:1.8rem 1rem 3rem}h1{font-size:clamp(1.9rem,6vw,3.1rem);line-height:1.05;margin:.45rem 0}
+.eyebrow{text-transform:uppercase;font-size:.78rem;letter-spacing:.12em;font-weight:750;color:var(--accent)}
+.lead{color:var(--muted);max-width:60ch}label{font-weight:650}button,select{font:inherit;color:var(--ink);background:white;border:1px solid var(--accent);border-radius:.3rem;padding:.4rem .65rem}
+:focus-visible{outline:3px solid #19648f;outline-offset:2px}button:not(:disabled){cursor:pointer}button:disabled{opacity:.6}
+.controls{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}section,aside{margin:1rem 0;background:white;border:1px solid var(--line);border-radius:.55rem;padding:1rem}
+section h2{margin:.1rem 0 .55rem;font-size:1.18rem}section h3{font-size:1rem;margin:.6rem 0 .25rem}section p,aside p{margin:.3rem 0}
+ul{padding-left:1.35rem;margin:.3rem 0}.corner{color:var(--muted);font-size:.9rem}code{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">RQ5 • Research design demonstrator</p>
+<h1>Fictional dispatch trace</h1>
+<p class="lead">Review the same cutoff-controlled fictional case in three isolated replay views. These are scripted actions and a bounded optimizer, not participants, a trained model, field evidence or live dispatch.</p>
+<div class="controls">
+<label for="arm">Replay arm</label>
+<select id="arm">
+<option value="assisted" selected>Assisted script</option>
+<option value="unaided">Unaided script</option>
+<option value="automated">Automated comparator</option>
+</select>
+<button id="advance" type="button">Next phase</button>
+<button id="reset" type="button">Restart arm</button>
+</div>
+<p id="status" role="status"></p>
+<div id="timeline"></div>
+<button id="audit-toggle" type="button" aria-controls="audit" aria-expanded="false" hidden>Show excluded-evidence audit</button>
+<aside id="audit" aria-label="Excluded evidence audit" hidden></aside>
+<p class="corner">Nothing enters a study record. All replay records are embedded for review; source inspection is possible, so this is not participant blinding or a production event log.</p>
+<noscript><p>JavaScript is needed for playback. Use the offline trace.py command for the same synthetic events.</p></noscript>
+</main>
+<script id="embedded-traces" type="application/json">@@PAYLOAD@@</script>
+<script>
+@@SCRIPT@@
+</script>
+</body>
+</html>

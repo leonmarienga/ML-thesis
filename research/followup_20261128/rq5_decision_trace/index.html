@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Fictional dispatch trace | Thesis study design</title>
+<style>
+:root{color-scheme:light;--ink:#13352d;--muted:#37564e;--line:#b7c8bc;--paper:#edf4ef;--accent:#005746}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+main{max-width:50rem;margin:auto;padding:1.8rem 1rem 3rem}h1{font-size:clamp(1.9rem,6vw,3.1rem);line-height:1.05;margin:.45rem 0}
+.eyebrow{text-transform:uppercase;font-size:.78rem;letter-spacing:.12em;font-weight:750;color:var(--accent)}
+.lead{color:var(--muted);max-width:60ch}label{font-weight:650}button,select{font:inherit;color:var(--ink);background:white;border:1px solid var(--accent);border-radius:.3rem;padding:.4rem .65rem}
+:focus-visible{outline:3px solid #19648f;outline-offset:2px}button:not(:disabled){cursor:pointer}button:disabled{opacity:.6}
+.controls{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}section,aside{margin:1rem 0;background:white;border:1px solid var(--line);border-radius:.55rem;padding:1rem}
+section h2{margin:.1rem 0 .55rem;font-size:1.18rem}section h3{font-size:1rem;margin:.6rem 0 .25rem}section p,aside p{margin:.3rem 0}
+ul{padding-left:1.35rem;margin:.3rem 0}.corner{color:var(--muted);font-size:.9rem}code{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">RQ5 • Research design demonstrator</p>
+<h1>Fictional dispatch trace</h1>
+<p class="lead">Review the same cutoff-controlled fictional case in three isolated replay views. These are scripted actions and a bounded optimizer, not participants, a trained model, field evidence or live dispatch.</p>
+<div class="controls">
+<label for="arm">Replay arm</label>
+<select id="arm">
+<option value="assisted" selected>Assisted script</option>
+<option value="unaided">Unaided script</option>
+<option value="automated">Automated comparator</option>
+</select>
+<button id="advance" type="button">Next phase</button>
+<button id="reset" type="button">Restart arm</button>
+</div>
+<p id="status" role="status"></p>
+<div id="timeline"></div>
+<button id="audit-toggle" type="button" aria-controls="audit" aria-expanded="false" hidden>Show excluded-evidence audit</button>
+<aside id="audit" aria-label="Excluded evidence audit" hidden></aside>
+<p class="corner">Nothing enters a study record. All replay records are embedded for review; source inspection is possible, so this is not participant blinding or a production event log.</p>
+<noscript><p>JavaScript is needed for playback. Use the offline trace.py command for the same synthetic events.</p></noscript>
+</main>
+<script id="embedded-traces" type="application/json">{"assisted":{"arm":"assisted","events":[{"evidence":{"case_input":{"arrival_bp":[[10000,7500,10000]],"cargo":[1],"handling":6,"need":[[4,4,2]],"route":[3,4,0],"stock":[6],"volume":[1],"weight":[1]},"commodity":"water kit","cutoff_utc":"2030-01-15T12:00:00Z","fictional_priority":"Shelter hill is priority for the scripted override; it is not observed or inferred need.","scenario":"FICTIONAL-DELTA-01","sources":[{"available_utc":"2030-01-15T11:30:00Z","id":"case-brief","scope":"case","status":"verified_fictional","value":{"arrival_bp":[[10000,7500,10000]],"cargo":[1],"handling":6,"need":[[4,4,2]],"stock":[6],"volume":[1],"weight":[1]}},{"available_utc":"2030-01-15T11:40:00Z","id":"east-report","scope":"route:0","status":"verified_fictional","value":3},{"available_utc":"2030-01-15T12:00:00Z","id":"hill-report","scope":"route:1","status":"verified_fictional","value":4},{"available_utc":"2030-01-15T11:55:00Z","id":"island-closure","scope":"route:2","status":"verified_fictional","value":0}],"zones":["East bank","Shelter hill","Island"]},"evidence_sha256":"646b8f4b81a3ae6ebf54500d8cbfc28ed3690b219b1e731c4ccb6e66862d1b73","type":"evidence_locked"},{"submission":{"shipments":[[3,1,0]],"state":"submitted"},"type":"scripted_initial_commitment"},{"dependency_sha256":"ffa7e1cf6e698c9568878c557af6fcb99b372bcff1ce594f6a4778897eb1ece0","optimizer":"bounded exact zone-factorized comparator","submission":{"shipments":[[3,3,0]],"state":"submitted"},"type":"optimizer_recommendation"},{"not_evidence_update":true,"reason":"Send one more kit to the designated fictional shelter priority zone instead of East bank.","reason_code":"PRIORITIZE_FICTIONAL_SHELTER","type":"scripted_override"},{"score":{"feasible":true,"primary":[0,1],"reasons":[],"status":"submitted","weighted_delivered":[5,1]},"score_note":"Minimum coverage uses all positive-demand zones, including fictional Island closure.","source":"scripted_assisted_override","submission":{"shipments":[[2,4,0]],"state":"submitted"},"type":"selected_dispatch"}],"participants":0,"review_only_excluded_evidence":[{"available_utc":null,"excluded_because":"availability_unverified","id":"hill-untimed-report","scope":"route:1","status":"verified_fictional"},{"available_utc":"2030-01-15T12:05:00Z","excluded_because":"after_cutoff","id":"island-later-report","scope":"route:2","status":"verified_fictional"},{"available_utc":"2030-01-15T11:58:00Z","excluded_because":"not_verified_as_state","id":"island-reopening-plan","scope":"route:2","status":"planned_only"}],"scenario":"FICTIONAL-DELTA-01","synthetic_only":true},"automated":{"arm":"automated","events":[{"evidence":{"case_input":{"arrival_bp":[[10000,7500,10000]],"cargo":[1],"handling":6,"need":[[4,4,2]],"route":[3,4,0],"stock":[6],"volume":[1],"weight":[1]},"commodity":"water kit","cutoff_utc":"2030-01-15T12:00:00Z","fictional_priority":"Shelter hill is priority for the scripted override; it is not observed or inferred need.","scenario":"FICTIONAL-DELTA-01","sources":[{"available_utc":"2030-01-15T11:30:00Z","id":"case-brief","scope":"case","status":"verified_fictional","value":{"arrival_bp":[[10000,7500,10000]],"cargo":[1],"handling":6,"need":[[4,4,2]],"stock":[6],"volume":[1],"weight":[1]}},{"available_utc":"2030-01-15T11:40:00Z","id":"east-report","scope":"route:0","status":"verified_fictional","value":3},{"available_utc":"2030-01-15T12:00:00Z","id":"hill-report","scope":"route:1","status":"verified_fictional","value":4},{"available_utc":"2030-01-15T11:55:00Z","id":"island-closure","scope":"route:2","status":"verified_fictional","value":0}],"zones":["East bank","Shelter hill","Island"]},"evidence_sha256":"646b8f4b81a3ae6ebf54500d8cbfc28ed3690b219b1e731c4ccb6e66862d1b73","type":"evidence_locked"},{"dependency_sha256":"ffa7e1cf6e698c9568878c557af6fcb99b372bcff1ce594f6a4778897eb1ece0","optimizer":"bounded exact zone-factorized comparator","submission":{"shipments":[[3,3,0]],"state":"submitted"},"type":"optimizer_recommendation"},{"score":{"feasible":true,"primary":[0,1],"reasons":[],"status":"submitted","weighted_delivered":[21,4]},"score_note":"Minimum coverage uses all positive-demand zones, including fictional Island closure.","source":"optimizer_only","submission":{"shipments":[[3,3,0]],"state":"submitted"},"type":"selected_dispatch"}],"participants":0,"review_only_excluded_evidence":[{"available_utc":null,"excluded_because":"availability_unverified","id":"hill-untimed-report","scope":"route:1","status":"verified_fictional"},{"available_utc":"2030-01-15T12:05:00Z","excluded_because":"after_cutoff","id":"island-later-report","scope":"route:2","status":"verified_fictional"},{"available_utc":"2030-01-15T11:58:00Z","excluded_because":"not_verified_as_state","id":"island-reopening-plan","scope":"route:2","status":"planned_only"}],"scenario":"FICTIONAL-DELTA-01","synthetic_only":true},"unaided":{"arm":"unaided","events":[{"evidence":{"case_input":{"arrival_bp":[[10000,7500,10000]],"cargo":[1],"handling":6,"need":[[4,4,2]],"route":[3,4,0],"stock":[6],"volume":[1],"weight":[1]},"commodity":"water kit","cutoff_utc":"2030-01-15T12:00:00Z","fictional_priority":"Shelter hill is priority for the scripted override; it is not observed or inferred need.","scenario":"FICTIONAL-DELTA-01","sources":[{"available_utc":"2030-01-15T11:30:00Z","id":"case-brief","scope":"case","status":"verified_fictional","value":{"arrival_bp":[[10000,7500,10000]],"cargo":[1],"handling":6,"need":[[4,4,2]],"stock":[6],"volume":[1],"weight":[1]}},{"available_utc":"2030-01-15T11:40:00Z","id":"east-report","scope":"route:0","status":"verified_fictional","value":3},{"available_utc":"2030-01-15T12:00:00Z","id":"hill-report","scope":"route:1","status":"verified_fictional","value":4},{"available_utc":"2030-01-15T11:55:00Z","id":"island-closure","scope":"route:2","status":"verified_fictional","value":0}],"zones":["East bank","Shelter hill","Island"]},"evidence_sha256":"646b8f4b81a3ae6ebf54500d8cbfc28ed3690b219b1e731c4ccb6e66862d1b73","type":"evidence_locked"},{"score":{"feasible":true,"primary":[0,1],"reasons":[],"status":"submitted","weighted_delivered":[9,2]},"score_note":"Minimum coverage uses all positive-demand zones, including fictional Island closure.","source":"scripted_unaided_selection","submission":{"shipments":[[3,2,0]],"state":"submitted"},"type":"selected_dispatch"}],"participants":0,"review_only_excluded_evidence":[{"available_utc":null,"excluded_because":"availability_unverified","id":"hill-untimed-report","scope":"route:1","status":"verified_fictional"},{"available_utc":"2030-01-15T12:05:00Z","excluded_because":"after_cutoff","id":"island-later-report","scope":"route:2","status":"verified_fictional"},{"available_utc":"2030-01-15T11:58:00Z","excluded_because":"not_verified_as_state","id":"island-reopening-plan","scope":"route:2","status":"planned_only"}],"scenario":"FICTIONAL-DELTA-01","synthetic_only":true}}</script>
+<script>
+"use strict";
+(() => {
+  const get = id => document.getElementById(id);
+  const traces = JSON.parse(get("embedded-traces").textContent);
+  const arm = get("arm"), next = get("advance"), reset = get("reset");
+  const audit = get("audit"), toggle = get("audit-toggle"), timeline = get("timeline");
+  let shown = 1;
+  let open = false;
+  const append = (parent, tag, text) => {
+    const child = document.createElement(tag);
+    if (text !== undefined) child.textContent = text;
+    parent.appendChild(child);
+    return child;
+  };
+  const allocation = (parent, matrix, zones) => {
+    const list = append(parent, "ul");
+    matrix[0].forEach((units, i) => append(list, "li", zones[i]+": "+units+" kits shipped"));
+  };
+  const reason = {
+    availability_unverified:"no verified availability time",after_cutoff:"available after cutoff",
+    not_verified_as_state:"plan, not verified route state",superseded:"earlier eligible version superseded"
+  };
+  function render() {
+    const trace = traces[arm.value];
+    const e = trace.events[0].evidence;
+    timeline.replaceChildren();
+    const label = {assisted:"Assisted script",unaided:"Unaided script",automated:"Automated comparator"};
+    get("status").textContent = label[arm.value] + " • Phase " + shown + " of " + trace.events.length;
+    for (const step of trace.events.slice(0,shown)) {
+      const section = append(timeline, "section");
+      if (step.type === "evidence_locked") {
+        append(section,"h2","Fixed evidence and cutoff");
+        append(section,"p", e.scenario+" • Available no later than "+e.cutoff_utc);
+        append(section,"p",e.fictional_priority);
+        const ul = append(section,"ul");
+        const c = e.case_input;
+        e.zones.forEach((zone,i) => append(ul,"li",zone+": need "+c.need[0][i]+" kits, route capacity "+c.route[i]+
+          ", "+(c.arrival_bp[0][i]/100)+"% in-horizon arrival in this fictional case"));
+        append(section,"p","Total stock: "+c.stock[0]+" kits; handling limit: "+c.handling+".");
+        const dl = append(section,"details");
+        append(dl,"summary","Included evidence and availability");
+        e.sources.forEach(row=>append(dl,"p",row.id+" • "+row.available_utc+" • verified within fictional case"));
+        append(dl,"code",step.evidence_sha256);
+      } else if (step.type === "scripted_initial_commitment") {
+        append(section,"h2","Scripted initial commitment");
+        append(section,"p","This fictional initial plan precedes the assisted recommendation.");
+        allocation(section,step.submission.shipments,e.zones);
+      } else if (step.type === "optimizer_recommendation") {
+        append(section,"h2","Optimizer recommendation");
+        append(section,"p","Bounded exact search; not a trained AI model. Maximize minimum coverage, then weighted delivered service under the same constraints.");
+        allocation(section,step.submission.shipments,e.zones);
+      } else if (step.type === "scripted_override") {
+        append(section,"h2","Scripted override reason");
+        append(section,"p",step.reason);
+        append(section,"p","A fictional preference, not new route evidence or an observed human decision.");
+      } else if (step.type === "selected_dispatch") {
+        append(section,"h2","Selected dispatch (simulated only)");
+        allocation(section,step.submission.shipments,e.zones);
+        const p = step.score;
+        const frac = pair => pair[1] === 1 ? String(pair[0]) : pair.join("/");
+        append(section,"p","Feasibility: "+(p.feasible?"passes":"fails")+" • Minimum coverage: "+frac(p.primary)+
+          " • Weighted service units delivered: "+frac(p.weighted_delivered));
+        append(section,"p",step.score_note);
+      }
+    }
+    next.disabled = shown === trace.events.length;
+    toggle.hidden = !next.disabled;
+    audit.hidden = !next.disabled || !open;
+    toggle.setAttribute("aria-expanded",String(!audit.hidden));
+    toggle.textContent = audit.hidden ? "Show excluded-evidence audit" : "Hide excluded-evidence audit";
+    audit.replaceChildren();
+    if (!audit.hidden) {
+      append(audit,"h2","Reviewer audit only");
+      append(audit,"p","These records did not affect the case, recommendation or score. No excluded values are displayed.");
+      const ul = append(audit,"ul");
+      trace.review_only_excluded_evidence.forEach(row=>append(ul,"li",row.id+" • "+reason[row.excluded_because]));
+    }
+  }
+  next.addEventListener("click",()=>{ if (!next.disabled) shown++; render(); });
+  reset.addEventListener("click",()=>{ shown=1; open=false; render(); });
+  arm.addEventListener("change",()=>{ shown=1; open=false; render(); });
+  toggle.addEventListener("click",()=>{ if (!toggle.hidden) open=!open; render(); });
+  render();
+})();
+
+</script>
+</body>
+</html>

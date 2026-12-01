@@ -1,0 +1,80 @@
+{
+  "cli_prefixes_tested": 10,
+  "evidence_sha256": "646b8f4b81a3ae6ebf54500d8cbfc28ed3690b219b1e731c4ccb6e66862d1b73",
+  "exclusion_reasons": {
+    "hill-untimed-report": "availability_unverified",
+    "island-later-report": "after_cutoff",
+    "island-reopening-plan": "not_verified_as_state"
+  },
+  "participants": 0,
+  "passed": [
+    "cutoff equality",
+    "late/planned/unverified values cannot alter decisions",
+    "fails closed without timely verified record or with ambiguous same-time evidence",
+    "no advice before commitment",
+    "unaided and automated unchanged after assisted override change",
+    "source digest rejects tampering",
+    "identical viewer rebuild",
+    "fresh GitHub-style underscore paths"
+  ],
+  "scope": "fictional trace only",
+  "scored_outputs": {
+    "assisted": {
+      "feasible": true,
+      "primary": [
+        0,
+        1
+      ],
+      "reasons": [],
+      "status": "submitted",
+      "weighted_delivered": [
+        5,
+        1
+      ]
+    },
+    "automated": {
+      "feasible": true,
+      "primary": [
+        0,
+        1
+      ],
+      "reasons": [],
+      "status": "submitted",
+      "weighted_delivered": [
+        21,
+        4
+      ]
+    },
+    "unaided": {
+      "feasible": true,
+      "primary": [
+        0,
+        1
+      ],
+      "reasons": [],
+      "status": "submitted",
+      "weighted_delivered": [
+        9,
+        2
+      ]
+    }
+  },
+  "selected_dispatch": {
+    "assisted": [
+      2,
+      4,
+      0
+    ],
+    "automated": [
+      3,
+      3,
+      0
+    ],
+    "unaided": [
+      3,
+      2,
+      0
+    ]
+  },
+  "viewer": "PASS: all three arms, phases, reset, hidden audit and arm switch on generated HTML (test DOM)"
+}

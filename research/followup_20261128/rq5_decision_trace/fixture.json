@@ -1,0 +1,24 @@
+{
+  "scenario": "FICTIONAL-DELTA-01",
+  "cutoff_utc": "2030-01-15T12:00:00Z",
+  "commodity": "water kit",
+  "zones": ["East bank", "Shelter hill", "Island"],
+  "fictional_priority": "Shelter hill is priority for the scripted override; it is not observed or inferred need.",
+  "evidence": [
+    {
+      "id": "case-brief", "scope": "case", "status": "verified_fictional",
+      "available_utc": "2030-01-15T11:30:00Z",
+      "value": {"need":[[4,4,2]],"stock":[6],"handling":6,"cargo":[1],"volume":[1],"weight":[1],"arrival_bp":[[10000,7500,10000]]}
+    },
+    {"id":"east-report","scope":"route:0","status":"verified_fictional","available_utc":"2030-01-15T11:40:00Z","value":3},
+    {"id":"hill-report","scope":"route:1","status":"verified_fictional","available_utc":"2030-01-15T12:00:00Z","value":4},
+    {"id":"island-closure","scope":"route:2","status":"verified_fictional","available_utc":"2030-01-15T11:55:00Z","value":0},
+    {"id":"island-reopening-plan","scope":"route:2","status":"planned_only","available_utc":"2030-01-15T11:58:00Z","value":3},
+    {"id":"island-later-report","scope":"route:2","status":"verified_fictional","available_utc":"2030-01-15T12:05:00Z","value":3},
+    {"id":"hill-untimed-report","scope":"route:1","status":"verified_fictional","available_utc":null,"value":1}
+  ],
+  "scripts": {
+    "unaided": {"selected":[[3,2,0]]},
+    "assisted": {"initial":[[3,1,0]],"selected":[[2,4,0]],"override_reason":"PRIORITIZE_FICTIONAL_SHELTER"}
+  }
+}
