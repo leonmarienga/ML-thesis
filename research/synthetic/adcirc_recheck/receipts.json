@@ -1,0 +1,85 @@
+{
+  "offline_summary": {
+    "8461490": {
+      "current_datum_acceptance_predates_Henri": false,
+      "current_local_MSL_minus_NAVD88_m": -0.092,
+      "current_vs_historical_document_coordinate_separation_m": 1995.2
+    },
+    "8510560": {
+      "current_datum_acceptance_predates_Henri": true,
+      "current_local_MSL_minus_NAVD88_m": -0.101,
+      "current_vs_historical_document_coordinate_separation_m": 47.1
+    }
+  },
+  "provenance": "Transcribed selected fields from successful 2026-12-01 command output. Raw JSON and payload hashes were not retained; two separate replay acquisition attempts encountered a proxy timeout.",
+  "rows": [
+    {
+      "bytes": 2638,
+      "extract": {
+        "affiliations": "NWLORTS",
+        "id": "8461490",
+        "lat": 41.371666,
+        "lng": -72.09556,
+        "name": "New London",
+        "shefcode": "NLHC3",
+        "timezone": "EST"
+      },
+      "http": 200,
+      "metadata_type": "station",
+      "station": "8461490",
+      "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8461490.json?units=metric"
+    },
+    {
+      "bytes": 2225,
+      "extract": {
+        "accepted": "Feb 15 2024",
+        "epoch": "1983-2001",
+        "reference_elevations_metres": {
+          "MLLW": 1.074,
+          "MSL": 1.542,
+          "NAVD88": 1.634,
+          "STND": 0.0
+        },
+        "units": "meters"
+      },
+      "http": 200,
+      "metadata_type": "datums",
+      "station": "8461490",
+      "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8461490/datums.json?units=metric"
+    },
+    {
+      "bytes": 2633,
+      "extract": {
+        "affiliations": "NWLON",
+        "id": "8510560",
+        "lat": 41.048332,
+        "lng": -71.95944,
+        "name": "Montauk",
+        "shefcode": "MTKN6",
+        "timezone": "EST"
+      },
+      "http": 200,
+      "metadata_type": "station",
+      "station": "8510560",
+      "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8510560.json?units=metric"
+    },
+    {
+      "bytes": 2246,
+      "extract": {
+        "accepted": "Nov 19 2012",
+        "epoch": "1983-2001",
+        "reference_elevations_metres": {
+          "MLLW": 1.177,
+          "MSL": 1.554,
+          "NAVD88": 1.655,
+          "STND": 0.0
+        },
+        "units": "meters"
+      },
+      "http": 200,
+      "metadata_type": "datums",
+      "station": "8510560",
+      "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8510560/datums.json?units=metric"
+    }
+  ]
+}
