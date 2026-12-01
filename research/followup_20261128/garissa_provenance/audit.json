@@ -1,0 +1,128 @@
+{
+  "buildings": {
+    "sensor_date_dbf": {
+      "02020429": 3440
+    },
+    "sensor_date_ogr": {
+      "0202/04/29": 3440
+    }
+  },
+  "road": {
+    "features": 64,
+    "local_components": 547,
+    "local_envelope": [
+      39.59460217,
+      -0.51889048,
+      39.68395122,
+      -0.41917996
+    ],
+    "local_geometry": "MULTILINESTRING",
+    "outside_envelope": [
+      29.77848841,
+      9.31716413,
+      29.80237061,
+      9.34412976
+    ],
+    "outside_fids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "water_bbox_overlap_fids": [
+      63
+    ],
+    "zero_length_fids": [
+      4,
+      33,
+      43
+    ]
+  },
+  "sentinel": {
+    "datatake_id": "GS2A_20240429T072621_046235_N05.10",
+    "narrow_matches": 0,
+    "product_uri": "S2A_MSIL2A_20240429T072621_N0510_R049_T37MEV_20240429T112945.SAFE",
+    "query_day_item": "S2A_37MEV_20240429_0_L2A",
+    "tile_percent_cloud": 36.449891,
+    "tile_sensing_datetime": "2024-04-29T07:50:08.531000Z"
+  },
+  "sha256": {
+    "buildings.zip": "cfdb54fd3b2d4fb9b8f88e97f98fa6c33a798748f0c5124947cf1c5ba86d26a5",
+    "earthsearch-day.json": "9376b30157c51264e11203c3b83da9467f4cf51bc7a1e805ef52b4e0881cc644",
+    "earthsearch.json": "e781cc852928005157e1299a4345f89795819952336c5a93e3222760df13f472",
+    "road.zip": "b159878a08e285314c238a569b6aac040717491169ba06d6e5c56e91f31d6aae",
+    "water.zip": "c4885f46c52fd57e886bdf33140afda3ba68cf57033e68e5e080c0a1a847fc0d"
+  },
+  "water": {
+    "attribute_area_m2": 24453400.0,
+    "envelope": [
+      39.59225011,
+      -0.51899859,
+      39.68445554,
+      -0.41454727
+    ],
+    "features": 1,
+    "parts": 36365,
+    "sensor_date": "2024/05/05",
+    "valid": false
+  }
+}
