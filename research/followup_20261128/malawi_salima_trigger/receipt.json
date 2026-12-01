@@ -1,0 +1,16 @@
+{
+  "cash_achieved_later_update": 0,
+  "cash_planned_households_later_update": 1000,
+  "conflicting_trigger_dates": [
+    "2026-01-05",
+    "2026-01-07"
+  ],
+  "narrative_spend_minus_visible_categories_chf": "2742.20",
+  "original_budget_component_minus_cover_chf": 1,
+  "original_budget_component_sum_chf": 219288,
+  "publication_delay_or_lead_time_minutes": null,
+  "raw_trigger_replayed": false,
+  "reported_balance_chf": 84347,
+  "reported_total_disbursed_chf": 134727,
+  "visible_categories_subtotal_chf": "47637.80"
+}

@@ -1,0 +1,19 @@
+{
+  "operation": "MDRMW023",
+  "schema": "historical-activation-evidence/1",
+  "reported_trigger": {"readiness": "reported_met", "activation": "reported_met", "independent_replay": "blocked_missing_raw_inputs", "raw_inputs_available": false},
+  "selection": {"district": "Salima", "type": "prioritization", "notice_rationale": "reported saturated soils", "later_update_rationale": "reported gauge trends and trigger thresholds", "trigger_exception_reported": false},
+  "clocks": {
+    "notice_reported_trigger_date": "2026-01-05",
+    "update_reported_forecast_date": "2026-01-06",
+    "update_cover_reported_trigger_date": "2026-01-07",
+    "notice_cover_date": "2026-01-07",
+    "notice_index_date": "2026-01-08",
+    "update_cover_date": "2026-04-30",
+    "update_index_date": "2026-08-25",
+    "event_trigger_time_verified": null,
+    "initial_public_receipt_verified": null
+  },
+  "planned": {"total_program_chf":219287,"readiness_chf":93083,"prepositioning_chf":49437,"early_action_chf":76768,"notice_cash_table":{"target":1000,"unit":"people"},"notice_cash_detail":{"target":1000,"unit":"households"}},
+  "later_update": {"cash_household_target":1000,"cash_achieved":0,"cash_implementation":"reported_not_implemented","cash_bottlenecks":["short implementation window","incomplete readiness","prior registration needed","provider advance deposit and local resources"],"disbursed_ready_preposition_chf":81688,"disbursed_early_action_chf":53039,"reported_spent_chf":50380,"reported_balance_chf":84347,"category_expenditures_chf":["32092.09","3716.14","11829.57"],"requested_extension_until":"2027-10","extension_approval":null}
+}
