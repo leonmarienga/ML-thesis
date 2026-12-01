@@ -1,0 +1,16 @@
+# Florence two-edition availability fixture
+
+This is a retrospective clock diagnostic, not a new independent evaluation episode or evidence of model skill. The unit is the bulletin edition, keyed by AL062018 and product TCUAT1 on September 14, 2018. The two physically timed estimates come from the two exact National Hurricane Center update documents. The archive mirror returned the [imminent landfall edition](https://prod-east-nhc.woc.noaa.gov/archive/2018/al06/al062018.update.09141101.shtml?text=) and the [landfall confirmation](https://prod-east-nhc.woc.noaa.gov/archive/2018/al06/al062018.update.09141134.shtml?text=). Primary `www` domain probes for the editions returned HTTP 403 in this runtime. The mirror pages have a placeholder WMO line, not a numeric dissemination clock.
+
+The separate bounded [IEM AFOS download](https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=TCUAT1&center=KNHC&sdate=2018-09-14T10:50Z&edate=2018-09-14T11:45Z&fmt=zip&limit=20) returned two original NHC text products. Both bulletin bodies match the mirror after tokenizing whitespace. The raw headings supply actual WMO time fields, separate from the body issue labels; the IEM ZIP member names match the latter, not the former. None proves provider or user first receipt.
+
+| Physical anchor (UTC) | WMO heading (UTC) | NHC issue label (UTC) | Bulletin state | Sustained wind as issued | Central pressure as issued |
+|---|---|---|---|---:|---:|
+| September 14, 11:00 | 11:01 | 11:05 | Imminent | 90 mph | 958 mb |
+| September 14, 11:15 | 11:34 | 11:35 | Confirmed | 90 mph | 958 mb |
+
+Across the fixed six cutoffs in [receipt.json](receipt.json), a physical-time-only join admits a position before its body issue label at 11:04 and admits confirmation before its body label at 11:20 and 11:34. A WMO-time-only join still differs from body-label eligibility at 11:04 and 11:34. At 11:34, switching editions can leak confirmed status and movement heading (280° to 265° in the two summaries) even though the displayed wind and pressure estimates match. For a conservative **label-time sensitivity**, require at least the latest documented edition time (here the body label); for verified decision-time evidence, keep receipt null and fail closed unless its separate evidence is available. Inclusive minute comparison here does not establish within-minute ordering. Archive completeness is unverified.
+
+The [NHC retrospective report, Table 1, page 21](https://prod-east-nhc.woc.noaa.gov/data/tcr/AL062018_Florence.pdf#page=21) gives the same landfall time and coordinates with retrospective estimates of 956 mb and 80 kt. Do not replace the contemporaneous value with the later estimate or interpret differently rounded wind display units as a physical change. The exact 24,000,802-byte PDF SHA-256 is `aed4730852e505006f4cd8ae007a5f648c2e36905209675dd648986c22031e70`; the PDF itself is linked, not duplicated here. No rainfall or funding was assessed. Track A and the FY2025 outcome embargo were not touched.
+
+**Replay:** run `python -I replay.py | cmp - receipt.json` in this directory. The replay checks all three source payload hashes and exact body token agreement, then reconstructs the six selections. Separate shell extraction of the WMO, summary and body clocks returned `1100 1101 1105` and `1115 1134 1135`.

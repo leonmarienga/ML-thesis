@@ -1,0 +1,83 @@
+{
+  "at_or_before_cutoff": true,
+  "cutoffs": [
+    {
+      "cutoff_hhmm": "1104",
+      "issue_label": null,
+      "physical": "1105",
+      "verified_receipt": null,
+      "wmo": "1105"
+    },
+    {
+      "cutoff_hhmm": "1110",
+      "issue_label": "1105",
+      "physical": "1105",
+      "verified_receipt": null,
+      "wmo": "1105"
+    },
+    {
+      "cutoff_hhmm": "1120",
+      "issue_label": "1105",
+      "physical": "1135",
+      "verified_receipt": null,
+      "wmo": "1105"
+    },
+    {
+      "cutoff_hhmm": "1134",
+      "issue_label": "1105",
+      "physical": "1135",
+      "verified_receipt": null,
+      "wmo": "1135"
+    },
+    {
+      "cutoff_hhmm": "1135",
+      "issue_label": "1135",
+      "physical": "1135",
+      "verified_receipt": null,
+      "wmo": "1135"
+    },
+    {
+      "cutoff_hhmm": "1136",
+      "issue_label": "1135",
+      "physical": "1135",
+      "verified_receipt": null,
+      "wmo": "1135"
+    }
+  ],
+  "cycle": "AL062018",
+  "date_utc": "2018-09-14",
+  "raw_sha256": {
+    "iem.zip": "137c26a1325f884c5f9fea4e880dc42d206c2ba43e4b458cd8d42c577859950b",
+    "mirror-1101.html": "8d3a9a0f341c6830db6bcc4c8f61aaae7b25e2ff59d25122baab7e7d23946f68",
+    "mirror-1134.html": "dda53b2ff22b33862630b732a736da455f4001258f04fbce80f999f01e163d2b"
+  },
+  "record_match": "All bulletin body tokens match across archives",
+  "records": [
+    {
+      "archive_filename_hhmm": "1105",
+      "body_issue_hhmm": "1105",
+      "central_pressure_mb": 958,
+      "edition": "1105",
+      "heading_deg": 280,
+      "landfall": "imminent",
+      "location": "34.2N 77.8W",
+      "physical_hhmm": "1100",
+      "received_hhmm": null,
+      "sustained_wind_mph": 90,
+      "wmo_heading_hhmm": "1101"
+    },
+    {
+      "archive_filename_hhmm": "1135",
+      "body_issue_hhmm": "1135",
+      "central_pressure_mb": 958,
+      "edition": "1135",
+      "heading_deg": 265,
+      "landfall": "confirmed",
+      "location": "34.2N 77.8W",
+      "physical_hhmm": "1115",
+      "received_hhmm": null,
+      "sustained_wind_mph": 90,
+      "wmo_heading_hhmm": "1134"
+    }
+  ]
+}
