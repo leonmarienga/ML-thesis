@@ -1,0 +1,32 @@
+{
+  "flag_counts": {
+    "discharge_flag": {
+      "0": 120
+    },
+    "level_flag": {
+      "0": 120
+    }
+  },
+  "hourly_rows": 120,
+  "negative_count": {
+    "discharge_spec": 0,
+    "discharge_vol": 0,
+    "level": 0,
+    "precipitation_cehgear": 0,
+    "precipitation_gradgb": 0
+  },
+  "numeric_measurements_emitted": 0,
+  "present_count": {
+    "discharge_spec": 120,
+    "discharge_vol": 120,
+    "level": 120,
+    "precipitation_cehgear": 120,
+    "precipitation_gradgb": 120
+  },
+  "station_bytes": 16198844,
+  "station_nrfa": "76007",
+  "station_sha256": "a518584f87fc44d2f0fba23237013ab5769bb69e196309ea6fc1628ac825a30a",
+  "station_timestamp_rows": 280512,
+  "window_end_exclusive_utc": "2015-12-09T00:00:00Z",
+  "window_start_utc": "2015-12-04T00:00:00Z"
+}

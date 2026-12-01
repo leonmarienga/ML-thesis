@@ -1,0 +1,407 @@
+{
+  "cells": {
+    "linear_nominal": {
+      "methods": {
+        "constrained_linear": {
+          "mae": 0.003498793,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 10,
+          "model_overdraw": 0.0,
+          "peak_err": 0.005789993,
+          "peak_step_err": 0.00625,
+          "truth_overdraw": 0.0
+        },
+        "constrained_storage": {
+          "mae": 0.006290694,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 10,
+          "model_overdraw": 0.0,
+          "peak_err": 0.00942988,
+          "peak_step_err": 0.025,
+          "truth_overdraw": 0.0
+        },
+        "prior_ridge": {
+          "mae": 0.009208895,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 10,
+          "model_overdraw": 0.0,
+          "peak_err": 0.010977809,
+          "peak_step_err": 0.020833333,
+          "truth_overdraw": 0.0
+        },
+        "projected_ridge": {
+          "mae": 0.046976356,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 3,
+          "model_overdraw": 0.0,
+          "peak_err": 0.042910815,
+          "peak_step_err": 0.466666667,
+          "truth_overdraw": 0.0
+        },
+        "ridge": {
+          "mae": 0.047087324,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.002083333,
+          "peak_err": 0.042910815,
+          "peak_step_err": 0.466666667,
+          "truth_overdraw": 0.0
+        }
+      },
+      "observable_budget_mae_lower_bound": 0.0
+    },
+    "linear_shifted": {
+      "methods": {
+        "constrained_linear": {
+          "mae": 0.006996352,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 10,
+          "model_overdraw": 0.0,
+          "peak_err": 0.012765738,
+          "peak_step_err": 0.008333333,
+          "truth_overdraw": 0.0
+        },
+        "constrained_storage": {
+          "mae": 0.015992202,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 10,
+          "model_overdraw": 0.0,
+          "peak_err": 0.031674271,
+          "peak_step_err": 0.04375,
+          "truth_overdraw": 0.0
+        },
+        "prior_ridge": {
+          "mae": 0.017685772,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 10,
+          "model_overdraw": 0.0,
+          "peak_err": 0.022293112,
+          "peak_step_err": 0.025,
+          "truth_overdraw": 0.0
+        },
+        "projected_ridge": {
+          "mae": 0.084505859,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 4,
+          "model_overdraw": 0.0,
+          "peak_err": 0.079702133,
+          "peak_step_err": 0.366666667,
+          "truth_overdraw": 0.0
+        },
+        "ridge": {
+          "mae": 0.085004296,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.002083333,
+          "peak_err": 0.079702133,
+          "peak_step_err": 0.366666667,
+          "truth_overdraw": 0.0
+        }
+      },
+      "observable_budget_mae_lower_bound": 0.0
+    },
+    "saturating_nominal": {
+      "methods": {
+        "constrained_linear": {
+          "mae": 0.048499514,
+          "mae_losses_vs_ridge": 1,
+          "mae_wins_vs_ridge": 9,
+          "model_overdraw": 0.0,
+          "peak_err": 0.084970587,
+          "peak_step_err": 0.527083333,
+          "truth_overdraw": 0.0
+        },
+        "constrained_storage": {
+          "mae": 0.024236959,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 10,
+          "model_overdraw": 0.0,
+          "peak_err": 0.039164371,
+          "peak_step_err": 0.197916667,
+          "truth_overdraw": 0.0
+        },
+        "prior_ridge": {
+          "mae": 0.068714491,
+          "mae_losses_vs_ridge": 8,
+          "mae_wins_vs_ridge": 2,
+          "model_overdraw": 0.0,
+          "peak_err": 0.170167488,
+          "peak_step_err": 0.5125,
+          "truth_overdraw": 0.0
+        },
+        "projected_ridge": {
+          "mae": 0.058711291,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 7,
+          "model_overdraw": 0.0,
+          "peak_err": 0.081087299,
+          "peak_step_err": 0.439583333,
+          "truth_overdraw": 0.0
+        },
+        "ridge": {
+          "mae": 0.059056811,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.004166667,
+          "peak_err": 0.081087299,
+          "peak_step_err": 0.439583333,
+          "truth_overdraw": 0.0
+        }
+      },
+      "observable_budget_mae_lower_bound": 0.0
+    },
+    "saturating_shifted": {
+      "methods": {
+        "constrained_linear": {
+          "mae": 0.123970443,
+          "mae_losses_vs_ridge": 1,
+          "mae_wins_vs_ridge": 9,
+          "model_overdraw": 0.0,
+          "peak_err": 0.281161135,
+          "peak_step_err": 0.475,
+          "truth_overdraw": 0.0
+        },
+        "constrained_storage": {
+          "mae": 0.055044739,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 10,
+          "model_overdraw": 0.0,
+          "peak_err": 0.151511228,
+          "peak_step_err": 0.108333333,
+          "truth_overdraw": 0.0
+        },
+        "prior_ridge": {
+          "mae": 0.217171528,
+          "mae_losses_vs_ridge": 10,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.0,
+          "peak_err": 0.530782712,
+          "peak_step_err": 0.85625,
+          "truth_overdraw": 0.0
+        },
+        "projected_ridge": {
+          "mae": 0.149369661,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 9,
+          "model_overdraw": 0.0,
+          "peak_err": 0.310246752,
+          "peak_step_err": 0.66875,
+          "truth_overdraw": 0.0
+        },
+        "ridge": {
+          "mae": 0.150552618,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.014583333,
+          "peak_err": 0.310246752,
+          "peak_step_err": 0.66875,
+          "truth_overdraw": 0.0
+        }
+      },
+      "observable_budget_mae_lower_bound": 0.0
+    },
+    "two_store_nominal": {
+      "methods": {
+        "constrained_linear": {
+          "mae": 0.095967111,
+          "mae_losses_vs_ridge": 10,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.0,
+          "peak_err": 0.093666376,
+          "peak_step_err": 0.99375,
+          "truth_overdraw": 0.0
+        },
+        "constrained_storage": {
+          "mae": 0.09335538,
+          "mae_losses_vs_ridge": 10,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.0,
+          "peak_err": 0.121003687,
+          "peak_step_err": 1.170833333,
+          "truth_overdraw": 0.0
+        },
+        "prior_ridge": {
+          "mae": 0.053936712,
+          "mae_losses_vs_ridge": 6,
+          "mae_wins_vs_ridge": 4,
+          "model_overdraw": 0.0,
+          "peak_err": 0.050208343,
+          "peak_step_err": 0.622916667,
+          "truth_overdraw": 0.0
+        },
+        "projected_ridge": {
+          "mae": 0.051369507,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 6,
+          "model_overdraw": 0.0,
+          "peak_err": 0.071390835,
+          "peak_step_err": 0.495833333,
+          "truth_overdraw": 0.0
+        },
+        "ridge": {
+          "mae": 0.051586304,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.0,
+          "peak_err": 0.071390835,
+          "peak_step_err": 0.495833333,
+          "truth_overdraw": 0.0
+        }
+      },
+      "observable_budget_mae_lower_bound": 0.0
+    },
+    "two_store_shifted": {
+      "methods": {
+        "constrained_linear": {
+          "mae": 0.171076805,
+          "mae_losses_vs_ridge": 10,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.0,
+          "peak_err": 0.147141825,
+          "peak_step_err": 0.825,
+          "truth_overdraw": 0.0
+        },
+        "constrained_storage": {
+          "mae": 0.162926913,
+          "mae_losses_vs_ridge": 10,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.0,
+          "peak_err": 0.344797618,
+          "peak_step_err": 0.822916667,
+          "truth_overdraw": 0.0
+        },
+        "prior_ridge": {
+          "mae": 0.09261005,
+          "mae_losses_vs_ridge": 1,
+          "mae_wins_vs_ridge": 9,
+          "model_overdraw": 0.0,
+          "peak_err": 0.099302464,
+          "peak_step_err": 0.535416667,
+          "truth_overdraw": 0.0
+        },
+        "projected_ridge": {
+          "mae": 0.121938853,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 5,
+          "model_overdraw": 0.0,
+          "peak_err": 0.236128442,
+          "peak_step_err": 0.447916667,
+          "truth_overdraw": 0.0
+        },
+        "ridge": {
+          "mae": 0.122565104,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.0,
+          "peak_err": 0.236128442,
+          "peak_step_err": 0.447916667,
+          "truth_overdraw": 0.0
+        }
+      },
+      "observable_budget_mae_lower_bound": 0.0
+    },
+    "unmetered_nominal": {
+      "methods": {
+        "constrained_linear": {
+          "mae": 0.523438267,
+          "mae_losses_vs_ridge": 10,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.0,
+          "peak_err": 0.537580558,
+          "peak_step_err": 2.064583333,
+          "truth_overdraw": 1.0
+        },
+        "constrained_storage": {
+          "mae": 0.526800109,
+          "mae_losses_vs_ridge": 10,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.0,
+          "peak_err": 0.515465967,
+          "peak_step_err": 2.120833333,
+          "truth_overdraw": 1.0
+        },
+        "prior_ridge": {
+          "mae": 0.302032359,
+          "mae_losses_vs_ridge": 10,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 1.0,
+          "peak_err": 0.29613961,
+          "peak_step_err": 1.535416667,
+          "truth_overdraw": 1.0
+        },
+        "projected_ridge": {
+          "mae": 0.501631199,
+          "mae_losses_vs_ridge": 10,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 0.0,
+          "peak_err": 0.215159194,
+          "peak_step_err": 1.5,
+          "truth_overdraw": 1.0
+        },
+        "ridge": {
+          "mae": 0.198311777,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 1.0,
+          "peak_err": 0.216345204,
+          "peak_step_err": 1.39375,
+          "truth_overdraw": 1.0
+        }
+      },
+      "observable_budget_mae_lower_bound": 0.4659182
+    },
+    "unmetered_shifted": {
+      "methods": {
+        "constrained_linear": {
+          "mae": 0.529674071,
+          "mae_losses_vs_ridge": 7,
+          "mae_wins_vs_ridge": 3,
+          "model_overdraw": 0.0,
+          "peak_err": 0.493507096,
+          "peak_step_err": 0.522916667,
+          "truth_overdraw": 1.0
+        },
+        "constrained_storage": {
+          "mae": 0.561208781,
+          "mae_losses_vs_ridge": 7,
+          "mae_wins_vs_ridge": 3,
+          "model_overdraw": 0.0,
+          "peak_err": 0.490109758,
+          "peak_step_err": 0.68125,
+          "truth_overdraw": 1.0
+        },
+        "prior_ridge": {
+          "mae": 0.243528845,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 10,
+          "model_overdraw": 1.0,
+          "peak_err": 0.285242762,
+          "peak_step_err": 0.352083333,
+          "truth_overdraw": 1.0
+        },
+        "projected_ridge": {
+          "mae": 0.636187888,
+          "mae_losses_vs_ridge": 8,
+          "mae_wins_vs_ridge": 2,
+          "model_overdraw": 0.0,
+          "peak_err": 0.44894837,
+          "peak_step_err": 0.5,
+          "truth_overdraw": 1.0
+        },
+        "ridge": {
+          "mae": 0.458696576,
+          "mae_losses_vs_ridge": 0,
+          "mae_wins_vs_ridge": 0,
+          "model_overdraw": 1.0,
+          "peak_err": 0.511309086,
+          "peak_step_err": 1.154166667,
+          "truth_overdraw": 1.0
+        }
+      },
+      "observable_budget_mae_lower_bound": 0.432025354
+    }
+  },
+  "maximum_absolute_error": "5e-13",
+  "new_fictional_fixture": true,
+  "verified_rows": 400
+}

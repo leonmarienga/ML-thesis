@@ -1,0 +1,161 @@
+{
+  "design_sha256": "66fa7b01cda672e5fa961a8fe33595cde082539f89b8a281f44fdf311c3f384b",
+  "rows": [
+    {
+      "bytes": 2629,
+      "feature_id": "USGS-04288000",
+      "geometry": {
+        "coordinates": [
+          -72.742616335986,
+          44.2772802069541
+        ],
+        "type": "Point"
+      },
+      "http": 200,
+      "id": "monitoring-locations",
+      "method": "GET",
+      "properties": {
+        "agency_code": "USGS",
+        "drainage_area": 139.0,
+        "hydrologic_unit_code": "043001030504",
+        "monitoring_location_name": "MAD RIVER NEAR MORETOWN, VT",
+        "monitoring_location_number": "04288000"
+      },
+      "sha256": "c7ea6331f1946b93647d7c2a6bed93d008c0082116392abdbe130929c7f7327e",
+      "status": "metadata_retrieved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/monitoring-locations/items/USGS-04288000?f=json"
+    },
+    {
+      "bytes": 4413,
+      "http": 200,
+      "id": "time-series-metadata",
+      "method": "GET",
+      "series": [
+        {
+          "begin_utc": "1927-11-03T05:00:00+00:00",
+          "computation_identifier": "Max At Event Time",
+          "computation_period_identifier": "Water Year",
+          "end_utc": "2026-04-17T04:00:00+00:00",
+          "monitoring_location_id": "USGS-04288000",
+          "parameter_code": "00060",
+          "parameter_name": "Discharge",
+          "primary": "Primary",
+          "statistic_id": null,
+          "unit_of_measure": "ft^3/s"
+        },
+        {
+          "begin_utc": "1928-10-01T05:00:00+00:00",
+          "computation_identifier": "Mean",
+          "computation_period_identifier": "Daily",
+          "end_utc": "2026-11-29T05:00:00+00:00",
+          "monitoring_location_id": "USGS-04288000",
+          "parameter_code": "00060",
+          "parameter_name": "Discharge",
+          "primary": "Primary",
+          "statistic_id": "00003",
+          "unit_of_measure": "ft^3/s"
+        },
+        {
+          "begin_utc": "1990-10-01T05:15:00+00:00",
+          "computation_identifier": "Instantaneous",
+          "computation_period_identifier": "Points",
+          "end_utc": "2026-12-01T06:00:00+00:00",
+          "monitoring_location_id": "USGS-04288000",
+          "parameter_code": "00060",
+          "parameter_name": "Discharge",
+          "primary": "Primary",
+          "statistic_id": "00011",
+          "unit_of_measure": "ft^3/s"
+        }
+      ],
+      "sha256": "ea813ce1f74d28536e4f7cfc4aa4527307a5bcb674f333ecb8ba8bab48d45889",
+      "status": "metadata_retrieved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/time-series-metadata/items?f=json&monitoring_location_id=USGS-04288000&parameter_code=00060&limit=12&skipGeometry=true"
+    },
+    {
+      "bytes": 4269,
+      "content-length": "4269",
+      "feature_id": 0,
+      "geometry_type": "Polygon",
+      "http": 200,
+      "id": "basin",
+      "method": "GET",
+      "properties": {},
+      "sha256": "8407a841a01ee5abae7aea73f83cd76d8d9f4d1e4d9f307f62f8ffde5a92e7da",
+      "status": "metadata_retrieved",
+      "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-04288000/basin?f=json&simplified=true"
+    },
+    {
+      "accept-ranges": "bytes",
+      "content-length": "962560",
+      "etag": "\"eb000-61d854827ed79\"",
+      "http": 200,
+      "id": "stage4_tar",
+      "last-modified": "Thu, 18 Jul 2024 13:08:58 GMT",
+      "method": "HEAD",
+      "status": "metadata_retrieved",
+      "url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2024/07/11/ncep_stage_iv_source_files_20240711.tar"
+    },
+    {
+      "accept-ranges": "bytes",
+      "content-length": "157765273",
+      "etag": "\"00098304a9eec50852b34f80d0598bf6\"",
+      "http": 200,
+      "id": "f24_obj",
+      "last-modified": "Tue, 09 Jul 2024 13:23:39 GMT",
+      "method": "HEAD",
+      "status": "metadata_retrieved",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240709/conus/hrrr.t12z.wrfsfcf24.grib2"
+    },
+    {
+      "accept-ranges": "bytes",
+      "bytes": 10546,
+      "content-length": "10546",
+      "cumulative_surface_apcp": {
+        "end_inclusive": 62408727,
+        "label": "0-1 day acc fcst",
+        "record": "84",
+        "start": 61294455
+      },
+      "etag": "\"9da8ea4ffc22c76ebdf8b2807a040c52\"",
+      "http": 200,
+      "id": "f24_idx",
+      "last-modified": "Tue, 09 Jul 2024 13:23:43 GMT",
+      "method": "GET",
+      "sha256": "6b4c361e3977be5ed176cd84e7f83b0b99528f5cf8220027b3ded7dc13dedfe8",
+      "status": "cycle_coherent_index_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240709/conus/hrrr.t12z.wrfsfcf24.grib2.idx"
+    },
+    {
+      "accept-ranges": "bytes",
+      "content-length": "160635588",
+      "etag": "\"5a6337942d72dd2a17251c78ff6301d2\"",
+      "http": 200,
+      "id": "f48_obj",
+      "last-modified": "Tue, 09 Jul 2024 13:52:25 GMT",
+      "method": "HEAD",
+      "status": "metadata_retrieved",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240709/conus/hrrr.t12z.wrfsfcf48.grib2"
+    },
+    {
+      "accept-ranges": "bytes",
+      "bytes": 10549,
+      "content-length": "10549",
+      "cumulative_surface_apcp": {
+        "end_inclusive": 65074223,
+        "label": "0-2 day acc fcst",
+        "record": "84",
+        "start": 63536829
+      },
+      "etag": "\"30d2e1c378106ecc148ae26267c735b0\"",
+      "http": 200,
+      "id": "f48_idx",
+      "last-modified": "Tue, 09 Jul 2024 13:52:29 GMT",
+      "method": "GET",
+      "sha256": "c60cb593b701e1370511226261469ff85e1098127c9e240e4f702a4330d05c34",
+      "status": "cycle_coherent_index_candidate",
+      "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240709/conus/hrrr.t12z.wrfsfcf48.grib2.idx"
+    }
+  ],
+  "scope": "HEAD, text inventories and geometry/station metadata only; no measured or simulated outcome values."
+}

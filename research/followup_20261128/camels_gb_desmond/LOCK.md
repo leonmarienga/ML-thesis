@@ -1,0 +1,3 @@
+# Desmond 2015 CAMELS-GB v2 intake lock
+
+Before fetching observations, restrict the intake to station NRFA 76007 Eden at Sheepmount, one exact EIDC station CSV, and the right-labelled UTC interval [2015-12-04T00:00Z, 2015-12-09T00:00Z), 120 marks. Inspect source bytes, header, strict order, component coverage, missingness and discharge QC distributions. Raw minima and maxima are not needed for coverage; do not emit or fit flows, rainfall totals, peaks or models in this intake. Never substitute another station or time span to rescue this case. No reserved FY2025 data. The file is a retrospective process benchmark, not contemporaneous rainfall forecast or discharge publication evidence.
