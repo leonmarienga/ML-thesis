@@ -1,0 +1,188 @@
+{
+  "alpha": "1/20",
+  "assignments": [
+    {
+      "assignment": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "invalid_p_if_quadruplicated": "11/8192",
+      "mean_score_difference": "-1/8",
+      "p": "1/4"
+    },
+    {
+      "assignment": [
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "invalid_p_if_quadruplicated": "1/32768",
+      "mean_score_difference": "-3/20",
+      "p": "1/8"
+    },
+    {
+      "assignment": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "invalid_p_if_quadruplicated": "4163/16384",
+      "mean_score_difference": "-1/20",
+      "p": "3/4"
+    },
+    {
+      "assignment": [
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "invalid_p_if_quadruplicated": "2469/32768",
+      "mean_score_difference": "-3/40",
+      "p": "3/8"
+    },
+    {
+      "assignment": [
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "invalid_p_if_quadruplicated": "4923/8192",
+      "mean_score_difference": "-1/40",
+      "p": "1"
+    },
+    {
+      "assignment": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "invalid_p_if_quadruplicated": "4163/16384",
+      "mean_score_difference": "-1/20",
+      "p": "3/4"
+    },
+    {
+      "assignment": [
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "invalid_p_if_quadruplicated": "4163/16384",
+      "mean_score_difference": "1/20",
+      "p": "3/4"
+    },
+    {
+      "assignment": [
+        -1,
+        1,
+        1,
+        1
+      ],
+      "invalid_p_if_quadruplicated": "4923/8192",
+      "mean_score_difference": "1/40",
+      "p": "1"
+    },
+    {
+      "assignment": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "invalid_p_if_quadruplicated": "4923/8192",
+      "mean_score_difference": "-1/40",
+      "p": "1"
+    },
+    {
+      "assignment": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "invalid_p_if_quadruplicated": "4163/16384",
+      "mean_score_difference": "-1/20",
+      "p": "3/4"
+    },
+    {
+      "assignment": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "invalid_p_if_quadruplicated": "4163/16384",
+      "mean_score_difference": "1/20",
+      "p": "3/4"
+    },
+    {
+      "assignment": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "invalid_p_if_quadruplicated": "4923/8192",
+      "mean_score_difference": "1/40",
+      "p": "1"
+    },
+    {
+      "assignment": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "invalid_p_if_quadruplicated": "2469/32768",
+      "mean_score_difference": "3/40",
+      "p": "3/8"
+    },
+    {
+      "assignment": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "invalid_p_if_quadruplicated": "4163/16384",
+      "mean_score_difference": "1/20",
+      "p": "3/4"
+    },
+    {
+      "assignment": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "invalid_p_if_quadruplicated": "1/32768",
+      "mean_score_difference": "3/20",
+      "p": "1/8"
+    },
+    {
+      "assignment": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "invalid_p_if_quadruplicated": "11/8192",
+      "mean_score_difference": "1/8",
+      "p": "1/4"
+    }
+  ],
+  "fictional": true,
+  "invalid_rejections_if_quadruplicated": 4,
+  "minimum_valid_p": "1/8",
+  "packets_per_session": 4,
+  "sessions": 8,
+  "sharp_null_fixture": true,
+  "valid_rejections": 0
+}
