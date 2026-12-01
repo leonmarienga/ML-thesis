@@ -1,0 +1,75 @@
+{
+  "case_equal_means": {
+    "ambiguity_robust": {
+      "forecast_mean_delivered": "383/96",
+      "forecast_mean_minimum": "193/1280",
+      "interval_worst_expected_minimum": "9/64",
+      "true_p_1_10_mean_minimum": "39/320",
+      "true_p_9_10_mean_minimum": "51/320",
+      "worst_world_minimum": "15/128"
+    },
+    "expected_minimum": {
+      "forecast_mean_delivered": "19/5",
+      "forecast_mean_minimum": "103/640",
+      "interval_worst_expected_minimum": "41/320",
+      "true_p_1_10_mean_minimum": "41/320",
+      "true_p_9_10_mean_minimum": "49/320",
+      "worst_world_minimum": "3/32"
+    },
+    "nominal": {
+      "forecast_mean_delivered": "409/96",
+      "forecast_mean_minimum": "167/1280",
+      "interval_worst_expected_minimum": "39/320",
+      "true_p_1_10_mean_minimum": "51/320",
+      "true_p_9_10_mean_minimum": "39/320",
+      "worst_world_minimum": "15/128"
+    },
+    "oracle": {
+      "forecast_mean_delivered": "27/8",
+      "forecast_mean_minimum": "3/16",
+      "interval_worst_expected_minimum": "3/16",
+      "true_p_1_10_mean_minimum": "3/16",
+      "true_p_9_10_mean_minimum": "3/16",
+      "worst_world_minimum": "3/16"
+    },
+    "plug_in_mean": {
+      "forecast_mean_delivered": "3751/960",
+      "forecast_mean_minimum": "239/1536",
+      "interval_worst_expected_minimum": "43/320",
+      "true_p_1_10_mean_minimum": "31/240",
+      "true_p_9_10_mean_minimum": "73/480",
+      "worst_world_minimum": "85/768"
+    },
+    "worst_world": {
+      "forecast_mean_delivered": "409/96",
+      "forecast_mean_minimum": "167/1280",
+      "interval_worst_expected_minimum": "39/320",
+      "true_p_1_10_mean_minimum": "51/320",
+      "true_p_9_10_mean_minimum": "39/320",
+      "worst_world_minimum": "15/128"
+    }
+  },
+  "comparisons": {
+    "ambiguity_robust_strictly_loses_to_nominal_at_true_p_1_10": 24,
+    "exact_expected_strictly_beats_mean_plugin": 6,
+    "mean_plugin_and_exact_select_different_plans": 10
+  },
+  "divergence_witness": {
+    "difference": "1/64",
+    "expected": [
+      4,
+      1
+    ],
+    "forecast_p": "3/4",
+    "low": 2500,
+    "plugin": [
+      3,
+      2
+    ],
+    "stock": 5
+  },
+  "infeasible_world_scores": 0,
+  "packets": 24,
+  "policy_packets": 144,
+  "world_scores": 288
+}
