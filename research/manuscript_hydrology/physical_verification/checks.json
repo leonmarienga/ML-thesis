@@ -1,0 +1,11 @@
+{
+  "appendices": 14,
+  "chapters": 6,
+  "exact_new_markdown_sha256": "2105aa1e75315b25ce40bf1f92a771baabd9b464f509fdae4edb55ab33959615",
+  "html_constructs_checked_in": "Pandoc AST; no rendered Word/PDF or browser release check",
+  "new_link_instances": 8,
+  "old_link_instances_preserved": 147,
+  "preserved_figure_nodes": 11,
+  "tables": 25,
+  "unchanged_equations_inline_or_block": 15
+}
