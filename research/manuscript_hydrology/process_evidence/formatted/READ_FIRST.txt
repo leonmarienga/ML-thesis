@@ -1,0 +1,12 @@
+THESIS PROCESS AND IMPLEMENTATION EVIDENCE REVISION
+Leon Marienga | 1 December 2026 | Academic review only
+
+Read Process_Implementation_Revision.pdf or comment in the editable Word copy. Appendix M integrates the observed-rainfall Desmond comparison, two controlled synthetic reservoir studies and the documented difference between authorizing and delivering early action in Salima. The Desmond model uses rainfall observed after the start of each day; it is not an operational forecast. No new participant experiment or formal EUL filing is included.
+
+Open viewer-i40.html for the existing offline read-only research viewer. Open prototype-rq5.html for the separate fictional decision trace (no participant recording, network use or actual dispatch). It passed CLI and simulated DOM tests; actual browser and accessibility acceptance remain open. The native December warning-clock audit at GitHub 4823cd1 came after this source revision and is not reproduced here.
+
+Verify the extracted archive with sha256sum -c SHA256SUMS. Use a Python 3.12 environment with the libraries pinned in process-replay/observed-python312.constraints. From the extracted archive directory:
+  python -I -Xfrozen_modules=off notebook/run_notebook.py notebook/Thesis_Archive_Reproduction.ipynb evidence Archive_Replayed.ipynb
+  python -I -Xfrozen_modules=off process-replay/run_notebook.py process-replay/Appendix_M_Replay.ipynb process-replay/evidence Appendix_M_Replayed.ipynb
+
+The first notebook reproduces selected historical archive checks. Appendix_M_Replay refits the locked Desmond diagnostic, reproduces both fictional reservoir studies and verifies the Salima documentary accounting. Its authentic station file is included under the Open Government Licence with attribution in the notebook. The original IFRC PDFs are not in the archive. Appendix_L_Replay.zip is a separate extract-and-run companion for the claims it names, not complete Appendix L reproduction. None of the notebooks retrains every historical model or opens any reserved FY2025 outcome.

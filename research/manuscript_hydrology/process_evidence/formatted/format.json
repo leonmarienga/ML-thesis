@@ -1,0 +1,105 @@
+{
+  "pages": 47,
+  "expected_internal_links": 23,
+  "matched": [
+    {
+      "label": "Abstract",
+      "destination": 1
+    },
+    {
+      "label": "Appendix F Incomplete requests and simulated minimum service",
+      "destination": 39
+    },
+    {
+      "label": "Appendix E Retrospective physical records and decision-time provenance",
+      "destination": 37
+    },
+    {
+      "label": "Appendix D Implemented formulations",
+      "destination": 33
+    },
+    {
+      "label": "Appendix C Prospective tabletop evaluation",
+      "destination": 32
+    },
+    {
+      "label": "Appendix B Allocation frontier",
+      "destination": 32
+    },
+    {
+      "label": "Appendix A Reproduction and claim tracing",
+      "destination": 31
+    },
+    {
+      "label": "References",
+      "destination": 30
+    },
+    {
+      "label": "Chapter 6 Conclusion",
+      "destination": 29
+    },
+    {
+      "label": "Chapter 5 Discussion and limitations",
+      "destination": 26
+    },
+    {
+      "label": "Chapter 4 Results",
+      "destination": 15
+    },
+    {
+      "label": "Chapter 3 Methodology",
+      "destination": 6
+    },
+    {
+      "label": "Chapter 2 Literature and conceptual framework",
+      "destination": 4
+    },
+    {
+      "label": "Chapter 1 Introduction",
+      "destination": 3
+    },
+    {
+      "label": "Appendix M Rainfall response and early-action implementation evidence",
+      "destination": 46
+    },
+    {
+      "label": "Appendix L Decision-time evidence and allocation under uncertain arrivals",
+      "destination": 43
+    },
+    {
+      "label": "Appendix K Archived Saint Helena forecasts and clean replay scope",
+      "destination": 42
+    },
+    {
+      "label": "Appendix J Hydrology and road evidence chain",
+      "destination": 42
+    },
+    {
+      "label": "Appendix I Funding research evidence map",
+      "destination": 42
+    },
+    {
+      "label": "Appendix H Archived cyclone rainfall on common land support",
+      "destination": 41
+    },
+    {
+      "label": "Appendix G Conditional service loss after dispatch",
+      "destination": 40
+    },
+    {
+      "label": "Appendix D",
+      "destination": 33
+    },
+    {
+      "label": "Appendix I",
+      "destination": 42
+    }
+  ],
+  "prior_external_annotations": 142,
+  "added_external_annotations": 7,
+  "tables": 24,
+  "figures": 11,
+  "math_objects": 121,
+  "word_sha256": "103a986212ee17228416f4215cccae0b9a1d236a857761ee1b51715b34aec00f",
+  "pdf_sha256": "7d243cb59dd1fa7a350f8705f55a958035b1e5ee6849bfafc44ef4af8397eac5"
+}
