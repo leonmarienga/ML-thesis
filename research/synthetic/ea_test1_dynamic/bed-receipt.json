@@ -1,0 +1,8 @@
+{
+  "bed_files": {
+    "bed-10.txt": "1149fd794a16984d54d040aa3160590545f28f371d89c3a299dedcc449c741f4",
+    "bed-2.txt": "ed693ef18c0a0eb27ea9da05a584fdaa324adca957ec31ca667079f34b0c78ce"
+  },
+  "unique_lateral_profiles": 1,
+  "warp": "area average, aligned after native crop"
+}
