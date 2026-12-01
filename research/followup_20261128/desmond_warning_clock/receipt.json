@@ -1,0 +1,91 @@
+{
+  "archive_rows": [
+    {
+      "area_code": "011WAFLE",
+      "displayed_date": "03/12/2015",
+      "kind": "Flood Alert",
+      "ods_local_clock": "2015-12-03T14:46:23"
+    },
+    {
+      "area_code": "011WAFLE",
+      "displayed_date": "04/12/2015",
+      "kind": "Flood Alert",
+      "ods_local_clock": "2015-12-04T15:08:36"
+    },
+    {
+      "area_code": "011FWFNC3C",
+      "displayed_date": "05/12/2015",
+      "kind": "Flood Warning",
+      "ods_local_clock": "2015-12-05T13:11:30"
+    },
+    {
+      "area_code": "011FWFNC3D",
+      "displayed_date": "05/12/2015",
+      "kind": "Flood Warning",
+      "ods_local_clock": "2015-12-05T15:28:42"
+    },
+    {
+      "area_code": "011FWFNC3D",
+      "displayed_date": "05/12/2015",
+      "kind": "Severe Flood Warning",
+      "ods_local_clock": "2015-12-05T17:34:38"
+    },
+    {
+      "area_code": "011FWFNC3C",
+      "displayed_date": "05/12/2015",
+      "kind": "Severe Flood Warning",
+      "ods_local_clock": "2015-12-05T17:34:38"
+    },
+    {
+      "area_code": "011WAFLE",
+      "displayed_date": "08/12/2015",
+      "kind": "Flood Alert",
+      "ods_local_clock": "2015-12-08T17:33:00"
+    }
+  ],
+  "areas": {
+    "011FWFNC3C": {
+      "Flood Warning_seconds_to_printed_minute_anchor": 16410,
+      "Severe Flood Warning_seconds_to_printed_minute_anchor": 622,
+      "threshold_reported_to_minute": "2015-12-05T17:45:00"
+    },
+    "011FWFNC3D": {
+      "Flood Warning_seconds_to_printed_minute_anchor": 31578,
+      "Severe Flood Warning_seconds_to_printed_minute_anchor": 24022,
+      "threshold_reported_to_minute": "2015-12-06T00:15:00"
+    }
+  },
+  "clock_zone_note": "ODS has no offset; UK civil time equals UTC in this December window.",
+  "contact_counts": {
+    "011FWFNC3C": {
+      "endpoints": 201,
+      "registered_customers": 72,
+      "success": 145,
+      "success_share_exact": "145/201",
+      "unsuccessful": 56
+    },
+    "011FWFNC3D": {
+      "endpoints": 3421,
+      "registered_customers": 1887,
+      "success": 2488,
+      "success_share_exact": "8/11",
+      "unsuccessful": 933
+    }
+  },
+  "date_window": "2015-12-03 to 2015-12-09 local inclusive",
+  "peak_reference_difference_m": "0.152",
+  "physical_peak_references_m": [
+    [
+      "Carlisle investigation",
+      "7.8",
+      "2015-12-06T09:15:00"
+    ],
+    [
+      "Environment Agency station scale",
+      "7.648",
+      "2015-12-06T09:30:00"
+    ]
+  ],
+  "verified_individual_action": null,
+  "verified_individual_receipt_times": null
+}
