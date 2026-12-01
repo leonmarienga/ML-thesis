@@ -1,0 +1,67 @@
+{
+  "dynamic_solver_executed": false,
+  "mean_10m": {
+    "shape_south_to_north": [
+      10,
+      70
+    ],
+    "sill_required_m": [
+      "512463/50000",
+      "512463/50000"
+    ],
+    "stages": {
+      "10.35": {
+        "connected_area_m2": 69000,
+        "connected_volume_m3": "252211/10",
+        "point_connected": [
+          true,
+          true
+        ],
+        "sublevel_area_m2": 69000,
+        "sublevel_volume_m3": "252211/10"
+      },
+      "9.7": {
+        "connected_area_m2": 3000,
+        "connected_volume_m3": "3219/50",
+        "point_connected": [
+          false,
+          false
+        ],
+        "sublevel_area_m2": 3000,
+        "sublevel_volume_m3": "3219/50"
+      }
+    }
+  },
+  "native_2m": {
+    "shape_south_to_north": [
+      50,
+      350
+    ],
+    "sill_required_m": [
+      "41/4",
+      "41/4"
+    ],
+    "stages": {
+      "10.35": {
+        "connected_area_m2": 69000,
+        "connected_volume_m3": "252211/10",
+        "point_connected": [
+          true,
+          true
+        ],
+        "sublevel_area_m2": 69000,
+        "sublevel_volume_m3": "252211/10"
+      },
+      "9.7": {
+        "connected_area_m2": 2600,
+        "connected_volume_m3": "1672/25",
+        "point_connected": [
+          false,
+          false
+        ],
+        "sublevel_area_m2": 2600,
+        "sublevel_volume_m3": "1672/25"
+      }
+    }
+  }
+}
