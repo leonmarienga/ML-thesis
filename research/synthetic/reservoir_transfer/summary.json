@@ -1,0 +1,240 @@
+{
+  "cells": {
+    "matched_linear_16": {
+      "adaptive_harmful": 0,
+      "adaptive_uses_transfer": 7,
+      "fixed_delta_range": [
+        -0.0220554074,
+        -0.013788895
+      ],
+      "fixed_harmful": 0,
+      "models": {
+        "adaptive": {
+          "budget_excess": 0.000298671,
+          "mae": 0.0109762589,
+          "negative_fraction": 0.0,
+          "peak_error": 0.0120101631,
+          "peak_step_error": 0.048828125
+        },
+        "fixed_transfer": {
+          "budget_excess": 0.0,
+          "mae": 0.008812285,
+          "negative_fraction": 0.0,
+          "peak_error": 0.0102757207,
+          "peak_step_error": 0.046875
+        },
+        "source_only": {
+          "budget_excess": 0.0,
+          "mae": 0.0001259214,
+          "negative_fraction": 0.0,
+          "peak_error": 0.0001657548,
+          "peak_step_error": 0.001953125
+        },
+        "target_only": {
+          "budget_excess": 0.0013843572,
+          "mae": 0.0266450422,
+          "negative_fraction": 0.0008138021,
+          "peak_error": 0.0255845722,
+          "peak_step_error": 0.189453125
+        }
+      }
+    },
+    "matched_linear_4": {
+      "adaptive_harmful": 0,
+      "adaptive_uses_transfer": 8,
+      "fixed_delta_range": [
+        -0.0487407851,
+        -0.0238779366
+      ],
+      "fixed_harmful": 0,
+      "models": {
+        "adaptive": {
+          "budget_excess": 0.0,
+          "mae": 0.0088436656,
+          "negative_fraction": 0.0,
+          "peak_error": 0.0115453684,
+          "peak_step_error": 0.05078125
+        },
+        "fixed_transfer": {
+          "budget_excess": 0.0,
+          "mae": 0.0088436656,
+          "negative_fraction": 0.0,
+          "peak_error": 0.0115453684,
+          "peak_step_error": 0.05078125
+        },
+        "source_only": {
+          "budget_excess": 0.0,
+          "mae": 0.0001259214,
+          "negative_fraction": 0.0,
+          "peak_error": 0.0001657548,
+          "peak_step_error": 0.001953125
+        },
+        "target_only": {
+          "budget_excess": 4.3319e-05,
+          "mae": 0.0438282692,
+          "negative_fraction": 0.0087890625,
+          "peak_error": 0.036267284,
+          "peak_step_error": 0.3125
+        }
+      }
+    },
+    "nonlinear_16": {
+      "adaptive_harmful": 0,
+      "adaptive_uses_transfer": 0,
+      "fixed_delta_range": [
+        -0.0029439189,
+        0.0201143609
+      ],
+      "fixed_harmful": 7,
+      "models": {
+        "adaptive": {
+          "budget_excess": 0.0,
+          "mae": 0.0691141301,
+          "negative_fraction": 0.0014648437,
+          "peak_error": 0.1224850558,
+          "peak_step_error": 0.41015625
+        },
+        "fixed_transfer": {
+          "budget_excess": 0.0,
+          "mae": 0.0787855156,
+          "negative_fraction": 0.0,
+          "peak_error": 0.189331027,
+          "peak_step_error": 0.486328125
+        },
+        "source_only": {
+          "budget_excess": 0.0,
+          "mae": 0.1224592177,
+          "negative_fraction": 0.0,
+          "peak_error": 0.2685420126,
+          "peak_step_error": 0.80078125
+        },
+        "target_only": {
+          "budget_excess": 0.0,
+          "mae": 0.0691141301,
+          "negative_fraction": 0.0014648437,
+          "peak_error": 0.1224850558,
+          "peak_step_error": 0.41015625
+        }
+      }
+    },
+    "nonlinear_4": {
+      "adaptive_harmful": 3,
+      "adaptive_uses_transfer": 4,
+      "fixed_delta_range": [
+        -0.0328922783,
+        0.026434501
+      ],
+      "fixed_harmful": 6,
+      "models": {
+        "adaptive": {
+          "budget_excess": 0.0001049453,
+          "mae": 0.0881433599,
+          "negative_fraction": 0.0013020833,
+          "peak_error": 0.2009042666,
+          "peak_step_error": 0.650390625
+        },
+        "fixed_transfer": {
+          "budget_excess": 0.0,
+          "mae": 0.0955813736,
+          "negative_fraction": 0.0,
+          "peak_error": 0.2508712203,
+          "peak_step_error": 0.689453125
+        },
+        "source_only": {
+          "budget_excess": 0.0,
+          "mae": 0.1224592177,
+          "negative_fraction": 0.0,
+          "peak_error": 0.2685420126,
+          "peak_step_error": 0.80078125
+        },
+        "target_only": {
+          "budget_excess": 0.0032889971,
+          "mae": 0.0842272155,
+          "negative_fraction": 0.0047200521,
+          "peak_error": 0.1612207373,
+          "peak_step_error": 0.55859375
+        }
+      }
+    },
+    "slow_linear_16": {
+      "adaptive_harmful": 0,
+      "adaptive_uses_transfer": 0,
+      "fixed_delta_range": [
+        0.0295778324,
+        0.0606135827
+      ],
+      "fixed_harmful": 8,
+      "models": {
+        "adaptive": {
+          "budget_excess": 0.0,
+          "mae": 0.0247002024,
+          "negative_fraction": 0.0,
+          "peak_error": 0.0242840952,
+          "peak_step_error": 0.482421875
+        },
+        "fixed_transfer": {
+          "budget_excess": 0.0,
+          "mae": 0.0714005227,
+          "negative_fraction": 0.0,
+          "peak_error": 0.101679618,
+          "peak_step_error": 1.435546875
+        },
+        "source_only": {
+          "budget_excess": 0.0,
+          "mae": 0.2130318671,
+          "negative_fraction": 0.0,
+          "peak_error": 0.4241208591,
+          "peak_step_error": 1.3828125
+        },
+        "target_only": {
+          "budget_excess": 0.0,
+          "mae": 0.0247002024,
+          "negative_fraction": 0.0,
+          "peak_error": 0.0242840952,
+          "peak_step_error": 0.482421875
+        }
+      }
+    },
+    "slow_linear_4": {
+      "adaptive_harmful": 0,
+      "adaptive_uses_transfer": 0,
+      "fixed_delta_range": [
+        0.0806090565,
+        0.1412174521
+      ],
+      "fixed_harmful": 8,
+      "models": {
+        "adaptive": {
+          "budget_excess": 0.0,
+          "mae": 0.0415311506,
+          "negative_fraction": 0.0003255208,
+          "peak_error": 0.0340321763,
+          "peak_step_error": 0.677734375
+        },
+        "fixed_transfer": {
+          "budget_excess": 0.0,
+          "mae": 0.1482235784,
+          "negative_fraction": 0.0,
+          "peak_error": 0.2700335332,
+          "peak_step_error": 1.4921875
+        },
+        "source_only": {
+          "budget_excess": 0.0,
+          "mae": 0.2130318671,
+          "negative_fraction": 0.0,
+          "peak_error": 0.4241208591,
+          "peak_step_error": 1.3828125
+        },
+        "target_only": {
+          "budget_excess": 0.0,
+          "mae": 0.0415311506,
+          "negative_fraction": 0.0003255208,
+          "peak_error": 0.0340321763,
+          "peak_step_error": 0.677734375
+        }
+      }
+    }
+  },
+  "episodes_per_seed_and_cell": 64,
+  "repetitions": 8
+}
