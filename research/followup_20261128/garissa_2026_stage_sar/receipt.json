@@ -1,0 +1,100 @@
+{
+  "approximate_station_lonlat": [
+    39.6583,
+    -0.4569
+  ],
+  "candidate_scenes": {
+    "post": {
+      "products": [
+        {
+          "covers_approximate_station": true,
+          "name": "S1C_IW_GRDH_1SDV_20260506T030256_20260506T030321_007527_00F48D_0269_COG.SAFE"
+        },
+        {
+          "covers_approximate_station": true,
+          "name": "S1C_IW_GRDH_1SDV_20260506T030256_20260506T030321_007527_00F48D_53F7.SAFE"
+        }
+      ],
+      "sensing": [
+        "2026-05-06T03:02:56.392346Z",
+        "2026-05-06T03:03:21.391054Z"
+      ]
+    },
+    "pre": {
+      "products": [
+        {
+          "covers_approximate_station": true,
+          "name": "S1D_IW_GRDH_1SDV_20260425T030305_20260425T030330_002497_0041FE_6155_COG.SAFE"
+        },
+        {
+          "covers_approximate_station": true,
+          "name": "S1D_IW_GRDH_1SDV_20260425T030305_20260425T030330_002497_0041FE_F029.SAFE"
+        }
+      ],
+      "sensing": [
+        "2026-04-25T03:03:05.791193Z",
+        "2026-04-25T03:03:30.789879Z"
+      ]
+    }
+  },
+  "eligible_before_candidate_sensing_start": 0,
+  "first_reading_after_candidate_scene_end_seconds": 13358.608946,
+  "first_reading_after_candidate_scene_start_seconds": 13383.607654,
+  "first_same_day_stage": [
+    {
+      "datetime": "2026-05-06T06:46:00Z",
+      "stage_m": "5.1"
+    },
+    {
+      "datetime": "2026-05-06T08:33:00Z",
+      "stage_m": "5.08"
+    },
+    {
+      "datetime": "2026-05-06T12:20:00Z",
+      "stage_m": "5.04"
+    },
+    {
+      "datetime": "2026-05-06T16:00:00Z",
+      "stage_m": "4.95"
+    }
+  ],
+  "garissa_qc_entries": 14,
+  "garissa_qc_entries_matching_first_day_record_date": [],
+  "garissa_rows": 117,
+  "raster": {
+    "grid": [
+      38.33711621038801,
+      8.983152841195215e-05,
+      0.0,
+      -0.026850776125341348,
+      0.0,
+      -8.983152841195215e-05
+    ],
+    "mask_flags": 1,
+    "nodata": null,
+    "pixel_at_station": [
+      14707,
+      4787
+    ],
+    "size": [
+      28590,
+      22223
+    ],
+    "square_counts": {
+      "11x11": {
+        "0": 119,
+        "1": 2
+      },
+      "1x1": {
+        "0": 1
+      },
+      "21x21": {
+        "0": 434,
+        "1": 7
+      },
+      "3x3": {
+        "0": 9
+      }
+    }
+  }
+}
