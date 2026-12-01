@@ -1,0 +1,60 @@
+{
+  "fixtures": {
+    "half_arrival": {
+      "certified_continuous_all_need_min": "1/2",
+      "certified_continuous_optimizer_min": "1/2",
+      "continuous_integer_all_need_gap": "0",
+      "integer_all_need_min": "1/2",
+      "integer_feasible_plan_count": 9,
+      "integer_lexopt_allocation": [
+        2,
+        1
+      ],
+      "integer_optimal_tie_count": 1,
+      "integer_total_delivered_at_best_min": "2"
+    },
+    "handling_binding": {
+      "certified_continuous_all_need_min": "1/2",
+      "certified_continuous_optimizer_min": "1/2",
+      "continuous_integer_all_need_gap": "0",
+      "integer_all_need_min": "1/2",
+      "integer_feasible_plan_count": 6,
+      "integer_lexopt_allocation": [
+        1,
+        1
+      ],
+      "integer_optimal_tie_count": 1,
+      "integer_total_delivered_at_best_min": "2"
+    },
+    "hard_closure": {
+      "certified_continuous_all_need_min": "0",
+      "certified_continuous_optimizer_min": "1",
+      "continuous_integer_all_need_gap": "0",
+      "integer_all_need_min": "0",
+      "integer_feasible_plan_count": 3,
+      "integer_lexopt_allocation": [
+        0,
+        2
+      ],
+      "integer_optimal_tie_count": 1,
+      "integer_total_delivered_at_best_min": "2"
+    },
+    "odd_stock": {
+      "certified_continuous_all_need_min": "3/4",
+      "certified_continuous_optimizer_min": "3/4",
+      "continuous_integer_all_need_gap": "1/4",
+      "integer_all_need_min": "1/2",
+      "integer_feasible_plan_count": 8,
+      "integer_lexopt_allocation": [
+        1,
+        2
+      ],
+      "integer_optimal_tie_count": 2,
+      "integer_total_delivered_at_best_min": "3"
+    }
+  },
+  "frozen_solver_git_blob": "6775505be32542eaee0c4fa2c8f4865b39efb0c8",
+  "numpy": "2.3.5",
+  "python": "3.12.14",
+  "scipy": "1.17.0"
+}
