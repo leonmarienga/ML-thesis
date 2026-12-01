@@ -1,0 +1,10 @@
+THESIS DECISION EVIDENCE REVISION
+Leon Marienga | 1 December 2026 | Academic review only
+
+Open Decision_Evidence_Revision.pdf to read or Decision_Evidence_Revision.docx to comment. Appendix L adds documented timing and measurement limits from Florence, Saint Helena and Garissa, and tests alternative allocation objectives in fictional scenarios. The manuscript does not claim field effectiveness, a measured human–AI effect, or EUL submission readiness.
+
+Open viewer-i40.html to use the unchanged offline research demonstrator. The existing notebook checks selected archive findings, not Appendix L. From this extracted folder, with a compatible Python 3.12 environment (see notebook/observed-python312.constraints), run:
+
+python -I -Xfrozen_modules=off notebook/run_notebook.py notebook/Thesis_Archive_Reproduction.ipynb evidence Archive_Replayed.ipynb
+
+All 61 notebook inputs are included. No FY2025 outcome records are included. This is not a full model retraining workflow. Verify files with sha256sum -c SHA256SUMS.

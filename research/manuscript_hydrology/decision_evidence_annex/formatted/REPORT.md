@@ -1,0 +1,11 @@
+# Formatted Decision Evidence Revision (academic review only)
+
+The versioned six-chapter Markdown with Appendix L at ffea9a3 now has matching editable Word and 44-page A4 PDF. This is a separate edition, not an overwrite of the Navigation Revision. It does not include the subsequent Lower Tana case, which remains a separately cited research note.
+
+Pandoc and LibreOffice preserved 22 embedded tables, 11 figures and 121 native Word equation objects. All 22 PDF internal links go to the corresponding page and heading position. The outgoing links from the prior PDF remain, with seven new distinct evidence URLs. All 44 page images were inspected at overview scale; the new equation and Table L1 were checked at reading size. A first render had two nearly empty pages around deliberate page breaks; removing the breaks before Chapter 1 and Appendix K resolved both. The new appendix starts on its own page. See [format receipt](format.json).
+
+The new ZIP has 71 members. Fresh extraction checked the member manifest and executed the existing four-cell notebook in a fresh in-process Jupyter kernel; the output matched the included executed notebook byte for byte. All 61 bootstrap and evidence inputs, five notebook/viewer assets, and their content are unchanged. The archive replay does not regenerate Appendix L or refit funding models. The previously tested offline viewer is unchanged. [Archive identity](archive.json).
+
+To reproduce the formatting, run [build_word.py](build_word.py) on a tree containing the ffea9a3 manuscript and its original relative figures/evidence. Reuse the original [heading anchor repair](../../consolidated/navigation/repair_heading_anchors.py), render the new DOCX with LibreOffice, then run [verify_format.py](verify_format.py) with the DOCX, the new PDF and the canonical Navigation Revision PDF. [package_revision.py](package_revision.py) uses the verified prior ZIP, new DOCX/PDF, new format receipt and [reader instructions](READ_FIRST.txt). Package replay uses the run command in the reader instructions.
+
+No scientific score, original data, EUL submission approval or participant trial changed. The 91.01% result retains its historical reconstruction interpretation, and the 143 reserved FY2025 outcomes remain untouched.

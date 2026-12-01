@@ -1,0 +1,101 @@
+{
+  "pages": 44,
+  "expected_internal_links": 22,
+  "matched": [
+    {
+      "label": "Abstract",
+      "destination": 1
+    },
+    {
+      "label": "Appendix F Incomplete requests and simulated minimum service",
+      "destination": 37
+    },
+    {
+      "label": "Appendix E Retrospective physical records and decision-time provenance",
+      "destination": 36
+    },
+    {
+      "label": "Appendix D Implemented formulations",
+      "destination": 31
+    },
+    {
+      "label": "Appendix C Prospective tabletop evaluation",
+      "destination": 31
+    },
+    {
+      "label": "Appendix B Allocation frontier",
+      "destination": 31
+    },
+    {
+      "label": "Appendix A Reproduction and claim tracing",
+      "destination": 30
+    },
+    {
+      "label": "References",
+      "destination": 28
+    },
+    {
+      "label": "Chapter 6 Conclusion",
+      "destination": 28
+    },
+    {
+      "label": "Chapter 5 Discussion and limitations",
+      "destination": 25
+    },
+    {
+      "label": "Chapter 4 Results",
+      "destination": 15
+    },
+    {
+      "label": "Chapter 3 Methodology",
+      "destination": 6
+    },
+    {
+      "label": "Chapter 2 Literature and conceptual framework",
+      "destination": 4
+    },
+    {
+      "label": "Chapter 1 Introduction",
+      "destination": 3
+    },
+    {
+      "label": "Appendix L Decision-time evidence and allocation under uncertain arrivals",
+      "destination": 42
+    },
+    {
+      "label": "Appendix K Archived Saint Helena forecasts and clean replay scope",
+      "destination": 41
+    },
+    {
+      "label": "Appendix J Hydrology and road evidence chain",
+      "destination": 40
+    },
+    {
+      "label": "Appendix I Funding research evidence map",
+      "destination": 40
+    },
+    {
+      "label": "Appendix H Archived cyclone rainfall on common land support",
+      "destination": 39
+    },
+    {
+      "label": "Appendix G Conditional service loss after dispatch",
+      "destination": 39
+    },
+    {
+      "label": "Appendix D",
+      "destination": 31
+    },
+    {
+      "label": "Appendix I",
+      "destination": 40
+    }
+  ],
+  "prior_external_annotations": 132,
+  "added_external_annotations": 10,
+  "tables": 22,
+  "figures": 11,
+  "math_objects": 121,
+  "word_sha256": "5f0a84f2c28032b0c947d6bfe2313758a11f9f187a3d89f2932748f9dc3f88d9",
+  "pdf_sha256": "bab2c793755fd8936fddea532e2a469d1ae81cc7ca800bea8567c87c496c5c63"
+}
