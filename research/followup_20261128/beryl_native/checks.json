@@ -1,0 +1,111 @@
+{
+  "flow": {
+    "cadence_minutes": [
+      [
+        15.0,
+        287
+      ]
+    ],
+    "exact_hour_approved": 72,
+    "exact_hour_expected": 72,
+    "exact_hour_inadmissible": [],
+    "exact_hour_missing": [],
+    "native_admissible": 288,
+    "native_rows": 288,
+    "right_excluded": true
+  },
+  "gdal_version": "GDAL 3.10.3, released 2025/04/01",
+  "grib_sha256": {
+    "f24": "c0c8ef31ec16544ff5f453068a10796d859d6c3bd37861ec77ed380afe7a3446",
+    "f48": "6b3dac5ba6de6dd562338a9fdca73d08cc1edc8cc247f4abaf066ba93150e816",
+    "stage": "413f946b3f54a5bf9fbecc51de37e4f8cda1cabb19d8fd45596d0d34ebb4f457"
+  },
+  "headers": {
+    "f24": {
+      "duration": 24,
+      "end": "2024-07-10T12:00:00+00:00",
+      "gdal": {
+        "affine": [
+          -2699020.142521929,
+          3000.0,
+          0.0,
+          1588193.847443335,
+          0.0,
+          -3000.0
+        ],
+        "crs_sha256": "cfc589cc20595ccb2563015fa8e57cd6a2014275b5ac78e83bb9363c9d815899",
+        "size": [
+          1799,
+          1059
+        ]
+      },
+      "kind": 1,
+      "missing_count_field": 0,
+      "process": 83,
+      "reference": "2024-07-09T12:00:00+00:00",
+      "section1_hex": "00000015010007000002010107e807090c00000001",
+      "section3_sha256": "a3d66291c0a46d57625377318f0404bc2cea9837bf49ae59e28a23a1f8884558",
+      "section4_hex": "0000003a040000000801080200530000000100000000010000000000ff000000000007e8070a0c0000010000000001020100000018ff00000000",
+      "start": "2024-07-09T12:00:00+00:00",
+      "template": 30
+    },
+    "f48": {
+      "duration": 48,
+      "end": "2024-07-11T12:00:00+00:00",
+      "gdal": {
+        "affine": [
+          -2699020.142521929,
+          3000.0,
+          0.0,
+          1588193.847443335,
+          0.0,
+          -3000.0
+        ],
+        "crs_sha256": "cfc589cc20595ccb2563015fa8e57cd6a2014275b5ac78e83bb9363c9d815899",
+        "size": [
+          1799,
+          1059
+        ]
+      },
+      "kind": 1,
+      "missing_count_field": 0,
+      "process": 83,
+      "reference": "2024-07-09T12:00:00+00:00",
+      "section1_hex": "00000015010007000002010107e807090c00000001",
+      "section3_sha256": "a3d66291c0a46d57625377318f0404bc2cea9837bf49ae59e28a23a1f8884558",
+      "section4_hex": "0000003a040000000801080200530000000100000000010000000000ff000000000007e8070b0c0000010000000001020100000030ff00000000",
+      "start": "2024-07-09T12:00:00+00:00",
+      "template": 30
+    },
+    "stage": {
+      "duration": 24,
+      "end": "2024-07-11T12:00:00+00:00",
+      "gdal": {
+        "affine": [
+          -1904912.9243569847,
+          4762.5,
+          0.0,
+          -3424223.68005048,
+          0.0,
+          -4762.5
+        ],
+        "crs_sha256": "245a8d01c5d5a620dd91b175fe1415415dce766791066d236d9dc3f920b146aa",
+        "size": [
+          1121,
+          881
+        ]
+      },
+      "kind": 0,
+      "missing_count_field": 255,
+      "process": 182,
+      "reference": "2024-07-10T12:00:00+00:00",
+      "section1_hex": "00000015010007000402010007e8070a0c00000000",
+      "section3_sha256": "23bcbc8d26a2a33e98324d4747843bdb7d923fcd4db3dec8996f3dee5422ac9b",
+      "section4_hex": "0000003a040000000801080200b60000000100000000010000000000ff000000000007e8070b0c000001000000ff01020100000018ff00000000",
+      "start": "2024-07-10T12:00:00+00:00",
+      "template": 20
+    }
+  },
+  "scope": "Retrospective archive metadata and flow flags only; no numerical rainfall/discharge comparison, masks, values or verified public clock.",
+  "stage_zero_missing_count": false
+}

@@ -1,0 +1,49 @@
+{
+  "f24": {
+    "etag": "\"00098304a9eec50852b34f80d0598bf6\"",
+    "last_modified": "Tue, 09 Jul 2024 13:23:39 GMT",
+    "range": "bytes 61294455-62408727/157765273",
+    "retrieved_bytes": 1114273,
+    "sha256": "c0c8ef31ec16544ff5f453068a10796d859d6c3bd37861ec77ed380afe7a3446",
+    "status": 206,
+    "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240709/conus/hrrr.t12z.wrfsfcf24.grib2"
+  },
+  "f48": {
+    "etag": "\"5a6337942d72dd2a17251c78ff6301d2\"",
+    "last_modified": "Tue, 09 Jul 2024 13:52:25 GMT",
+    "range": "bytes 63536829-65074223/160635588",
+    "retrieved_bytes": 1537395,
+    "sha256": "6b3dac5ba6de6dd562338a9fdca73d08cc1edc8cc247f4abaf066ba93150e816",
+    "status": 206,
+    "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240709/conus/hrrr.t12z.wrfsfcf48.grib2"
+  },
+  "q": {
+    "etag": null,
+    "fields": [
+      "approval_status",
+      "monitoring_location_id",
+      "parameter_code",
+      "qualifier",
+      "time",
+      "time_series_id",
+      "unit_of_measure",
+      "value_present"
+    ],
+    "last_modified": null,
+    "range": null,
+    "retrieved_bytes": 126214,
+    "sha256": "24c34b049a5306a4af55b99c72034991ff7b0d4c99975648feba14ebf54f6587",
+    "status": 200,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?time_series_id=b9f52a99f7c9438295ba5bc567e7b1d2&datetime=2024-07-09T12%3A00%3A00Z%2F2024-07-12T12%3A00%3A00Z&skipGeometry=true&limit=600&f=json"
+  },
+  "stage": {
+    "etag": "\"eb000-61d854827ed79\"",
+    "last_modified": "Thu, 18 Jul 2024 13:08:58 GMT",
+    "member": "ncep_stage_iv_source_files_20240711/conus_20240711_24h.grb2",
+    "range": null,
+    "retrieved_bytes": 962560,
+    "sha256": "6debd914929f4f15bbf2a226d701c52564eef26bf31d59b052d3e5bc7b3493e6",
+    "status": 200,
+    "url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2024/07/11/ncep_stage_iv_source_files_20240711.tar"
+  }
+}
