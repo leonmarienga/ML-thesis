@@ -14,6 +14,8 @@
 
 **Route confirmation under a one-check budget:** [Exact synthetic decision experiment](research/route_confirmation_budget/REPORT.md) verified all 240 policy-by-round rows independently. Targeting checks helped under nominal assumptions but lost to no check under degraded verification quality. Not field dispatch evidence or a change to the delivered viewer.
 
+**Optional route confirmation under uncertain reliability:** [Exact synthetic stress test](research/route_check_robust/REPORT.md) verified 4,320 paired decision rows. Conditional abstention prevented deterioration inside the declared reliability range but lost outside the range at the highest check burden. Not field evidence, real delay pricing or a viewer change.
+
 **Saint Helena observation-clock feasibility:** [Raw NOAA HADS archive audit](research/streamflow_vintage/hads_clock/REPORT.md) found 192 quarter-hour stage observations with separate WMO headings, but no discharge and no authenticated receipt. Stage-only feasibility, no new forecast score or model change.
 
 **Consolidated academic review candidate:** [Verified build and packaged scope](research/manuscript_hydrology/consolidated/REPORT.md). Six chapters, 40-page A4 PDF, editable Word, unchanged offline viewer, and expanded archive notebook with all 61 allowlisted inputs included. Package rehearsed from fresh extraction; reserved for the next scheduled handoff. Not formal submission or full retraining.
