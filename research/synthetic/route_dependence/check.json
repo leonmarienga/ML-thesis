@@ -1,0 +1,6 @@
+{
+  "feasible_integer_plans": 276,
+  "marginal_sets": 4,
+  "exact_grid_plan_checks": 187404,
+  "verified_result_rows": 24
+}
