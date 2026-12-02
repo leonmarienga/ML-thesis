@@ -1,0 +1,22 @@
+# Tail uncertainty: how many complete episodes are needed?
+
+**Design feasibility, no fitted performance result.** A finite conformal rank and convincing independent validation have different data requirements. This work uses exact arithmetic and two fictional controls. No declarations, funding records, fitted model or outcome values were opened. Frozen Track A and all 143 FY2025 outcomes are unchanged.
+
+| Nominal episode-level coverage | Minimum complete calibration episodes for this finite rank | Independent validation episodes with 0 misses | With exactly 1 miss | With exactly 2 misses | With exactly 3 misses |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 80% | 4 | 14 | 22 | 30 | 37 |
+| 90% | 9 | 29 | 46 | 61 | 76 |
+| 95% | 19 | 59 | 93 | 124 | 153 |
+
+## Two claims that need different evidence
+
+1. **Rank feasibility:** reduce each complete episode to its maximum prespecified nonconformity over eligible rows. Under exchangeability of the full eligible episodes, with independent training and a fixed scorer, use order statistic rank ceil((n+1)p) for nominal p. The rank of the future score among the n+1 positions is uniform for distinct scores under this assumption; ties with inclusive coverage are conservative. If the deterministic rank exceeds n, the usual unbounded choice covers trivially; it gives no finite information for this research setting. At the first admissible n, the threshold is always the single largest calibration episode score. Neither sample width nor practical precision is guaranteed by that threshold. See the [split-conformal formulation by Angelopoulos and Bates](https://arxiv.org/abs/2107.07511), and [Barber et al. on exchangeability limits](https://doi.org/10.1214/23-AOS2276).
+2. **Performance evidence:** for a locked pipeline, a fixed validation cohort size, and independent identically distributed validation episode indicators conditional on the fitted model and calibrator, reject coverage at or below p at one-sided 5% only if the chance of seeing at most the observed count of misses under Binomial(n, 1−p) is at most .05. At fixed allowed misses this yields the minimum counts in the last four columns. No repeated peeking, dependence, subgroup selection or multiplicity correction is included. These are **best-case/near-best-case observed-data thresholds**, not prospective power or targets for project recruitment. E.g., even 9/9 complete eligible future episodes would not establish coverage above 90% at this confidence. With zero misses it would take 29 separate validation episodes plus the minimum nine calibration episodes for this particular 90% design, excluding training; not a general guarantee or a new requirement for review.
+
+## Falsifications and application
+
+Five calibration episodes duplicated into six rows each misleadingly make the nominal 90% and 95% thresholds finite (ranks 28/30 and 30/30). Under equal probability of the six genuinely distinct prospective rank positions, the duplicated-row threshold covers only five of six, about 83.3%, at either nominal target. As a separate shift control, nine training-time scores 1 through 9 yield a finite nominal-90% rank of 9; a deliberately larger next score of 10 is missed. Neither construction estimates real-world failure rates. Chronological separation protects against leakage, not arbitrary distribution shift.
+
+For application, predeclare grouping, admission, a decision-time risk stratum, fit, calibration and future evaluation as separate stages. Keep the input-defined strata distinct from the later true-dollar band used to describe historical misses. A complete group must cover the agreed scope, not just surviving reports. Do not treat the historical nine high-dollar declarations or eleven published positive groups from separate retrospective comparisons as admissible new calibration or validation episodes. If the tail does not meet the locked support gate, display pooled/descriptive uncertainty with a clearly labeled scope, or abstain from a tail coverage claim; do not truncate an unbounded set and call it valid. This design does not affect the exploratory 20× candidate, authorize promotion, endorse an operational policy or change the review ZIP.
+
+Replay with `python -I -B design.py | cmp - results.json`; independently verify by `python -I -B verify.py results.json`. The verifier uses a sequential Bernoulli recurrence rather than the calculator's closed binomial sum. The computations are optional methods evidence, not a substitute for fresh historical or decision-time validation.

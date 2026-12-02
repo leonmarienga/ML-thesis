@@ -1,0 +1,68 @@
+{
+  "duplicate_control": {
+    "19/20": {
+      "covered_exchangeable_episode_ranks": 5,
+      "distinct_groups": 5,
+      "finite_valid_episode_rank": null,
+      "naive_n": 30,
+      "naive_rank": 30,
+      "total_episode_ranks": 6
+    },
+    "9/10": {
+      "covered_exchangeable_episode_ranks": 5,
+      "distinct_groups": 5,
+      "finite_valid_episode_rank": null,
+      "naive_n": 30,
+      "naive_rank": 28,
+      "total_episode_ranks": 6
+    }
+  },
+  "levels": {
+    "19/20": {
+      "finite_rank_episodes": 19,
+      "rank_at_minimum": 19,
+      "validation_episodes": {
+        "0": 59,
+        "1": 93,
+        "2": 124,
+        "3": 153
+      }
+    },
+    "4/5": {
+      "finite_rank_episodes": 4,
+      "rank_at_minimum": 4,
+      "validation_episodes": {
+        "0": 14,
+        "1": 22,
+        "2": 30,
+        "3": 37
+      }
+    },
+    "9/10": {
+      "finite_rank_episodes": 9,
+      "rank_at_minimum": 9,
+      "validation_episodes": {
+        "0": 29,
+        "1": 46,
+        "2": 61,
+        "3": 76
+      }
+    }
+  },
+  "shift_control": {
+    "covered": false,
+    "scope": "ordered stress fixture, not a stochastic forecast claim",
+    "test_score": 10,
+    "train_scores": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  }
+}
