@@ -1,0 +1,41 @@
+{
+  "scope": "Manuscript addendum source-anchor checks; not experiment reruns",
+  "pinned_source_commit": "2147ba427cd0437e31ad3278f5a25ff0b3653b5b",
+  "evidence": [
+    {
+      "path": "research/manuscript_hydrology/archive_dependency_revision/formatted/REPORT.md",
+      "blob_sha": "22b7ac38be28d1aec3cc41159368752f2c5f3611",
+      "anchors_checked": 2
+    },
+    {
+      "path": "research/followup_20261128/rq5_study_data/REPORT.md",
+      "blob_sha": "aa6d024d9391f5d60c10c4b06e9cc1a5a002ee2e",
+      "anchors_checked": 2
+    },
+    {
+      "path": "research/followup_20261128/helene_lsr_clock/REPORT.md",
+      "blob_sha": "bbe139c32a6054a1c151d4b7084b833e106ced06",
+      "anchors_checked": 3
+    },
+    {
+      "path": "research/followup_20261128/ellicott_lsr_clock/REPORT.md",
+      "blob_sha": "ef814beb2fa968d6d754f1e1e58418d135396a71",
+      "anchors_checked": 4
+    },
+    {
+      "path": "research/followup_20261128/ellicott_peaks/REPORT.md",
+      "blob_sha": "42ed90f2d5328773520f0c0cd6fb6794bd1b1193",
+      "anchors_checked": 4
+    },
+    {
+      "path": "research/followup_20261128/hudson_crest/REPORT.md",
+      "blob_sha": "0ea44b08a8d39d957dad6b6c71bc4782fea4a458",
+      "anchors_checked": 4
+    },
+    {
+      "path": "research/synthetic/episode_calibration/REPORT.md",
+      "blob_sha": "d7cf4ed2219ad59f41a77105c863cb593677687b",
+      "anchors_checked": 3
+    }
+  ]
+}
