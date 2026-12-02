@@ -83,6 +83,8 @@ The **fixed six-chapter package is ready for supervisor review**. Formal submiss
 
 ### Current closeout gates
 
+[Clean-install reviewer replay](research/manuscript_hydrology/portable_replay/README.md): the exact 47-page ZIP's three bundled notebooks and 12 code cells reproduced byte for byte on Linux CPython 3.13.5 after two fresh wheel-only installations under the exact shipped pins. Portable review reproduction passed at scope; no broader operating-system certification, all-model retraining or new outcome validation.
+
 [Current release and claim gate matrix](research/manuscript_hydrology/review_closeout/REVIEW_CLOSEOUT.md): exact 47-page review archive verified at its declared scope. [Actual offline Chromium](research/followup_20261128/rq5_browser_qa/README.md) passed desktop and narrow layouts, native keyboard, scripted outputs and network isolation for the byte-identical bundled trace. Scope excludes other browsers, assistive-technology conformance, real participants and deployment. Formal filing, independent portable replay and stronger scientific claims remain separate.
 
 1. Keep the delivered fixed package intact. Reconcile institutional fields only from official current requirements and author decisions. Do not sign or submit on the author's behalf.

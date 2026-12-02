@@ -1,0 +1,65 @@
+{
+  "archive_sha256": "0b1093a320e09a95c6683edee856c4ec2518e7773a909cce9fa5c92e0c65e10d",
+  "recomputation": "stdlib only, checked against accepted replay and archive output",
+  "results": {
+    "appendix_l": {
+      "arrival_objectives_reaggregated": 6,
+      "exact_dp_large_floor": "5/12",
+      "fictional_world_scores": 288,
+      "florence_clock_disagreements": {
+        "physical": 3,
+        "wmo": 2
+      },
+      "florence_cutoffs": 6,
+      "weighted_delivered": 42
+    },
+    "appendix_m": {
+      "desmond_row_metrics": 1080,
+      "desmond_trajectory_mae_mm_h": {
+        "cehgear": "0.31071",
+        "gradgb": "0.32667",
+        "recession": "0.38512"
+      },
+      "fictional_constraint_rows": 400,
+      "fictional_transfer_rows": 12288,
+      "salima_achieved_per_update": 0,
+      "salima_spend_gap_chf": "2742.20",
+      "salima_target_households": 1000
+    },
+    "archive": {
+      "funding_model_mae_usd": {
+        "forward_hurdle_and_band_specialists": "32178548.54",
+        "nested_metadata": "19912263.11",
+        "oracle_forward_band_specialists": "12062914.74",
+        "same_router_band_medians": "32219917.14",
+        "training_median_reference": "19934715.65"
+      },
+      "funding_prediction_rows": 1880,
+      "napa_case_hours": 6,
+      "napa_mae_cfs_and_covered": [
+        "539.33",
+        "859.00",
+        5
+      ],
+      "road_grid_errors": {
+        "fresh_report_class": [
+          18,
+          90
+        ],
+        "plan_binary": [
+          200,
+          12
+        ],
+        "plan_class": [
+          34,
+          12
+        ],
+        "report_class": [
+          18,
+          36
+        ]
+      },
+      "road_grid_slots": 576
+    }
+  }
+}
