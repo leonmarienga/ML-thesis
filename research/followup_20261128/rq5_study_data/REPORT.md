@@ -1,0 +1,31 @@
+# RQ5 supervisor preparation: study data and release inventory
+
+**Draft for internal supervisor review.** No approval, participant recruitment, enablement of logging, or study launch. The current offline demonstrations remain fictional and unchanged. The [matched-session design](../rq5_assignment_inference/REPORT.md) assigns sessions (or participants if they return), uses equivalent review time in both human arms, and compares the separate deterministic AI-only rollout as a descriptive reference. This plan cannot establish whether people benefit from the system until a separately approved and adequately designed study is run.
+
+[EUL's Ethics Committee Directive, Items 2 and 5](https://www.eul.edu.tr/wp-content/uploads/2025/09/EUL-ETHICS-DIRECTIVE.pdf#page=3) covers engineering review and calls for informed and freely given participation as well as consent to personal data handling. The [university committee page](https://www.eul.edu.tr/en/university-research-publication-ethics-committee/) describes ethics and data protection review. These sources support preparing an application; they do not verify the applicable form, how to file this particular protocol, retention periods, or approval. Do not use the misconduct application route in Item 8 as the study's intake procedure.
+
+## Minimum records, purpose and custody
+
+| Store | Proposed minimum | Purpose and access |
+| --- | --- | --- |
+| Contact and consent vault | Contact only if scheduling or withdrawal requires it; consent evidence and wording revision; withdrawal route | Separate from research DB. Only approved coordinator/custodian. No research decisions or scores. |
+| Linkage vault | Random participant token and its authorized contact/consent pointer, only if necessary | Separate access and key from analysis; use token to locate eligible records for withdrawal. No names/contact in analysis, never a token derived from contact. |
+| Restricted study ledger | Random session and pair tokens, assigned human arm, synthetic packet/order identifiers, submitted initial and final plans with feasibility status, or typed reason no final plan, elapsed task duration, approved exposure flag, coded override, AI/scorer/build version and synthetic budget state | Verify assignment, advice exposure, carryover and common scoring. Default to no free text or exact time of day. Keep sessions pseudonymous and assess re-identification risk even without a linkage table. |
+| Restricted derived analysis | Session and pair tokens, assigned arm, approved coarse pairing stratum only if needed, primary score or missingness category, completion and deviations | Provide only to approved analysts. Report attrition by assignment and bound missing scores; withdrawn rows follow the approved deletion rule, not automatic recoding as infeasible. |
+| Fictional AI comparator | Frozen scenario, version, policy, and its own budget trajectory and synthetic scores | Separately reproducible. No participant or hybrid budget state; no claim of a third randomized participant arm. |
+| Reproduction release | Synthetic fixtures, instrument version, simulation code and disclosure-reviewed aggregates only | No participant-level rows, tokens, exact times, raw traces, screenshots, quote, or small-cell report that permits identification; never put restricted data in GitHub, Library, or third-party AI tools. |
+
+Do not collect IP address, device/browser fingerprints, names in study inputs, open text, chat history, recordings or workplace identities for convenience. Platform and administrator access logs can independently collect identifying data: require an approved host, verify infrastructure logging, disable optional tracking, audit what remains, and disclose any unavoidable operational logs. Standard logs must not capture submitted content or participant tokens. Use separate access roles, approved encryption and backup procedures, and document custodian, reviewer, recovery and incident responsibilities.
+
+## Withdrawal and analysis freeze
+
+Consent materials must name the approved withdrawal window, an accessible contact, what can be removed, and how publication and aggregation affect later deletion. Before lock, use the separate link to stop the session and remove or isolate eligible ledger, analysis and cached copies under the approved procedure; record minimal handling evidence separately and regenerate affected reproducible outputs. Ensure archived backups expire or are reconciled correctly on restoration. The lock point and consequences of withdrawal after it must be expressly approved and explained, not assumed. Do not silently replace a withdrawn participant, delete a matched counterpart, or switch to complete cases; define permissible attrition reporting without preserving information that the approved procedure requires deleting.
+
+## Release gates
+
+1. Confirm approving supervisor, institutional intake, consent and eligibility, independent assignment unit, randomization and sample/precision plan, oversight roles, allowed fields and host, retention/backup wipe, withdrawal limits, and public disclosure scheme. Until then: synthetic preparation only.
+2. Before any recruitment, run role and deletion rehearsals with generated data and review the privacy/telemetry of the actual intended build. Deliver identical neutral instructions, cap time equally, and ensure the human-only build cannot access advice from a shared hidden DOM or API; the existing offline demo is **not** a blinding boundary.
+3. Lock instrument, scorer, version hashes, assignment protocol and reporting before looking at results. Count completions and missingness without conflating them with infeasible plans. Test exact matched inference with fictional data only until approval.
+4. Before publication, conduct a small-cell and combination disclosure review of every output, including shared tables and figures. Determine aggregate rules before data collection where possible; do not invent a universal group-size threshold here.
+
+The [fictional acceptance matrix](ACCEPTANCE.md) specifies what must be demonstrated on an actual candidate app and data workflow. No test in that matrix is claimed to have passed in a participant deployment. A real evaluation is an independent workstream and is not required to defend the completed thesis as a simulation/prototype study.
