@@ -1,0 +1,28 @@
+THESIS ARCHIVE AND DEPENDENCY REVISION
+Leon Marienga | 2 December 2026 | Supervisor review, not university filing
+
+Open the 51-page Archive_and_Dependency_Revision.pdf or comment in the editable Word file. This edition retains the six chapters and adds Appendix O on earthquake map editions, misleading source priors and joint route access. The frozen historical benchmark is unchanged, and no FY2025 reserved outcomes are included.
+
+Start here in the PDF (file page numbers):
+  1 and 19: frozen reconstruction and the separate target-blind routing trial
+  18 and 21: matched forward results, extreme funding and retrospective intervals
+  23 and 35: simulated allocation veto versus the proposed participant protocol
+  27 and 48–50: observed-rain diagnostic and limits of hydraulic and archive evidence
+  51: three new diagnostics and the fixed-marginal route comparison
+
+Open viewer-route-dependence.html to vary how often two fictional routes open together and compare the same plans. Use the 72% / 72% case: Lowest and Highest reverse the comparison of expected least-zone coverage while each plan's expected total stays fixed. The offline viewer exports JSON. viewer-i40.html and prototype-rq5.html are the previous offline demos. None sends data, authorizes dispatch, estimates actual service, or replaces a human-participant study.
+
+From the extracted ZIP, verify with sha256sum -c SHA256SUMS.
+For Appendix O's exact synthetic route rows:
+  python -I -B appendix-o/run.py > Route_Replayed.csv
+  cmp Route_Replayed.csv appendix-o/results.csv
+  python -I -B appendix-o/check.py appendix-o/results.csv
+For Appendix N's four derived receipts:
+  python -I -B appendix-n/check_appendix_n.py
+
+The three unchanged notebooks matched their bundled executed copies in a clean exact-wheel Linux Python 3.13.5 environment. Use the pinned dependencies. From the extracted ZIP:
+  python -I -Xfrozen_modules=off notebook/run_notebook.py notebook/Thesis_Archive_Reproduction.ipynb evidence Archive_Replayed.ipynb
+  python -I -Xfrozen_modules=off process-replay/run_notebook.py process-replay/Appendix_M_Replay.ipynb process-replay/evidence Appendix_M_Replayed.ipynb
+Appendix_L_Replay.zip contains separate extract-and-run instructions.
+
+The notebooks cover selected archived results, not full model training, the entire data pipeline, or the new Appendix O studies. Only the route-dependence fixture from Appendix O is replayed offline here. Exact earthquake and fictional rare-prior source records are linked on page 51. None of these results independently validates automated funding, field performance, or effects of human–AI advice. Academic submission and participant approvals remain separate.
