@@ -1,0 +1,13 @@
+{
+  "stn_catalog_http": 403,
+  "peak_records": 2,
+  "site": "USGS-04288000",
+  "water_year": 2024,
+  "date": "2024-07-11",
+  "native_time_literal": "06:15:00+00:00",
+  "stage_ft": "13.49",
+  "discharge_cfs": "13300",
+  "nws_table2_display_ft": "13.5",
+  "same_after_rounding": true,
+  "independent_observations_claimed": false
+}
