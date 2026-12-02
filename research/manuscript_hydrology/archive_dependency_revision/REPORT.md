@@ -1,0 +1,14 @@
+# Archive and Dependency Revision: source integration
+
+The six-chapter source now addresses three separately verified additions in the methodology, results, discussion and conclusion. Appendix O gives the source and scope of each. It distinguishes two vintages of the same earthquake map from independent measurements, shows when a source-centered prior increases expected Brier loss in a fictional binary problem, and preserves the equity-versus-total-service trade-off under unknown joint route access. None establishes a new authentic funding predictor, a known field access distribution, or improved relief delivery.
+
+**Status: drafted, integrated, and structurally verified in Markdown and a standalone HTML rendering.** The existing 48-page review ZIP is unchanged and its notebooks cover the same pinned inputs. This is not a new Word/PDF release or an update to the prototype. No FY2025 outcome became available to the analysis, and no protected benchmark changed.
+
+## Rebuild
+
+1. Use the exact Physical Verification Markdown source assembled as described in the [pinned baseline source report](https://github.com/leonmarienga/ML-thesis/blob/0e841ffaa3eecf5b6fdbab77be45b629cc68fdbd/research/manuscript_hydrology/physical_verification/REPORT.md). Verify baseline SHA-256 `2105aa1e75315b25ce40bf1f92a771baabd9b464f509fdae4edb55ab33959615`.
+2. Apply the [exact patch](THESIS_ARCHIVE_AND_DEPENDENCY_REVISION.patch) with `patch --batch --fuzz=0 -o THESIS_ARCHIVE_AND_DEPENDENCY_REVISION.md THESIS_PHYSICAL_VERIFICATION_REVISION.md THESIS_ARCHIVE_AND_DEPENDENCY_REVISION.patch`. Keep both manuscript files alongside the existing figures for rendering.
+3. Produce both Pandoc ASTs with `pandoc -f markdown -t json FILE`. Run `python -I -B check.py BASE.json NEW.json THESIS_ARCHIVE_AND_DEPENDENCY_REVISION.md results.csv` using the [exact route study results](https://github.com/leonmarienga/ML-thesis/blob/96db84bff3f642eee52efbfea56a720f00f4e6ef/research/synthetic/route_dependence/results.csv). Compare stdout to [checks.json](checks.json).
+4. For a self-contained HTML view use `pandoc -f markdown -t html5 --mathml --standalone --embed-resources --metadata pagetitle="Archive and dependency revision" THESIS_ARCHIVE_AND_DEPENDENCY_REVISION.md -o preview.html`.
+
+Exact patch replay in a fresh directory produced the same 180,890-byte source (SHA-256 `4267e4c67d28bfbfd39f5132532fbcf0d566cc1de261cb303fb11b176920629d`). All previous link instances, 11 figures, 15 inline/display Math AST nodes and 25 tables remained. One table, four links (including the new appendix destination), and one appendix were added. The checker reconciles all 24 Table O1 values independently from the exact route result matrix. A separate HTML parse found nine inline SVGs, two embedded PNGs and no missing internal destination. No layout/pagination or rerun of unrelated experiments is attested.

@@ -1,0 +1,14 @@
+{
+  "source_sha256": "4267e4c67d28bfbfd39f5132532fbcf0d566cc1de261cb303fb11b176920629d",
+  "source_bytes": 180890,
+  "chapter_count": 6,
+  "appendix_count": 15,
+  "nodes": {
+    "Image": 11,
+    "Math": 15,
+    "Table": 26,
+    "Link": 159
+  },
+  "internal_links": 25,
+  "route_results_crosschecked": 24
+}

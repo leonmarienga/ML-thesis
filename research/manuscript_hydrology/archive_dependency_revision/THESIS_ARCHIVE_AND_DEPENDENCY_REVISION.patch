@@ -1,0 +1,99 @@
+--- THESIS_PHYSICAL_VERIFICATION_REVISION.md
++++ THESIS_ARCHIVE_AND_DEPENDENCY_REVISION.md
+@@ -1,6 +1,6 @@
+ # AI-Assisted Decision-Support Framework for Disaster Relief Resource Allocation Under Uncertainty
+ 
+-Leon Marienga | MSc Computer Engineering | European University of Lefke | Physical verification revision, 2 December 2026 (manuscript source; not formal submission)
++Leon Marienga | MSc Computer Engineering | European University of Lefke | Archive and dependency revision, 2 December 2026 (manuscript source; not formal submission)
+ 
+ ## Abstract
+ 
+@@ -39,6 +39,8 @@
+ 
+ - [Appendix N Physical verification: terrain, time and observed quantities](#appendix-n-physical-verification-terrain-time-and-observed-quantities)
+ 
++- [Appendix O Map vintages, rare-event priors and joint route access](#appendix-o-map-vintages-rare-event-priors-and-joint-route-access)
++
+ ## List of figures
+ 
+ - **F1.** Evidence and decision framework
+@@ -91,6 +93,8 @@
+ 
+ - **N1.** Controlled same-bed hydraulic comparison at the two native probes
+ 
++- **O1.** Expected least-zone coverage under fixed marginal route access
++
+ ## Chapter 1 Introduction
+ 
+ After a disaster, a relief team may know which counties were designated for assistance without knowing which roads are passable or which households lack safe water. Even when those observations become available, the team may not know what stock will arrive before the next dispatch. A single estimate cannot resolve these different uncertainties. An estimate of historical obligations can inform resource planning, but it cannot say where to send water or whose request should be served first. Those decisions also depend on observed needs, available inventory, transport conditions and priorities that a decision-maker can inspect and change.
+@@ -285,6 +289,10 @@
+ 
+ The study uses a constructed hydraulic case to test whether a reduced model retains wetting history, with a separately published full solver as a comparator. It checks underlying terrain, boundary conditions and native probe cells before comparing time series. A separate source audit tests whether archive issue times, observed extent and nominal forecast windows can actually establish the measurement and time support needed for decision use (Appendix N).
+ 
++### 3.13 Archived map revisions and synthetic dependence tests
++
++Appendix O applies the same evidence separation to three settings. The earthquake comparison holds the provider's product code and four geographic probes fixed while changing only the selected archive edition, with both bilinear and nearest-node extraction. The resulting changes describe the products, not changes in actual shaking. A fictional rare-event experiment instead averages Brier loss exactly over possible training counts and an independent future outcome, comparing a weak reference with fixed and limited source borrowing. A separate fictional dispatch holds both marginal route-open probabilities fixed but varies the probability that both routes open; it compares plans selected under independence with plans selected to protect worst expected least-zone coverage. Each design uses its own denominator and scope.
++
+ ## Chapter 4 Results
+ 
+ ### Predictive performance and provenance
+@@ -517,6 +525,10 @@
+ 
+ The reduced and full solvers retained water in the isolated pond in the benchmark, but the reduced series reached the common wet criterion 3 and 8 saved minutes later at the two probes. The published display cells did not match the native probe cells; the comparison used the latter. The Carlisle footprint and warnings describe different parts of Desmond without creating independent test cases. The locked Beryl rainfall/discharge candidate was not scored because the Stage IV completeness check failed (Appendix N).
+ 
++### 4.13 Evidence revised after the physical verification edition
++
++At the four Ridgecrest probes, archived intensity differences between early and later editions fell between −0.90 and +0.02, with the latter near source display resolution. The archive does not establish accuracy against observations or when each map reached responders. In the rare-event fixture, fixed source borrowing improved expected Brier loss in three of six prespecified settings; bounded borrowing improved five of six but still harmed the 0.5% rate with 60 fictional training episodes. In the route experiment the two selection rules agreed in three of four settings. For the 72%/72% setting, retaining the independent plan and varying only the routes' joint opening probability moved expected least-zone coverage between 22% and 36%, while expected total coverage stayed at 36%.
++
+ ## Chapter 5 Discussion and limitations
+ 
+ The rainfall case series illustrates why a physical-source result and an operational result must remain separate. It compares two archived precipitation quantities on retrospective footprints, not what was available to responders or what rainfall implied for supply allocation.
+@@ -567,6 +579,10 @@
+ 
+ A fixed terrain and forcing isolate one controlled configuration, not unmeasured catchment behavior. Similar final levels can coexist with material timing and transient discrepancies. Likewise, a mapped footprint does not show where water was deep and a warning issue is not receipt. The model comparison therefore tests consistency with a reference implementation under declared conditions; real-event transfer and decision eligibility still require different data.
+ 
++### 5.6 Which dependencies the framework must record
++
++Later maps can incorporate a different representation of the source and more measurements. Replacing an earlier product with a later preferred version would change the decision input, not just update the file name. A synthetic prevalence prior can also reduce variance while worsening overall prediction loss if it adds enough bias. Finally, the expected total number served can remain unchanged while simultaneous access determines who receives enough in each zone. These are separate ways that a summary statistic can hide information needed for a decision. Neither the archive comparison nor the two synthetic fixtures supplies the independent outcomes needed to validate a funding or relief policy.
++
+ ## Chapter 6 Conclusion
+ 
+ The archived rainfall comparison supports further physical verification against stronger baselines. Its scope does not extend to hydraulic response, forecast availability to decision-makers, or the prediction of obligations.
+@@ -589,6 +605,8 @@
+ 
+ The same-bed comparison checks dynamic behavior in a controlled setting. It does not promote the reduced model as a real-event forecast, establish public warning lead, or change the funding and service conclusions.
+ 
++The additional diagnostics identify which dependencies should be made explicit: valid map edition, source-to-target prevalence assumptions and the joint distribution of route access. They do not alter the historical benchmark, release reserved FY2025 outcomes, or establish a real-world gain in relief delivery.
++
+ ## References
+ 
+ Balcik, B., & Beamon, B. M. (2008). Facility location in humanitarian relief. *International Journal of Logistics Research and Applications, 11*(2), 101–121. https://doi.org/10.1080/13675560701561789
+@@ -1108,3 +1126,28 @@
+ ### N.3 A rejected rainfall and discharge pairing
+ 
+ The [Beryl and Mad River verification](https://github.com/leonmarienga/ML-thesis/blob/79ba34d4b754660206c6aece8a4a57bdf2414639/research/followup_20261128/beryl_native/REPORT.md) matched the native HRRR cumulative windows and the Stage IV analysis to 10 July 2024 12:00 UTC through 11 July 12:00 UTC. The USGS series had 72/72 retrospectively approved, unqualified top-hour anchors. The Stage IV header's missing-statistical-input field contained 255 rather than zero, so the frozen completeness rule was not met. That field does not count missing map cells, and its interpretation in this product was not confirmed. No rainfall value was used for a forecast comparison, and no rain-to-runoff model was evaluated. The archive also does not establish when forecasters or decision-makers first had access. The record is kept as a documented exclusion rather than broadening the rule after admission failed.
++
++## Appendix O Map vintages, rare-event priors and joint route access
++
++### O.1 Same product, two archived editions
++
++For Ridgecrest, the US-source product code `ci38457511` v1 and v5 were selected using locked archive-update cutoffs. They were archived about 5.5 minutes and 11.94 hours after the catalog origin. The grids have different extents and 211,140 versus 367,037 nodes. At four prespecified shared locations the later-minus-earlier intensity differences are −0.22, −0.72, −0.90 and +0.02; corresponding peak acceleration changes are −4.20, −1.03, −1.02 and +0.78 percentage points of gravitational acceleration. Signs agree with the nearest-node check. Point versus non-point source, archived station count, and grid extent also differ, so the changes cannot be attributed to any one input. The products are modeled grids, not independent point measurements or verified warning receipt. [Pinned selection and interpolation record](https://github.com/leonmarienga/ML-thesis/blob/72cb56e00a211a75f37044be50e7f332842ef971/research/followup_20261128/ridgecrest_grid_vintages/REPORT.md).
++
++### O.2 Borrowing from a fictional event-rate prior
++
++Training counts are binomial and the next fictional outcome is independent at the same true target rate. Brier expectation is irreducible Bernoulli variance plus the variance and squared bias of the fitted probability. The source prior is centered at 5%; bounded borrowing adds at most five equivalent prior observations to the weak reference. At a true 0.5% rate and 60 target episodes, fixed and bounded borrowing increase expected Brier loss by about 0.000208 and 0.000041, respectively. The bounded rule gives up some benefit under a matched source. These results are neither a recommended cap for real-data learning nor an estimate of a FEMA rate. [Locked design and independent verifier](https://github.com/leonmarienga/ML-thesis/blob/430ae592ebb351b027992a2250cdad9c14b37634/research/synthetic/rare_prior_transfer/REPORT.md).
++
++### O.3 Same route marginals, different simultaneous access
++
++Fictional dispatch plans are selected before either route is observed. Two zones each require ten units, with ten stock units available; protected shipments cost twice as much as contingent shipments and are assumed to arrive. If marginal opening probabilities are p and r, the joint opening probability q is bounded by max(0,p+r−1) and min(p,r). A fixed plan's expected score is linear in q, so its worst expected score occurs at an endpoint. Expected total service does not depend on q in this fixture.
++
++**Table O1.** Expected least-zone coverage (%) at the lower joint opening probability, the independent value, and the upper joint opening probability, for fixed route marginals.
++
++| Marginal open probabilities | Plan selected under independence: lower / independent / upper | Plan selected under ambiguity: lower / independent / upper |
++| --- | ---: | ---: |
++| 60%, 60% | 22.0 / 23.6 / 26.0 | 22.0 / 23.6 / 26.0 |
++| 72%, 72% | 22.0 / 25.92 / 36.0 | 24.4 / 25.184 / 27.2 |
++| 80%, 80% | 30.0 / 32.0 / 40.0 | 30.0 / 32.0 / 40.0 |
++| 80%, 60% | 24.0 / 25.6 / 28.0 | 24.0 / 25.6 / 28.0 |
++
++In the 72%/72% case, choosing the protected plan raises worst expected minimum coverage by 2.4 percentage points but lowers mean total service by 8.8 points at any coupling. Its worst realized minimum is 20%, and both zones can no longer reach half their stated need. The all-contingent plan reaches that threshold jointly with 44–72% probability across the tested bounds. A robust objective is meaningful only in relation to the service criteria and the assumed ambiguity set. [Exact dispatch and joint-law comparison](https://github.com/leonmarienga/ML-thesis/blob/96db84bff3f642eee52efbfea56a720f00f4e6ef/research/synthetic/route_dependence/REPORT.md).
