@@ -1,0 +1,265 @@
+{
+  "protocol_sha256": "ddc7f52eeba5485886053a1551f98c9abaf6543427c14f8bb2dc9f8031af2cb7",
+  "scope": "fictional fixture; no authentic or funding outcomes",
+  "cell_area_km2": 1,
+  "basin_area_km2": 4,
+  "interval_hours": 1,
+  "cell_hour_mass_and_cap_checks": 240,
+  "summaries": [
+    {
+      "case": "uniform_active_control",
+      "method": "local",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "12",
+      "runoff_potential_basin_mm": "4",
+      "delta_runoff_vs_local_basin_mm": "0",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 48000,
+      "runoff_potential_basin_m3": 16000,
+      "hourly_runoff_potential_basin_mm": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "case": "uniform_active_control",
+      "method": "mean_rain_local_cap",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "12",
+      "runoff_potential_basin_mm": "4",
+      "delta_runoff_vs_local_basin_mm": "0",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 48000,
+      "runoff_potential_basin_m3": 16000,
+      "hourly_runoff_potential_basin_mm": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "case": "uniform_active_control",
+      "method": "mean_rain_mean_cap",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "12",
+      "runoff_potential_basin_mm": "4",
+      "delta_runoff_vs_local_basin_mm": "0",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 48000,
+      "runoff_potential_basin_m3": 16000,
+      "hourly_runoff_potential_basin_mm": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "case": "uniform_subthreshold_control",
+      "method": "local",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "16",
+      "runoff_potential_basin_mm": "0",
+      "delta_runoff_vs_local_basin_mm": "0",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 64000,
+      "runoff_potential_basin_m3": 0,
+      "hourly_runoff_potential_basin_mm": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "uniform_subthreshold_control",
+      "method": "mean_rain_local_cap",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "16",
+      "runoff_potential_basin_mm": "0",
+      "delta_runoff_vs_local_basin_mm": "0",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 64000,
+      "runoff_potential_basin_m3": 0,
+      "hourly_runoff_potential_basin_mm": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "uniform_subthreshold_control",
+      "method": "mean_rain_mean_cap",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "16",
+      "runoff_potential_basin_mm": "0",
+      "delta_runoff_vs_local_basin_mm": "0",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 64000,
+      "runoff_potential_basin_m3": 0,
+      "hourly_runoff_potential_basin_mm": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "alternating_concentration",
+      "method": "local",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "10",
+      "runoff_potential_basin_mm": "6",
+      "delta_runoff_vs_local_basin_mm": "0",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 40000,
+      "runoff_potential_basin_m3": 24000,
+      "hourly_runoff_potential_basin_mm": [
+        "3/2",
+        "3/2",
+        "3/2",
+        "3/2"
+      ]
+    },
+    {
+      "case": "alternating_concentration",
+      "method": "mean_rain_local_cap",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "16",
+      "runoff_potential_basin_mm": "0",
+      "delta_runoff_vs_local_basin_mm": "-6",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 64000,
+      "runoff_potential_basin_m3": 0,
+      "hourly_runoff_potential_basin_mm": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "alternating_concentration",
+      "method": "mean_rain_mean_cap",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "16",
+      "runoff_potential_basin_mm": "0",
+      "delta_runoff_vs_local_basin_mm": "-6",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 64000,
+      "runoff_potential_basin_m3": 0,
+      "hourly_runoff_potential_basin_mm": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "aligned_with_low_capacity",
+      "method": "local",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "4",
+      "runoff_potential_basin_mm": "12",
+      "delta_runoff_vs_local_basin_mm": "0",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 16000,
+      "runoff_potential_basin_m3": 48000,
+      "hourly_runoff_potential_basin_mm": [
+        "3",
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "case": "aligned_with_low_capacity",
+      "method": "mean_rain_local_cap",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "12",
+      "runoff_potential_basin_mm": "4",
+      "delta_runoff_vs_local_basin_mm": "-8",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 48000,
+      "runoff_potential_basin_m3": 16000,
+      "hourly_runoff_potential_basin_mm": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "case": "aligned_with_low_capacity",
+      "method": "mean_rain_mean_cap",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "16",
+      "runoff_potential_basin_mm": "0",
+      "delta_runoff_vs_local_basin_mm": "-12",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 64000,
+      "runoff_potential_basin_m3": 0,
+      "hourly_runoff_potential_basin_mm": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "aligned_with_high_capacity",
+      "method": "local",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "16",
+      "runoff_potential_basin_mm": "0",
+      "delta_runoff_vs_local_basin_mm": "0",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 64000,
+      "runoff_potential_basin_m3": 0,
+      "hourly_runoff_potential_basin_mm": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "aligned_with_high_capacity",
+      "method": "mean_rain_local_cap",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "12",
+      "runoff_potential_basin_mm": "4",
+      "delta_runoff_vs_local_basin_mm": "4",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 48000,
+      "runoff_potential_basin_m3": 16000,
+      "hourly_runoff_potential_basin_mm": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "case": "aligned_with_high_capacity",
+      "method": "mean_rain_mean_cap",
+      "gross_basin_mm": "16",
+      "infiltration_basin_mm": "16",
+      "runoff_potential_basin_mm": "0",
+      "delta_runoff_vs_local_basin_mm": "0",
+      "gross_basin_m3": 64000,
+      "infiltration_basin_m3": 64000,
+      "runoff_potential_basin_m3": 0,
+      "hourly_runoff_potential_basin_mm": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ]
+}

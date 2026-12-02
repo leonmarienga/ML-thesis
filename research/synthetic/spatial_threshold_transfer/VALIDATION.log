@@ -1,0 +1,4 @@
+PASS: independent integer-volume oracle, 240 rows / 60 hourly closures / 15 event ledgers.
+PASS: deterministic second-run summary and ledger match byte for byte.
+PASS: one-cell mutation rejected.
+PASS: busy task-local lock exits 75 before creating outputs.

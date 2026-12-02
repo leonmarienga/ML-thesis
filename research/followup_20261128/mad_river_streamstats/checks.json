@@ -1,0 +1,19 @@
+{
+  "adjoint_catchment_empty": true,
+  "area_epsg": 5070,
+  "area_within_3pct": false,
+  "contributes_above_gage_verified": false,
+  "exact_input_echo": true,
+  "gdal_version": "GDAL 3.10.3, released 2025/04/01",
+  "independent_snap_confirmed": false,
+  "intersection_m2": 423926.222107,
+  "nldi_only_m2": 364001932.280549,
+  "nldi_whole_m2": 364425858.502648,
+  "provider": "USGS StreamStats VT feature-only",
+  "scope": "Delineation geometry only. Exact StreamStats candidate rejected.",
+  "split_catchment_m2": 423926.222107,
+  "split_provider_area_native_units": 423900.0,
+  "streamstats_only_m2": 0.0,
+  "streamstats_pct_nwis_area": 0.117755,
+  "upstream_basin_empty": true
+}
