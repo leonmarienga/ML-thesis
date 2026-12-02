@@ -1,0 +1,1 @@
+{"type":"about:blank","title":"Bad Gateway","status":502,"detail":"Error executing process: 'NoneType' object has no attribute 'lower'","instance":"urn:error:d4c5c342","upstream_status":400}

@@ -1,0 +1,20 @@
+{
+  "absolute_difference_pct_of_139": 1.227058,
+  "comid": 4577590,
+  "exact_split_available": false,
+  "gage": "USGS-04288000",
+  "gdal_version": "GDAL 3.10.3, released 2025/04/01",
+  "index_inside_whole_polygon": true,
+  "index_to_published_position_m": 0.00297,
+  "index_to_whole_boundary_m": 1178.393,
+  "network_measure": 78.147,
+  "polygon_valid": true,
+  "scope": "Current whole-catchment candidate, not an accepted exact outlet mask or regulation proof.",
+  "source_vertices": 533,
+  "split_status": 502,
+  "split_upstream_status": 400,
+  "square_metres_epsg5070_vs_local_equal_area_delta": 1.307483,
+  "square_metres_ogr_vs_ring_delta": 5.3167e-05,
+  "whole_km2": 364.425859,
+  "whole_square_miles": 140.705611
+}
