@@ -1,0 +1,440 @@
+{
+  "maps": {
+    "1562383521738": {
+      "grid": {
+        "lat_max": "39.1333",
+        "lat_min": "32.2500",
+        "lon_max": "-113.1667",
+        "lon_min": "-121.6500",
+        "nlat": "414",
+        "nlon": "510",
+        "nominal_lat_spacing": "0.0167",
+        "nominal_lon_spacing": "0.0167"
+      },
+      "grid_bytes": 12519003,
+      "grid_sha256": "304873382b02e2861e0757b6d80c07c361581b4902072be32d28eed910083f0c",
+      "info_bytes": 4486,
+      "info_sha256": "854ba12e53085050f63cde692c19c8a2bb45601fe13c54e2ae24ccef2cc6be02",
+      "metadata": {
+        "fault_ref": "Origin",
+        "gmpe_module": "gmpe_ci38457511_custom",
+        "info_process": "2019-07-06T03:24:19Z",
+        "map_status": "automatic",
+        "xml_process": "2019-07-06T03:24:24"
+      },
+      "node_count": 211140,
+      "origin": {
+        "depth": "-0.9",
+        "event_timestamp": "2019-07-06T03:19:52",
+        "intensity_observations": "0",
+        "point_source": "True",
+        "seismic_stations": "0"
+      },
+      "samples": [
+        {
+          "bilinear_mmi": "2179831/278890",
+          "bilinear_pga_pct_g": "96187303/2788900",
+          "corners": [
+            {
+              "latitude": "35.7833",
+              "longitude": "-117.8167",
+              "mmi": "7.8",
+              "pga_pct_g": "33.87",
+              "weight": "10000/27889"
+            },
+            {
+              "latitude": "35.7833",
+              "longitude": "-117.8000",
+              "mmi": "7.9",
+              "pga_pct_g": "35.61",
+              "weight": "6700/27889"
+            },
+            {
+              "latitude": "35.8000",
+              "longitude": "-117.8167",
+              "mmi": "7.7",
+              "pga_pct_g": "33.77",
+              "weight": "6700/27889"
+            },
+            {
+              "latitude": "35.8000",
+              "longitude": "-117.8000",
+              "mmi": "7.9",
+              "pga_pct_g": "35.27",
+              "weight": "4489/27889"
+            }
+          ],
+          "nearest_corner_index": 0,
+          "probe": [
+            "-117.81",
+            "35.79"
+          ],
+          "status": "paired_support"
+        },
+        {
+          "bilinear_mmi": "13147/1660",
+          "bilinear_pga_pct_g": "49600421/1377800",
+          "corners": [
+            {
+              "latitude": "35.6167",
+              "longitude": "-117.6833",
+              "mmi": "7.9",
+              "pga_pct_g": "35.08",
+              "weight": "4389/27556"
+            },
+            {
+              "latitude": "35.6167",
+              "longitude": "-117.6667",
+              "mmi": "7.9",
+              "pga_pct_g": "35.68",
+              "weight": "17689/27556"
+            },
+            {
+              "latitude": "35.6333",
+              "longitude": "-117.6833",
+              "mmi": "8",
+              "pga_pct_g": "37.08",
+              "weight": "1089/27556"
+            },
+            {
+              "latitude": "35.6333",
+              "longitude": "-117.6667",
+              "mmi": "8",
+              "pga_pct_g": "37.94",
+              "weight": "4389/27556"
+            }
+          ],
+          "nearest_corner_index": 1,
+          "probe": [
+            "-117.67",
+            "35.62"
+          ],
+          "status": "paired_support"
+        },
+        {
+          "bilinear_mmi": "23/5",
+          "bilinear_pga_pct_g": "624/125",
+          "corners": [
+            {
+              "latitude": "35.0000",
+              "longitude": "-118.0000",
+              "mmi": "4.6",
+              "pga_pct_g": "4.992",
+              "weight": "1"
+            },
+            {
+              "latitude": "35.0000",
+              "longitude": "-117.9833",
+              "mmi": "4.6",
+              "pga_pct_g": "5.033",
+              "weight": "0"
+            },
+            {
+              "latitude": "35.0167",
+              "longitude": "-118.0000",
+              "mmi": "4.7",
+              "pga_pct_g": "5.121",
+              "weight": "0"
+            },
+            {
+              "latitude": "35.0167",
+              "longitude": "-117.9833",
+              "mmi": "4.7",
+              "pga_pct_g": "5.165",
+              "weight": "0"
+            }
+          ],
+          "nearest_corner_index": 0,
+          "probe": [
+            "-118.00",
+            "35.00"
+          ],
+          "status": "paired_support"
+        },
+        {
+          "bilinear_mmi": "21/5",
+          "bilinear_pga_pct_g": "313811/167000",
+          "corners": [
+            {
+              "latitude": "34.0500",
+              "longitude": "-118.2500",
+              "mmi": "4.2",
+              "pga_pct_g": "1.833",
+              "weight": "67/167"
+            },
+            {
+              "latitude": "34.0500",
+              "longitude": "-118.2333",
+              "mmi": "4.2",
+              "pga_pct_g": "1.91",
+              "weight": "100/167"
+            },
+            {
+              "latitude": "34.0667",
+              "longitude": "-118.2500",
+              "mmi": "4.1",
+              "pga_pct_g": "1.716",
+              "weight": "0"
+            },
+            {
+              "latitude": "34.0667",
+              "longitude": "-118.2333",
+              "mmi": "4.2",
+              "pga_pct_g": "1.874",
+              "weight": "0"
+            }
+          ],
+          "nearest_corner_index": 1,
+          "probe": [
+            "-118.24",
+            "34.05"
+          ],
+          "status": "paired_support"
+        }
+      ],
+      "url": "https://earthquake.usgs.gov/product/shakemap/ci38457511/us/1562383521738/download/",
+      "version": 1
+    },
+    "1562426166559": {
+      "grid": {
+        "lat_max": "40.1833",
+        "lat_min": "31.0833",
+        "lon_max": "-111.6833",
+        "lon_min": "-122.8500",
+        "nlat": "547",
+        "nlon": "671",
+        "nominal_lat_spacing": "0.0167",
+        "nominal_lon_spacing": "0.0167"
+      },
+      "grid_bytes": 22354162,
+      "grid_sha256": "bc412154745d00442bb9ad0ffbfdfd3e168acbf28646183d1a88d96f711fe063",
+      "info_bytes": 4742,
+      "info_sha256": "ab73a79d57717b221f3031015f4f60ccf4f8c7fd9e2f2a2cc98b0de7a5f7597a",
+      "metadata": {
+        "fault_ref": "Source: Gavin Hayes, USGS",
+        "gmpe_module": "gmpe_ci38457511_custom",
+        "info_process": "2019-07-06T15:13:02Z",
+        "map_status": "automatic",
+        "xml_process": "2019-07-06T15:13:28"
+      },
+      "node_count": 367037,
+      "origin": {
+        "depth": "17.0",
+        "event_timestamp": "2019-07-06T03:19:52",
+        "intensity_observations": "2653",
+        "point_source": "False",
+        "seismic_stations": "957"
+      },
+      "samples": [
+        {
+          "bilinear_mmi": "38/5",
+          "bilinear_pga_pct_g": "4223078/139445",
+          "corners": [
+            {
+              "latitude": "35.7833",
+              "longitude": "-117.8167",
+              "mmi": "7.6",
+              "pga_pct_g": "29.61",
+              "weight": "10000/27889"
+            },
+            {
+              "latitude": "35.7833",
+              "longitude": "-117.8000",
+              "mmi": "7.7",
+              "pga_pct_g": "30.98",
+              "weight": "6700/27889"
+            },
+            {
+              "latitude": "35.8000",
+              "longitude": "-117.8167",
+              "mmi": "7.5",
+              "pga_pct_g": "29.85",
+              "weight": "6700/27889"
+            },
+            {
+              "latitude": "35.8000",
+              "longitude": "-117.8000",
+              "mmi": "7.6",
+              "pga_pct_g": "31.4",
+              "weight": "4489/27889"
+            }
+          ],
+          "nearest_corner_index": 0,
+          "probe": [
+            "-117.81",
+            "35.79"
+          ],
+          "status": "paired_support"
+        },
+        {
+          "bilinear_mmi": "36/5",
+          "bilinear_pga_pct_g": "96358811/2755600",
+          "corners": [
+            {
+              "latitude": "35.6167",
+              "longitude": "-117.6833",
+              "mmi": "7.2",
+              "pga_pct_g": "33.77",
+              "weight": "4389/27556"
+            },
+            {
+              "latitude": "35.6167",
+              "longitude": "-117.6667",
+              "mmi": "7.2",
+              "pga_pct_g": "34.97",
+              "weight": "17689/27556"
+            },
+            {
+              "latitude": "35.6333",
+              "longitude": "-117.6833",
+              "mmi": "7.2",
+              "pga_pct_g": "35.13",
+              "weight": "1089/27556"
+            },
+            {
+              "latitude": "35.6333",
+              "longitude": "-117.6667",
+              "mmi": "7.2",
+              "pga_pct_g": "36.12",
+              "weight": "4389/27556"
+            }
+          ],
+          "nearest_corner_index": 1,
+          "probe": [
+            "-117.67",
+            "35.62"
+          ],
+          "status": "paired_support"
+        },
+        {
+          "bilinear_mmi": "37/10",
+          "bilinear_pga_pct_g": "993/250",
+          "corners": [
+            {
+              "latitude": "35.0000",
+              "longitude": "-118.0000",
+              "mmi": "3.7",
+              "pga_pct_g": "3.972",
+              "weight": "1"
+            },
+            {
+              "latitude": "35.0000",
+              "longitude": "-117.9833",
+              "mmi": "3.6",
+              "pga_pct_g": "4.003",
+              "weight": "0"
+            },
+            {
+              "latitude": "35.0167",
+              "longitude": "-118.0000",
+              "mmi": "3.6",
+              "pga_pct_g": "3.994",
+              "weight": "0"
+            },
+            {
+              "latitude": "35.0167",
+              "longitude": "-117.9833",
+              "mmi": "3.6",
+              "pga_pct_g": "4.029",
+              "weight": "0"
+            }
+          ],
+          "nearest_corner_index": 0,
+          "probe": [
+            "-118.00",
+            "35.00"
+          ],
+          "status": "paired_support"
+        },
+        {
+          "bilinear_mmi": "7047/1670",
+          "bilinear_pga_pct_g": "88959/33400",
+          "corners": [
+            {
+              "latitude": "34.0500",
+              "longitude": "-118.2500",
+              "mmi": "4.1",
+              "pga_pct_g": "2.585",
+              "weight": "67/167"
+            },
+            {
+              "latitude": "34.0500",
+              "longitude": "-118.2333",
+              "mmi": "4.3",
+              "pga_pct_g": "2.716",
+              "weight": "100/167"
+            },
+            {
+              "latitude": "34.0667",
+              "longitude": "-118.2500",
+              "mmi": "4.2",
+              "pga_pct_g": "2.591",
+              "weight": "0"
+            },
+            {
+              "latitude": "34.0667",
+              "longitude": "-118.2333",
+              "mmi": "4.3",
+              "pga_pct_g": "2.663",
+              "weight": "0"
+            }
+          ],
+          "nearest_corner_index": 1,
+          "probe": [
+            "-118.24",
+            "34.05"
+          ],
+          "status": "paired_support"
+        }
+      ],
+      "url": "https://earthquake.usgs.gov/product/shakemap/ci38457511/us/1562426166559/download/",
+      "version": 5
+    }
+  },
+  "paired": [
+    {
+      "delta_bilinear_mmi": "-60267/278890",
+      "delta_bilinear_pga_pct_g": "-11725743/2788900",
+      "delta_nearest_mmi": "-1/5",
+      "delta_nearest_pga_pct_g": "-213/50",
+      "pair_available": true,
+      "probe": [
+        "-117.81",
+        "35.79"
+      ]
+    },
+    {
+      "delta_bilinear_mmi": "-239/332",
+      "delta_bilinear_pga_pct_g": "-2842031/2755600",
+      "delta_nearest_mmi": "-7/10",
+      "delta_nearest_pga_pct_g": "-71/100",
+      "pair_available": true,
+      "probe": [
+        "-117.67",
+        "35.62"
+      ]
+    },
+    {
+      "delta_bilinear_mmi": "-9/10",
+      "delta_bilinear_pga_pct_g": "-51/50",
+      "delta_nearest_mmi": "-9/10",
+      "delta_nearest_pga_pct_g": "-51/50",
+      "pair_available": true,
+      "probe": [
+        "-118.00",
+        "35.00"
+      ]
+    },
+    {
+      "delta_bilinear_mmi": "33/1670",
+      "delta_bilinear_pga_pct_g": "16373/20875",
+      "delta_nearest_mmi": "1/10",
+      "delta_nearest_pga_pct_g": "403/500",
+      "pair_available": true,
+      "probe": [
+        "-118.24",
+        "34.05"
+      ]
+    }
+  ]
+}

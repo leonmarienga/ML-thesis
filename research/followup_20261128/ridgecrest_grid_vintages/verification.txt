@@ -1,0 +1,2 @@
+PASS: 32 ledger corner instances, eight Decimal estimates per edition and every paired delta.
+PASS: all saved corner values found directly in pinned native XML text.
