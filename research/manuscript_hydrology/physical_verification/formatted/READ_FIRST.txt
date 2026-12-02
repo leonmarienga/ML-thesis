@@ -1,0 +1,13 @@
+THESIS PHYSICAL VERIFICATION REVISION
+Leon Marienga | 2 December 2026 | Academic review only
+
+Start with the 48-page Physical_Verification_Revision.pdf, or comment in the editable Word copy. Appendix N adds a controlled hydraulic comparison, a Carlisle warning and flood-extent case, and a rainfall/discharge pairing excluded under a predefined completeness rule. The full hydraulic solver is a comparator, not field truth. A warning issue is not an individual receipt; flood extent is not depth. The rejected pairing remains unscored.
+
+Open viewer-i40.html for the offline read-only research viewer or prototype-rq5.html for a separate fictional decision trace. The exact fictional viewer passed local Chromium desktop/narrow-width and keyboard checks. Neither is a field deployment, and the trace does not record participants or show a human effect.
+
+Verify with sha256sum -c SHA256SUMS. Run python -I -B appendix-n/check_appendix_n.py to check selected Appendix N values from four hash-locked derived receipts. This does not rerun either full solver or the native data acquisition, and does not establish operational skill. The original verification records are linked from the manuscript.
+
+The three unchanged notebooks matched their bundled executed copies byte-for-byte after an exact-wheel clean Linux Python 3.13.5 install. The constraints retain their original 3.12 labels. Use their pinned dependencies and run from the extracted archive:
+  python -I -Xfrozen_modules=off notebook/run_notebook.py notebook/Thesis_Archive_Reproduction.ipynb evidence Archive_Replayed.ipynb
+  python -I -Xfrozen_modules=off process-replay/run_notebook.py process-replay/Appendix_M_Replay.ipynb process-replay/evidence Appendix_M_Replayed.ipynb
+The nested Appendix_L_Replay.zip has separate extract-and-run instructions for selected claims only. Appendix M includes one authentic station file under the Open Government Licence; its diagnostic uses later observed rainfall. No full historical training run, held FY2025 outcomes, participant result or institutional submission is included.

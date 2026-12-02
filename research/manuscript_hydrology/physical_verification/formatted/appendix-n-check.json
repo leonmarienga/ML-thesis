@@ -1,0 +1,28 @@
+{
+  "approved_hourly_anchors": 72,
+  "scope": "Four pinned derived receipts; no native model or archive rerun, receipt clock or field skill.",
+  "seconds_to_printed_minute": {
+    "011FWFNC3C": 622,
+    "011FWFNC3D": 24022
+  },
+  "stage_iv_header_field": 255,
+  "summed_footprint_km2": "14.20",
+  "table_n1": {
+    "400": [
+      3,
+      1136,
+      "6.26",
+      "37.54",
+      "4.70",
+      167
+    ],
+    "600": [
+      8,
+      1094,
+      "6.43",
+      "41.93",
+      "4.70",
+      108
+    ]
+  }
+}
