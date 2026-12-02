@@ -1,0 +1,18 @@
+{
+  "archive_doi": "10.4211/hs.4d98edaf289942e49ba1e2491d123a32",
+  "file_index_url": "https://www.hydroshare.org/hsapi/resource/4d98edaf289942e49ba1e2491d123a32/files/",
+  "index_sha256": "f60e95ae90d902b516ecf45596a3d6fd5d0c2e14d230990dc86d09bb9256c0b1",
+  "indexed_files": 42,
+  "xlsx_listed": false,
+  "survey_table": {
+    "file_name": "UVM_July_2024_HWM_Surveys.csv",
+    "url": "http://www.hydroshare.org/resource/4d98edaf289942e49ba1e2491d123a32/data/contents/UVM_July_2024_HWM_Surveys.csv",
+    "size": 70460,
+    "content_type": "text/csv",
+    "logical_file_type": "CSVLogicalFile",
+    "modified_time": "2025-07-25T18:33:51",
+    "checksum": "58a5316126e81650773c2fffbdafdfbe"
+  },
+  "bytes_verified": false,
+  "retrieval": "Public index located the CSV; redirect to the media store timed out. No survey rows admitted."
+}

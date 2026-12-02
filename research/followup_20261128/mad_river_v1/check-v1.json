@@ -1,0 +1,13 @@
+{
+  "time_series_id": "b9f52a99f7c9438295ba5bc567e7b1d2",
+  "begin": "1990-10-01T05:15:00+00:00",
+  "end": "2026-12-02T06:00:00+00:00",
+  "end_change_hours": 24.0,
+  "feature_ids_matched": 3,
+  "timestamp_fields": [
+    "begin",
+    "end"
+  ],
+  "utc_required": true,
+  "rejected_mutations": 6
+}
