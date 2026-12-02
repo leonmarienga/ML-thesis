@@ -1,0 +1,170 @@
+{
+  "source_commit": "a3707968e2bd720dc1413bcab12b813608a7ddb9",
+  "branch_head_at_assignment": "0e841ffaa3eecf5b6fdbab77be45b629cc68fdbd",
+  "source_git_blob": "a094674d0053109fbbbc61ebb27a694764dd5a6e",
+  "index_sha256": "bfd2f713327a21bfea61bcd73fe15b2bd464f1f55aadc317041ff0c926d4fa34",
+  "chromium": "158.0.8127.0",
+  "chromium_executable_sha256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "protocol": "offline file://, one local Linux Chromium engine",
+  "scope": "Scripted fictional replay, no real participants, deployment, screen reader, touch hardware, or operational claims",
+  "viewports": [
+    {
+      "viewport_px": {
+        "width": 1180,
+        "height": 900
+      },
+      "native_keyboard": true,
+      "labels": true,
+      "no_input_controls": true,
+      "no_participant_claims": true,
+      "baseline": {
+        "assisted": {
+          "vector": [
+            2,
+            4,
+            0
+          ],
+          "amount": "5",
+          "phase": "5 of 5"
+        },
+        "unaided": {
+          "vector": [
+            3,
+            2,
+            0
+          ],
+          "amount": "9/2",
+          "phase": "2 of 2"
+        },
+        "automated": {
+          "vector": [
+            3,
+            3,
+            0
+          ],
+          "amount": "21/4",
+          "phase": "3 of 3"
+        }
+      },
+      "no_horizontal_overflow_states": [
+        "initial",
+        "assisted final and audit closed",
+        "assisted final and audit open",
+        "included evidence expanded",
+        "unaided final",
+        "automated final"
+      ],
+      "page_errors": [],
+      "http_requests": [],
+      "routed_requests": [],
+      "websocket_requests": [],
+      "captured_png_sha256": "0854abf78bb29d1c8fdee446c9c863b2da62faa235ac4cf6414fc5d595680c30"
+    },
+    {
+      "viewport_px": {
+        "width": 390,
+        "height": 844
+      },
+      "native_keyboard": true,
+      "labels": true,
+      "no_input_controls": true,
+      "no_participant_claims": true,
+      "baseline": {
+        "assisted": {
+          "vector": [
+            2,
+            4,
+            0
+          ],
+          "amount": "5",
+          "phase": "5 of 5"
+        },
+        "unaided": {
+          "vector": [
+            3,
+            2,
+            0
+          ],
+          "amount": "9/2",
+          "phase": "2 of 2"
+        },
+        "automated": {
+          "vector": [
+            3,
+            3,
+            0
+          ],
+          "amount": "21/4",
+          "phase": "3 of 3"
+        }
+      },
+      "no_horizontal_overflow_states": [
+        "initial",
+        "assisted final and audit closed",
+        "assisted final and audit open",
+        "included evidence expanded",
+        "unaided final",
+        "automated final"
+      ],
+      "page_errors": [],
+      "http_requests": [],
+      "routed_requests": [],
+      "websocket_requests": [],
+      "captured_png_sha256": "1a99b1f76d099a231da1d164c34617b5b2f0f4d4ae0f4297df4761a5bd940f70"
+    },
+    {
+      "viewport_px": {
+        "width": 320,
+        "height": 760
+      },
+      "native_keyboard": true,
+      "labels": true,
+      "no_input_controls": true,
+      "no_participant_claims": true,
+      "baseline": {
+        "assisted": {
+          "vector": [
+            2,
+            4,
+            0
+          ],
+          "amount": "5",
+          "phase": "5 of 5"
+        },
+        "unaided": {
+          "vector": [
+            3,
+            2,
+            0
+          ],
+          "amount": "9/2",
+          "phase": "2 of 2"
+        },
+        "automated": {
+          "vector": [
+            3,
+            3,
+            0
+          ],
+          "amount": "21/4",
+          "phase": "3 of 3"
+        }
+      },
+      "no_horizontal_overflow_states": [
+        "initial",
+        "assisted final and audit closed",
+        "assisted final and audit open",
+        "included evidence expanded",
+        "unaided final",
+        "automated final"
+      ],
+      "page_errors": [],
+      "http_requests": [],
+      "routed_requests": [],
+      "websocket_requests": [],
+      "captured_png_sha256": "fdeeed51624304b8e35e51ff8e37db88781415817bfbb4d3f8e584294f7a18bb"
+    }
+  ]
+}

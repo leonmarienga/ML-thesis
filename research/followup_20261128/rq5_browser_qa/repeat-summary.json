@@ -1,0 +1,20 @@
+{
+  "identical_functional_receipts": true,
+  "rasters": [
+    {
+      "capture_height": 1981,
+      "exact_raster_match_on_repeat": true,
+      "width": 1180
+    },
+    {
+      "capture_height": 2775,
+      "exact_raster_match_on_repeat": true,
+      "width": 390
+    },
+    {
+      "capture_height": 3270,
+      "exact_raster_match_on_repeat": true,
+      "width": 320
+    }
+  ]
+}
