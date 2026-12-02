@@ -1,0 +1,4 @@
+station_id,reach,area_mi2,peak_cfs,method
+01589017,Hudson Branch,1.26,3000,culvert-plus-overflow
+01589019,Tiber Branch,0.53,2700,slope-area
+01589021,New Cut Branch,1.53,6160,slope-area

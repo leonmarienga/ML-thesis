@@ -1,0 +1,2 @@
+# Supplemental catalog cross-check (before API fetch)
+Request exact site IDs already fixed by PROTOCOL.md, water year 2018 only, limit 10, no geometry, USGS v1 Peaks. Compare only exact 2018-05-27 discharge rows and no other sites or observations. A same-publisher API match is registry reconciliation and may reuse the same estimation work. Preserve qualifiers and missing clocks literally. Do not infer either scope, value or timing from a failed API call.
