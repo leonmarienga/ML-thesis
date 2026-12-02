@@ -1,0 +1,47 @@
+{
+  "admission": "Retrospective identity and product-defined duration only; no native interval, input completeness or release clock.",
+  "archive_copies_identical": true,
+  "compressed_sha256": "a6261113e0ea463835379709e8745f4258b4b63a4e778927d51af44947058155",
+  "gdal": {
+    "affine": [
+      -129.99999999985712,
+      0.0099999997142449,
+      0.0,
+      54.9999999998571,
+      0.0,
+      -0.0099999997142041
+    ],
+    "comment": "Multi-sensor accumulation 24-hour (2-hour latency) [mm]",
+    "crs_sha256": "89ad8a92bb53a1befdc1764840d7f7d55b42bb3fdce7dc3cd074b528fce23b05",
+    "time_epoch_s": 1720699200,
+    "version": "GDAL 3.10.3, released 2025/04/01"
+  },
+  "native": {
+    "bitmap_indicator": 255,
+    "category": 6,
+    "center": 161,
+    "dimensions": [
+      7000,
+      3500
+    ],
+    "discipline": 209,
+    "grid_section_sha256": "4a49dbe85e9989d0f0b00bd83dfbafd2e6b7dcd0813649130e9702b7315f86eb",
+    "grid_template": 0,
+    "native_encoded_interval": null,
+    "native_endpoint": "2024-07-11T12:00:00+00:00",
+    "native_time_offset": 0,
+    "native_time_unit_code": 0,
+    "parameter": 41,
+    "point_in_time_template": 0,
+    "product_defined_window": [
+      "2024-07-10T12:00:00+00:00",
+      "2024-07-11T12:00:00+00:00"
+    ],
+    "product_status_code": 2,
+    "reference_time_significance": 3,
+    "section_1_hex": "000000150100a10000ff010307e8070b0c00000207",
+    "section_4_hex": "00000022040000000006290800610000000000000000660000000000ff0100000000"
+  },
+  "native_sha256": "d6cdc74f56db0488f352928dd0ed7b16bcec5bce61b97a6bb86b7080c5942909",
+  "rainfall_values_used": false
+}

@@ -1,0 +1,1 @@
+7 metadata mutations rejected; original metadata accepted at limited scope.

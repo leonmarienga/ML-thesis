@@ -1,0 +1,18 @@
+{
+  "iem": {
+    "archive_last_modified": "Thu, 11 Jul 2024 12:59:03 GMT",
+    "bytes": 4123690,
+    "etag": "\"3eec2a-61cf853d1ba40\"",
+    "sha256": "a6261113e0ea463835379709e8745f4258b4b63a4e778927d51af44947058155",
+    "status": 200,
+    "url": "https://mtarchive.geol.iastate.edu/2024/07/11/mrms/ncep/MultiSensor_QPE_24H_Pass2/MultiSensor_QPE_24H_Pass2_00.00_20240711-120000.grib2.gz"
+  },
+  "noaa": {
+    "archive_last_modified": "Thu, 11 Jul 2024 12:58:35 GMT",
+    "bytes": 4123690,
+    "etag": "\"5e4116b9dfb21e878ed091d5c60d0ee5\"",
+    "sha256": "a6261113e0ea463835379709e8745f4258b4b63a4e778927d51af44947058155",
+    "status": 200,
+    "url": "https://noaa-mrms-pds.s3.amazonaws.com/CONUS/MultiSensor_QPE_24H_Pass2_00.00/20240711/MRMS_MultiSensor_QPE_24H_Pass2_00.00_20240711-120000.grib2.gz"
+  }
+}
