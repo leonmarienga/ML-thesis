@@ -1,0 +1,7 @@
+{
+  "sensitivity_rows": 18,
+  "complete_earlier_n_scan": 2216,
+  "null_thresholds": 2217,
+  "maximum_stored_rounding_error": 4.899150206047345e-13,
+  "all_ties_rejection_probability": 0
+}
