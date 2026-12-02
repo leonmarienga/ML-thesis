@@ -1,0 +1,24 @@
+381 
+NWUS52 KGSP 271327
+LSRGSP
+
+Preliminary Local Storm Report
+National Weather Service Greenville-Spartanburg SC
+927 AM EDT Fri Sep 27 2024
+
+..TIME...   ...EVENT...      ...CITY LOCATION...     ...LAT.LON...
+..DATE...   ....MAG....      ..COUNTY LOCATION..ST.. ...SOURCE....
+            ..REMARKS..
+
+0923 AM     Flash Flood      6 E Huntersville        35.41N 80.73W
+09/27/2024                   Cabarrus           NC   Emergency Mngr   
+
+            Poplar Tent Road at Cox Mill Road closing 
+            due to water flowing over a bridge. 
+
+
+&&
+
+$$
+
+RWH
