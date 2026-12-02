@@ -1,0 +1,4 @@
+PASS: exact enumeration and independent analytical check for 18 scores and 648 count rows.
+PASS: second execution produced byte-identical score, ledger and deterministic receipt.
+PASS: mutated score rejected.
+PASS: busy task-local nonblocking lock exits 75 before writing.

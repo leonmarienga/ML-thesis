@@ -1,0 +1,19 @@
+{
+  "protocol_sha256": "6aa588176c0ae09404f1e3e2a2986247f6791ab3b82736734371bac0d5e9cbfe",
+  "scope": "exact fictional iid episode fixture; no external data or fitting",
+  "forecast_rows": 18,
+  "count_ledger_rows": 648,
+  "sign_counts_vs_weak": {
+    "fixed_source": {
+      "better": 3,
+      "tied": 0,
+      "worse": 3
+    },
+    "bounded_source": {
+      "better": 5,
+      "tied": 0,
+      "worse": 1
+    }
+  },
+  "arithmetic": "Fraction enumeration; no approximate or randomized sampling"
+}
