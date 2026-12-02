@@ -24,6 +24,8 @@
 
 **RQ4 standalone decision-support panel:** [Route-dependence demo](research/followup_20261128/route_dependence_viewer/REPORT.md) implemented, exact rebuilt, and tested in offline Chromium against 24 archived rows. Limited browser and input scope; no field use or replacement of the existing 48-page bundle.
 
+**RQ3 episode-level coverage:** [Exact fictional calibration contrast](research/synthetic/episode_calibration/REPORT.md) verifies 48 rows and shows pooled declaration calibration can undercover new episodes when ordinary episodes have more rows. Episode-maximum reference, assumptions and results tested; no actual data, interval promotion or change to the delivered package.
+
 **RQ1/RQ3 paired detection planning:** [Positive-episode power sensitivity](research/synthetic/paired_screening_power/REPORT.md) independently verified for 18 fictional combinations of assumptions and power targets. Quantifies discordance required for a future matched detection test; no empirical effect, fixed acquisition quota, false-alert validation, or change to the review package.
 
 **RQ2 independent full-solver comparator (controlled):** [Same-bed FV1 diagnostic](research/synthetic/ea_test1_comparator/REPORT.md) verified 2,402 native minute/probe pairs against a pinned independently published output archive. At the common 1 mm threshold the reduced model lagged by 3 and 8 saved minutes, with about 4.70 mm higher final levels. Raw and web plot cells differ; only matched cells were scored. Not field validation; included as an Appendix N comparison and receipt check, not a bundled full-solver run.
