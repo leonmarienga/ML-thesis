@@ -1,0 +1,7 @@
+source	direct_status	bytes	body_sha256	usable_evidence
+vp	200	269098	6c13f9b360466511861ebcae0295ab25e0a807f5d24930acc664e35a86552a0a	Native article HTML; selected fields only
+ia	200	148376	d0489655986971b70c18c5786f86116ef8bbf4d11f3a995c850b940a9211fa90	Native state press release HTML; selected fields only
+vte	403	919	afe3c37eb5567e039f623af6e62c6d27ee61c91231bf7f5a0d48372109e885f2	Official indexed text and VEM August newsletter; 403 body is not source
+vtl	403	919	e994d60f2b1af045682f82ae011edabdf7aa309fa973afba1e97cb2d11644548	Official indexed text; 403 body is not source
+vtm	403	919	d5aed35661ef0f0e03b55d7966cd744b07aa5b655f96a96f38dec864e6ea6473	Official indexed text and VEM August newsletter; 403 body is not source
+deny	403	451	3796fe363215126a2c4d0c5ac15c765c35be035c5180d4733d3fdb00bef45aef	FEMA indexed PDF page for determination; 403 body is not source

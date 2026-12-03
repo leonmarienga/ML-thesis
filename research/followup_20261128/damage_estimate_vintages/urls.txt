@@ -1,0 +1,6 @@
+vp https://www.vermontpublic.org/local-news/2024-08-02/vermont-to-seek-disaster-declaration-for-nek-floods
+vte https://governor.vermont.gov/press-release/vermont-requests-federal-assessment-july-30-31-storms-and-flood-damage
+vtl https://governor.vermont.gov/press-release/governor-phil-scott-requests-major-disaster-declaration-july-29-31-flooding
+vtm https://governor.vermont.gov/press-release/governor-phil-scott-requests-federal-disaster-declaration-july-10-11-storm
+ia https://governor.iowa.gov/press-release/2024-02-13/governor-reynolds-requests-presidential-disaster-declaration-januarys-significant-winter-storm
+deny https://www.fema.gov/sites/default/files/documents/PDAReport_Denial-IA_0.pdf

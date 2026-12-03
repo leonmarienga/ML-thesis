@@ -1,0 +1,6 @@
+id	episode	vintage	publisher	producer	scope	relation	usd	native_date	tz	mode	clock
+late-vp	VT-2024-LATE-JULY	VT4826-INITIAL-STATE	Vermont Public	State officials	Public infrastructure damage; report covers July 30–31 portion	>	6000000	2024-08-02	America/New_York	corroborated_metadata	2024-08-02T21:52:23.308Z
+late-state	VT-2024-LATE-JULY	VT4826-INITIAL-STATE	VT governor	State initial assessment	Public infrastructure damage; July 30–31 assessment request	>	6000000	2024-08-02	America/New_York	date_only	
+late-fed	VT-2024-LATE-JULY	VT4826-FEDERAL-ASSESSMENT	VT governor	Federal assessment as described in state release	Public infrastructure damage; July 29–31 declaration request	>	3700000	2024-08-28	America/New_York	date_only	
+early-fed	VT-2024-EARLY-JULY	VT4810-FEDERAL-ASSESSMENT	VT governor	Federal assessment as described in state release	Partial public infrastructure damage; July 10–11 in release, July 9–11 declaration episode	>	5500000	2024-08-03	America/New_York	date_only	
+iowa-governor	IA-2024-JANUARY-SNOW	IA2024-JOINT-ASSESSMENT	IA governor	Joint federal/state/local assessment	Damage potentially eligible for Public Assistance in 18 requested counties	>	8000000	2024-02-13	America/Chicago	date_only	

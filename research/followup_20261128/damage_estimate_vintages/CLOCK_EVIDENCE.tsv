@@ -1,0 +1,11 @@
+record	field	literal	interpretation
+late-vp	rendered_publication	August 2, 2024 at 5:52 PM EDT	Timezone-qualified to minute; agrees with the UTC article timestamp at this precision
+late-vp	timestamp_body	2024-08-02T21:52:23.308Z	Selected page-metadata boundary, not an independently witnessed live publication
+late-vp	open_graph_publication	2024-08-02T21:52:23.308	Naive timestamp; not admitted on its own
+late-vp	json_ld_datePublished	2024-08-02T17:52:23Z	Conflicts with body timestamp and rendered EDT; retained, not used
+iowa-governor	rendered_publication	Tuesday, February 13, 2024	State page gives date only to reader
+iowa-governor	time_datetime	2024-02-13T12:00:00Z	Machine field; intraday release semantics unverified
+iowa-governor	json_ld_datePublished	2024-02-13T06:00:00-0600	Same as machine datetime; retained as candidate, not used as primary gate
+late-state	rendered_publication	August 2, 2024	Official indexed rendition only, no intraday clock
+late-fed	rendered_publication	August 28, 2024	Official indexed rendition only, no intraday clock
+early-fed	rendered_publication	August 3, 2024	Official indexed rendition only, no intraday clock

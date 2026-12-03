@@ -1,0 +1,14 @@
+test	cutoff_utc	eligible_publications	eligible_vintages
+vp-conflicting-json-ld	2024-08-02T17:52:23Z		
+vp-1ms-before	2024-08-02T21:52:23.307Z		
+vp-at	2024-08-02T21:52:23.308Z	late-vp	VT4826-INITIAL-STATE:>6000000
+vp-1ms-after	2024-08-02T21:52:23.309Z	late-vp	VT4826-INITIAL-STATE:>6000000
+vt-state-before	2024-08-03T03:59:59Z	late-vp	VT4826-INITIAL-STATE:>6000000
+vt-state-at	2024-08-03T04:00:00Z	late-vp;late-state	VT4826-INITIAL-STATE:>6000000
+vt-federal-before	2024-08-29T03:59:59Z	late-vp;late-state	VT4826-INITIAL-STATE:>6000000
+vt-federal-at	2024-08-29T04:00:00Z	late-vp;late-state;late-fed	VT4826-INITIAL-STATE:>6000000;VT4826-FEDERAL-ASSESSMENT:>3700000
+vt-early-before	2024-08-04T03:59:59Z		
+vt-early-at	2024-08-04T04:00:00Z	early-fed	VT4810-FEDERAL-ASSESSMENT:>5500000
+ia-machine-field	2024-02-13T12:00:00Z		
+ia-before	2024-02-14T05:59:59Z		
+ia-at	2024-02-14T06:00:00Z	iowa-governor	IA2024-JOINT-ASSESSMENT:>8000000
