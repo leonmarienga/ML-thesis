@@ -1,0 +1,33 @@
+[
+  {
+    "episode": "2010 Maule",
+    "station_label_on_plot": "Honolulu Harbor, HI",
+    "release_proof": null,
+    "original_model_series": null,
+    "target_representation_proof": null,
+    "target_exclusion_proof": null,
+    "comparison_shift_minutes_region": [9, 9],
+    "comparison_shift_minutes_exact_station": 9,
+    "documented_fitted_dart_for_exact_panel": null,
+    "context_url": "https://nctr.pmel.noaa.gov/chile20100227/chile20100227-modeldata.html",
+    "context_sha256": "be1184855f9678223d180f35a3d23fe3eb61c4d45dfc358dc7a90a55bc91ce6a",
+    "plot_url": "https://nctr.pmel.noaa.gov/chile20100227/comp_2010chile.png",
+    "plot_sha256": "e20b783f6371223121c2b4214ac8d7368c90aa6597d55559d1c6a6aaf23a5f5d"
+  },
+  {
+    "episode": "2011 Tohoku",
+    "station_label_on_plot": "Honolulu, HI",
+    "release_proof": null,
+    "original_model_series": null,
+    "target_representation_proof": null,
+    "target_exclusion_proof": null,
+    "comparison_shift_minutes_region": [3, 15],
+    "comparison_shift_minutes_exact_station": null,
+    "documented_fitted_dart_for_reported_dart_model": ["21418", "21401"],
+    "documented_fitted_dart_for_exact_panel": null,
+    "context_url": "https://nctr.pmel.noaa.gov/honshu20110311/",
+    "context_sha256": "f2df0f70e8e83442f3115b21b9cfdb90f1d88d74173d91a8a17182bb5390b7ab",
+    "plot_url": "https://nctr.pmel.noaa.gov/honshu20110311/images/comp_plots/2011honshu_pacific.pdf",
+    "plot_sha256": "e50884f774fe1100a9ba12fcffddbf941e2261083021aa469789a49c7a26dea3"
+  }
+]

@@ -552,3 +552,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### RQ2: tsunami observation-edition and cadence audit (2026-12-03)
 
 - **Implemented and independently checked (retrospective):** [Honolulu NOAA observation audit](research/physical/tsunami_observation_admission/REPORT.md) preserves four authentic archive responses for two distinct tsunami windows. Same-station six-minute verified data are not one-minute decimation; missingness and phase materially affect sampled maxima. No live receipt, detided wave target, simulator or funding validation. Offshore file access and physical benchmark admission remain open; no new manuscript edition.
+
+### RQ2: tsunami hindcast edition and timing screen (2026-12-03)
+
+- **Tested source-admission rejection:** [original NOAA plot audit](research/physical/tsunami_model_edition/REPORT.md) verifies retrospective alignment shifts in two public comparison artifacts. Neither is eligible for blind timing validation; the original numerical editions and time/assimilation provenance remain open. Do not digitize shifted plot traces as unshifted forecasts.
