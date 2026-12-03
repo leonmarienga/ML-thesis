@@ -1,0 +1,107 @@
+{
+  "figure_commit": "38db2e465d025232c2841cda2473570e70cb4283",
+  "edition": "research/followup_20261128/manuscript_integrated_arrival/edition",
+  "figures": {
+    "figures/F1-evidence-decision-framework.svg": "f7229396cbd19ea4c4f80c8d71416516125d8a0d",
+    "figures/F2-frozen-router-lineage.svg": "b9c054eb02ac102840f16ac800d0c0aa5b2447a9",
+    "figures/F3-forward-split-audit.svg": "2331641bf860fc5589c50ac6e4b0de06be00e3a7",
+    "figures/F4-hazard-source-gates.svg": "27e85773083d4fdef87f3a76e769cf83c03036c6",
+    "figures/F5-reviewer-replay-paths.svg": "bb6b761e955612f2d25139976b8ccb44e23a510b",
+    "figures/F6-track-a.svg": "c23f12ddb0ac9ff60d3634150ac8190c437bf061",
+    "figures/F7-matched-forward.svg": "2703d55f706858f086ff833cf2fcda249ac773c2",
+    "figures/F8-matched-intervals.svg": "1c752c439eb2007a6d9ad56e7b736445d3f98670",
+    "figures/F9-simulated-transport.svg": "e57e50dc02b44cfa4470fefd3db10d5df5033e0b",
+    "figures/prototype/F10-offline-decision-viewer.png": "d2e06d6b8536e06ce2e9c984f81ecdca13bb6e5f",
+    "figures/B1-archived-transport-frontier.png": "dd364d6edbd929c78b0ad98796df767050a33f0b"
+  },
+  "evidence_links": {
+    "../../../funding_rl/BAND_COUNT_RESULTS.md": {
+      "path": "research/funding_rl/BAND_COUNT_RESULTS.md",
+      "blob": "833733c955480103bb71b2d4458cdde263cd9c3d"
+    },
+    "../../../funding_rl/MATCHED_SCREEN_RESULTS.md": {
+      "path": "research/funding_rl/MATCHED_SCREEN_RESULTS.md",
+      "blob": "015a21f23ccef7e886ac01ebce136e57461d12b2"
+    },
+    "../../../funding_rl/OOF_LEDGER.md": {
+      "path": "research/funding_rl/OOF_LEDGER.md",
+      "blob": "1fdc88d4e7ad543dd55638d00c47f515d5f10797"
+    },
+    "../../../funding_rl/PHYSICAL_CONTROLLER_RESULTS.md": {
+      "path": "research/funding_rl/PHYSICAL_CONTROLLER_RESULTS.md",
+      "blob": "ceb05f7a901d30267820e980c290aa98dfbedf91"
+    },
+    "../../../funding_rl/README.md": {
+      "path": "research/funding_rl/README.md",
+      "blob": "66a72d15166efc8b30fdd4d4c0d0543d27b51044"
+    },
+    "../../../funding_rl/REWARD_ACTION_RESULTS.md": {
+      "path": "research/funding_rl/REWARD_ACTION_RESULTS.md",
+      "blob": "35798336e077e99860e24317959064de17d11f56"
+    },
+    "../../../funding_rl/STATIC_RESULTS.md": {
+      "path": "research/funding_rl/STATIC_RESULTS.md",
+      "blob": "b0f70f6a220778080d258b1b13b17567a47f452b"
+    },
+    "DESIGN_AND_DATA_LINEAGE.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/DESIGN_AND_DATA_LINEAGE.md",
+      "blob": "bc7b8b7bbff076d0701cd0635ca2e4f8c35d925a"
+    },
+    "REVIEWER_START_HERE.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/REVIEWER_START_HERE.md",
+      "blob": "768f15563f598085f2ab9980f63f169f4fe30e2a"
+    },
+    "SIX_BAND_METHODOLOGY.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/SIX_BAND_METHODOLOGY.md",
+      "blob": "6423564f1c0786de0e18434c28932d6b873b3f5f"
+    },
+    "decision_support_v2/README.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/decision_support_v2/README.md",
+      "blob": "65fedec54ad8bf5b78af51a5450e2133e4c75b1e"
+    },
+    "decision_support_v2/browser_qa/REPORT.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/decision_support_v2/browser_qa/REPORT.md",
+      "blob": "cf394853b2a1e718aa983217d1a00717f38b69ea"
+    },
+    "figures/prototype/README.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/figures/prototype/README.md",
+      "blob": "4f62468f37abf1606fcfdf72c0d371528c854270"
+    },
+    "figures/transport/REPORT.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/figures/transport/REPORT.md",
+      "blob": "a7267614318bda900f8877b4c5b4726ed724f2e3"
+    },
+    "figures/uncertainty/REPORT.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/figures/uncertainty/REPORT.md",
+      "blob": "450e71b2f3c0f87a3a1393aed139c8b2ac328ec7"
+    },
+    "handoff/REPORT.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/handoff/REPORT.md",
+      "blob": "c294c233d651e8cf0ce916657a5de8ce6faaa94a"
+    },
+    "reviewer_notebook/README.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/reviewer_notebook/README.md",
+      "blob": "ad939a850389a83c8b61600b006b75252d792486"
+    },
+    "tables/T1_T2_EVIDENCE.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/tables/T1_T2_EVIDENCE.md",
+      "blob": "809ab1ff56d3d052296952a7233042ef0f39d6c6"
+    },
+    "tables/model_gates/README.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/tables/model_gates/README.md",
+      "blob": "014f69a609e38c5c541f7d8bd6c908989a4a61cc"
+    },
+    "tables/model_gates/T3_T7_MANUSCRIPT_BLOCKS.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/tables/model_gates/T3_T7_MANUSCRIPT_BLOCKS.md",
+      "blob": "49609f23efff5e04afe56ef89f22db6890d05ef5"
+    },
+    "tables/physical_timing/T6_AUTHENTIC_PHYSICAL_TIMING.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/tables/physical_timing/T6_AUTHENTIC_PHYSICAL_TIMING.md",
+      "blob": "965cdedb77468b02c095090abce4d0593ec49060"
+    },
+    "tabletop/PROTOCOL.md": {
+      "path": "research/followup_20261128/manuscript_integrated_arrival/edition/tabletop/PROTOCOL.md",
+      "blob": "9947d4811ef60723da16ac3bba1bbd9c7673bc43"
+    }
+  }
+}
