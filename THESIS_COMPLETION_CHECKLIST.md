@@ -548,3 +548,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### RQ3: random audit of unalerted episodes (2026-12-03)
 
 - **Implemented and independently score-checked:** [fictional silent-miss audit](research/synthetic/silent_miss_audit/REPORT.md) gives finite-roster recall bounds under complete random verification and demonstrates why precision from reviewed alerts cannot establish recall. No historical accuracy claim, model change, or participant work. Authenticate independent episode outcomes before applying this protocol to any real frame.
+
+### RQ2: tsunami observation-edition and cadence audit (2026-12-03)
+
+- **Implemented and independently checked (retrospective):** [Honolulu NOAA observation audit](research/physical/tsunami_observation_admission/REPORT.md) preserves four authentic archive responses for two distinct tsunami windows. Same-station six-minute verified data are not one-minute decimation; missingness and phase materially affect sampled maxima. No live receipt, detided wave target, simulator or funding validation. Offshore file access and physical benchmark admission remain open; no new manuscript edition.
