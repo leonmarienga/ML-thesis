@@ -1,0 +1,28 @@
+THESIS DECISION-UNIT AND ADMISSION REVISION
+Leon Marienga | 3 December 2026 | Supervisor review, not university filing
+
+Open Decision_Unit_Revision.pdf (52 A4 pages) or annotate the editable Word file. The same six-chapter revision is available as reading-copy.html. The figures are embedded and no connection is required to read it; external evidence links require internet. The prior review package remains unchanged.
+
+PDF guide: page 1 for the abstract and historical benchmark boundary; pages 16 and 27 for the method and new result summaries; pages 30–32 for interpretation and conclusions; page 52 for Appendix P and its Table P1. Appendix P explains why the clock, independent episode, service outcome, and study-assignment unit govern what may be claimed. The historical 830/912 result remains outcome-conditioned; FY2025 outcomes stay embargoed.
+
+Offline demos: use viewer-route-dependence.html for the effect of joint route availability in fictional plans. At 72% / 72%, changing the assumed joint opening can reverse the comparison of expected least-zone coverage without changing each plan's expected total. Use viewer-joplin-evidence.html to separate warning evidence visible by a chosen cutoff from retrospective event attribution. The latter uses public archived warning data, not proof of notice receipt or an operational warning tool. viewer-i40.html and prototype-rq5.html are carried demos. None implements dispatch or constitutes an approved participant study.
+
+After extracting the ZIP, run sha256sum -c SHA256SUMS.
+
+Appendix P: all six notebook cells were executed in Jupyter and exact scoped outputs are included. From the extracted directory, run:
+  python -I -S appendix-p/replay.py standard appendix-p/appendix_p.ipynb appendix-p
+Optional Jupyter rerun with ipykernel and nbformat installed:
+  python appendix-p/replay.py jupyter appendix-p/appendix_p.ipynb appendix-p Appendix_P_Replayed.ipynb
+
+Prior verified notebook scopes remain intact:
+  python -I -Xfrozen_modules=off notebook/run_notebook.py notebook/Thesis_Archive_Reproduction.ipynb evidence Archive_Replayed.ipynb
+  python -I -Xfrozen_modules=off process-replay/run_notebook.py process-replay/Appendix_M_Replay.ipynb process-replay/evidence Appendix_M_Replayed.ipynb
+Use the pinned dependencies. Appendix_L_Replay.zip contains its own extract-and-run instructions. The earlier three notebooks matched their archived outputs in a clean exact-wheel Linux Python 3.13.5 environment. No claim of full model retraining.
+
+Other included checks:
+  python -I -B appendix-n/check_appendix_n.py
+  python -I -B appendix-o/run.py > Route_Replayed.csv
+  cmp Route_Replayed.csv appendix-o/results.csv
+  python -I -B appendix-o/check.py appendix-o/results.csv
+
+No result in this package proves prospective funding performance, humanitarian delivery, or a human–AI treatment effect. Institutional submission and participant approval remain separate.

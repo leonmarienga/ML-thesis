@@ -1,0 +1,121 @@
+{
+  "pages": 52,
+  "table_p1_page": 52,
+  "table_p1_values": 18,
+  "table_o1_page": 51,
+  "table_n1_page": 50,
+  "expected_internal_links": 26,
+  "matched": [
+    {
+      "label": "Abstract",
+      "destination": 1
+    },
+    {
+      "label": "Appendix F Incomplete requests and simulated minimum service",
+      "destination": 41
+    },
+    {
+      "label": "Appendix E Retrospective physical records and decision-time provenance",
+      "destination": 40
+    },
+    {
+      "label": "Appendix D Implemented formulations",
+      "destination": 35
+    },
+    {
+      "label": "Appendix C Prospective tabletop evaluation",
+      "destination": 35
+    },
+    {
+      "label": "Appendix B Allocation frontier",
+      "destination": 35
+    },
+    {
+      "label": "Appendix A Reproduction and claim tracing",
+      "destination": 33
+    },
+    {
+      "label": "References",
+      "destination": 32
+    },
+    {
+      "label": "Chapter 6 Conclusion",
+      "destination": 31
+    },
+    {
+      "label": "Chapter 5 Discussion and limitations",
+      "destination": 27
+    },
+    {
+      "label": "Chapter 4 Results",
+      "destination": 16
+    },
+    {
+      "label": "Chapter 3 Methodology",
+      "destination": 7
+    },
+    {
+      "label": "Chapter 2 Literature and conceptual framework",
+      "destination": 4
+    },
+    {
+      "label": "Chapter 1 Introduction",
+      "destination": 3
+    },
+    {
+      "label": "Appendix P Decision units and admission",
+      "destination": 52
+    },
+    {
+      "label": "Appendix O Map vintages, rare-event priors and joint route access",
+      "destination": 51
+    },
+    {
+      "label": "Appendix N Physical verification: terrain, time and observed quantities",
+      "destination": 49
+    },
+    {
+      "label": "Appendix M Rainfall response and early-action implementation evidence",
+      "destination": 48
+    },
+    {
+      "label": "Appendix L Decision-time evidence and allocation under uncertain arrivals",
+      "destination": 45
+    },
+    {
+      "label": "Appendix K Archived Saint Helena forecasts and clean replay scope",
+      "destination": 45
+    },
+    {
+      "label": "Appendix J Hydrology and road evidence chain",
+      "destination": 44
+    },
+    {
+      "label": "Appendix I Funding research evidence map",
+      "destination": 44
+    },
+    {
+      "label": "Appendix H Archived cyclone rainfall on common land support",
+      "destination": 43
+    },
+    {
+      "label": "Appendix G Conditional service loss after dispatch",
+      "destination": 42
+    },
+    {
+      "label": "Appendix D",
+      "destination": 35
+    },
+    {
+      "label": "Appendix I",
+      "destination": 44
+    }
+  ],
+  "prior_external_annotations": 161,
+  "unique_new_external_destinations": 7,
+  "tables": 27,
+  "figures": 11,
+  "math_objects": 121,
+  "word_sha256": "91958290aa383ec8523493d7746d2e4816509c06b4f9010fb58ee519c5314b23",
+  "pdf_sha256": "080960c13e2751a0c83c3d957e4cfd4012be1edd16137e782bf636b2d6e908d7"
+}

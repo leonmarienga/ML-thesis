@@ -522,3 +522,10 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Implemented and tested:** [bounded January-March 2026 declaration frame](research/funding_rl/forward_frame/REPORT.md); 196 public area rows, three DR keys, one causal storm; a separate GIS representation agrees on the distinct projection. Original notices confirm issue dates but are later than the unverified first-public review clocks.
 - **Blocked as an independent monetary test:** unopened outcomes are immature and one episode is insufficient. Advance other episode-disjoint acquisition and current supervisor review in parallel. Do not backfill revised area counts or touch FY2025.
+
+
+### Six-chapter Decision-Unit and Admission review package (2026-12-03)
+
+- **Formatted, tested and archived for supervisor review:** [format and package receipt](research/manuscript_hydrology/decision_unit_revision/formatted/REPORT.md); editable Word, 52-page PDF, offline illustrated HTML, four offline demos including the warning-vintage comparator. Appendix P updates RQ1–RQ5 evidence boundaries and retains all 18 audited Table P1 values.
+- **Replayed on clean extraction:** all 132 file hashes, six scope-limited Appendix P notebook streams, 24 synthetic route results, four Appendix N diagnostic receipts, and the reader and warning demo in three viewport widths. Three prior notebook runs remain exact carried artifacts; no full retraining.
+- **Outstanding:** hand the fixed review package to the author through the separate reporting channel. **Blocked for institutional submission:** confirm current EUL template, registered details, applicable originality and AI disclosure, and supervisor approval; no participant work or field validation is implied.
