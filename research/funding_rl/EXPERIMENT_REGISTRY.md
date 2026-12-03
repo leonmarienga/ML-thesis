@@ -1,6 +1,6 @@
 # Funding estimation RL experiment registry
 
-This branch is separate from frozen Track A, the companion nearest-neighbor/tabular allocation branch, and the fixed supervisor manuscript. It may not be merged into main without authorization. Historical data and all artifacts here are FY2010–24 only; the 143 reserved FY2025 outcomes stay closed.
+This branch is separate from frozen Track A, the companion nearest-neighbor/tabular allocation branch, and the fixed supervisor manuscript. It may not be merged into main without authorization. The completed funding-outcome experiments cover FY2010–24 only. Later source audits and fictional design studies do not add labels to those experiments. The separate FY2026 metadata frame has no funding labels; the 143 reserved FY2025 outcomes stay closed.
 
 | ID | Question | Status and next evidence |
 | --- | --- | --- |
@@ -29,6 +29,12 @@ This branch is separate from frozen Track A, the companion nearest-neighbor/tabu
 The three/four/six/eight/data-driven [band-count check](BAND_COUNT_RESULTS.md) is completed on a common target-blind Extra Trees recipe. Several arms improved on that fixed-six comparator, but this does not supersede the original nested router or prove a general architectural advantage. The simple global hurdle had the lowest observed overall MAE.
 
 A [matched-workload catastrophic screen](MATCHED_SCREEN_RESULTS.md) compared fixed six against direct binary Extra Trees and logistic regression. At the primary 40-review quota all three found the same 11 of 13 positives, with 29 false alerts each. This is a completed historical comparison, separate from dollar estimation and not evidence of prospective equivalence.
+
+## Post-experiment evidence admission
+
+- [Q1 FY2026 metadata-only roster](forward_frame/REPORT.md) and [announcement audit](q1_review_clocks/REPORT.md): three declarations are one storm, outcomes unopened and not mature. No verified first release or recipient clock; no comparative estimate. This is not a funding experiment or a way around the FY2025 embargo.
+- [Staged review under miscalibrated dependence](../synthetic/adaptive_episode_review/REPORT.md) and [random verification of nonalerts](../synthetic/silent_miss_audit/REPORT.md) are fictional design evidence, not re-estimated catastrophic performance. Preserve the matched historical results separately. Require exact episode grouping and complete comparable verification before reporting recall on any later sample.
+- No results promote the fixed 20× candidate, reopen the isolated FY2022 numeric gate, or remove the trajectory requirement for RL-11.
 
 ## Gates for new comparisons
 
