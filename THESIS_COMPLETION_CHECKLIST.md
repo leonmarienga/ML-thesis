@@ -534,3 +534,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### Q1 2026 initial approval clocks (2026-12-03)
 
 - **Tested, limited scope:** [early recorded approval notices](research/funding_rl/q1_review_clocks/REPORT.md) separate three issue days, earlier announcement evidence and later Federal Register publication. Nine fixture cutoffs passed and eight ineligible cases were rejected; there is no verified live notice receipt. One storm and no read of funding outcomes; independent validation remains blocked.
+
+
+### RQ1/RQ3: sequential screening under simulated dependence and flag error (2026-12-03)
+
+- **Implemented, tested and independently score-checked:** [adaptive episode review](research/synthetic/adaptive_episode_review/REPORT.md) compares fixed and staged rules across 120 exact fictional policy rows. A misspecified adaptive policy can lose to fixed coverage; a known-law gain can accompany more false-only flags. No historical outcomes, learner fit, human study or promotion. Obtain authentic receipt, dependence and verification-error evidence before an operational design.

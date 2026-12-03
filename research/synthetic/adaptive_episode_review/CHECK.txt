@@ -1,0 +1,1 @@
+120 policy rows matched exactly; 20800 truth/flag atoms across ten laws and sensor settings.
