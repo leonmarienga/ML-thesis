@@ -1,0 +1,37 @@
+{
+  "midland_noaa.json": {
+    "ref": "4c6d6069488f5babc48e0bccc305e2c0d9f38022",
+    "path": "research/followup_20261128/midland_stage_gate/NOAA_2020_EXTRACT.json",
+    "blob": "692a0df8877028c055c1b1e06ff28e1e6fe626ea"
+  },
+  "midland_usgs.json": {
+    "ref": "4c6d6069488f5babc48e0bccc305e2c0d9f38022",
+    "path": "research/followup_20261128/midland_stage_gate/peaks.json",
+    "blob": "3b8f70d8796138d85625c8bbeea62cce03b333f4"
+  },
+  "rating.csv": {
+    "ref": "4c6d6069488f5babc48e0bccc305e2c0d9f38022",
+    "path": "research/synthetic/rating_clock/RESULTS.csv",
+    "blob": "1cbee25eb9dfcae3b20ec142e7e3ddfbacf0ec3c"
+  },
+  "stock.csv": {
+    "ref": "4c6d6069488f5babc48e0bccc305e2c0d9f38022",
+    "path": "research/synthetic/preposition_flex/RESULTS.csv",
+    "blob": "33bc3bc178e346a558b10993a25a00eac2034028"
+  },
+  "screen.csv": {
+    "ref": "4c6d6069488f5babc48e0bccc305e2c0d9f38022",
+    "path": "research/synthetic/episode_review_budget/results.csv",
+    "blob": "e42d20b7371513e1401fdcd2912d6bf170a9f564"
+  },
+  "attrition.json": {
+    "ref": "4c6d6069488f5babc48e0bccc305e2c0d9f38022",
+    "path": "research/followup_20261128/rq5_attrition/FIXTURE.json",
+    "blob": "cd6aac176252f22a120c8c89c4eec4daa2cab063"
+  },
+  "attrition.csv": {
+    "ref": "4c6d6069488f5babc48e0bccc305e2c0d9f38022",
+    "path": "research/followup_20261128/rq5_attrition/RESULTS.csv",
+    "blob": "a7bb394c9d35ef38824cf10a5cc199aaf8b6ca55"
+  }
+}
