@@ -564,3 +564,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### Integrated follow-up synthesis source (2026-12-03)
 
 - **Drafted, integrated and structure-verified:** [source revision and exact patch](research/manuscript_hydrology/followup_synthesis/REPORT.md) preserve all six chapters and extend Chapters 3–6 with seven pinned evidence files and Table Q1. The delivered 52-page package is unchanged. If a new formatted edition is requested or justified, rerun clean package checks before replacing the review copy.
+
+### FY2026 calendar-Q2 forward frame (2026-12-03)
+
+- **Tested, official metadata only; strict cross-source gate failed:** [provisional roster and replay](research/funding_rl/forward_q2/REPORT.md) retain 27 declaration IDs, a missing GIS row and an amended incident-period mismatch. Preserve cross-quarter episode purges and require independent mature targets and decision-time receipts before evaluation. No FY2025 outcome access or candidate promotion.

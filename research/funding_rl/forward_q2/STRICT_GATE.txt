@@ -1,0 +1,1 @@
+strict cross-source gate failed: DR-4918-NM, DR-4927-LA

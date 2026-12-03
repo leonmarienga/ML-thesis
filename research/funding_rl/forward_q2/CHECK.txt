@@ -1,0 +1,2 @@
+PASS: 247 metadata rows, 27 distinct declarations, 19 pre-April incident starts, 38 overlapping pairs, 8 rejected gate fixtures
+PASS: three matched docket sections in exact Federal Register copy
