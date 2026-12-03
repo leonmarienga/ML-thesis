@@ -1,0 +1,6 @@
+response	status	bytes	sha256_or_scope
+IEM KSGF date index	200	104079	dd7ed5f0a3fc2985b240d8c880a7e608b48eb241a34bf3527c36a4eee651cf45
+NWS assessment PDF	200	2061144	38e97e54efaaa1853cff5018e0b5ae041e70fc822d0c6c9228258a636fc16962
+IEM raw warning API	200 for all 12	see ledger	see ledger
+NCEI Jasper County event 296617	Direct request timed out	0	Official indexed table only; no byte-level receipt
+NIST NCSTAR 3	Official indexed pages	NA	Publication and indexed chronology corroboration only

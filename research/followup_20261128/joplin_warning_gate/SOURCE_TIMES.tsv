@@ -1,0 +1,7 @@
+source	local_time	utc	meaning
+NWS service assessment	17:34 CDT	22:34	Estimated first touchdown from survey and radar
+NWS service assessment	17:36 CDT	22:36	Approximate entry into western suburbs
+NWS service assessment	17:38 CDT	22:38	Approximate Schifferdecker Avenue crossing
+NIST NCSTAR 3	17:34 CDT	22:34	First reported touchdown
+NIST NCSTAR 3	17:38 CDT	22:38	Police report of seeing tornado entering city
+NCEI EVENT_ID 296617	16:40 CST-6	22:40	Start of Jasper County record, not initial touchdown
