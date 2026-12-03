@@ -1,0 +1,37 @@
+[
+  {
+    "gust_peak_m_s": "46.8",
+    "gust_peak_time_utc": "2023-05-24T09:54:00",
+    "gusts": 146,
+    "quality": {
+      "1": 9,
+      "2": 3,
+      "5": 134
+    },
+    "report_type": "FM15",
+    "rounded_knots": 91,
+    "routine_only_peak_m_s": "46.8",
+    "source": {
+      "223": 12,
+      "343": 134
+    },
+    "unique_times": 159,
+    "year": "2023"
+  },
+  {
+    "gust_peak_m_s": "39.1",
+    "gust_peak_time_utc": "2026-04-14T05:44:00",
+    "gusts": 210,
+    "quality": {
+      "": 210
+    },
+    "report_type": "FM16",
+    "rounded_knots": 76,
+    "routine_only_peak_m_s": "37.6",
+    "source": {
+      "413": 210
+    },
+    "unique_times": 234,
+    "year": "2026"
+  }
+]

@@ -568,3 +568,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### FY2026 calendar-Q2 forward frame (2026-12-03)
 
 - **Tested, official metadata only; strict cross-source gate failed:** [provisional roster and replay](research/funding_rl/forward_q2/REPORT.md) retain 27 declaration IDs, a missing GIS row and an amended incident-period mismatch. Preserve cross-quarter episode purges and require independent mature targets and decision-time receipts before evaluation. No FY2025 outcome access or candidate promotion.
+
+### RQ2: Guam airport wind-gust provenance (2026-12-03)
+
+- **Implemented and independently checked (retrospective):** [NOAA wind evidence](research/physical/guam_wind_admission/REPORT.md) pins two distinct typhoon windows at the same station. Omitting special reports lowers the Sinlaku sampled peak; original paper/source values, blank quality codes, and legacy-feed noncoverage are kept distinct. No forecast skill, decision-time availability or operational claim.
