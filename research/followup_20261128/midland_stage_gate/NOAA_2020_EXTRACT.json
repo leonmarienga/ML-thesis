@@ -1,0 +1,29 @@
+{
+  "lid": "MIDM4",
+  "name": "Tittabawassee River at Midland",
+  "usgsId": "04156000",
+  "latitude": 43.595277777778,
+  "longitude": -84.235555555556,
+  "datums": {
+    "vertical": {
+      "value": []
+    },
+    "horizontal": {
+      "value": []
+    },
+    "notes": {
+      "value": []
+    }
+  },
+  "source_sha256": "20bc33cd12ee5f3c18b94ec3204d236c2819e3ccec36401392999ad760cc15ae",
+  "response_bytes": 27806,
+  "stageUnits": "ft",
+  "flowUnits": "cfs",
+  "selected_crest": {
+    "occurredTime": "2020-05-20T16:30:00Z",
+    "stage": 35.05,
+    "flow": 42255,
+    "preliminary": "R",
+    "olddatum": false
+  }
+}
