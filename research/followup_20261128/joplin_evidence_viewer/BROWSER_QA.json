@@ -1,0 +1,32 @@
+{
+  "chromium": "158.0.8127.0",
+  "results": [
+    {
+      "width": 1180,
+      "states": 122,
+      "exports": 12,
+      "keyboardCutoff": true,
+      "keyboardArchiveDetail": true,
+      "externalRequests": 0,
+      "errors": 0
+    },
+    {
+      "width": 390,
+      "states": 122,
+      "exports": 12,
+      "keyboardCutoff": true,
+      "keyboardArchiveDetail": true,
+      "externalRequests": 0,
+      "errors": 0
+    },
+    {
+      "width": 320,
+      "states": 122,
+      "exports": 12,
+      "keyboardCutoff": true,
+      "keyboardArchiveDetail": true,
+      "externalRequests": 0,
+      "errors": 0
+    }
+  ]
+}

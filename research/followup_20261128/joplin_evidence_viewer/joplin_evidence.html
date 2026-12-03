@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joplin warning evidence explorer</title>
+<style>
+:root{color-scheme:light;--ink:#152737;--muted:#415868;--blue:#0b6476;--line:#cdd9df;--bg:#edf3f6;--paper:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{width:min(68rem,100%);margin:auto;padding:clamp(1rem,4vw,3rem)}h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.06;margin-bottom:.65rem;letter-spacing:-.03em}
+h2{font-size:1.25rem}.eyebrow{font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;color:var(--blue);font-weight:800}
+.lead{font-size:1.08rem;color:var(--muted);max-width:62ch}.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(1rem,3vw,1.45rem);margin-top:1rem;min-width:0}
+.controls{display:grid;grid-template-columns:1.15fr 1fr;gap:1rem}.box{background:#f2f7f9;border-radius:12px;padding:1rem;min-width:0}
+.clock{font-size:1.4rem;color:var(--blue);font-weight:750;font-variant-numeric:tabular-nums}.muted{color:var(--muted);font-size:.91rem}
+input[type=range]{width:100%;accent-color:var(--blue)}fieldset{border:1px solid var(--line);border-radius:10px;margin:0;padding:.55rem .75rem;min-width:0}
+fieldset label{display:block;margin:.25rem 0}legend{font-weight:700}a{color:#07576b}button{font:inherit;background:#0b6476;color:#fff;border:0;border-radius:8px;padding:.5rem .8rem;cursor:pointer}
+:focus-visible{outline:3px solid #b55504;outline-offset:3px}.rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+article{border:1px solid var(--line);border-radius:12px;padding:.8rem;overflow-wrap:anywhere}
+article p{margin:.3rem 0}article h3{font-size:1rem;margin:0}
+.badge{font-size:.78rem;color:#245569;background:#e7f1f5;padding:.12rem .4rem;border-radius:4px;display:inline-block}
+.note{background:#fff6df;border-left:4px solid #a26005;padding:.75rem 1rem;border-radius:6px}.meta{font: .75rem/1.45 ui-monospace,monospace;color:var(--muted)}
+ul{padding-left:1.25rem}button{margin-top:.5rem}
+textarea{width:100%;font: .85rem/1.4 ui-monospace,monospace;resize:vertical}[hidden]{display:none!important}
+@media(max-width:650px){.controls,.rows{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<header><p class="eyebrow">Thesis research prototype · historical case</p>
+<h1>Which warning was for this storm?</h1>
+<p class="lead">Explore the Joplin, Missouri warning archive for 22 May 2011. Change the cutoff to see what had been issued, then turn on the later assessment to compare storm attribution.</p></header>
+<section class="panel controls" aria-label="Evidence controls">
+<div class="box"><label for="cutoff"><strong>Illustrative cutoff (UTC)</strong></label> <output id="clock" for="cutoff" class="clock">22:30</output>
+<input id="cutoff" type="range" min="0" max="60" value="30" step="1" aria-describedby="cutoff-help">
+<p class="muted" id="cutoff-help">22:00 to 23:00 UTC. The cutoff filters by archive issue minute, not when anyone received a message.</p></div>
+<fieldset><legend>Evidence view</legend>
+<label><input name="mode" type="radio" value="issued" checked> Issued by cutoff</label>
+<label><input name="mode" type="radio" value="review"> Retrospective review</label>
+<p class="muted">Retrospective review adds later investigation material. The issued-products list still respects your cutoff.</p>
+<button type="button" id="save" aria-controls="snapshot" aria-expanded="false">Show selection JSON</button>
+</fieldset></section>
+<section class="panel" id="snapshot" hidden aria-labelledby="snapshot-title"><h2 id="snapshot-title">Selection JSON</h2>
+<label class="muted" for="snapshot-text">Copy this read-only snapshot into your research notes.</label>
+<textarea id="snapshot-text" readonly rows="8"></textarea></section>
+<section class="panel" aria-labelledby="issued-title"><h2 id="issued-title">Issued archive products</h2>
+<p id="count" role="status" class="muted" aria-live="polite"></p><div id="rows" class="rows"></div></section>
+<section class="panel" id="review" hidden aria-labelledby="review-title"><h2 id="review-title">What the later assessment established</h2>
+<div id="review-content"></div></section>
+<section class="panel"><h2>Use boundaries</h2>
+<p class="note">This is an evidence review, not a live warning. Issue time does not establish receipt. Warning polygons do not measure damage, need, road access or FEMA obligations.</p>
+<p class="muted">One selected historical case, not a forecast validation or participant evaluation. The offline file contains both evidence views; the cutoff is a teaching aid, not an access-control boundary.</p>
+<p><a href="https://github.com/leonmarienga/ML-thesis/blob/517244c4a611d67f27e089dcf1c2b985024d1ec2/research/followup_20261128/joplin_warning_gate/REPORT.md">Read the pinned evidence audit</a></p></section>
+</main>
+<script type="application/json" id="evidence">{"evidence_commit":"517244c4a611d67f27e089dcf1c2b985024d1ec2","products":[{"archive_id":"201105222200-KSGF-WWUS53-SVSSGF","bytes":"1697","first_prose_cdt":"500 PM","mentions_joplin":"false","sha256":"74efec5dad98c6b6a33e75056852e4343c51cb04f10f167e854211f6064ffb27","vtec":"O.CAN.KSGF.TO.W.0028.000000T0000Z-110522T2215Z;O.CON.KSGF.TO.W.0028.000000T0000Z-110522T2215Z","warning_coordinates":"3734 9483 3716 9488 3723 9504 3734 9501;3734 9483 3716 9488 3723 9504 3734 9501","wmo_issue":"222200"},{"archive_id":"201105222209-KSGF-WFUS53-TORSGF","bytes":"1738","first_prose_cdt":"509 PM","mentions_joplin":"true","sha256":"444b0404159330d9926a75ecbd5121b4604d1f962c14117fb7d18f66bcf423df","vtec":"O.NEW.KSGF.TO.W.0030.110522T2209Z-110522T2300Z","warning_coordinates":"3733 9461 3735 9436 3708 9430 3711 9462 3720 9462","wmo_issue":"222209"},{"archive_id":"201105222217-KSGF-WFUS53-TORSGF","bytes":"1925","first_prose_cdt":"517 PM","mentions_joplin":"true","sha256":"6df6df48c4fc0cbb50e9559c7f74ea787dc6749105359e121b44431c4dccae41","vtec":"O.NEW.KSGF.TO.W.0031.110522T2217Z-110522T2300Z","warning_coordinates":"3716 9479 3707 9426 3697 9430 3701 9479","wmo_issue":"222217"},{"archive_id":"201105222220-KSGF-WWUS53-SVSSGF","bytes":"1653","first_prose_cdt":"520 PM","mentions_joplin":"false","sha256":"d118bd6cc79e0798011382dc281873c27a5e4a8b2c489f69115dd46a0afe5af4","vtec":"O.CON.KSGF.SV.W.0195.000000T0000Z-110522T2245Z","warning_coordinates":"3752 9507 3756 9462 3706 9464 3721 9508 3738 9508 3739 9509","wmo_issue":"222220"},{"archive_id":"201105222224-KSGF-WWUS53-SVSSGF","bytes":"1528","first_prose_cdt":"524 PM","mentions_joplin":"false","sha256":"f42d2424b30a4cade1ba943b39f42cb497951bfd14546e85f8743416dc47a7ed","vtec":"O.CON.KSGF.SV.W.0196.000000T0000Z-110522T2315Z","warning_coordinates":"3844 9262 3843 9241 3834 9239 3833 9219 3828 9220 3812 9298 3822 9303 3831 9303 3852 9274","wmo_issue":"222224"},{"archive_id":"201105222228-KSGF-WWUS53-SVSSGF","bytes":"1677","first_prose_cdt":"528 PM","mentions_joplin":"false","sha256":"272f9240aa7b572f3dc55bd916daccf36d075dd084aa499ecbe46dfe64de9000","vtec":"O.CON.KSGF.SV.W.0195.000000T0000Z-110522T2245Z","warning_coordinates":"3752 9507 3756 9462 3706 9464 3721 9508 3738 9508 3739 9509","wmo_issue":"222228"},{"archive_id":"201105222230-KSGF-WWUS53-SVSSGF","bytes":"1348","first_prose_cdt":"530 PM","mentions_joplin":"true","sha256":"3861b63f1dc0013f6af434a3dcac50c33022d53607d45877e8768f769b15bc87","vtec":"O.CON.KSGF.TO.W.0031.000000T0000Z-110522T2300Z","warning_coordinates":"3701 9472 3715 9472 3707 9426 3697 9430","wmo_issue":"222230"},{"archive_id":"201105222237-KSGF-WWUS53-SVSSGF","bytes":"1855","first_prose_cdt":"537 PM","mentions_joplin":"false","sha256":"faed67cc520c136edcb5eb34e0400ae0f8b8dd4022b6bc282366dd02256fffbf","vtec":"O.CAN.KSGF.SV.W.0196.000000T0000Z-110522T2315Z;O.CON.KSGF.SV.W.0196.000000T0000Z-110522T2315Z","warning_coordinates":"3844 9262 3843 9241 3830 9241 3821 9264 3822 9269 3822 9274 3821 9276 3826 9287 3839 9290 3852 9274;3844 9262 3843 9241 3830 9241 3821 9264 3822 9269 3822 9274 3821 9276 3826 9287 3839 9290 3852 9274","wmo_issue":"222237"},{"archive_id":"201105222239-KSGF-WWUS53-SVSSGF","bytes":"1275","first_prose_cdt":"539 PM","mentions_joplin":"true","sha256":"9e7685169269fbb8e9730f581f91cf177efb3087dcf484a38d8afff22ede2f06","vtec":"O.CON.KSGF.TO.W.0031.000000T0000Z-110522T2300Z","warning_coordinates":"3701 9472 3715 9472 3707 9426 3697 9430","wmo_issue":"222239"},{"archive_id":"201105222242-KSGF-WWUS53-SVSSGF","bytes":"1262","first_prose_cdt":"542 PM","mentions_joplin":"true","sha256":"ce3c9bdcafb25e86cfb624b3d75a86b6ccf74bc2fc997570ac00812bdecbd818","vtec":"O.CON.KSGF.TO.W.0030.000000T0000Z-110522T2300Z","warning_coordinates":"3725 9462 3727 9434 3717 9432 3708 9430 3711 9462","wmo_issue":"222242"},{"archive_id":"201105222248-KSGF-WFUS53-TORSGF","bytes":"2209","first_prose_cdt":"548 PM","mentions_joplin":"true","sha256":"896cf71bf9d3c28af114f3e5fd9a6b2348baccfaa4d4b53bf71dc46f7973f76b","vtec":"O.NEW.KSGF.TO.W.0032.110522T2248Z-110522T2330Z","warning_coordinates":"3725 9457 3729 9398 3729 9386 3694 9387 3696 9460","wmo_issue":"222248"},{"archive_id":"201105222258-KSGF-WWUS53-SVSSGF","bytes":"812","first_prose_cdt":"558 PM","mentions_joplin":"false","sha256":"2b23c47338412be3aca0dd25dc4c8113a5fb34acf802b39dda6a8a984c7eea5b","vtec":"O.CAN.KSGF.SV.W.0196.000000T0000Z-110522T2315Z","warning_coordinates":"3844 9262 3843 9241 3830 9241 3821 9264 3822 9269 3822 9274 3821 9276 3826 9287 3839 9290 3852 9274","wmo_issue":"222258"}],"retrospective_events":[{"local_time":"17:34 CDT","meaning":"Estimated first touchdown from survey and radar","source":"NWS service assessment","utc":"22:34"},{"local_time":"17:36 CDT","meaning":"Approximate entry into western suburbs","source":"NWS service assessment","utc":"22:36"},{"local_time":"17:38 CDT","meaning":"Approximate Schifferdecker Avenue crossing","source":"NWS service assessment","utc":"22:38"},{"local_time":"17:34 CDT","meaning":"First reported touchdown","source":"NIST NCSTAR 3","utc":"22:34"},{"local_time":"17:38 CDT","meaning":"Police report of seeing tornado entering city","source":"NIST NCSTAR 3","utc":"22:38"},{"local_time":"16:40 CST-6","meaning":"Start of Jasper County record, not initial touchdown","source":"NCEI EVENT_ID 296617","utc":"22:40"}]}</script>
+<script>
+'use strict';
+const data=JSON.parse(document.querySelector('#evidence').textContent);
+const get=id=>document.getElementById(id);
+const cutoff=get('cutoff'), target=get('rows'), review=get('review-content');
+const isoTime=(hm)=>hm.slice(0,2)+':'+hm.slice(2);
+const el=(name,text,cls)=>{const n=document.createElement(name);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
+function link(name,url){const n=el('a',name);n.href=url;return n;}
+function minute(s){return (Number(s.slice(0,2))-22)*60+Number(s.slice(2));}
+function clock(s){const n=Number(s);return n===60?'23:00':'22:'+String(n).padStart(2,'0');}
+function state(){
+  const mode=document.querySelector('input[name=mode]:checked').value;
+  const issued=data.products.filter(p=>minute(p.wmo_issue.slice(2))<=Number(cutoff.value));
+  return {case:'Joplin, Missouri, 22 May 2011', evidence_commit:data.evidence_commit,
+    cutoff_utc:clock(cutoff.value), mode, rule:'Filter on issue minute; original receipt is unverified.',
+    issued_products:issued,
+    ...(mode==='review'?{retrospective:{classification:'0030 addressed a different storm circulation; 0031 is attributed to the target tornado.',
+      source:'https://www.weather.gov/media/publications/assessments/Joplin_tornado.pdf#page=23',
+      event_interpretation:'Later investigation material, not decision-time inputs.',
+      issue_to_nws_events_minutes:[17,19,21],events:data.retrospective_events}}:{})};
+}
+function render(){
+  get('snapshot').hidden=true;get('snapshot-text').value='';get('save').setAttribute('aria-expanded','false');
+  const s=state();
+  get('clock').textContent=s.cutoff_utc;cutoff.setAttribute('aria-valuetext',s.cutoff_utc+' UTC');
+  const named=s.issued_products.filter(p=>p.mentions_joplin==='true').length;
+  get('count').textContent=s.issued_products.length+' scoped issued products · '+named+' mention Joplin';
+  target.replaceChildren();
+  for(const p of s.issued_products){
+    const a=el('article');a.dataset.id=p.archive_id;
+    const kind=p.archive_id.endsWith('TORSGF')?'New tornado warning':'Severe weather statement';
+    a.append(el('h3',isoTime(p.wmo_issue.slice(2))+' UTC · '+kind));
+    const codes=p.vtec.split(';').map(v=>{const x=v.split('.');return x[3]+' '+x[5]+' '+x[1];});
+    a.append(el('span',[...new Set(codes)].join(' / '),'badge'));
+    a.append(el('p',p.mentions_joplin==='true'?'Names Joplin in text':'Does not name Joplin in text','muted'));
+    const details=el('details');
+    details.append(el('summary','Archive ID and digest'),el('p',p.archive_id,'meta'),el('p','SHA-256 '+p.sha256,'meta'),
+      el('p','Encoded coordinates: '+p.warning_coordinates,'meta'),
+      link('Original archived product','https://mesonet.agron.iastate.edu/api/1/nwstext/'+p.archive_id));
+    a.append(details);target.append(a);
+  }
+  get('review').hidden=!s.retrospective;
+  review.replaceChildren();
+  if(s.retrospective){
+    const r=s.retrospective;
+    review.append(el('p',r.classification,'note'));
+    review.append(el('p','The issue-to-event intervals are 17 minutes to estimated touchdown, 19 to western-suburb entry, and 21 to Schifferdecker Avenue under the NWS chronology. They are not verified personal lead time.'));
+    const list=el('ul');
+    for(const event of r.events)list.append(el('li',event.utc+' UTC · '+event.source+' · '+event.meaning));
+    review.append(list,link('NWS assessment chronology',r.source));
+  }
+}
+cutoff.addEventListener('input',render);
+for(const control of document.querySelectorAll('input[name=mode]'))control.addEventListener('change',render);
+get('save').addEventListener('click',()=>{
+  const display=get('snapshot'),field=get('snapshot-text');
+  display.hidden=!display.hidden;
+  get('save').setAttribute('aria-expanded',String(!display.hidden));
+  field.value=display.hidden?'':JSON.stringify(state(),null,2);
+  if(!display.hidden){field.focus();field.select();}
+});
+render();
+</script>
+</body></html>
