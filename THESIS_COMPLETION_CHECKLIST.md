@@ -529,3 +529,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 - **Formatted, tested and archived for supervisor review:** [format and package receipt](research/manuscript_hydrology/decision_unit_revision/formatted/REPORT.md); editable Word, 52-page PDF, offline illustrated HTML, four offline demos including the warning-vintage comparator. Appendix P updates RQ1–RQ5 evidence boundaries and retains all 18 audited Table P1 values.
 - **Replayed on clean extraction:** all 132 file hashes, six scope-limited Appendix P notebook streams, 24 synthetic route results, four Appendix N diagnostic receipts, and the reader and warning demo in three viewport widths. Three prior notebook runs remain exact carried artifacts; no full retraining.
 - **Outstanding:** hand the fixed review package to the author through the separate reporting channel. **Blocked for institutional submission:** confirm current EUL template, registered details, applicable originality and AI disclosure, and supervisor approval; no participant work or field validation is implied.
+
+
+### Q1 2026 initial approval clocks (2026-12-03)
+
+- **Tested, limited scope:** [early recorded approval notices](research/funding_rl/q1_review_clocks/REPORT.md) separate three issue days, earlier announcement evidence and later Federal Register publication. Nine fixture cutoffs passed and eight ineligible cases were rejected; there is no verified live notice receipt. One storm and no read of funding outcomes; independent validation remains blocked.

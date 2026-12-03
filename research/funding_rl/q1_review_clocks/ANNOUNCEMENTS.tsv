@@ -1,0 +1,11 @@
+key	declaration	role	display	published_field	modified_field	evidence	clock_policy
+tn_gov	DR-4898-TN	initial_approval	2026-02-06 19:39	-	-	indexed_official_403	date_convention
+tn_tema	DR-4898-TN	corroboration	2026-02-06 19:40	-	-	indexed_official_403	not_selected
+tn_pre	DR-4898-TN	request	2026-02-05 18:14	-	-	indexed_official_403	not_selected
+ms_request	DR-4899-MS	request	2026-02-03	2026-02-03T22:36:11+00:00	-	direct_html	not_selected
+ms_dhs	DR-4899-MS	approval_fact_sheet	2026-02-06	-	-	direct_pdf_document_date	not_selected
+ms_notice	DR-4899-MS	corroboration	2026-02-07	2026-02-07T12:00:00Z	-	direct_html_date_only	not_selected
+ms_release	DR-4899-MS	initial_approval	2026-02-07	2026-02-07T12:00:00Z	-	direct_html_date_only	date_convention
+ms_sba	DR-4899-MS	corroboration	2026-02-13	-	-	direct_html_federal_register_publication_day	not_selected
+la_notice	DR-4900-LA	initial_approval	2026-02-19	2026-02-19T18:20:40+00:00	2026-02-19T18:20:42+00:00	direct_html_metadata	edition_metadata
+la_ops	DR-4900-LA	corroboration	2026-02-20	-	-	direct_pdf_briefing_date	not_selected
