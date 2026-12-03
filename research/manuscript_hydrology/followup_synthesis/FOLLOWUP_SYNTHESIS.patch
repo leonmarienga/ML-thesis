@@ -1,0 +1,69 @@
+--- decision-unit.md
++++ followup.md
+@@ -303,6 +303,12 @@
+ 
+ A declaration is the RQ1 funding target; a distinct episode may instead be the unit of a review decision or calibration guarantee. Specify both if both inform decisions, freeze the grouping before assessment, and do not estimate within-episode dependence from marginal probabilities alone. For allocation, define which decisions precede uncertainty and which may respond to it. In the fictional prepositioning extension the stock placement is fixed before demand and hub access are known; dispatch is then reoptimized under the stated information. For the proposed human–AI comparison, retain assigned units and report missing submissions separately from observed zero scores. Appendix P defines the associated diagnostics.
+ 
++### 3.15 Separating acquisition, verification, and delayed actions
++
++The forward funding frame uses date and declaration type before examining amounts, then groups records by incident and retains separate administrative, documentary and receipt clocks. The coastal audit compares a fixed gauge and fixed windows across distinct episodes, without substituting one cadence or product for the other. A forecast edition requires a numerical run and a timestamp appropriate to the intended decision; plotted comparisons with later adjustments do not qualify for arrival-time evaluation.
++
++The fictional follow-up evaluates two different uses of verification. A staged screen receives a flag and chooses another case within the same workload; a fixed-size audit samples unalerted episodes uniformly without replacement to bound otherwise unknown misses. The allocation model acts before demand is known and can reserve stock for a second action after a limited report. It compares this option with immediate dispatch and caps in-horizon service at demand. Policy fitting in the constructed demand law and fixed-policy evaluation under a shifted law are kept separate. Appendix Q records the evidence scope and units.
++
+ ## Chapter 4 Results
+ 
+ ### Predictive performance and provenance
+@@ -545,6 +551,10 @@
+ 
+ Changing the objective from finding positive declarations to finding distinct positive episodes changed the best fictional review set even under identical marginal risks. In a different simulation, raising expected least-zone service by prepositioning some kits at a shared hub lowered the modeled service floor under hub closure. A planned study sensitivity also found that a single missing fictional hybrid score could leave the sign of the full-ledger difference unresolved. Table P1 and Appendix P give the denominators, comparison rules and limits.
+ 
++### 4.15 Follow-up evidence and decision stress tests
++
++The forward funding screen found one independent winter-storm episode. Separate announcement material supported documentary cutoff rules but did not authenticate receipt at those cutoffs. The tsunami audit found materially different NOAA measurements at matched minutes and excluded time-shifted model displays from arrival scoring. In the hypothetical verification studies, a dependence error reversed a staged-screening gain, a complete audit of alerts did not identify recall, and partial demand verification did not improve on immediate dispatch. Table Q1 reports each comparison in its own unit. None changes the funding or operational evaluation.
++
+ ## Chapter 5 Discussion and limitations
+ 
+ The rainfall case series illustrates why a physical-source result and an operational result must remain separate. It compares two archived precipitation quantities on retrospective footprints, not what was available to responders or what rainfall implied for supply allocation.
+@@ -603,6 +613,12 @@
+ 
+ Matching a place name and timestamp is useful for crosswalking products but cannot resolve a discrepancy in physical quantities or replace provenance. Physical reconstruction and a forecast available before the event should be evaluated separately. In resource decisions, accounting for dependence can favor either redundancy or breadth. The decision-support application should let a reviewer see expected outcomes and floors separately, along with the assumed observation cutoffs, grouping and scenario law. The new diagnostics do not upgrade the funding classifier, establish a transport benefit or measure the effect of human–AI advice.
+ 
++### 5.8 Verification has different costs and estimands
++
++A request, approval, first publication and actual receipt are different records, even when their dates agree. This distinction also applies to sensor samples and model presentation. Knowing that a plot was shifted after the fact is enough to disqualify that plot as an untouched timing comparator; exact original outputs would be needed to reopen it.
++
++Verification can change either decisions or the quality of their evaluation. Selective reviews discover some cases but do not establish how many were missed. Partial information can improve a policy given the same reserve and still fail to justify waiting, because waiting reduces in-horizon service. In a decision display, report the comparison with immediate action, the population and verification scheme behind any recall bound, and the assumed dependence rather than showing an undifferentiated improvement score.
++
+ ## Chapter 6 Conclusion
+ 
+ The archived rainfall comparison supports further physical verification against stronger baselines. Its scope does not extend to hydraulic response, forecast availability to decision-makers, or the prediction of obligations.
+@@ -629,6 +645,8 @@
+ 
+ Three requirements follow for the next independent evaluation: confirm comparable physical measurements before scoring, state whether a fixed review budget targets declarations or episodes, and specify the information available at each allocation stage. For prospective human comparison, obtain institutional clearance and prespecify missing-record handling. The post-review tests here improve the evaluation design; they create no new history of FEMA obligations, no basis to release reserved outcomes and no evidence of operational relief benefits.
+ 
++These follow-up results strengthen the design of a future validation rather than change the main thesis conclusion. Retain an immediate-action comparator when checking the value of information, independently verify missed cases before asserting recall, and require original physical model editions before scoring lead or arrival. The new studies provide neither a comparable mature funding ledger nor participant or observed service outcomes.
++
+ ## References
+ 
+ Balcik, B., & Beamon, B. M. (2008). Facility location in humanitarian relief. *International Journal of Logistics Research and Applications, 11*(2), 101–121. https://doi.org/10.1080/13675560701561789
+@@ -1204,3 +1222,20 @@
+ The [two-stage stock fixture](https://github.com/leonmarienga/ML-thesis/blob/81cd53f74768c77f8abc606c87d00f00efcaa3cb/research/synthetic/preposition_flex/REPORT.md) enumerates 45 placements of eight kits across two local stores and a common hub. At the fictional closure probability of 20%, placing 2/2/4 kits gives 65% expected least-zone coverage and 7.2 expected kits served, with a 25% floor. Local stock of 4/4/0 instead gives a 50% floor and six expected kits served. This assumes intact local stores and perfect knowledge of demand and access at dispatch. It does not quantify real closure risk, delivery or equity.
+ 
+ The [missing-score fixture](https://github.com/leonmarienga/ML-thesis/blob/81cd53f74768c77f8abc606c87d00f00efcaa3cb/research/followup_20261128/rq5_attrition/REPORT.md) is a design check for the prospective human-only and hybrid contrast. With three planned pairs and three packets in each session, dropping one hybrid score allows a full-ledger difference from −1/90 to 1/10 even when the retained complete-pair mean is 1/12. These are exact [0,1]-completion bounds, not confidence intervals or a causal effect. An ethics-approved study must first define permitted record retention and deletion, keep observed zeroes distinct from absent scores and analyze the actual assignment unit. No participant data or AI-only comparison are used in the fixture.
++
++## Appendix Q Further evidence on what was available to decide
++
++**Table Q1. Follow-up source admission and fictional control results.** Rows are not pooled. Both coastal windows use Honolulu station 1612340; they are different generating episodes and share one gauge.
++
++| Question | Selected result | Boundary | Evidence |
++| --- | --- | --- | --- |
++| Forward funding frame | 196 source area rows → 3 declarations → 1 storm | No funding outcomes or verified live receipt; not independent tail validation | [Frozen label-free frame](https://github.com/leonmarienga/ML-thesis/blob/de5203213320443c6691ba4d3c2c2d6ae7270978/research/funding_rl/forward_frame/FRAME.tsv); [Documentary cutoff checks](https://github.com/leonmarienga/ML-thesis/blob/de5203213320443c6691ba4d3c2c2d6ae7270978/research/funding_rl/q1_review_clocks/CUTS.tsv) |
++| Coastal observation compatibility | 42 / 131 mm largest difference at common minutes, Chile / Japan | Preliminary one-minute vs verified six-minute; raw gauge elevation, not run-up or detided wave | [CO-OPS measurement ledger](https://github.com/leonmarienga/ML-thesis/blob/de5203213320443c6691ba4d3c2c2d6ae7270978/research/physical/tsunami_observation_admission/results.json) |
++| Coastal model edition | +9 min (Maule); Tōhoku exact Honolulu shift unknown | Pacific comparison panels were shifted; two timing-score exclusions | [NOAA product receipts](https://github.com/leonmarienga/ML-thesis/blob/de5203213320443c6691ba4d3c2c2d6ae7270978/research/physical/tsunami_model_edition/findings.json) |
++| Staged review at quota two | +0.050 if independent; -0.125 if nested | Same independent-assumption policy versus best fixed in each fictional law; expected true-hit episodes | [Exact staged review ledger](https://github.com/leonmarienga/ML-thesis/blob/de5203213320443c6691ba4d3c2c2d6ae7270978/research/synthetic/adaptive_episode_review/RESULTS.tsv) |
++| Recall with unverified nonalerts | 60.00% lower bound after 32 random audits and no observed misses | Conditional fictional finite-roster calculation; requires complete correct verification | [Finite audit ledger](https://github.com/leonmarienga/ML-thesis/blob/de5203213320443c6691ba4d3c2c2d6ae7270978/research/synthetic/silent_miss_audit/BOUNDS.tsv) |
++| Reserve aid to verify one zone | 45.00% vs 55.00%; 10 vs 12 met units | Fictional four-unit reserve with half arriving in time vs immediate dispatch under the nominal law | [Exact allocation policies and scores](https://github.com/leonmarienga/ML-thesis/blob/de5203213320443c6691ba4d3c2c2d6ae7270978/research/synthetic/reserve_demand_verification/results.json) |
++
++### Q.1 Consequences for the next evaluation
++
++For funding, widen the independent episode frame without opening the reserved FY2025 outcomes; require target maturity and the measured decision-time vintage. For physical validation, retain cadence, gauge deployment, units, datum, missingness, model edition and receipt provenance. For alerting, design an outcome-complete unalerted audit or report bounds with assumptions. For allocation, compare limited and full information separately and show the in-horizon cost of waiting. Do not present these modeled service quantities as observed deliveries or expand the approved scope of human evaluation.

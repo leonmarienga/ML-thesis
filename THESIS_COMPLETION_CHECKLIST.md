@@ -560,3 +560,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### RQ4: delay and demand verification in reserve allocation (2026-12-03)
 
 - **Implemented and independently checked (fictional):** [two-stage aid reserve test](research/synthetic/reserve_demand_verification/REPORT.md) enumerated 19 policies under two demand laws. The immediate control matched or exceeded exact single-zone verification at every tested yield; full information was valuable in some nominal cases. Not a real demand estimate or a field service result.
+
+### Integrated follow-up synthesis source (2026-12-03)
+
+- **Drafted, integrated and structure-verified:** [source revision and exact patch](research/manuscript_hydrology/followup_synthesis/REPORT.md) preserve all six chapters and extend Chapters 3–6 with seven pinned evidence files and Table Q1. The delivered 52-page package is unchanged. If a new formatted edition is requested or justified, rerun clean package checks before replacing the review copy.

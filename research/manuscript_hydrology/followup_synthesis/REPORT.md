@@ -1,0 +1,12 @@
+# Thesis follow-up synthesis: source revision only
+
+This update integrates seven verified follow-up evidence files into the existing six-chapter Markdown source. New text belongs in methodology (§3.15), results (§4.15), discussion (§5.8), conclusion, and Appendix Q. The new Table Q1 distinguishes a label-free funding frame, retrospective coastal observations and rejected time-shifted model editions, fictional screening and sampling, and a fictional two-stage dispatch comparison. The released 52-page Word/PDF/ZIP and associated notebooks remain unchanged. No supervisor acceptance, institutional submission, policy promotion or human participant evaluation is implied.
+
+## Rebuild
+
+1. Recreate the exact prior source using the [Decision-unit source instructions](../decision_unit_revision/REPORT.md). Its SHA-256 is `f166e6d50af4ca483fa667345590541013c17e8e6d5daa074c6254ec52611ece`. The prior [formatted review package](../decision_unit_revision/formatted/REPORT.md) remains the edition to review.
+2. Stage the repository-relative paths in [evidence.json](evidence.json) under one directory, all from the indicated Git commit. Use only the listed paths. Run `python integrate.py decision-unit.md STAGED_FILES rebuilt.md`. This verifies seven exact Git blob hashes and refuses an edited parent or evidence file.
+3. Independently apply the [source patch](FOLLOWUP_SYNTHESIS.patch) to that same parent: `patch --batch --fuzz=0 -o patched.md decision-unit.md FOLLOWUP_SYNTHESIS.patch`. Compare `cmp rebuilt.md patched.md`. Then run `python verify.py decision-unit.md patched.md | cmp CHECK.json` (Python 3.10+ and Pandoc 3.1.11.1).
+4. For an HTML structural preview, run `pandoc -f markdown -t html5 --standalone --mathml --metadata 'pagetitle=Follow-up synthesis' patched.md -o preview.html`. Images need the exact prior stage; this preview does not embed them.
+
+The two source builds were byte-identical (SHA-256 `f585940e77d0564dd3481138eda0c79a3dd3ad6aa1c619a3f1f36075e0ee2285`). A newline appended to one staged ledger failed the Git blob guard before a manuscript was written. The [structural receipt](CHECK.json) confirms all six chapters and prior blocks, unchanged figure/formula nodes, seven evidence links, unchanged internal destinations, and six checked numerical/result rows in one new table. No claim of new clean-environment model fitting, new Word/PDF layout approval or operative use. This source update does not alter Track A or access the 143 reserved FY2025 outcomes.
