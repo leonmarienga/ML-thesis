@@ -1,0 +1,6 @@
+id	document	issue_day	issue_date_precision	publication_day	lag_calendar_days	filed_label	sha256	capture_note
+DR-4898-TN	2026-08889	2026-02-06	date-only	2026-05-06	89	2026-05-05 08:45 (offset unspecified in footer)	0a89c62e99c8ab3bdd56326855ae3ab867a72104c9f2b5fdabe7b3add423d5af	Direct GPO HTML; exact docket and title.
+DR-4899-MS	2026-08891	2026-02-06	date-only	2026-05-06	89	2026-05-05 08:45 (offset unspecified in footer)	cbb9180627d1a3ccbb6979714a090c29fb773cf73c1dc01b604c247c74c56f77	Direct GPO HTML; exact docket and title.
+DR-4900-LA	2026-08894	2026-02-18	date-only	2026-05-06	77	2026-05-05 08:45 (offset unspecified in footer)	a2fa5b34e2c9ec46a26243afbb5bba8bd9efc2c0e6bd8f73abe5ca3e53096204	Direct GPO HTML; exact docket and title.
+FEMA-3641-EM	2026-08852	2026-03-08	date-only	2026-05-06	59	2026-05-05 08:45 (offset unspecified in footer)	ed40661ca9bdbadbb0cf28ff96cc7ae463a870d621163ef8bb1bd93bd10583d6	Indiana emergency amendment HTML; reject as TN initial notice.
+MULTI_PAGE_CONTENT	2026-08852 PDF	n/a	n/a	2026-05-06	n/a	n/a	c8efadf2080a303fdb5379ddf4a526a7de4f83627795e4d80af6c66cba056021	Physical page includes beginning of neighboring TN notice; search hit is not document identity.

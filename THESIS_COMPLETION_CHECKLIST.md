@@ -516,3 +516,9 @@ This section belongs to the separate funding research branch. The fixed supervis
 - **Consolidated review package navigation corrected and tested:** [navigation report](research/manuscript_hydrology/consolidated/navigation/REPORT.md). The PDF now opens the correct heading from each of the 19 contents entries and both body cross-references. The 40-page manuscript presentation, all notebook evidence, and offline demonstration are unchanged. Keep the original release immutable and use the separately versioned navigation revision for review. No change to formal submission or complete all-model reproduction status.
 
 - **RQ5 candidate common evaluator implemented and independently fixture-checked:** [single-dispatch score, exact comparator and test record](research/followup_20261128/rq5_common_score/REPORT.md). Separate feasible zero, infeasible and unscored states. Exact constraint checks include cargo, handling, losses and no delivered oversupply; all positive-need zones remain in the minimum. The independent two-commodity/two-zone reference matched 1,536 fictional plans. Application wiring, registered common case bank, full-size solver, study design freeze and participant approval remain open.
+
+
+### RQ1/RQ2: label-free future funding frame (2026-12-03)
+
+- **Implemented and tested:** [bounded January-March 2026 declaration frame](research/funding_rl/forward_frame/REPORT.md); 196 public area rows, three DR keys, one causal storm; a separate GIS representation agrees on the distinct projection. Original notices confirm issue dates but are later than the unverified first-public review clocks.
+- **Blocked as an independent monetary test:** unopened outcomes are immature and one episode is insufficient. Advance other episode-disjoint acquisition and current supervisor review in parallel. Do not backfill revised area counts or touch FY2025.

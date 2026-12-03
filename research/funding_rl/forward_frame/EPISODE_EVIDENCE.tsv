@@ -1,0 +1,5 @@
+id	episode	membership	incident_window	notice_url	evidence_disposition
+DR-4898-TN	E20260122-SOUTHERN-WINTER-STORM	in-frame	2026-01-22/2026-01-27	https://www.govinfo.gov/content/pkg/FR-2026-05-06/html/2026-08889.htm	Primary NOAA weather review connects TN MS LA; notice is later publication, not first release.
+DR-4899-MS	E20260122-SOUTHERN-WINTER-STORM	in-frame	2026-01-23/2026-01-27	https://www.govinfo.gov/content/pkg/FR-2026-05-06/html/2026-08891.htm	Primary NOAA weather review connects TN MS LA; notice is later publication, not first release.
+DR-4900-LA	E20260122-SOUTHERN-WINTER-STORM	in-frame	2026-01-23/2026-01-27	https://www.govinfo.gov/content/pkg/FR-2026-05-06/html/2026-08894.htm	Primary NOAA weather review connects TN MS LA; notice is later publication, not first release.
+DR-4908-SC	E20260122-SOUTHERN-WINTER-STORM	alias-candidate-only	2026-01-21/2026-01-27	https://www.govinfo.gov/content/pkg/FR-2026-05-01/html/2026-08519.htm	April 7 declaration outside frame; concurrent weather candidate, not scored or asserted exhaustive.
