@@ -1,11 +1,13 @@
 # Thesis completion checklist
 
 **Study:** AI-Assisted Decision-Support Framework for Disaster Relief Resource Allocation Under Uncertainty  
-**Evidence baseline:** [b0b6edb2](https://github.com/leonmarienga/ML-thesis/commit/b0b6edb229d112dd6d11896a512bf1112414e4f6) · **Inventory date:** 2026-11-28 · **Live reconciliation:** 2026-12-02
+**Evidence baseline:** [b0b6edb2](https://github.com/leonmarienga/ML-thesis/commit/b0b6edb229d112dd6d11896a512bf1112414e4f6) · **Inventory date:** 2026-11-28 · **Live reconciliation:** 2026-12-03
 
 ## Current release decision
 
 **Active review package, 2 Dec:** The [51-page Archive and Dependency Revision](research/manuscript_hydrology/archive_dependency_revision/formatted/REPORT.md) was delivered for supervisor review. Formal submission remains open. The [post-release manuscript addendum](research/manuscript_hydrology/post_release_reconciliation/REVIEW_ADDENDUM.md) drafts insertion-ready Chapters 3–6 text with pinned external artifact checks: observational clocks, distinct peak/stage evidence, synthetic episode coverage and the RQ5 data-handling draft. It does not supersede the delivered archive or claim additional notebook or participant validation. Older release entries below are retained as history.
+
+**Decision-unit and Admission Revision, 3 Dec (source only):** [Exact six-chapter source update and verification](research/manuscript_hydrology/decision_unit_revision/REPORT.md) integrates Appendix P and Table P1 into Chapters 3–6. Drafted and integrated; exact patch replay, figure/math/link preservation and all 18 table cells checked. RQ1/RQ3 distinguish declarations and episodes; RQ2 records the Midland no-score and clock sensitivity; RQ4 separates stock placement from dispatch; RQ5 records missing-score bounds. Updated Word/PDF layout, artwork embedding and release replays remain outstanding for this edition. No new empirical validation, participant approval or change to the active 51-page package.
 
 **Decision Evidence Revision (2026-12-01):** [Appendix L](research/manuscript_hydrology/decision_evidence_annex/ANNEX_L.md) is integrated into the six-chapter source and the [formatted 44-page supervisor-review candidate](research/manuscript_hydrology/decision_evidence_annex/formatted/REPORT.md). Its clean archive replay remains scope-limited. A [separate companion](research/manuscript_hydrology/decision_evidence_annex/replay/REPORT.md) independently reruns Florence and the fictional dispatch analyses, not Garissa, Saint Helena, full retraining or any participant study. The bundled viewer remains unchanged; formal submission is not cleared.
 

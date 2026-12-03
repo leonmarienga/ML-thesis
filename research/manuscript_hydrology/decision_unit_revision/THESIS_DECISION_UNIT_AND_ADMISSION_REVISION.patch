@@ -1,0 +1,109 @@
+--- THESIS_ARCHIVE_AND_DEPENDENCY_REVISION.md
++++ THESIS_DECISION_UNIT_AND_ADMISSION_REVISION.md
+@@ -1,6 +1,6 @@
+ # AI-Assisted Decision-Support Framework for Disaster Relief Resource Allocation Under Uncertainty
+ 
+-Leon Marienga | MSc Computer Engineering | European University of Lefke | Archive and dependency revision, 2 December 2026 (manuscript source; not formal submission)
++Leon Marienga | MSc Computer Engineering | European University of Lefke | Decision-unit and admission revision, 3 December 2026 (manuscript source; not formal submission)
+ 
+ ## Abstract
+ 
+@@ -41,6 +41,8 @@
+ 
+ - [Appendix O Map vintages, rare-event priors and joint route access](#appendix-o-map-vintages-rare-event-priors-and-joint-route-access)
+ 
++- [Appendix P Decision units and admission](#appendix-p-decision-units-and-admission)
++
+ ## List of figures
+ 
+ - **F1.** Evidence and decision framework
+@@ -95,6 +97,8 @@
+ 
+ - **O1.** Expected least-zone coverage under fixed marginal route access
+ 
++- **P1.** Fixed review quota: distinct episode hits at two dependence endpoints
++
+ ## Chapter 1 Introduction
+ 
+ After a disaster, a relief team may know which counties were designated for assistance without knowing which roads are passable or which households lack safe water. Even when those observations become available, the team may not know what stock will arrive before the next dispatch. A single estimate cannot resolve these different uncertainties. An estimate of historical obligations can inform resource planning, but it cannot say where to send water or whose request should be served first. Those decisions also depend on observed needs, available inventory, transport conditions and priorities that a decision-maker can inspect and change.
+@@ -293,6 +297,12 @@
+ 
+ Appendix O applies the same evidence separation to three settings. The earthquake comparison holds the provider's product code and four geographic probes fixed while changing only the selected archive edition, with both bilinear and nearest-node extraction. The resulting changes describe the products, not changes in actual shaking. A fictional rare-event experiment instead averages Brier loss exactly over possible training counts and an independent future outcome, comparing a weak reference with fixed and limited source borrowing. A separate fictional dispatch holds both marginal route-open probabilities fixed but varies the probability that both routes open; it compares plans selected under independence with plans selected to protect worst expected least-zone coverage. Each design uses its own denominator and scope.
+ 
++### 3.14 Admission, decision units and the timing of decisions
++
++The RQ2 evidence gate distinguishes the time when a product was issued, the physical period described, its archived edition and receipt by the decision process. Verification of a crest forecast requires the same site, quantity, period and historical vertical reference. A modeled discharge reconstruction conditioned on observed stage has a different information set. The protocol excludes any correction that requires a future observation from the same-time comparison, even if it can legitimately be used to reconstruct a series after the event.
++
++A declaration is the RQ1 funding target; a distinct episode may instead be the unit of a review decision or calibration guarantee. Specify both if both inform decisions, freeze the grouping before assessment, and do not estimate within-episode dependence from marginal probabilities alone. For allocation, define which decisions precede uncertainty and which may respond to it. In the fictional prepositioning extension the stock placement is fixed before demand and hub access are known; dispatch is then reoptimized under the stated information. For the proposed human–AI comparison, retain assigned units and report missing submissions separately from observed zero scores. Appendix P defines the associated diagnostics.
++
+ ## Chapter 4 Results
+ 
+ ### Predictive performance and provenance
+@@ -529,6 +539,12 @@
+ 
+ At the four Ridgecrest probes, archived intensity differences between early and later editions fell between −0.90 and +0.02, with the latter near source display resolution. The archive does not establish accuracy against observations or when each map reached responders. In the rare-event fixture, fixed source borrowing improved expected Brier loss in three of six prespecified settings; bounded borrowing improved five of six but still harmed the 0.5% rate with 60 fictional training episodes. In the route experiment the two selection rules agreed in three of four settings. For the 72%/72% setting, retaining the independent plan and varying only the routes' joint opening probability moved expected least-zone coverage between 22% and 36%, while expected total coverage stayed at 36%.
+ 
++### 4.14 When archive matching and marginal risks are insufficient
++
++The May 2020 Midland statement supplies an issue-dated stage crest forecast, but the linked NOAA and USGS catalogs give incompatible peak values and do not establish the historical vertical reference. The forecast was not scored. In a separate fictional dynamic-rating exercise, a past-only derivative improved on the static proxy in six of eight conditions with a true derivative effect. The future-using centered derivative improved in all eight. Neither improved any of eight conditions without that effect. The results test clock and noise assumptions rather than validate a real rating curve.
++
++Changing the objective from finding positive declarations to finding distinct positive episodes changed the best fictional review set even under identical marginal risks. In a different simulation, raising expected least-zone service by prepositioning some kits at a shared hub lowered the modeled service floor under hub closure. A planned study sensitivity also found that a single missing fictional hybrid score could leave the sign of the full-ledger difference unresolved. Table P1 and Appendix P give the denominators, comparison rules and limits.
++
+ ## Chapter 5 Discussion and limitations
+ 
+ The rainfall case series illustrates why a physical-source result and an operational result must remain separate. It compares two archived precipitation quantities on retrospective footprints, not what was available to responders or what rainfall implied for supply allocation.
+@@ -583,6 +599,10 @@
+ 
+ Later maps can incorporate a different representation of the source and more measurements. Replacing an earlier product with a later preferred version would change the decision input, not just update the file name. A synthetic prevalence prior can also reduce variance while worsening overall prediction loss if it adds enough bias. Finally, the expected total number served can remain unchanged while simultaneous access determines who receives enough in each zone. These are separate ways that a summary statistic can hide information needed for a decision. Neither the archive comparison nor the two synthetic fixtures supplies the independent outcomes needed to validate a funding or relief policy.
+ 
++### 5.7 Admission decisions and objective choice
++
++Matching a place name and timestamp is useful for crosswalking products but cannot resolve a discrepancy in physical quantities or replace provenance. Physical reconstruction and a forecast available before the event should be evaluated separately. In resource decisions, accounting for dependence can favor either redundancy or breadth. The decision-support application should let a reviewer see expected outcomes and floors separately, along with the assumed observation cutoffs, grouping and scenario law. The new diagnostics do not upgrade the funding classifier, establish a transport benefit or measure the effect of human–AI advice.
++
+ ## Chapter 6 Conclusion
+ 
+ The archived rainfall comparison supports further physical verification against stronger baselines. Its scope does not extend to hydraulic response, forecast availability to decision-makers, or the prediction of obligations.
+@@ -607,6 +627,8 @@
+ 
+ The additional diagnostics identify which dependencies should be made explicit: valid map edition, source-to-target prevalence assumptions and the joint distribution of route access. They do not alter the historical benchmark, release reserved FY2025 outcomes, or establish a real-world gain in relief delivery.
+ 
++Three requirements follow for the next independent evaluation: confirm comparable physical measurements before scoring, state whether a fixed review budget targets declarations or episodes, and specify the information available at each allocation stage. For prospective human comparison, obtain institutional clearance and prespecify missing-record handling. The post-review tests here improve the evaluation design; they create no new history of FEMA obligations, no basis to release reserved outcomes and no evidence of operational relief benefits.
++
+ ## References
+ 
+ Balcik, B., & Beamon, B. M. (2008). Facility location in humanitarian relief. *International Journal of Logistics Research and Applications, 11*(2), 101–121. https://doi.org/10.1080/13675560701561789
+@@ -1151,3 +1173,34 @@
+ | 80%, 60% | 24.0 / 25.6 / 28.0 | 24.0 / 25.6 / 28.0 |
+ 
+ In the 72%/72% case, choosing the protected plan raises worst expected minimum coverage by 2.4 percentage points but lowers mean total service by 8.8 points at any coupling. Its worst realized minimum is 20%, and both zones can no longer reach half their stated need. The all-contingent plan reaches that threshold jointly with 44–72% probability across the tested bounds. A robust objective is meaningful only in relation to the service criteria and the assumed ambiguity set. [Exact dispatch and joint-law comparison](https://github.com/leonmarienga/ML-thesis/blob/96db84bff3f642eee52efbfea56a720f00f4e6ef/research/synthetic/route_dependence/REPORT.md).
++
++## Appendix P Decision units and admission
++
++### P.1 Physical quantity and clock (RQ2)
++
++The [Midland bulletin](https://github.com/leonmarienga/ML-thesis/blob/81cd53f74768c77f8abc606c87d00f00efcaa3cb/research/followup_20261128/midland_forecast_intake/REPORT.md) was issued on 19 May 2020 at 14:34 UTC. It forecast a stage crest of about 30.6 ft; the encoded crest time was 20 May at 06:00 UTC. For the linked gauge the [NOAA crest and USGS peak rows](https://github.com/leonmarienga/ML-thesis/blob/81cd53f74768c77f8abc606c87d00f00efcaa3cb/research/followup_20261128/midland_stage_gate/REPORT.md) both list 20 May at 16:30 UTC. They give 35.05 and 35.14 ft, respectively, and 42,255 and 51,800 ft³/s. Neither forecast receipt nor a common historical vertical reference was verified. The later dam failures change the physical context; the indexed statement is not dam-failure guidance. No stage or timing error was assigned to this forecast under the locked gate.
++
++The separate [DYNPOUND archive audit](https://github.com/leonmarienga/ML-thesis/blob/81cd53f74768c77f8abc606c87d00f00efcaa3cb/research/followup_20261128/dynpound_intake/REPORT.md) identifies earlier site calibration and later same-site evaluation in the published USGS study. Converting a measured stage series into discharge is reconstruction, not forecasting an unseen hydrograph. The original model archive manifest could not be read through two tested metadata routes; there was no code replay or independent field assessment. In the [toy rating correction](https://github.com/leonmarienga/ML-thesis/blob/81cd53f74768c77f8abc606c87d00f00efcaa3cb/research/synthetic/rating_clock/REPORT.md), the 16 exact scenarios cross two target mechanisms, widths, sampling steps and noise levels. Under a matching derivative mechanism, the noisy longer pulse at a unit step had static, past-only and future-using MAEs of 0.724, 0.997 and 0.500 (abstract units). Future samples canceled the invented alternating error. This is not a hydraulic simulation or an estimate of telemetry quality.
++
++### P.2 Review workload and episode breadth (RQ1 and RQ3)
++
++The [fictional queue](https://github.com/leonmarienga/ML-thesis/blob/81cd53f74768c77f8abc606c87d00f00efcaa3cb/research/synthetic/episode_review_budget/REPORT.md) fixes six candidates and their marginal positive probabilities across five dependence laws. It assumes equal unit review cost, known episode membership and perfect recognition when a positive declaration is reviewed. The row-rank rule maximizes expected positive declarations. The spread rule first seeks one candidate per episode. The regression or classification models from earlier chapters are not fitted or scored here.
++
++**Table P1. Fixed review quota: distinct episode hits at two dependence endpoints.** Values are expected counts, not percentages.
++
++| Review quota | Within-episode law | Marginal rank | Episode spread | Best under stated law |
++| --- | --- | ---: | ---: | ---: |
++| 2 | Independent | 0.925 | 1.250 | 1.250 |
++| 2 | Nested positives | 0.750 | 1.250 | 1.250 |
++| 3 | Independent | 1.425 | 1.390 | 1.425 |
++| 3 | Nested positives | 1.250 | 1.390 | 1.390 |
++| 4 | Independent | 1.525 | 1.470 | 1.565 |
++| 4 | Nested positives | 1.250 | 1.470 | 1.470 |
++
++With two reviews, spread gives up 0.20 expected positive declarations while gaining 0.325 to 0.500 expected distinct positive episodes relative to marginal rank. With three and weak dependence, the second review in the most likely episode can be worth more than covering a new one. Exact enumeration checks all 60 rule-by-law ledger rows. No measured dependence or rule superiority on actual declarations is inferred. The historical matched-workload finding remains a comparison of declaration hits on the original cohort.
++
++### P.3 Stock placement and missing observation sensitivity (RQ4 and RQ5)
++
++The [two-stage stock fixture](https://github.com/leonmarienga/ML-thesis/blob/81cd53f74768c77f8abc606c87d00f00efcaa3cb/research/synthetic/preposition_flex/REPORT.md) enumerates 45 placements of eight kits across two local stores and a common hub. At the fictional closure probability of 20%, placing 2/2/4 kits gives 65% expected least-zone coverage and 7.2 expected kits served, with a 25% floor. Local stock of 4/4/0 instead gives a 50% floor and six expected kits served. This assumes intact local stores and perfect knowledge of demand and access at dispatch. It does not quantify real closure risk, delivery or equity.
++
++The [missing-score fixture](https://github.com/leonmarienga/ML-thesis/blob/81cd53f74768c77f8abc606c87d00f00efcaa3cb/research/followup_20261128/rq5_attrition/REPORT.md) is a design check for the prospective human-only and hybrid contrast. With three planned pairs and three packets in each session, dropping one hybrid score allows a full-ledger difference from −1/90 to 1/10 even when the retained complete-pair mean is 1/12. These are exact [0,1]-completion bounds, not confidence intervals or a causal effect. An ethics-approved study must first define permitted record retention and deletion, keep observed zeroes distinct from absent scores and analyze the actual assignment unit. No participant data or AI-only comparison are used in the fixture.
