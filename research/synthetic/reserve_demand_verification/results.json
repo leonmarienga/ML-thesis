@@ -1,0 +1,1804 @@
+[
+  {
+    "actions": [
+      [
+        [],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 176,
+    "evaluation": "nominal",
+    "fallback": [
+      0,
+      0,
+      0
+    ],
+    "initial": [
+      4,
+      4,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 0,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 176,
+    "evaluation": "shifted",
+    "fallback": [
+      0,
+      0,
+      0
+    ],
+    "initial": [
+      4,
+      4,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 0,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [],
+        [
+          2,
+          0,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 176,
+    "evaluation": "nominal",
+    "fallback": [
+      2,
+      0,
+      0
+    ],
+    "initial": [
+      2,
+      4,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [],
+        [
+          2,
+          0,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 176,
+    "evaluation": "shifted",
+    "fallback": [
+      2,
+      0,
+      0
+    ],
+    "initial": [
+      2,
+      4,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [
+          4
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 176,
+    "evaluation": "nominal",
+    "fallback": [
+      2,
+      0,
+      0
+    ],
+    "initial": [
+      2,
+      4,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "a",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [
+          4
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 176,
+    "evaluation": "shifted",
+    "fallback": [
+      2,
+      0,
+      0
+    ],
+    "initial": [
+      2,
+      4,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "a",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 192,
+    "evaluation": "nominal",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "all",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 176,
+    "evaluation": "shifted",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 2,
+    "reserve": 2,
+    "signal": "all",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 167,
+    "evaluation": "nominal",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 184,
+    "yield_quarters": 3
+  },
+  {
+    "actions": [
+      [
+        [],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 165,
+    "evaluation": "shifted",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 184,
+    "yield_quarters": 3
+  },
+  {
+    "actions": [
+      [
+        [
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 167,
+    "evaluation": "nominal",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "a",
+    "total_denominator": 16,
+    "total_numerator": 184,
+    "yield_quarters": 3
+  },
+  {
+    "actions": [
+      [
+        [
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 165,
+    "evaluation": "shifted",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "a",
+    "total_denominator": 16,
+    "total_numerator": 184,
+    "yield_quarters": 3
+  },
+  {
+    "actions": [
+      [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 179,
+    "evaluation": "nominal",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "all",
+    "total_denominator": 16,
+    "total_numerator": 184,
+    "yield_quarters": 3
+  },
+  {
+    "actions": [
+      [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 165,
+    "evaluation": "shifted",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 2,
+    "reserve": 2,
+    "signal": "all",
+    "total_denominator": 16,
+    "total_numerator": 184,
+    "yield_quarters": 3
+  },
+  {
+    "actions": [
+      [
+        [],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 158,
+    "evaluation": "nominal",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 176,
+    "yield_quarters": 2
+  },
+  {
+    "actions": [
+      [
+        [],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 154,
+    "evaluation": "shifted",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 176,
+    "yield_quarters": 2
+  },
+  {
+    "actions": [
+      [
+        [
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 158,
+    "evaluation": "nominal",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "a",
+    "total_denominator": 16,
+    "total_numerator": 176,
+    "yield_quarters": 2
+  },
+  {
+    "actions": [
+      [
+        [
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 154,
+    "evaluation": "shifted",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "a",
+    "total_denominator": 16,
+    "total_numerator": 176,
+    "yield_quarters": 2
+  },
+  {
+    "actions": [
+      [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 166,
+    "evaluation": "nominal",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 2,
+    "signal": "all",
+    "total_denominator": 16,
+    "total_numerator": 176,
+    "yield_quarters": 2
+  },
+  {
+    "actions": [
+      [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 154,
+    "evaluation": "shifted",
+    "fallback": [
+      1,
+      1,
+      0
+    ],
+    "initial": [
+      3,
+      3,
+      4
+    ],
+    "off_support": 2,
+    "reserve": 2,
+    "signal": "all",
+    "total_denominator": 16,
+    "total_numerator": 176,
+    "yield_quarters": 2
+  },
+  {
+    "actions": [
+      [
+        [],
+        [
+          4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 176,
+    "evaluation": "nominal",
+    "fallback": [
+      4,
+      0,
+      0
+    ],
+    "initial": [
+      0,
+      4,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [],
+        [
+          4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 176,
+    "evaluation": "shifted",
+    "fallback": [
+      4,
+      0,
+      0
+    ],
+    "initial": [
+      0,
+      4,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [
+          4
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 176,
+    "evaluation": "nominal",
+    "fallback": [
+      4,
+      0,
+      0
+    ],
+    "initial": [
+      0,
+      4,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "a",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [
+          4
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 176,
+    "evaluation": "shifted",
+    "fallback": [
+      4,
+      0,
+      0
+    ],
+    "initial": [
+      0,
+      4,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "a",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 200,
+    "evaluation": "nominal",
+    "fallback": [
+      1,
+      1,
+      2
+    ],
+    "initial": [
+      3,
+      3,
+      2
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "all",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 176,
+    "evaluation": "shifted",
+    "fallback": [
+      1,
+      1,
+      2
+    ],
+    "initial": [
+      3,
+      3,
+      2
+    ],
+    "off_support": 2,
+    "reserve": 4,
+    "signal": "all",
+    "total_denominator": 16,
+    "total_numerator": 192,
+    "yield_quarters": 4
+  },
+  {
+    "actions": [
+      [
+        [],
+        [
+          2,
+          2,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 158,
+    "evaluation": "nominal",
+    "fallback": [
+      2,
+      2,
+      0
+    ],
+    "initial": [
+      2,
+      2,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 176,
+    "yield_quarters": 3
+  },
+  {
+    "actions": [
+      [
+        [],
+        [
+          2,
+          2,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 154,
+    "evaluation": "shifted",
+    "fallback": [
+      2,
+      2,
+      0
+    ],
+    "initial": [
+      2,
+      2,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 176,
+    "yield_quarters": 3
+  },
+  {
+    "actions": [
+      [
+        [
+          4
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 158,
+    "evaluation": "nominal",
+    "fallback": [
+      2,
+      2,
+      0
+    ],
+    "initial": [
+      2,
+      2,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "a",
+    "total_denominator": 16,
+    "total_numerator": 176,
+    "yield_quarters": 3
+  },
+  {
+    "actions": [
+      [
+        [
+          4
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 154,
+    "evaluation": "shifted",
+    "fallback": [
+      2,
+      2,
+      0
+    ],
+    "initial": [
+      2,
+      2,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "a",
+    "total_denominator": 16,
+    "total_numerator": 176,
+    "yield_quarters": 3
+  },
+  {
+    "actions": [
+      [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 174,
+    "evaluation": "nominal",
+    "fallback": [
+      1,
+      1,
+      2
+    ],
+    "initial": [
+      3,
+      3,
+      2
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "all",
+    "total_denominator": 16,
+    "total_numerator": 176,
+    "yield_quarters": 3
+  },
+  {
+    "actions": [
+      [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 156,
+    "evaluation": "shifted",
+    "fallback": [
+      1,
+      1,
+      2
+    ],
+    "initial": [
+      3,
+      3,
+      2
+    ],
+    "off_support": 2,
+    "reserve": 4,
+    "signal": "all",
+    "total_denominator": 16,
+    "total_numerator": 176,
+    "yield_quarters": 3
+  },
+  {
+    "actions": [
+      [
+        [],
+        [
+          4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 140,
+    "evaluation": "nominal",
+    "fallback": [
+      4,
+      0,
+      0
+    ],
+    "initial": [
+      1,
+      3,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 160,
+    "yield_quarters": 2
+  },
+  {
+    "actions": [
+      [
+        [],
+        [
+          4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 132,
+    "evaluation": "shifted",
+    "fallback": [
+      4,
+      0,
+      0
+    ],
+    "initial": [
+      1,
+      3,
+      4
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "none",
+    "total_denominator": 16,
+    "total_numerator": 160,
+    "yield_quarters": 2
+  },
+  {
+    "actions": [
+      [
+        [
+          4
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          3,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 144,
+    "evaluation": "nominal",
+    "fallback": [
+      2,
+      0,
+      2
+    ],
+    "initial": [
+      2,
+      3,
+      3
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "a",
+    "total_denominator": 16,
+    "total_numerator": 160,
+    "yield_quarters": 2
+  },
+  {
+    "actions": [
+      [
+        [
+          4
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          3,
+          1,
+          0
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 132,
+    "evaluation": "shifted",
+    "fallback": [
+      2,
+      0,
+      2
+    ],
+    "initial": [
+      2,
+      3,
+      3
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "a",
+    "total_denominator": 16,
+    "total_numerator": 160,
+    "yield_quarters": 2
+  },
+  {
+    "actions": [
+      [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 152,
+    "evaluation": "nominal",
+    "fallback": [
+      2,
+      0,
+      2
+    ],
+    "initial": [
+      2,
+      3,
+      3
+    ],
+    "off_support": 0,
+    "reserve": 4,
+    "signal": "all",
+    "total_denominator": 16,
+    "total_numerator": 160,
+    "yield_quarters": 2
+  },
+  {
+    "actions": [
+      [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ]
+    ],
+    "coverage_denominator": 320,
+    "coverage_numerator": 132,
+    "evaluation": "shifted",
+    "fallback": [
+      2,
+      0,
+      2
+    ],
+    "initial": [
+      2,
+      3,
+      3
+    ],
+    "off_support": 2,
+    "reserve": 4,
+    "signal": "all",
+    "total_denominator": 16,
+    "total_numerator": 160,
+    "yield_quarters": 2
+  }
+]

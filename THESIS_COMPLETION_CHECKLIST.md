@@ -556,3 +556,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### RQ2: tsunami hindcast edition and timing screen (2026-12-03)
 
 - **Tested source-admission rejection:** [original NOAA plot audit](research/physical/tsunami_model_edition/REPORT.md) verifies retrospective alignment shifts in two public comparison artifacts. Neither is eligible for blind timing validation; the original numerical editions and time/assimilation provenance remain open. Do not digitize shifted plot traces as unshifted forecasts.
+
+### RQ4: delay and demand verification in reserve allocation (2026-12-03)
+
+- **Implemented and independently checked (fictional):** [two-stage aid reserve test](research/synthetic/reserve_demand_verification/REPORT.md) enumerated 19 policies under two demand laws. The immediate control matched or exceeded exact single-zone verification at every tested yield; full information was valuable in some nominal cases. Not a real demand estimate or a field service result.
