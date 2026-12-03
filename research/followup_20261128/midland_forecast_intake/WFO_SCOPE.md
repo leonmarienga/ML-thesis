@@ -1,0 +1,2 @@
+# Separate local bulletin route before body intake
+Keep 18:00 UTC and MIDM4 fixed. From the already acquired KDTX May 19 UTC index, enumerate FLWDTX and FLSDTX only, 12:00 through 18:00 UTC. Take the latest exact ID per PIL if one exists. Decode time/location headers, exact MIDM4 VTEC mapping and labeled forecast rows if present. A WFO bulletin is a different product from RFC RVF and does not replace that discovery result. No observational values in outputs, actual recipient clock, score, or inspection after cutoff.
