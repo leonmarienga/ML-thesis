@@ -1,0 +1,218 @@
+[
+  {
+    "abs_error_tenths": 33086,
+    "arm": "broad-cell",
+    "clock": "blackout",
+    "n": 300,
+    "shape": "broad",
+    "signed_error_tenths": -32706,
+    "upper_count": 61
+  },
+  {
+    "abs_error_tenths": 31472,
+    "arm": "broad-pooled",
+    "clock": "blackout",
+    "n": 300,
+    "shape": "broad",
+    "signed_error_tenths": -30774,
+    "upper_count": null
+  },
+  {
+    "abs_error_tenths": 35874,
+    "arm": "max",
+    "clock": "blackout",
+    "n": 300,
+    "shape": "broad",
+    "signed_error_tenths": -35874,
+    "upper_count": null
+  },
+  {
+    "abs_error_tenths": 23514,
+    "arm": "mixed-cell",
+    "clock": "blackout",
+    "n": 300,
+    "shape": "broad",
+    "signed_error_tenths": -19446,
+    "upper_count": 193
+  },
+  {
+    "abs_error_tenths": 4802,
+    "arm": "broad-cell",
+    "clock": "routine",
+    "n": 300,
+    "shape": "broad",
+    "signed_error_tenths": -2098,
+    "upper_count": 265
+  },
+  {
+    "abs_error_tenths": 4858,
+    "arm": "broad-pooled",
+    "clock": "routine",
+    "n": 300,
+    "shape": "broad",
+    "signed_error_tenths": -2336,
+    "upper_count": null
+  },
+  {
+    "abs_error_tenths": 7436,
+    "arm": "max",
+    "clock": "routine",
+    "n": 300,
+    "shape": "broad",
+    "signed_error_tenths": -7436,
+    "upper_count": null
+  },
+  {
+    "abs_error_tenths": 6196,
+    "arm": "mixed-cell",
+    "clock": "routine",
+    "n": 300,
+    "shape": "broad",
+    "signed_error_tenths": 2524,
+    "upper_count": 284
+  },
+  {
+    "abs_error_tenths": 5651,
+    "arm": "broad-cell",
+    "clock": "special",
+    "n": 300,
+    "shape": "broad",
+    "signed_error_tenths": 5287,
+    "upper_count": 300
+  },
+  {
+    "abs_error_tenths": 4847,
+    "arm": "broad-pooled",
+    "clock": "special",
+    "n": 300,
+    "shape": "broad",
+    "signed_error_tenths": 4667,
+    "upper_count": null
+  },
+  {
+    "abs_error_tenths": 433,
+    "arm": "max",
+    "clock": "special",
+    "n": 300,
+    "shape": "broad",
+    "signed_error_tenths": -433,
+    "upper_count": null
+  },
+  {
+    "abs_error_tenths": 8657,
+    "arm": "mixed-cell",
+    "clock": "special",
+    "n": 300,
+    "shape": "broad",
+    "signed_error_tenths": 8657,
+    "upper_count": 300
+  },
+  {
+    "abs_error_tenths": 36547,
+    "arm": "broad-cell",
+    "clock": "blackout",
+    "n": 300,
+    "shape": "narrow",
+    "signed_error_tenths": -36217,
+    "upper_count": 35
+  },
+  {
+    "abs_error_tenths": 34561,
+    "arm": "broad-pooled",
+    "clock": "blackout",
+    "n": 300,
+    "shape": "narrow",
+    "signed_error_tenths": -34045,
+    "upper_count": null
+  },
+  {
+    "abs_error_tenths": 39145,
+    "arm": "max",
+    "clock": "blackout",
+    "n": 300,
+    "shape": "narrow",
+    "signed_error_tenths": -39145,
+    "upper_count": null
+  },
+  {
+    "abs_error_tenths": 24623,
+    "arm": "mixed-cell",
+    "clock": "blackout",
+    "n": 300,
+    "shape": "narrow",
+    "signed_error_tenths": -21757,
+    "upper_count": 173
+  },
+  {
+    "abs_error_tenths": 21673,
+    "arm": "broad-cell",
+    "clock": "routine",
+    "n": 300,
+    "shape": "narrow",
+    "signed_error_tenths": -19407,
+    "upper_count": 104
+  },
+  {
+    "abs_error_tenths": 20533,
+    "arm": "broad-pooled",
+    "clock": "routine",
+    "n": 300,
+    "shape": "narrow",
+    "signed_error_tenths": -18335,
+    "upper_count": null
+  },
+  {
+    "abs_error_tenths": 23435,
+    "arm": "max",
+    "clock": "routine",
+    "n": 300,
+    "shape": "narrow",
+    "signed_error_tenths": -23435,
+    "upper_count": null
+  },
+  {
+    "abs_error_tenths": 15603,
+    "arm": "mixed-cell",
+    "clock": "routine",
+    "n": 300,
+    "shape": "narrow",
+    "signed_error_tenths": -9677,
+    "upper_count": 221
+  },
+  {
+    "abs_error_tenths": 6909,
+    "arm": "broad-cell",
+    "clock": "special",
+    "n": 300,
+    "shape": "narrow",
+    "signed_error_tenths": 3549,
+    "upper_count": 276
+  },
+  {
+    "abs_error_tenths": 5845,
+    "arm": "broad-pooled",
+    "clock": "special",
+    "n": 300,
+    "shape": "narrow",
+    "signed_error_tenths": 3103,
+    "upper_count": null
+  },
+  {
+    "abs_error_tenths": 1997,
+    "arm": "max",
+    "clock": "special",
+    "n": 300,
+    "shape": "narrow",
+    "signed_error_tenths": -1997,
+    "upper_count": null
+  },
+  {
+    "abs_error_tenths": 8211,
+    "arm": "mixed-cell",
+    "clock": "special",
+    "n": 300,
+    "shape": "narrow",
+    "signed_error_tenths": 7705,
+    "upper_count": 300
+  }
+]

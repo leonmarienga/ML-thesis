@@ -572,3 +572,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### RQ2: Guam airport wind-gust provenance (2026-12-03)
 
 - **Implemented and independently checked (retrospective):** [NOAA wind evidence](research/physical/guam_wind_admission/REPORT.md) pins two distinct typhoon windows at the same station. Omitting special reports lowers the Sinlaku sampled peak; original paper/source values, blank quality codes, and legacy-feed noncoverage are kept distinct. No forecast skill, decision-time availability or operational claim.
+
+### RQ2: gust pretraining under report-clock shift (2026-12-03)
+
+- **Implemented and independently score-checked (fictional):** [locked gust reconstruction study](research/synthetic/gust_sampling_transfer/REPORT.md) runs 600 held synthetic episodes. Corrections learned at routine cadence worsen special-report reconstruction, and synthetic upper coverage deteriorates under blackout. No real model or data enhancement claimed.
