@@ -1,0 +1,2 @@
+# Published physical-rating archive admission
+Check USGS DYNPOUND companion DOI 10.5066/P9X7QZFG only. Capture catalog roles and file manifest for a future two-step experiment: reproduce a named published test, then independently verify transfer on other held episodes against direct measurements. Mark source years, calibration dependencies and conditioning on observed stage; do not open field outcomes, run archived code, or score forecasts in this intake. Do not acquire full bundles without measured size. The Midland warning comparator remains gated separately.

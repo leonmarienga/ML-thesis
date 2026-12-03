@@ -1,0 +1,3 @@
+source	url	http_status	body_bytes	body_sha256
+ScienceBase	https://www.sciencebase.gov/catalog/item/63d05351d34e06fef14fd3f9?format=json	403	25	870d84f11d07934098167265fdbe64f27821a0e5d7843d66b6a27efe8a02461b
+FGDC	https://data.usgs.gov/datacatalog/metadata/USGS.63d05351d34e06fef14fd3f9.xml	403	25	870d84f11d07934098167265fdbe64f27821a0e5d7843d66b6a27efe8a02461b
