@@ -1,0 +1,4 @@
+target_recall_floor	minimum_n_if_zero	upper_misses_if_zero	floor_at_minimum	floor_one_smaller
+3/4	45	2	3/4	2/3
+17/20	56	1	6/7	3/4
+9/10	69	0	1	6/7

@@ -1,0 +1,1 @@
+182 bounds, 438 coverages and 3 audit sizes matched; minimum exact coverage 0.950017930.

@@ -539,3 +539,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### RQ1/RQ3: sequential screening under simulated dependence and flag error (2026-12-03)
 
 - **Implemented, tested and independently score-checked:** [adaptive episode review](research/synthetic/adaptive_episode_review/REPORT.md) compares fixed and staged rules across 120 exact fictional policy rows. A misspecified adaptive policy can lose to fixed coverage; a known-law gain can accompany more false-only flags. No historical outcomes, learner fit, human study or promotion. Obtain authentic receipt, dependence and verification-error evidence before an operational design.
+
+
+### RQ3: random audit of unalerted episodes (2026-12-03)
+
+- **Implemented and independently score-checked:** [fictional silent-miss audit](research/synthetic/silent_miss_audit/REPORT.md) gives finite-roster recall bounds under complete random verification and demonstrates why precision from reviewed alerts cannot establish recall. No historical accuracy claim, model change, or participant work. Authenticate independent episode outcomes before applying this protocol to any real frame.
