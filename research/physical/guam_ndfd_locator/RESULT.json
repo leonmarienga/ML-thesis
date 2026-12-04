@@ -1,0 +1,52 @@
+[
+  {
+    "archive_object_last_modified": "2023-05-24T02:59:55.000Z",
+    "archive_rows": 181,
+    "archived_gust_max_times_utc": [
+      "2023-05-24T09:54:00Z"
+    ],
+    "cutoff_candidates": 3,
+    "episode": "Mawar",
+    "exact_numeric_utc_matches": [
+      "2023-05-25T12:00:00Z"
+    ],
+    "first_valid_utc": "2023-05-24T06:00:00Z",
+    "grib_messages": 23,
+    "key": "wmo/wgust/2023/05/24/YWTZ98_KWBN_202305240253",
+    "last_valid_utc": "2023-05-27T00:00:00Z",
+    "nominal_cycle_utc": "2023-05-24T03:00:00Z",
+    "production_status": 1,
+    "same_header_candidates": 18,
+    "scientific_score_count": 0,
+    "site_pixel_line": [
+      47,
+      143
+    ],
+    "timing_score_admitted": false,
+    "valid_times_inside_observed_end_date": 14
+  },
+  {
+    "archive_object_last_modified": "2026-04-14T02:54:01.000Z",
+    "archive_rows": 209,
+    "archived_gust_max_times_utc": [
+      "2026-04-14T05:44:00Z"
+    ],
+    "cutoff_candidates": 3,
+    "episode": "Sinlaku",
+    "exact_numeric_utc_matches": [],
+    "first_valid_utc": "2026-04-14T06:00:00Z",
+    "grib_messages": 23,
+    "key": "wmo/wgust/2026/04/14/YWTZ98_KWBN_202604140247",
+    "last_valid_utc": "2026-04-17T00:00:00Z",
+    "nominal_cycle_utc": "2026-04-14T03:00:00Z",
+    "production_status": 1,
+    "same_header_candidates": 24,
+    "scientific_score_count": 0,
+    "site_pixel_line": [
+      47,
+      143
+    ],
+    "timing_score_admitted": false,
+    "valid_times_inside_observed_end_date": 14
+  }
+]

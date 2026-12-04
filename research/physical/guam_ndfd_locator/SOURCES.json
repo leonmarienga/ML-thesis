@@ -1,0 +1,4 @@
+[
+  {"episode":"Mawar","date":"2023-05-24","obs_end_exclusive":"2023-05-26","hour_cutoff":"03:00:00","key":"wmo/wgust/2023/05/24/YWTZ98_KWBN_202305240253","archive_object_last_modified":"2023-05-24T02:59:55.000Z","object_sha256":"1c9b6032460ba461c4a9e120d03d31b70160e125d0d7e13b03fdbeb0e7f69c1f","inventory_sha256":"76c0eca97c319d9ba0c980a9cd849eb663e736cedd42789ceae67fdf680ee556","observations_sha256":"00a52bec0296c5c31af4f3e0b9ee353ad469b1dbf7807a374f0cb01efc8070f9"},
+  {"episode":"Sinlaku","date":"2026-04-14","obs_end_exclusive":"2026-04-16","hour_cutoff":"03:00:00","key":"wmo/wgust/2026/04/14/YWTZ98_KWBN_202604140247","archive_object_last_modified":"2026-04-14T02:54:01.000Z","object_sha256":"78f66ffda537cb4590a59e87b68f4b812d4b01731659e6c1fa9c385f41ec3c41","inventory_sha256":"f19bb885aea41b77da13392b557828aa6e438de535170ac2ac07df979e4dfd30","observations_sha256":"84a0f4b7666973cda6c5ada2dabd6a2190e66099230cc472adf8e46132ba5fb2"}
+]

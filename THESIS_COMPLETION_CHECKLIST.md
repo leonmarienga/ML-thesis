@@ -580,3 +580,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### Appendix Q portable notebook (2026-12-04)
 
 - **Implemented, executed and independently checked:** [Appendix Q Jupyter companion](research/manuscript_hydrology/followup_synthesis/notebook_q/README.md) reproduces the full six-row, four-column Table Q1 and seven evidence links from exact archives. Clean package-free replay matches the eight executed cells; altered and extraneous evidence are refused. This is scoped archived-summary verification, not full retraining, raw instrumentation playback, or replacement of the delivered review archive.
+
+### RQ2: forecast counterpart to Guam wind-gust observations (2026-12-04)
+
+- **Authentic archive admitted for inspection only; forecast score blocked:** [NDFD Guam intake](research/physical/guam_ndfd_locator/REPORT.md) verifies two test-status gridded products independently. Neither archived station maximum aligns with their valid times; public decision-time receipt is unverified. No forecasts promoted.
