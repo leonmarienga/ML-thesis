@@ -1,0 +1,5 @@
+# Exact direction-locked paired randomization with incomplete scores
+
+Fictional RQ5 method rehearsal. Assign exactly one hybrid and one unaided session per pair independently and fairly. Pair is the analysis unit for the signed difference in session-mean scores (scores within [0,1]); report hybrid minus unaided. AI-only outside randomization. Prespecify upper-tail evidence for improvement at alpha .05. Test Fisher's sharp no-effect null, not a zero average effect null. Include equality in the tail. Do not apply this directional test to a question prespecified as two-sided.
+
+Lock the six synthetic pairs in FIXTURE.csv. Calculate fully observed, one missing hybrid session in the sixth pair, the same missing score with an authenticated lower bound of 3/5 by assumption, and dropping the incomplete pair (invalid as automatic replacement). Independently check the extrema over continuous box bounds with an analytical monotonicity argument and a rational-grid exhaustive sign replay. Refuse reversed bounds, unbounded session scores and empty pairs. Preserve all cases. No participants, field data, formal sample-size planning or ethics clearance.

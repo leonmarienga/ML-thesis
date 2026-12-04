@@ -1,0 +1,2 @@
+PASS: 144 declared-grid completions, 251 extra signed vectors, four malformed inputs rejected.
+Clean result matched byte-for-byte; relabeled scenario refused.
