@@ -1,0 +1,4 @@
+PASS 60 recourse states, 315 law-policy rows, 57 selection rows.
+Two clean output directories match byte-for-byte for both CSV files.
+Mutation: single changed placement field refused.
+Python 3.12.16

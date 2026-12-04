@@ -619,3 +619,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 - **Supervisor map for the delivered 56-page edition (drafted and exact-page verified):** [Questions, defensible claims and review decisions](research/manuscript_hydrology/transfer_boundary/review_map/REVIEW_MAP.md), 31 anchors across 23 pages of the exact PDF. Maps the review artifact without mutating this or prior ZIPs. No participant approval or university filing.
 
 - **RQ2/RQ4 Kenya warning-to-impact chronology (authentic clock/footprint verified; local score blocked):** [Ahero March 2026](research/followup_20261128/ahero_warning_clock/REPORT.md) binds the KMD native rainfall alert to its display geometry and all five official sample points. Keep encoded alert issue and later traffic-report publication separate from exact local warning receipt, rainfall observations, bridge closure and delivery. No funding model or fixed review archive change.
+
+### RQ4: reserve location under unchanged marginal surge risk (2026-12-04)
+
+- **Implemented, tested and independently score-checked (fictional):** [joint-surge reserve experiment](research/synthetic/joint_reserve/REPORT.md) evaluates 15 prepositioning plans under 21 laws with identical local surge marginals. The optimal location changes with joint demand; robust loss and regret favor different plans. All-local total-loss ties do not imply geographical fairness. No field calibration, learning claim or actual funding result. Eligible as an optional Chapter 4–5 sensitivity example; not in the sealed supervisor-review package.
