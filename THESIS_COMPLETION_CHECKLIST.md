@@ -584,3 +584,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### RQ2: forecast counterpart to Guam wind-gust observations (2026-12-04)
 
 - **Authentic archive admitted for inspection only; forecast score blocked:** [NDFD Guam intake](research/physical/guam_ndfd_locator/REPORT.md) verifies two test-status gridded products independently. Neither archived station maximum aligns with their valid times; public decision-time receipt is unverified. No forecasts promoted.
+
+- **RQ5 scripted three-regime integration (implemented and microcase-tested):** [Offline scorer and stock replay](research/followup_20261128/rq5_arm_replay/REPORT.md) joins the exact common scorer to three separate fictional stock paths. The independent oracle verified 140,625 generated packet decisions; a hybrid change left both comparator traces unchanged. Live advice gating, a frozen case bank and AI-only policy, user timing, approval and human evidence remain outstanding.

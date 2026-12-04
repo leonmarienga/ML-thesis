@@ -1,0 +1,290 @@
+{
+  "mode": "fictional-only",
+  "regimes": {
+    "hybrid": [
+      {
+        "common_case_sha256": "cdeb3fd35ae7db06eba9c50382f4936dd47a623a7b13d0b8043a0ca89a919953",
+        "feasible": true,
+        "packet": "RED",
+        "primary": [
+          1,
+          4
+        ],
+        "reasons": [],
+        "shipment": [
+          [
+            2,
+            2
+          ]
+        ],
+        "status": "submitted",
+        "steps": [
+          "draft",
+          "advice",
+          "final"
+        ],
+        "stock_after": [
+          2
+        ],
+        "stock_before": [
+          6
+        ],
+        "weighted_delivered": [
+          3,
+          1
+        ]
+      },
+      {
+        "common_case_sha256": "84bd04e97a74ef34401b48e4c10e13076cfb7fdba096e47d930d4e8d43972553",
+        "feasible": false,
+        "packet": "BLUE",
+        "primary": [
+          0,
+          1
+        ],
+        "reasons": [
+          "route"
+        ],
+        "shipment": [
+          [
+            0,
+            1
+          ]
+        ],
+        "status": "submitted",
+        "steps": [
+          "draft",
+          "advice",
+          "final"
+        ],
+        "stock_after": [
+          2
+        ],
+        "stock_before": [
+          2
+        ],
+        "weighted_delivered": null
+      },
+      {
+        "common_case_sha256": "c13f81504fbba714092543cc4a9f0da36da4ce3645692fc7d9817cad2042cc06",
+        "feasible": null,
+        "packet": "GREEN",
+        "primary": null,
+        "reasons": [],
+        "shipment": null,
+        "status": "missing",
+        "steps": [
+          "draft",
+          "advice",
+          "missing"
+        ],
+        "stock_after": [
+          2
+        ],
+        "stock_before": [
+          2
+        ],
+        "weighted_delivered": null
+      }
+    ],
+    "independent_ai": [
+      {
+        "common_case_sha256": "cdeb3fd35ae7db06eba9c50382f4936dd47a623a7b13d0b8043a0ca89a919953",
+        "feasible": true,
+        "packet": "RED",
+        "primary": [
+          3,
+          8
+        ],
+        "reasons": [],
+        "shipment": [
+          [
+            2,
+            3
+          ]
+        ],
+        "status": "submitted",
+        "steps": [
+          "model",
+          "final"
+        ],
+        "stock_after": [
+          1
+        ],
+        "stock_before": [
+          6
+        ],
+        "weighted_delivered": [
+          7,
+          2
+        ]
+      },
+      {
+        "common_case_sha256": "84bd04e97a74ef34401b48e4c10e13076cfb7fdba096e47d930d4e8d43972553",
+        "feasible": true,
+        "packet": "BLUE",
+        "primary": [
+          0,
+          1
+        ],
+        "reasons": [],
+        "shipment": [
+          [
+            0,
+            0
+          ]
+        ],
+        "status": "submitted",
+        "steps": [
+          "model",
+          "final"
+        ],
+        "stock_after": [
+          1
+        ],
+        "stock_before": [
+          1
+        ],
+        "weighted_delivered": [
+          0,
+          1
+        ]
+      },
+      {
+        "common_case_sha256": "c13f81504fbba714092543cc4a9f0da36da4ce3645692fc7d9817cad2042cc06",
+        "feasible": true,
+        "packet": "GREEN",
+        "primary": [
+          0,
+          1
+        ],
+        "reasons": [],
+        "shipment": [
+          [
+            0,
+            1
+          ]
+        ],
+        "status": "submitted",
+        "steps": [
+          "model",
+          "final"
+        ],
+        "stock_after": [
+          0
+        ],
+        "stock_before": [
+          1
+        ],
+        "weighted_delivered": [
+          1,
+          1
+        ]
+      }
+    ],
+    "unaided": [
+      {
+        "common_case_sha256": "cdeb3fd35ae7db06eba9c50382f4936dd47a623a7b13d0b8043a0ca89a919953",
+        "feasible": true,
+        "packet": "RED",
+        "primary": [
+          1,
+          4
+        ],
+        "reasons": [],
+        "shipment": [
+          [
+            1,
+            2
+          ]
+        ],
+        "status": "submitted",
+        "steps": [
+          "draft",
+          "review",
+          "final"
+        ],
+        "stock_after": [
+          3
+        ],
+        "stock_before": [
+          6
+        ],
+        "weighted_delivered": [
+          2,
+          1
+        ]
+      },
+      {
+        "common_case_sha256": "84bd04e97a74ef34401b48e4c10e13076cfb7fdba096e47d930d4e8d43972553",
+        "feasible": true,
+        "packet": "BLUE",
+        "primary": [
+          0,
+          1
+        ],
+        "reasons": [],
+        "shipment": [
+          [
+            1,
+            0
+          ]
+        ],
+        "status": "submitted",
+        "steps": [
+          "draft",
+          "review",
+          "final"
+        ],
+        "stock_after": [
+          2
+        ],
+        "stock_before": [
+          3
+        ],
+        "weighted_delivered": [
+          1,
+          1
+        ]
+      },
+      {
+        "common_case_sha256": "c13f81504fbba714092543cc4a9f0da36da4ce3645692fc7d9817cad2042cc06",
+        "feasible": false,
+        "packet": "GREEN",
+        "primary": [
+          0,
+          1
+        ],
+        "reasons": [
+          "stock",
+          "route",
+          "oversupply"
+        ],
+        "shipment": [
+          [
+            3,
+            0
+          ]
+        ],
+        "status": "submitted",
+        "steps": [
+          "draft",
+          "review",
+          "final"
+        ],
+        "stock_after": [
+          2
+        ],
+        "stock_before": [
+          2
+        ],
+        "weighted_delivered": null
+      }
+    ]
+  },
+  "shared_cases": [
+    "RED",
+    "BLUE",
+    "GREEN"
+  ]
+}
