@@ -1,0 +1,1 @@
+216 full cells and 18 summaries matched independent convolution/ridge; max recorded rounding difference 4.98e-10
