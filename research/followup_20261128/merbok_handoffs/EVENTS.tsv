@@ -1,0 +1,17 @@
+id	source	document_date	document_time	scope	asset	stage	status	event_dates	batch_id	cargo_class	lb_threshold
+D01	DOT	2022-09-18	09:00	Hooper Bay	airport pavement	asset	DEBRIS_NOT_CURRENTLY_FLOODED				
+D02	DOT	2022-09-18	09:00	Chevak	airport road	asset	WATER_REPORTED				
+D03	DOT	2022-09-18	09:00	Scammon Bay	runway	asset	PARTLY_SUBMERGED				
+D04	DOT	2022-09-18	09:00	Scammon Bay	dock	asset	SUBMERGENCE_AND_EROSION_REPORTED				
+D05	DOT	2022-09-18	09:00	Golovin	old airport only	asset	WATER_REPORTED				
+D06	DOT	2022-09-18	09:00	Shaktoolik	runway	asset	REPORTED_USABLE				
+D07	DOT	2022-09-18	09:00	Shaktoolik	west runway lighting	asset	LIGHTS_DAMAGED				
+D08	DOT	2022-09-18	09:00	Bethel	road to boat harbor	asset	WATER_REPORTED				
+D09	DOT	2022-09-18	18:00	Western Alaska	airport approach roads	asset	REGIONAL_ACCESS_DAMAGE				
+A01	ARMY	2022-09-22		Bethel and Nome	hub transfer	hub	REPORTED_TRANSPORT	2022-09-21	task-force-21	personnel-and-sustainment	
+A02	ARMY	2022-09-22		Golovin and Hooper Bay	field teams	community	TEAMS_REPORTED_DEPLOYED				
+G01	GOV	2022-09-22		Western Alaska affected area	airport system	asset	REGIONAL_REOPENING_REPORTED				
+G02	GOV	2022-09-22		West Coast communities	bulk fuel interface	asset	ALTERNATE_MODE_AVAILABLE			bulk-fuel	
+G03	GOV	2022-09-22		Golovin and Hooper Bay among others	food and water	community	DELIVERY_REPORTED_NO_HANDOFF		prior-community-food-water	food-and-water	
+F01	AF	2022-10-05		Bethel and Nome	hub transfer	hub	REPORTED_DELIVERY	2022-09-29/2022-09-30	seoc-29-30	mixed-humanitarian-supplies	>14000
+F02	AF	2022-10-05		affected communities	onward distribution	community	PLANNED		seoc-29-30	mixed-humanitarian-supplies	

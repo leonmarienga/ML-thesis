@@ -1,0 +1,52 @@
+{
+  "date_views": {
+    "2022-09-18": {
+      "hub_lb_thresholds": [],
+      "recipient_fulfillment_verified": false,
+      "records": 0,
+      "stages": {}
+    },
+    "2022-09-19": {
+      "hub_lb_thresholds": [],
+      "recipient_fulfillment_verified": false,
+      "records": 9,
+      "stages": {
+        "asset": 9
+      }
+    },
+    "2022-09-23": {
+      "hub_lb_thresholds": [],
+      "recipient_fulfillment_verified": false,
+      "records": 14,
+      "stages": {
+        "asset": 11,
+        "community": 2,
+        "hub": 1
+      }
+    },
+    "2022-10-01": {
+      "hub_lb_thresholds": [],
+      "recipient_fulfillment_verified": false,
+      "records": 14,
+      "stages": {
+        "asset": 11,
+        "community": 2,
+        "hub": 1
+      }
+    },
+    "2022-10-06": {
+      "hub_lb_thresholds": [
+        ">14000"
+      ],
+      "recipient_fulfillment_verified": false,
+      "records": 16,
+      "stages": {
+        "asset": 11,
+        "community": 3,
+        "hub": 2
+      }
+    }
+  },
+  "direct_sources_checked": 2,
+  "unsupported_substitution_checks_rejected": 5
+}

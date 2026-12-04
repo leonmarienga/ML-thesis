@@ -1,0 +1,5 @@
+source	capture	date	label	url
+DOT	DIRECT_HTTP_200	2022-09-18	State DOT preliminary conditions	https://dot.alaska.gov/storms/2022storms/
+GOV	OFFICIAL_INDEXED_DIRECT_405	2022-09-22	State post-visit summary	https://gov.alaska.gov/governor-dunleavy-concludes-trips-to-regions-affected-by-the-september-2022-western-alaska-storm/
+ARMY	DIRECT_HTTP_200	2022-09-22	Alaska National Guard Public Affairs account, Army page	https://www.army.mil/article/260427/national_guard_assists_with_flood_recovery_in_western_alaska
+AF	OFFICIAL_INDEXED_DIRECT_403	2022-10-05	Alaska National Guard Public Affairs account, Air Force page	https://www.af.mil/News/Article-Display/Article/3180272/alaska-guard-flies-relief-supplies-to-western-alaska/
