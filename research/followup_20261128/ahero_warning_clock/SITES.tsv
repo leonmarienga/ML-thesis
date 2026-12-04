@@ -1,0 +1,6 @@
+id	lat	lon	source_label
+AHERO_BRIDGE	-0.172314	34.920925	NEMA Table 1-3 iv sampling site
+NYANDO_UPSTREAM	-0.144702	34.972892	NEMA Table 1-3 i sampling site
+NYANDO_IRRIGATION_RETURN	-0.152638	34.931160	NEMA Table 1-3 ii sampling site
+NYANDO_DOWNSTREAM_RETURN	-0.152911	34.931024	NEMA Table 1-3 iii sampling site
+MIRIU_WEIR	-0.136304	34.932051	NEMA Table 1-3 v sampling site

@@ -1,0 +1,50 @@
+{
+  "article_to_expiry_seconds": 37084,
+  "cap_to_display_ring_match_after_reversal": true,
+  "effective": "2026-03-18T16:44:00+00:00",
+  "expires": "2026-03-24T06:00:00+00:00",
+  "identifier": "urn:oid:2.49.0.1.404.0.2026.3.18.16.44.0",
+  "issue_to_article_seconds": 442676,
+  "kbc_article_publication_field": "2026-03-23T19:41:56+00:00",
+  "membership_by_ring": {
+    "AHERO_BRIDGE": [
+      "inside",
+      "outside",
+      "outside",
+      "outside"
+    ],
+    "MIRIU_WEIR": [
+      "inside",
+      "outside",
+      "outside",
+      "outside"
+    ],
+    "NYANDO_DOWNSTREAM_RETURN": [
+      "inside",
+      "outside",
+      "outside",
+      "outside"
+    ],
+    "NYANDO_IRRIGATION_RETURN": [
+      "inside",
+      "outside",
+      "outside",
+      "outside"
+    ],
+    "NYANDO_UPSTREAM": [
+      "inside",
+      "outside",
+      "outside",
+      "outside"
+    ]
+  },
+  "no_proven_receipt_or_local_forecast": true,
+  "onset": "2026-03-18T18:00:00+00:00",
+  "polygon_vertex_counts": [
+    3356,
+    6,
+    7,
+    20
+  ],
+  "sent": "2026-03-18T16:44:00+00:00"
+}

@@ -1,0 +1,10 @@
+artifact	quantity	time_basis	locality	use	prohibited_substitution
+weekly.pdf	regional rainfall outlook	2026-03-16 document; forecast 2026-03-17 to 2026-03-23	Kisumu listed in multi-county region	regional forecast context	PDF title or creation time as receipt; local gauge value
+five_day.pdf	regional rainfall outlook	2026-03-18 issue date; valid 2026-03-19 to 2026-03-23	Kisumu listed in multi-county region	short-range forecast context	event-local observed depth or receipt
+cap.xml	official rainfall alert and public polygon	2026-03-18T16:44:00Z encoded issue; expiry 2026-03-24T06:00:00Z	five EIA points intersect broad mainland polygon	verified issued geometry and clock	bridge-specific flood forecast; proof of recipient delivery
+icpac.html	weekly regional outlook	2026-03-17 to 2026-03-24 named period	western Kenya rainfall anomaly; flood text mentions central Kenya	compare units and text support	silence about Ahero as a local negative label
+biomet.pdf	station weekly rainfall chart	2026-03-23 bulletin; review 2026-03-16 to 2026-03-22	Kisumu station label	regional retrospective corroboration	daily bridge or upstream amount; score the CAP threshold
+county_later.pdf	county rainfall forecast graphic	cover 2026-03-24 to 2026-03-30; graphic 2026-03-23 to 2026-03-30	Ahero labeled	exclude from initial warning chronology	use later figure as March 18 forecast; silently reconcile dates
+kbc.html	reported road impact and traffic advice	2026-03-23T19:41:56Z article metadata	Ahero Bridge corridor	retrospective reported disruption	exact closure onset; truck capacity or dispatch receipt
+kna.html	reported access and humanitarian demands	2026-03-26 article date	Nyando (Ahero) and separate Nyakach	locally reported shelter/needs and access	give Nyakach deliveries to Nyando or infer quantities at recipient level
+kmd_basin_catalog.html	flood product discovery	current catalog	Nzoia and Tana example links	off-basin source refusal	infer no Nyando forecast ever existed; import other basin thresholds
