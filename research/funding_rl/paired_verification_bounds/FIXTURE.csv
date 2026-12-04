@@ -1,0 +1,10 @@
+episode,row,baseline,candidate,constructed_outcome,certificate_lower,certificate_upper
+E1,R1,20,24,28,,
+E1,R2,25,20,24,,
+E2,R3,45,50,55,,
+E3,R4,60,75,80,,
+E4,R5,85,90,100,,
+E4,R6,90,80,88,,
+E5,R7,100,160,95,90,115
+E5,R8,105,145,112,100,115
+E6,R9,130,165,120,105,132

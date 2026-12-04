@@ -1,0 +1,2 @@
+PASS 11664 row-domain checks, four roster scenarios, jointly attained fixture extrema.
+Repeat CSV matched byte for byte; changed scenario key refused.

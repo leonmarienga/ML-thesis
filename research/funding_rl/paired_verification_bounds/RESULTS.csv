@@ -1,0 +1,5 @@
+scenario,episodes,exact_declarations,certified_envelopes,finite_roster_lo,finite_roster_hi,verified_episode_mean
+verified_only,6,6,0,-35/2,65/6,-5
+uncertified_ignored,6,6,0,-35/2,65/6,-5
+certified_box,6,6,3,6,65/6,-5
+all_exact,6,9,0,29/3,29/3,29/3
