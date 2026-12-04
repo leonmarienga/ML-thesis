@@ -1,0 +1,218 @@
+[
+  {
+    "declaration": "DR-4901-MT",
+    "disposition": "UNADJUDICATED",
+    "set_id": "",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4902-MT",
+    "disposition": "PURGE_TOGETHER",
+    "set_id": "D20251217-NORTHERN-PLAINS",
+    "evidence_ids": "ABR;BYZ",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4903-SD",
+    "disposition": "PURGE_TOGETHER",
+    "set_id": "D20251217-NORTHERN-PLAINS",
+    "evidence_ids": "ABR;BYZ;UNR",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4904-AK",
+    "disposition": "UNADJUDICATED",
+    "set_id": "",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4905-ID",
+    "disposition": "HOLD_LINK_UNRESOLVED",
+    "set_id": "D20251217-NORTHERN-PLAINS",
+    "evidence_ids": "OTX;WPC25",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4906-WA",
+    "disposition": "UNADJUDICATED",
+    "set_id": "",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4907-OR",
+    "disposition": "UNADJUDICATED",
+    "set_id": "",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4908-SC",
+    "disposition": "PRIOR_PURGE_RETAINED",
+    "set_id": "E20260122-SOUTHERN-WINTER-STORM",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4909-HI",
+    "disposition": "KEEP_COMPOSITE",
+    "set_id": "D20260310-HAWAII",
+    "evidence_ids": "HFO;HFOP2",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4910-MP",
+    "disposition": "PRIOR_PURGE_RETAINED",
+    "set_id": "E202604-SINLAKU",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4911-AZ",
+    "disposition": "UNADJUDICATED",
+    "set_id": "",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4912-AK",
+    "disposition": "UNADJUDICATED",
+    "set_id": "",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4913-KY",
+    "disposition": "PRIOR_PURGE_RETAINED",
+    "set_id": "E20260122-SOUTHERN-WINTER-STORM",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4914-MT",
+    "disposition": "PURGE_TOGETHER",
+    "set_id": "D20251217-NORTHERN-PLAINS",
+    "evidence_ids": "ABR;BYZ",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4915-MT",
+    "disposition": "PURGE_TOGETHER",
+    "set_id": "D20251217-NORTHERN-PLAINS",
+    "evidence_ids": "ABR;BYZ",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4916-DE",
+    "disposition": "PURGE_TOGETHER",
+    "set_id": "D20260222-NOREASTER",
+    "evidence_ids": "PHI;WPC26",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4917-ID",
+    "disposition": "UNADJUDICATED",
+    "set_id": "",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4918-NM",
+    "disposition": "UNADJUDICATED",
+    "set_id": "",
+    "evidence_ids": "",
+    "source_status": "GIS_MISSING",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4919-MA",
+    "disposition": "PURGE_TOGETHER",
+    "set_id": "D20260222-NOREASTER",
+    "evidence_ids": "BOX;WPC26",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4920-NE",
+    "disposition": "UNADJUDICATED",
+    "set_id": "",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4921-GU",
+    "disposition": "PRIOR_PURGE_RETAINED",
+    "set_id": "E202604-SINLAKU",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4922-MS",
+    "disposition": "UNADJUDICATED",
+    "set_id": "",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4923-WI",
+    "disposition": "HOLD_LINK_UNRESOLVED",
+    "set_id": "D20260413-GREAT-LAKES",
+    "evidence_ids": "GRB;LOT;APX",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4924-MO",
+    "disposition": "UNADJUDICATED",
+    "set_id": "",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4925-MI",
+    "disposition": "HOLD_LINK_UNRESOLVED",
+    "set_id": "D20260413-GREAT-LAKES",
+    "evidence_ids": "APX;DTX;LOT",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4926-KS",
+    "disposition": "UNADJUDICATED",
+    "set_id": "",
+    "evidence_ids": "",
+    "source_status": "MATCHED",
+    "validation_eligible": "NO"
+  },
+  {
+    "declaration": "DR-4927-LA",
+    "disposition": "UNADJUDICATED",
+    "set_id": "",
+    "evidence_ids": "",
+    "source_status": "GIS_DIFFERS",
+    "validation_eligible": "NO"
+  }
+]

@@ -1,0 +1,15 @@
+id	url	local_capture	meaning
+ABR	https://www.weather.gov/abr/December17thAnd18thHighWindEvent	nws_sd.html	Retrospective text links Montana low and South Dakota cold-sector winds
+BYZ	https://www.weather.gov/media/byz/2025_Top5WeatherEvents.pdf#page=10	-	NWS distinguishes three December wind events and links eastern MT with Dakotas for 17–18 December
+UNR	https://www.weather.gov/unr/2025-12-17_18	-	NWS separate office describes western South Dakota and northeastern Wyoming event
+OTX	https://forecast.weather.gov/product.php?format=ci&glossary=0&highlight=off&issuedby=LWS&product=CLM&site=NWS&version=14	-	Lewiston wind on 17 December; local evidence not identity of the synoptic system and a mutable product locator
+WPC25	https://www.wpc.ncep.noaa.gov/storm_summaries/2025/finalarchive_2025.shtml	-	Indexed WPC cross-region event entry for 18–19 December; separate entry for earlier atmospheric river
+PHI	https://www.weather.gov/phi/Feb22_23_2026_summary	nws_de.html	Preliminary Delaware event record; the matched declaration is not limited to verified blizzard conditions
+BOX	https://www.weather.gov/media/box/Blizzard2026.pdf	-	Massachusetts stations listed for 23 February; point checks not full declaration footprint
+WPC26	https://www.wpc.ncep.noaa.gov/storm_summaries/event_reviews.php?YYYYMMDD=20260222&product=h5	-	Indexed regional event review follows one coastal system affecting Delaware to southeastern Massachusetts
+HFO	https://www.weather.gov/hfo/summary_march2026	nws_hi.html	The summary and separate subperiods identify successive lows during the declaration interval
+HFOP2	https://www.weather.gov/hfo/marchSevere2026_continued	-	NWS compares the later progressive trough with the earlier slow-moving Kona storm
+GRB	https://www.weather.gov/grb/April26Flooding	nws_wi.html	Wisconsin flooding came from repeated precipitation
+LOT	https://www.weather.gov/lot/2026_04_13-15_SevereWeather	-	Several different disturbances moved into the Upper Midwest and Great Lakes
+APX	https://www.weather.gov/media/apx/climate/sum/202604ClimateSummary.pdf#page=2	-	Northern Michigan flooding reflected repeated rainfall on melting snowpack
+DTX	https://www.weather.gov/dtx/tornadoes04152026	-	Michigan tornado and storm episode on 14–15 April does not identify the whole declaration
