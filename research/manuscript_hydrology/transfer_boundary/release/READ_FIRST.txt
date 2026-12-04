@@ -1,0 +1,26 @@
+THESIS EPISODE INTEGRITY AND TRANSFER REVISION
+Leon Marienga | 4 December 2026 | Supervisor review candidate, not university filing
+
+Open Thesis_Episode_Integrity_Transfer_Revision.pdf (56 A4 pages) or annotate the editable Word manuscript. The same six chapters are available offline in reading-copy.html, with figures embedded; external evidence links need internet. Word, PDF and HTML Contents link to Appendices Q and R. Manuscript_Source.md is the exact research source before format-only presentation changes.
+
+Start with the abstract for the historical benchmark boundary, Chapter 4 for comparison results, and pages 54–56 for Tables P1, Q1 and R1. Table R1 explains the provisional funding episode overlay, why two archived gust products were not scored, how the fictional runoff transfer advantage reverses, and why scripted tabletop scoring is not participant evidence. The historical 830/912 benchmark remains outcome-conditioned. All 143 FY2025 outcomes remain embargoed.
+
+Four offline demos: viewer-route-dependence.html, viewer-i40.html, viewer-joplin-evidence.html and prototype-rq5.html. These are demonstrations of evidence and simulated decisions, not deployment or field evaluation. Warning issue records are not proof of receipt; FEMA obligations are not economic loss, unmet need or deliveries.
+
+After extracting the archive, run: sha256sum -c SHA256SUMS
+
+Appendix Q: archived evidence notebook, eight scoped cells; no raw instrument or funding model replay:
+  python -I -S appendix-q/replay.py standard appendix-q/appendix_q.executed.ipynb appendix-q
+Optional full cell rerun with Python 3.12, nbformat 5.11.1 and ipykernel 6.30.1:
+  python -I appendix-q/replay.py jupyter appendix-q/appendix_q.ipynb appendix-q Appendix_Q_Replayed.ipynb
+  cmp Appendix_Q_Replayed.ipynb appendix-q/appendix_q.executed.ipynb
+
+Appendix R: verify the four pinned summary inputs and rebuild source:
+  python -I -B appendix-r/integrate.py appendix-r/parent.md appendix-r/stage Appendix_R_Replayed.md
+  cmp Appendix_R_Replayed.md Manuscript_Source.md
+For full synthetic runoff and tabletop fixture instructions, see appendix-r/runoff-transfer/REPORT.md and appendix-r/tabletop-replay/REPORT.md. These do not involve field data, participants or funding model retraining.
+
+Appendix P: scoped archived evidence notebook:
+  python -I -S appendix-p/replay.py standard appendix-p/appendix_p.ipynb appendix-p
+
+The carried general archive, Appendix L and Appendix M notebooks retain their earlier replay instructions. The earlier notebooks and demos stay byte-identical to the fixed 52-page package. See Appendix_L_Replay.zip, appendix-p/REPORT.md, the notebook/ and process-replay/ folders, and the prior release report for their distinct scopes. This archive does not certify full model retraining, cross-platform UI compatibility, institutional approval or observed humanitarian effectiveness.

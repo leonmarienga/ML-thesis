@@ -1,0 +1,1 @@
+Jupyter executed all eight code cells; six Q1 rows reconstructed.
