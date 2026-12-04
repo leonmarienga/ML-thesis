@@ -1,0 +1,32 @@
+{
+  "browser": "158.0.8127.0",
+  "widths": [
+    {
+      "width": 1180,
+      "visited": 12,
+      "verifiedCards": 36,
+      "networkRequests": 0,
+      "errors": 0,
+      "keyboard": true,
+      "receiptSelection": true
+    },
+    {
+      "width": 390,
+      "visited": 12,
+      "verifiedCards": 36,
+      "networkRequests": 0,
+      "errors": 0,
+      "keyboard": true,
+      "receiptSelection": true
+    },
+    {
+      "width": 320,
+      "visited": 12,
+      "verifiedCards": 36,
+      "networkRequests": 0,
+      "errors": 0,
+      "keyboard": true,
+      "receiptSelection": true
+    }
+  ]
+}
