@@ -1,0 +1,23 @@
+# Supervisor reading map: Episode Integrity and Transfer Revision
+
+**Edition:** 4 December 2026, 56-page PDF and editable six-chapter Word manuscript. This is a companion to the edition delivered to the author for review; it is not in the sealed ZIP and does not change it. Page numbers refer to the PDF file, counting the opening title and abstract as page 1. [Exact archive and clean replay receipt](https://github.com/leonmarienga/ML-thesis/blob/2380e225a6f797e23de339879c236ef3ea904c82/research/manuscript_hydrology/transfer_boundary/release/REPORT.md).
+
+**A short review route:** Read the abstract (1), objectives and five questions (3), the historical table note (11), the paired funding and physical results (20–23), the transfer and comparison update (29), and the conclusion (33–34). Pages 54–56 explain which further cases were admitted or excluded and which results are fictional.
+
+| Question | Evidence in this edition | Defensible assessment |
+|---|---|---|
+| **RQ1. Historical estimation and inputs** | pp. 7–11 explain the six bands, data and benchmark; pp. 17–20 give reconstruction and comparison. | 830/912 (91.01%) is the frozen retrospective reconstruction. Four gates used true held-out obligations. The later $5.015M research overlay is also historical; neither is decision-time accuracy. Target-blind alternatives are exploratory comparisons on already reviewed years. |
+| **RQ2. Physical evidence and transfer** | p. 17 sets admission rules; p. 29 contrasts hydrological transfer; pp. 52 and 55–56 distinguish controlled comparisons, retrospective artifacts and inadmissible forecasts. | Exact archive metadata and a constructed same-bed solver diagnostic are valuable. They do not establish live receipt, untuned catchment skill, or a generally portable simulator. The offset reversal is based on fictional storms. |
+| **RQ3. Catastrophe and uncertainty** | pp. 20–23 separate one-step learning, exploratory tail estimation and empirical interval performance; p. 54 gives bounded episode-screening examples. | The fixed 20× candidate remains preserved, not promoted. Its displayed tail MAE contrast is not isolated evidence of improvement, and retrospective interval misses are not repaired by operating a review flag. Comparable independent signed obligations and a verified decision clock are still required. |
+| **RQ4. Humanitarian logistics** | pp. 23–25 show the allocation frontier and scripted veto; pp. 45 and 53–55 show route, loss, reserve and inventory sensitivities. | Greater least-zone protection can trade off against aggregate or vulnerability-weighted service. Shipments, service credited by simulation and observed household receipt are distinct. FEMA obligations are not need. |
+| **RQ5. Human–AI comparison** | pp. 24–25 and 29; Appendix P at p. 54 and R at p. 56. | The common evaluator and offline viewer distinguish feasible zero, infeasible plans and missing outcomes. Scripted rules are not participant responses. A learned AI comparator and a prospective matched, approved human study are not completed in this edition. |
+
+**Reproduction scope.** Open the ZIP’s `READ_FIRST.txt`. The [receipt](../release/ARCHIVE.json) identifies one 11,247,523-byte archive, with 175 checksummed members. Appendix Q was re-executed in a clean Jupyter kernel; Appendix R source and selected fixture analyses replayed. Earlier notebooks and four demos were retained. Reproducibility of these artifacts is not end-to-end retraining, independent outcome validation, a cross-browser certification, or field deployment.
+
+**Academic checkpoints.** Review whether the five claims and their evidence levels are appropriate for the stated objectives. Before formal filing obtain the current EUL template and confirm registered details, required front matter/disclosures and supervisor approval. Keep any prospective participant study separate until the applicable authorization, consent, common case bank and scoring procedure are agreed. No filing or approval has been completed. The decision to review this finished edition does not depend on acquiring future mature records.
+
+**Post-release boundary.** The subsequent FY2026 July–September metadata cohort, official incident-date check, computed allocation explorer and exact synthetic serial-store sensitivity are indexed in the live checklist. They are separate research, not material already contained in this edition.
+
+## Verify the page references
+
+Run `python -B -I verify_map.py EXACT_REVIEW_ZIP | cmp - CHECK.json` with Python 3.12 and Poppler's `pdftotext`. The script checks the archive and PDF hashes, requires all 56 pages, and verifies the page anchors from exact text extraction. Neither the notebook nor a model is rerun by this reading-map check.
