@@ -1,0 +1,38 @@
+{
+  "exact_storage": {
+    "change_covered": 180,
+    "max_width": "0",
+    "median_width": "0",
+    "multi_candidate": 0,
+    "positive_interval_width": 0,
+    "rows": 180,
+    "truth_included": 180
+  },
+  "outlet_only": {
+    "change_covered": 180,
+    "max_width": "1378061/524288",
+    "median_width": "935553/4194304",
+    "multi_candidate": 120,
+    "positive_interval_width": 120,
+    "rows": 180,
+    "truth_included": 180
+  },
+  "storage_double_gain": {
+    "change_covered": 156,
+    "max_width": "396965/524288",
+    "median_width": "0",
+    "multi_candidate": 1,
+    "positive_interval_width": 1,
+    "rows": 180,
+    "truth_included": 156
+  },
+  "storage_plus_minus_one": {
+    "change_covered": 145,
+    "max_width": "0",
+    "median_width": "0",
+    "multi_candidate": 0,
+    "positive_interval_width": 0,
+    "rows": 180,
+    "truth_included": 145
+  }
+}
