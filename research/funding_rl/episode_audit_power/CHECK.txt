@@ -1,0 +1,2 @@
+SciPy 1.17.0: 48 rows, 4,000 rules; max rounding difference 4.99e-13.
+Discreteness check at p=.97, alpha=.05: n=76 0.805652, n=77 0.799489.

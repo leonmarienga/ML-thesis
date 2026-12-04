@@ -1,0 +1,1 @@
+48 prespecified power designs; search capped at 2000 episodes
