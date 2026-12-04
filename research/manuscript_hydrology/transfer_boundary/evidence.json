@@ -1,0 +1,9 @@
+{
+  "source_commit": "287ad5f7e44ba1653bdd4394a575663f5f2360e9",
+  "files": {
+    "research/funding_rl/forward_q2_episode/OVERLAY.json": "4a2e9bf514eeca46b8b2f31a9852d59d5b299e17",
+    "research/physical/guam_ndfd_locator/REPORT.md": "38424c0c41dea0473356ecb9c78912210b2cb733",
+    "research/synthetic/runoff_transfer/summary.csv": "f980ed6b2128e79a6b652af5f7484f0ae6d0874c",
+    "research/followup_20261128/rq5_arm_replay/example_receipt.json": "ac5bc0ed73afbebd99b125e7652ea5eef45a858a"
+  }
+}

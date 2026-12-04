@@ -1,0 +1,63 @@
+--- appendix-q.md
++++ revised.md
+@@ -309,6 +309,10 @@
+ 
+ The fictional follow-up evaluates two different uses of verification. A staged screen receives a flag and chooses another case within the same workload; a fixed-size audit samples unalerted episodes uniformly without replacement to bound otherwise unknown misses. The allocation model acts before demand is known and can reserve stock for a second action after a limited report. It compares this option with immediate dispatch and caps in-horizon service at demand. Policy fitting in the constructed demand law and fixed-policy evaluation under a shifted law are kept separate. Appendix Q records the evidence scope and units.
+ 
++### 3.16 Transfer and comparison gates
++
++Episode adjudication is an outcome-blind metadata overlay. A conservative link prevents records from entering separate splits; a composite declaration cannot be split into separate obligations without source support. The gust comparison first checks forecast product status and valid-time support against the observation cadence. No score is created for incompatible support. In the conceptual runoff experiment, both estimators use the same invented rainfall and wetness. The low-fidelity simulation enters as a fixed offset on the log-one-plus peak scale; an intercept-only correction and the unadjusted simulator control for simpler uses of the same prior. The target generator uses parallel stores and conserves water. To test robustness without target fitting, hold paired synthetic inputs fixed while changing either the loss mechanism or routing, then compare on the same held storms. For the planned study, each scripted regime starts from the same stock in a separate rollout, and only feasible final shipments deplete its own inventory.
++
+ ## Chapter 4 Results
+ 
+ ### Predictive performance and provenance
+@@ -555,6 +559,10 @@
+ 
+ The forward funding screen found one independent winter-storm episode. Separate announcement material supported documentary cutoff rules but did not authenticate receipt at those cutoffs. The tsunami audit found materially different NOAA measurements at matched minutes and excluded time-shifted model displays from arrival scoring. In the hypothetical verification studies, a dependence error reversed a staged-screening gain, a complete audit of alerts did not identify recall, and partial demand verification did not improve on immediate dispatch. Table Q1 reports each comparison in its own unit. None changes the funding or operational evaluation.
+ 
++### 4.16 Where candidate evidence did not transfer
++
++The provisional April–June declaration roster contained related records and a composite storm window; none became an admitted monetary test case. Two authentic archived Guam forecasts likewise yielded no comparable score. In deliberately matched synthetic runoff, the physical offset helped when training was scarce; the same design lost under changed infiltration or routing. The tabletop replay distinguished feasible zero service, infeasible plans and absent outcomes while holding the scorer fixed. Table R1 reports the separate units and acceptance limits.
++
+ ## Chapter 5 Discussion and limitations
+ 
+ The rainfall case series illustrates why a physical-source result and an operational result must remain separate. It compares two archived precipitation quantities on retrospective footprints, not what was available to responders or what rainfall implied for supply allocation.
+@@ -619,6 +627,10 @@
+ 
+ Verification can change either decisions or the quality of their evaluation. Selective reviews discover some cases but do not establish how many were missed. Partial information can improve a policy given the same reserve and still fail to justify waiting, because waiting reduces in-horizon service. In a decision display, report the comparison with immediate action, the population and verification scheme behind any recall bound, and the assumed dependence rather than showing an undifferentiated improvement score.
+ 
++### 5.9 A useful prior is not a transportable result
++
++Forecast availability and observation support are separate requirements: an exact archive key cannot establish either dissemination or that a sampled field represents an event maximum. Likewise, a conserved synthetic process can give a useful prior under one generating law and still increase error under a changed loss or routing law. A simpler physics calibration can outperform a more flexible correction even when the correction beats a direct baseline. These checks argue for independent, prespecified comparisons, not for extrapolating the simulated gain. Separate stock paths and a common scorer reduce software ambiguity, but do not remove the need for institutional clearance, an independently run comparator and a matched review opportunity in a prospective study.
++
+ ## Chapter 6 Conclusion
+ 
+ The archived rainfall comparison supports further physical verification against stronger baselines. Its scope does not extend to hydraulic response, forecast availability to decision-makers, or the prediction of obligations.
+@@ -647,6 +659,8 @@
+ 
+ These follow-up results strengthen the design of a future validation rather than change the main thesis conclusion. Retain an immediate-action comparator when checking the value of information, independently verify missed cases before asserting recall, and require original physical model editions before scoring lead or arrival. The new studies provide neither a comparable mature funding ledger nor participant or observed service outcomes.
+ 
++For the next evaluation, audit which declarations share one generating episode, reject physical products with incompatible time support, and include simple simulator controls alongside transfer models. The offline replay can verify the mechanics of independent stock trajectories; it cannot estimate a human–AI effect. None of these extensions changes the historical Track A benchmark or releases the FY2025 reservation.
++
+ ## References
+ 
+ Balcik, B., & Beamon, B. M. (2008). Facility location in humanitarian relief. *International Journal of Logistics Research and Applications, 11*(2), 101–121. https://doi.org/10.1080/13675560701561789
+@@ -1239,3 +1253,18 @@
+ ### Q.1 Consequences for the next evaluation
+ 
+ For funding, widen the independent episode frame without opening the reserved FY2025 outcomes; require target maturity and the measured decision-time vintage. For physical validation, retain cadence, gauge deployment, units, datum, missingness, model edition and receipt provenance. For alerting, design an outcome-complete unalerted audit or report bounds with assumptions. For allocation, compare limited and full information separately and show the in-horizon cost of waiting. Do not present these modeled service quantities as observed deliveries or expand the approved scope of human evaluation.
++
++## Appendix R Episode integrity, transfer sensitivity and scripted evaluation
++
++**Table R1. Four checks on what may be scored or compared.** Their units differ and the rows are not pooled.
++
++| Check | Reproduced result | Boundary | Evidence |
++| --- | --- | --- | --- |
++| FY2026 Q2 episode triage | 6 records in 2 new conservative purge sets; 3 unresolved possible links; 1 composite; 0/27 eligible | Label-free and provisional; no mature obligations or independent test | [Adjudication overlay](https://github.com/leonmarienga/ML-thesis/blob/287ad5f7e44ba1653bdd4394a575663f5f2360e9/research/funding_rl/forward_q2_episode/OVERLAY.json) |
++| Guam archived gusts | 1/14 exact time matches for Mawar; 0/14 for Sinlaku; neither scored | Instantaneous test-status grids, not event-window maxima or authenticated public receipt | [Archived product audit](https://github.com/leonmarienga/ML-thesis/blob/287ad5f7e44ba1653bdd4394a575663f5f2360e9/research/physical/guam_ndfd_locator/REPORT.md) |
++| Fictional runoff transfer | Median paired MAE delta -0.606, +0.449, +0.561; wins 12/0/0 of 12 in nominal, loss-shift, routing-shift | Eight training simulations per seed; paired held storm profiles shared by domains; not field skill | [All support sizes and sensitivity results](https://github.com/leonmarienga/ML-thesis/blob/287ad5f7e44ba1653bdd4394a575663f5f2360e9/research/synthetic/runoff_transfer/summary.csv) |
++| Scripted tabletop replay | Final remaining stock: unaided 2, AI stand-in 0, hybrid 2; hybrid GREEN missing | Separate feasible zero, invalid shipment and no outcome; no participant or learned comparator | [Fictional three-regime replay](https://github.com/leonmarienga/ML-thesis/blob/287ad5f7e44ba1653bdd4394a575663f5f2360e9/research/followup_20261128/rq5_arm_replay/example_receipt.json) |
++
++At 128 training simulations per seed, the simple intercept-only physics correction had lower median error than the fitted residual model in the wet subset under both shifts. The chosen comparison therefore depends on both the comparator and the mechanism defining the held domain. The model comparison uses idealized complete rainfall for every method, not an archived forecast available at dispatch.
++
++In the tabletop replay, the closed zone has positive need. An otherwise feasible shipment to the open zone can still produce zero minimum coverage without being invalid. A shipment into the closed zone is infeasible and does not deplete stock. An unsubmitted round has no score under the fixture. These are software properties, not estimates of any group's decisions.
