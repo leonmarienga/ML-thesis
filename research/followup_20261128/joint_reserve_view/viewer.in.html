@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reserve Placement Lab · Disaster Relief Thesis</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<style>
+:root{color-scheme:light;--ink:#152826;--quiet:#415651;--paper:#f4f6f1;--line:#c7d6d1;--accent:#116158;--shade:#e5f1eb;--orange:#91451d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}main{max-width:68rem;margin:auto;padding:1.1rem clamp(.85rem,4vw,2.5rem) 3rem}
+header{background:#123b35;color:#fff;border-radius:1.1rem;padding:clamp(1.1rem,4vw,2rem);margin-bottom:1rem}h1{font-size:clamp(1.7rem,5vw,2.75rem);line-height:1.12;margin:.25rem 0 .45rem}header p{margin:.4rem 0}.tag{font-size:.8rem;font-weight:750;letter-spacing:.07em;text-transform:uppercase;color:#bae7d5}
+h2{font-size:1.25rem;margin:.15rem 0 .55rem}.panel{background:#fff;border:1px solid var(--line);border-radius:.85rem;padding:clamp(.85rem,3vw,1.35rem);margin:0 0 1rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.grid .panel{min-width:0}label{display:block;font-weight:700;margin:.55rem 0 .15rem}
+select{width:100%;min-height:2.7rem;background:#fff;color:var(--ink);border:1px solid #617773;border-radius:.4rem;font:inherit;padding:.35rem}
+select:focus-visible,summary:focus-visible{outline:3px solid #167366;outline-offset:3px}
+#summary{background:var(--shade);border-radius:.55rem;padding:.8rem;min-height:5rem}
+.small{font-size:.88rem;color:var(--quiet)}dl{margin:.5rem 0}dt{font-weight:650}dd{margin:0 0 .55rem}
+.rows{display:grid;gap:.45rem;margin-top:.65rem}.row{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:.45rem;border-bottom:1px solid var(--line);padding:.35rem 0;font-size:.86rem}.row span{overflow-wrap:anywhere}.best{font-weight:750;background:var(--shade);border-radius:.2rem}.heads{background:#fff;font-weight:750}summary{cursor:pointer;font-weight:700}#plot{width:100%;height:auto;display:block}.leg{display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-weight:700}.teal{color:#0a665b}.orange{color:var(--orange)}
+@media(max-width:720px){.grid{grid-template-columns:1fr;gap:0}.row{font-size:.8rem}}
+</style></head><body><main>
+<header><p class="tag">Research prototype · fictional data</p><h1>Reserve Placement Lab</h1><p>Each zone has a 50% chance of a demand surge. Change only how often surges occur together and see how the stock decision changes.</p></header>
+<div class="grid">
+<section class="panel"><h2>1. Set the scenario</h2><label for="joint">Probability both zones surge</label><select id="joint"></select>
+<p id="distribution" class="small"></p><label for="rule">Placement objective</label><select id="rule">
+<option value="expected">Minimum expected unmet</option>
+<option value="minimax_loss">Lowest worst-case expected unmet</option>
+<option value="minimax_regret">Lowest worst-case regret</option>
+</select><p class="small">Worst-case choices use the complete 0–50% range. Changing the scenario shows their local consequences, but cannot change those choices.</p></section>
+<section class="panel"><h2>2. Compare the placements</h2>
+<p id="summary" aria-live="polite" aria-atomic="true"></p><p id="names"></p>
+<svg id="plot" viewBox="0 0 480 158" role="img" aria-label="Two representative expected unmet curves over the joint surge probability">
+<path d="M50 18v107h393" fill="none" stroke="#516661" stroke-width="1.5"/>
+<text x="47" y="143" font-size="12">0%</text><text x="235" y="143" font-size="12">25%</text><text x="425" y="143" font-size="12">50%</text>
+<text x="13" y="34" font-size="12">2.5</text><text x="24" y="63" font-size="12">2</text><text x="24" y="119" font-size="12">1</text>
+<path id="pool" stroke="#0a665b" stroke-width="4" fill="none"/><path id="split" stroke="#91451d" stroke-width="4" stroke-dasharray="8 5" fill="none"/><path id="cursor" stroke="#293932" stroke-width="1.7" opacity=".65"/>
+</svg><p class="leg small"><span class="teal">Solid: all depot</span><span class="orange">Dashed: local 2 / 2</span></p>
+<p id="curve-text" class="small"></p></section></div>
+<details class="panel"><summary>Compare all 15 placements at the selected scenario</summary><p class="small">Stock is ordered A / B / depot. “Tail” means at least five units unmet; it is not the optimized criterion. Highlighted rows tie on the selected objective.</p>
+<div class="rows" id="table" role="table" aria-label="Scenario and all placements"></div></details>
+<section class="panel"><h2>Interpretation boundary</h2><p>Four stock units, two fictional zones, four additional demand units per surge, fixed one-unit depot throughput penalty. The choices minimize aggregate loss or regret, not geographic fairness. In a joint surge, all-local splits 2 / 2 and 4 / 0 both leave four unmet in total, but leave 2 / 2 and 0 / 4 unmet by zone, respectively.</p><p>The laws are constructed, not historical probabilities or independent disasters. This module is offline, accepts no uploaded data, and makes no field recommendation.</p>
+<p class="small">Evidence: joint reserve experiment, checkpoint <code>9ee6e03</code>. Exact fractions are retained in the comparison table.</p></section>
+</main><script type="application/json" id="archive">@@ARCHIVE@@</script>
+<script>
+'use strict';
+const [records,selection]=JSON.parse(document.getElementById('archive').textContent);
+const $=id=>document.getElementById(id), joint=$('joint'), rule=$('rule');
+function fraction(t){const [a,b]=String(t).split('/');return Number(a)/Number(b||1);}
+function pct(n){return (Math.round(n*1000)/10)+'%';}
+function ktext(k){return pct(k/40)+(k===10?' · independence':'');}
+function placement(a){return a.slice(1,4).join(' / ');}
+function archived(k,a,b,d){return records.find(x=>x[0]===k&&x[1]===a&&x[2]===b&&x[3]===d);}
+const x=k=>50+k*19.5,y=v=>116-(v-1)*57;
+function path(a,b,d){return Array.from({length:21},(_,k)=>(k?'L':'M')+x(k)+' '+y(fraction(archived(k,a,b,d)[8]))).join(' ');}
+$('pool').setAttribute('d',path(0,0,4));$('split').setAttribute('d',path(2,2,0));
+for(let k=0;k<=20;k++){const option=new Option(ktext(k),k);joint.add(option);}
+joint.value='10';
+function render(){
+ const k=Number(joint.value), j=k/40, r=rule.value;
+ const chosen=selection.filter(i=>i[0]===r&&(r!=='expected'||fraction(i[1])===j));
+ const keys=new Set(chosen.map(i=>i.slice(2,5).join(' / ')));
+ const score=chosen[0][5];
+ $('distribution').textContent='Neither '+pct(j)+' · A only '+pct(.5-j)+' · B only '+pct(.5-j)+' · Both '+pct(j);
+ $('summary').textContent=keys.size+' optimal '+(keys.size===1?'placement':'placements')+' · '+score+' units '+(r==='expected'?'expected unmet':r==='minimax_loss'?'worst-case expected unmet':'worst-case regret');
+ $('names').textContent='Stock at A / B / depot: '+[...keys].join(' · ');
+ $('cursor').setAttribute('d','M'+x(k)+' 17v108');
+ $('curve-text').textContent='At '+pct(j)+': all depot '+archived(k,0,0,4)[8]+' units unmet in expectation; split 2 / 2: '+archived(k,2,2,0)[8]+'.';
+ const report=$('table');
+ function add(values,head=false,best=false){
+   const row=document.createElement('div');row.className='row'+(head?' heads':best?' best':'');
+   row.setAttribute('role','row');
+   if(!head){row.dataset.plan=values[0];row.dataset.optimal=String(best);}
+   for(const v of values){const s=document.createElement('span');s.textContent=v;s.setAttribute('role',head?'columnheader':'cell');row.append(s);}
+   report.append(row);
+ }
+ report.replaceChildren();add(['Stock','Unmet','Tail','Regret'],true);
+ for(const line of records.filter(i=>i[0]===k)){const key=placement(line);add([key,...line.slice(8,11)],false,keys.has(key));}
+ document.body.dataset.law=String(k);document.body.dataset.objective=r;
+}
+joint.addEventListener('change',render);rule.addEventListener('change',render);render();
+</script></body></html>
