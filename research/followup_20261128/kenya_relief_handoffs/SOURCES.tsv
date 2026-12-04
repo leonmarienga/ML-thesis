@@ -1,0 +1,9 @@
+id	artifact	sha256	receipt	url
+PARL	parliament.html	ab20b5719d4896d662f018ce1314bd5f6af7eae755cef4da970a67279c2696c3	direct metadata; 2023-04-26 issue date and 2023-06-21T13:26:04Z repository availability	https://libraryir.parliament.go.ke/items/9cbab99b-a85d-4017-86e7-a4e39e739279/full
+AUDIT	parliament-audit.pdf	067f51ec1135e014637af7488e21c61cd6423a055a2384b4ee6b8ccfcf94eb66	direct; 77,366,515 bytes, publisher metadata MD5 0436c102f003a5cc52a2056e9994e9b5; printed pp 26–29 are PDF pp 48–51	https://libraryir.parliament.go.ke/bitstreams/1f227340-2d24-48e7-8bc2-e6c360013b14/download
+IOM	iom.html	1a875cd5ed3b029e03a4eb779d9a0c8d051130d74732f4aa08665ecd57166680	direct; document dated 2025-02-26	https://usaforiom.org/emergency-relief/dhl-group-wine-to-water-and-iom-deliver-water-filters-to-flood-affected-communities-in-kenya/
+DHL	dhl.html	84b10e225f46c3e8dbac5726b8a7e3b48fd9d68de50b88665351e1ea41411557	direct; public feature, historical exact publication unknown	https://www.dhl.com/global-en/delivered/responsibility/from-crisis-to-clean-water-in-kenya.html
+JOINT	joint.pdf	bbbe850c9082acab76d25b9729b0a2d124de5bca343e3de8c7c4a942bf3a3bec	direct; PDF p3; partner summaries not independent recipient evidence	https://group.dhl.com/content/dam/deutschepostdhl/en/media-center/responsibility/IOM-DHL-Group-GoHelp-Annual-Report-2025.pdf
+UPS	-	-	separate partner account; official index	https://usaforiom.org/news/delivery-of-emergency-supplies-supports-flood-response-in-kenya-iom-and-ups-foundation-partnership/
+ROAD	-	-	KeNHA/2776/2024 May works notice; official index p119	https://kenha.co.ke/wp-content/uploads/2024/05/KeNHA_2776_2024_Emergency_Reinstatement_of_Gamba_Section_along_Garsen_Witu_Lamu_A7_Road.pdf#page=119
+COUNTY	-	-	county source p22; ward context, not shipment locations	https://maarifa.cog.go.ke/sites/default/files/2024-06/TANA%20RIVER%20CIDP%202023-2027.pdf#page=22

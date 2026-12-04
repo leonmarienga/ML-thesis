@@ -1,0 +1,120 @@
+{
+  "audit_samples": {
+    "as_printed": [
+      126,
+      11,
+      28,
+      165
+    ],
+    "counts": {
+      "Baringo": [
+        4,
+        2,
+        1
+      ],
+      "Busia": [
+        33,
+        6,
+        4
+      ],
+      "Garissa": [
+        34,
+        1,
+        5
+      ],
+      "Kisumu": [
+        20,
+        2,
+        16
+      ],
+      "Narok": [
+        3,
+        0,
+        0
+      ],
+      "Tana River": [
+        33,
+        0,
+        1
+      ]
+    },
+    "row_sums": [
+      127,
+      11,
+      27,
+      165
+    ],
+    "row_sums_minus_printed": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  "cases": {
+    "allocation_only": {
+      "stage": "allocation_only",
+      "synthetic": true,
+      "verified_decision_receipt": false,
+      "verified_recipient_receipt": false
+    },
+    "benchmark_reach": {
+      "stage": "reach_unresolved",
+      "synthetic": false,
+      "verified_decision_receipt": false,
+      "verified_recipient_receipt": false
+    },
+    "dated_garsen": {
+      "destinations_reported": 15,
+      "quantity": 1000,
+      "scope": "Garsen South and West",
+      "stage": "partner_reported_batch_distribution",
+      "synthetic": false,
+      "unit": "water_filter",
+      "verified_decision_receipt": false,
+      "verified_recipient_receipt": false
+    },
+    "distinct_ups_consignment": {
+      "stage": "not_joined_to_filter_batch",
+      "synthetic": false,
+      "verified_decision_receipt": false,
+      "verified_recipient_receipt": false
+    },
+    "hindsight_gate": {
+      "stage": "exclude_later_or_same_day_document",
+      "synthetic": false,
+      "verified_decision_receipt": false,
+      "verified_recipient_receipt": false
+    },
+    "joined_county_waybill": {
+      "stage": "county_receipt_only",
+      "synthetic": true,
+      "verified_decision_receipt": false,
+      "verified_recipient_receipt": false
+    },
+    "road_as_route": {
+      "stage": "not_joined_to_filter_batch",
+      "synthetic": false,
+      "verified_decision_receipt": false,
+      "verified_recipient_receipt": false
+    },
+    "same_issue_day_gate": {
+      "stage": "exclude_later_or_same_day_document",
+      "synthetic": false,
+      "verified_decision_receipt": false,
+      "verified_recipient_receipt": false
+    },
+    "unjoined_return": {
+      "stage": "unlinked_distribution_return",
+      "synthetic": true,
+      "verified_decision_receipt": false,
+      "verified_recipient_receipt": false
+    },
+    "unsigned_waybill": {
+      "stage": "unconfirmed_handoff",
+      "synthetic": true,
+      "verified_decision_receipt": false,
+      "verified_recipient_receipt": false
+    }
+  }
+}

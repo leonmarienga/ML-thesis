@@ -1,0 +1,12 @@
+{
+  "allocation_only": {"kind":"allocation","source":"AUDIT","synthetic":true},
+  "joined_county_waybill": {"kind":"waybill","source":"AUDIT","synthetic":true,"dual_signed":true,"matched_key":true},
+  "unsigned_waybill": {"kind":"waybill","source":"AUDIT","synthetic":true,"dual_signed":false,"matched_key":true},
+  "unjoined_return": {"kind":"distribution_return","source":"AUDIT","synthetic":true,"matched_key":false},
+  "dated_garsen": {"kind":"partner_batch","source":"IOM","synthetic":false,"event_through":"2024-12-01","document_day":"2025-02-26","cutoff":"2025-02-27","unit":"water_filter","quantity":1000,"destinations_reported":15,"scope":"Garsen South and West"},
+  "hindsight_gate": {"kind":"partner_batch","source":"IOM","synthetic":false,"event_through":"2024-12-01","document_day":"2025-02-26","cutoff":"2024-12-01","unit":"water_filter","quantity":1000,"destinations_reported":15,"scope":"Garsen South and West"},
+  "same_issue_day_gate": {"kind":"partner_batch","source":"IOM","synthetic":false,"event_through":"2024-12-01","document_day":"2025-02-26","cutoff":"2025-02-26","unit":"water_filter","quantity":1000,"destinations_reported":15,"scope":"Garsen South and West"},
+  "distinct_ups_consignment":{"kind":"other_consignment","source":"UPS","synthetic":false},
+  "road_as_route":{"kind":"road_condition","source":"ROAD","synthetic":false},
+  "benchmark_reach":{"kind":"reach_estimates","source":"IOM;DHL;JOINT","synthetic":false,"claims":[6000,25000,6000]}
+}
