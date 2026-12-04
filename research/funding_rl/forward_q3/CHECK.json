@@ -1,0 +1,22 @@
+{
+  "exact_gis_control": "DR-4927-LA only",
+  "gis_projected": 0,
+  "pre_q3_incident_starts": 11,
+  "primary_rows": 231,
+  "q2_q3_dated_overlap_pairs": [
+    [
+      "DR-4929-MO",
+      "DR-4927-LA"
+    ],
+    [
+      "DR-4930-MS",
+      "DR-4927-LA"
+    ],
+    [
+      "DR-4943-KS",
+      "DR-4927-LA"
+    ]
+  ],
+  "q3_dated_overlap_pairs": 24,
+  "q3_declarations": 17
+}

@@ -1,0 +1,5 @@
+source	retrieval_or_response_utc	reported_vintage	note
+OpenFEMA projected DR summaries	2026-12-04T13:14:43.604Z	OpenFEMA response run timestamp	Retrieval-response clock only
+FEMA GIS projected DR summaries	2026-12-04T13:14:48Z	HTTP Last-Modified 2026-07-30T04:03:16Z	Earlier than first observed declaration; server metadata is not a completeness or publication proof
+Federal Register notice package	2026-12-04	2026-09-29	Archived issue date is not contemporaneous forecast receipt; exact captured HTML SHA-256 015afd7f6993233aa98033e16ac29cbf3d768bb1de8361c3b95f69fd8cdc1250
+NHC Arthur report	2026-12-04	2026 reanalysis	Web-indexed official report available; direct PDF HTTP 403; no raw byte verification
