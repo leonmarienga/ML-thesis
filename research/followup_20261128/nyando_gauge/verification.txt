@@ -1,0 +1,7 @@
+bridge_to_plan_1GD01: 0.00319 km (map distance only)
+bridge_to_plan_1GD03: 10.30033 km (map distance only)
+plan_1GD03_between_tables: 4.57032 km (map distance only)
+jica_1GD03_to_plan_1GD03_telemetry: 0.03407 km (map distance only)
+Figure 27: blue peak above plotted alarm; x between March 11 and March 21 labels.
+PASS: six source digests, nine table/text anchors, two authority pages and graphic bounds.
+Clean input directory: replay matched; one-byte NBI PDF append refused before processing.
