@@ -1,0 +1,32 @@
+{
+  "source_commit": "de5203213320443c6691ba4d3c2c2d6ae7270978",
+  "evidence_count": 7,
+  "table_rows": 6,
+  "table_cols": 4,
+  "table_pinned_links": 7,
+  "execution": {
+    "python": "3.12.16",
+    "nbformat": "5.11.1",
+    "ipykernel": "6.30.1",
+    "entry_point": "in-process Jupyter kernel executing notebook Run All order",
+    "code_cells_executed": 8,
+    "fresh_jupyter_repeat_byte_identical": true,
+    "fresh_package_free_standard_library_streams_matched": true
+  },
+  "checks": {
+    "all_q1_rows_columns_links_exact_to_manuscript": true,
+    "blob_sha256_and_size_required_per_input": true,
+    "append_newline_refused_by_both_paths_before_outputs": true,
+    "extra_staged_file_refused": true,
+    "no_retrieval_fitting_or_FY2025_data": true
+  },
+  "sha256": {
+    "parent_evidence_json": "c725fdfbc04acb940a113778904207f86a83127157b1d82faa40644d67e65ab9",
+    "authoritative_manuscript_md": "f585940e77d0564dd3481138eda0c79a3dd3ad6aa1c619a3f1f36075e0ee2285",
+    "INPUTS.json": "068e9747035db4943b7512bcfaeb81463bbd5340084704269258adcfeec5ecd0",
+    "appendix_q.ipynb": "4a2c0108292505a9a9767d610ec7cc417f0da668a9e5244798760fe7c796e76e",
+    "appendix_q.executed.ipynb": "8cd1c38b7a69b805638d7826cab5b5bd890f54894a2c66768963eb998d3ec8cc",
+    "replay.py": "1d10d9ea1f819dea6b55be457a694c6a8f975b4b20108de799c10894db3d39e4",
+    "verify_manuscript.py": "098058d3b72a9e21afd45cf7f34d22f7344ce5596b111a2af669c310ce01c99c"
+  }
+}

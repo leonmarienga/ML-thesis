@@ -1,0 +1,47 @@
+{
+  "commit": "de5203213320443c6691ba4d3c2c2d6ae7270978",
+  "files": [
+    {
+      "path": "research/funding_rl/forward_frame/FRAME.tsv",
+      "sha": "9d77673b24c99f8bbbfbdb0ef9c4c43fb79d9729",
+      "size": 579,
+      "sha256": "dba109b75dcbb4b11a5351038a339bfa786ff23bb968ecbf4375347e2d473955"
+    },
+    {
+      "path": "research/funding_rl/q1_review_clocks/CUTS.tsv",
+      "sha": "05ffc397e3d0ce2aa75865761e559fd53a68548d",
+      "size": 444,
+      "sha256": "f9437dadd8fa9a81251239bbf39a6855e5f9fdec258af65acbcbc504fde9218f"
+    },
+    {
+      "path": "research/physical/tsunami_observation_admission/results.json",
+      "sha": "add740d03575b7ebd01ed8e9d8af94d2224e4955",
+      "size": 4067,
+      "sha256": "5ca613204b274fa3f3ca639d12910c9153a3a1deec4f323e7129acfa9a5744f5"
+    },
+    {
+      "path": "research/physical/tsunami_model_edition/findings.json",
+      "sha": "c25b2f47b4d9abf4d29b71051aa25962a1d02b33",
+      "size": 1519,
+      "sha256": "324a6cd5567ad93572599e7f279f8951e1eb725e391284bd55af7c453c55631e"
+    },
+    {
+      "path": "research/synthetic/adaptive_episode_review/RESULTS.tsv",
+      "sha": "5bdcc123a5bcb7d8905ee70c219d8411e21c4de1",
+      "size": 5364,
+      "sha256": "7578fb21fb0afe9b9061fe09c3479f8b006a3965a69bc7c91744a44d23e58c8e"
+    },
+    {
+      "path": "research/synthetic/silent_miss_audit/BOUNDS.tsv",
+      "sha": "ca921e0c985ae8fac4c132c094267a7e549ff9ed",
+      "size": 3955,
+      "sha256": "3841962577a931a612fb663eae15d971bce678d6eb1e4b148f30a250203ab0a4"
+    },
+    {
+      "path": "research/synthetic/reserve_demand_verification/results.json",
+      "sha": "360178f1980dcd48599f6a0986e923f6ecfa6817",
+      "size": 24303,
+      "sha256": "6412ddff0eb526a3012e7366c80d0e1cc828b0f972206ad633346b70a7cd55c5"
+    }
+  ]
+}

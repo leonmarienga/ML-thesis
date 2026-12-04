@@ -576,3 +576,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### RQ2: gust pretraining under report-clock shift (2026-12-03)
 
 - **Implemented and independently score-checked (fictional):** [locked gust reconstruction study](research/synthetic/gust_sampling_transfer/REPORT.md) runs 600 held synthetic episodes. Corrections learned at routine cadence worsen special-report reconstruction, and synthetic upper coverage deteriorates under blackout. No real model or data enhancement claimed.
+
+### Appendix Q portable notebook (2026-12-04)
+
+- **Implemented, executed and independently checked:** [Appendix Q Jupyter companion](research/manuscript_hydrology/followup_synthesis/notebook_q/README.md) reproduces the full six-row, four-column Table Q1 and seven evidence links from exact archives. Clean package-free replay matches the eight executed cells; altered and extraneous evidence are refused. This is scoped archived-summary verification, not full retraining, raw instrumentation playback, or replacement of the delivered review archive.
