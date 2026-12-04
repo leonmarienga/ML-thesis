@@ -1,0 +1,35 @@
+{
+  "browser": "158.0.8127.0",
+  "widths": [
+    {
+      "width": 1180,
+      "states": 20,
+      "cards": 40,
+      "networkRequests": 0,
+      "errors": 0,
+      "keyboard": true,
+      "receiptSelection": true,
+      "stressFallback": true
+    },
+    {
+      "width": 390,
+      "states": 20,
+      "cards": 40,
+      "networkRequests": 0,
+      "errors": 0,
+      "keyboard": true,
+      "receiptSelection": true,
+      "stressFallback": true
+    },
+    {
+      "width": 320,
+      "states": 20,
+      "cards": 40,
+      "networkRequests": 0,
+      "errors": 0,
+      "keyboard": true,
+      "receiptSelection": true,
+      "stressFallback": true
+    }
+  ]
+}

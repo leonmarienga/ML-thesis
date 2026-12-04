@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<title>Allocation policy explorer | Disaster relief thesis</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f9;color:#172835;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1200px;margin:auto;padding:clamp(14px,4vw,48px)}header{border-left:4px solid #087f83;padding:0 0 0 1rem;margin-bottom:1.4rem}
+h1,h2,h3,p{margin-top:0}h1{line-height:1.15;font-size:clamp(1.9rem,4vw,3.15rem);margin-bottom:.45rem}
+h2{font-size:1.22rem;margin-bottom:.4rem}h3{font-size:1.08rem;line-height:1.15;margin-bottom:.6rem}
+.kicker{text-transform:uppercase;font-size:.76rem;letter-spacing:.1em;font-weight:750;color:#09646a;margin-bottom:.55rem}
+.lede{max-width:68ch;margin:0;color:#3e5666}.shell{padding:1rem;border:1px solid #cbd6df;background:white;border-radius:14px;margin:0 0 1rem}
+.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;align-items:end}
+label{display:block;font-weight:700;color:#243d4d}select,button{font:inherit;border:1px solid #879dad;color:#15334b;border-radius:8px;background:#fff;min-height:44px}
+select{display:block;padding:.35rem .6rem;width:100%;margin-top:.3rem}button{padding:.4rem .75rem;cursor:pointer}button:hover{background:#e7f1f5}
+:focus-visible{outline:3px solid #875000;outline-offset:3px}
+.muted,small{color:#436073}.help{margin:.8rem 0 0}.factline{display:flex;gap:.5rem;flex-wrap:wrap}.factline span{padding:.25rem .55rem;border-radius:7px;background:#e7f3f4;color:#124c53}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin:0 0 1rem}.card{border-radius:14px;border:1px solid #c4d2db;background:#fff;padding:1rem;min-width:0;overflow-wrap:anywhere}
+.card:last-child{border-top:4px solid #087f83}.pill{display:inline-block;border-radius:6px;padding:.2rem .55rem;font-size:.85rem;font-weight:700;background:#dff3ec;color:#145b43}
+.pill[data-state=invalid]{background:#ffe8e2;color:#872d20}.pill[data-state=missing]{background:#edf1f4;color:#314858}.card dl{margin:.7rem 0}.card dt{font-size:.84rem;color:#436073;margin-top:.45rem}.card dd{margin:0;font-weight:650}
+.card p:last-child{margin-bottom:0}.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+textarea{display:block;width:100%;min-height:8rem;resize:vertical;margin:.6rem 0 0;font:13px/1.4 ui-monospace,monospace;border:1px solid #879dad;border-radius:8px;padding:.5rem}
+@media(max-width:720px){.cards{grid-template-columns:1fr}}@media(max-width:720px){.controls{grid-template-columns:1fr}}
+</style>
+<main>
+<header><p class="kicker">Disaster relief thesis · offline research prototype</p><h1>Allocation policy explorer</h1>
+<p class="lede">Compare two computed dispatch plans on the same fictional planning card. Change the arrivals observed after dispatch and see how the realized service changes without changing the plan.</p></header>
+<section class="shell" aria-labelledby="choose"><h2 id="choose">Choose a fictional dispatch</h2>
+<div class="controls">
+<div><label for="group">Card set</label><select id="group"><option value="contrast">Wider east arrival band</option><option value="null">Null control</option></select></div>
+<div><label for="packet">Packet</label><select id="packet"><option value="RED">RED · both routes open</option><option value="BLUE">BLUE · east closed</option><option value="GREEN">GREEN · stock exhausted</option></select></div>
+<div><label for="tier">Evaluator-only arrivals</label><select id="tier"></select></div></div>
+<p class="help muted">Both policies use the same caps and score. The point policy plans for midpoint arrivals; the interval policy plans for the lower edge of the band. Each carries its own stock.</p></section>
+<section class="shell" aria-labelledby="plan"><h2 id="plan">Before dispatch: policy inputs</h2><div class="factline" id="visible"></div></section>
+<section class="shell" aria-labelledby="outcome"><h2 id="outcome">After dispatch: arrivals used only for scoring</h2><div class="factline" id="realized"></div><p class="help muted">Changing this outcome does not change either shipment or the stock spent. A closed or unserved zone with positive need stays in the least-zone score.</p></section>
+<p class="sr" role="status" aria-live="polite" id="announcement"></p>
+<section class="cards" id="cards" aria-label="Compare the computed dispatches"></section>
+<section class="shell" aria-labelledby="export"><h2 id="export">Inspection receipt</h2><p class="muted">Fictional data only. This is a separate exercise from the scripted unaided and hybrid replay, not a participant study or real dispatch tool.</p>
+<button id="select-receipt" type="button">Select receipt text</button><label class="sr" for="receipt">Read-only JSON receipt</label><textarea id="receipt" readonly spellcheck="false"></textarea>
+<details><summary>Reference and scoring</summary><p class="help">The plans and scores come from the pinned policy experiment at <code>1283610</code>. The app shows archived outcomes, not live forecasts or a second scoring implementation. The repeated fictional paths do not constitute independent observations.</p></details></section>
+<noscript><p>Enable JavaScript to step through the saved receipts.</p></noscript>
+</main>
+<script type="application/json" id="fixture">@@FIXTURE@@</script>
+<script>
+'use strict';
+const by=id=>document.getElementById(id);
+const f=JSON.parse(by('fixture').textContent);
+const groups=by('group'),packets=by('packet'),tiers=by('tier');
+const names={lower:'Lower arrivals',point:'Midpoint arrivals',upper:'Upper arrivals',stress:'Stress: west blackout'};
+function add(parent,tag,txt){const e=document.createElement(tag);e.textContent=txt;parent.append(e);return e;}
+function pair(xs,factor=1,unit=''){return xs[0]/factor+unit+' west, '+xs[1]/factor+unit+' east';}
+function exact(v){return v[1]===1?String(v[0]):v.join('/');}
+function render(){
+  const cardSet=groups.value, packet=packets.value, c=f.groups[cardSet][packet], last=tiers.value;
+  tiers.replaceChildren();
+  for(const key of Object.keys(c.scoring)){
+    const option=add(tiers,'option',names[key]);option.value=key;
+  }
+  tiers.value=last in c.scoring?last:'point';
+  const tier=tiers.value,r=c.scoring[tier],v=c.planning;
+  const pl=by('visible'),re=by('realized'),cards=by('cards');
+  pl.replaceChildren();re.replaceChildren();cards.replaceChildren();
+  for(const label of ['Need: '+pair(v.need),'Route caps: '+pair(v.route),'Handling cap: '+v.handling,
+       'Lower arrivals: '+pair(v.lower,100,'%'),'Midpoint arrivals: '+pair(v.point,100,'%'),
+       'Upper arrivals: '+pair(v.upper,100,'%')]) add(pl,'span',label);
+  add(re,'span','Observed: '+pair(r.realized,100,'%'));
+  for(const [k,title] of [['point','Point policy'],['interval','Interval policy']]){
+    const policy=c.dispatch[k], out=r.policies[k], a=add(cards,'article','');
+    a.className='card';a.dataset.policy=k;
+    add(a,'h3',title);
+    const list=add(a,'dl','');
+    for(const [label,value] of [
+      ['Stock before → after',policy.before+' → '+policy.after],
+      ['Sent',pair(policy.sent)],
+      ['Least-zone coverage',(100*out.primary[0]/out.primary[1]).toLocaleString('en-US',{maximumFractionDigits:3})+'% ('+exact(out.primary)+')'],
+      ['Weighted delivery',exact(out.delivery)]]){add(list,'dt',label);add(list,'dd',value);}
+  }
+  by('receipt').value=JSON.stringify({scope:f.scope,checkpoint:f.checkpoint,cardSet,packet,tier,
+      planning:v,dispatch:c.dispatch,scoring:r},null,2);
+  by('announcement').textContent=packet+', '+names[tier]+'. Two fictional policy scores shown.';
+}
+for(const e of [groups,packets,tiers])e.addEventListener('change',render);
+by('select-receipt').addEventListener('click',()=>{const r=by('receipt');r.focus();r.select();});
+render();
+</script>
+</html>
