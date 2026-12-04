@@ -1,0 +1,5 @@
+[
+  {"name":"RED","need":[4,4],"route":[5,5],"handling":5,"lower":[7500,2500],"point":[8750,6250],"upper":[10000,10000]},
+  {"name":"BLUE","need":[4,4],"route":[4,0],"handling":4,"lower":[5000,7500],"point":[7500,8750],"upper":[10000,10000]},
+  {"name":"GREEN","need":[2,2],"route":[2,2],"handling":2,"lower":[7500,5000],"point":[8750,7500],"upper":[10000,10000]}
+]
