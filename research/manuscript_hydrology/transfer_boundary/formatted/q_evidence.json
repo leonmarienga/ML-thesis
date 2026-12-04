@@ -1,0 +1,33 @@
+{
+  "commit": "de5203213320443c6691ba4d3c2c2d6ae7270978",
+  "files": [
+    {
+      "path": "research/funding_rl/forward_frame/FRAME.tsv",
+      "sha": "9d77673b24c99f8bbbfbdb0ef9c4c43fb79d9729"
+    },
+    {
+      "path": "research/funding_rl/q1_review_clocks/CUTS.tsv",
+      "sha": "05ffc397e3d0ce2aa75865761e559fd53a68548d"
+    },
+    {
+      "path": "research/physical/tsunami_observation_admission/results.json",
+      "sha": "add740d03575b7ebd01ed8e9d8af94d2224e4955"
+    },
+    {
+      "path": "research/physical/tsunami_model_edition/findings.json",
+      "sha": "c25b2f47b4d9abf4d29b71051aa25962a1d02b33"
+    },
+    {
+      "path": "research/synthetic/adaptive_episode_review/RESULTS.tsv",
+      "sha": "5bdcc123a5bcb7d8905ee70c219d8411e21c4de1"
+    },
+    {
+      "path": "research/synthetic/silent_miss_audit/BOUNDS.tsv",
+      "sha": "ca921e0c985ae8fac4c132c094267a7e549ff9ed"
+    },
+    {
+      "path": "research/synthetic/reserve_demand_verification/results.json",
+      "sha": "360178f1980dcd48599f6a0986e923f6ecfa6817"
+    }
+  ]
+}
