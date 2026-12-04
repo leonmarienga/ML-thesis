@@ -1,0 +1,68 @@
+--- sealed_source.md
++++ revised.md
+@@ -313,6 +313,14 @@
+ 
+ Episode adjudication is an outcome-blind metadata overlay. A conservative link prevents records from entering separate splits; a composite declaration cannot be split into separate obligations without source support. The gust comparison first checks forecast product status and valid-time support against the observation cadence. No score is created for incompatible support. In the conceptual runoff experiment, both estimators use the same invented rainfall and wetness. The low-fidelity simulation enters as a fixed offset on the log-one-plus peak scale; an intercept-only correction and the unadjusted simulator control for simpler uses of the same prior. The target generator uses parallel stores and conserves water. To test robustness without target fitting, hold paired synthetic inputs fixed while changing either the loss mechanism or routing, then compare on the same held storms. For the planned study, each scripted regime starts from the same stock in a separate rollout, and only feasible final shipments deplete its own inventory.
+ 
++### 3.17 Fixed denominators, identification bounds and decision objectives
++
++A prospective monetary comparison fixes the independent episode roster and both predictions before verifying the common target. Average the candidate-minus-baseline absolute error first within episode, then across episodes. The row difference is monotone between the two predictions and flat outside them, so a wholly missing target contributes a difference between minus and plus the prediction gap. If a logically certified envelope bounds that same target and vintage, its endpoints narrow the interval. This is a finite-roster identification interval, not sampling uncertainty; exact-only summaries use a different denominator. A prespecified screening stratum cannot depend on the unseen target.
++
++Physical admission also requires a consistent station identity, deployment period, datum, quantity and availability. The Ahero audit compares the encoded warning and regional gauge documentation without assuming a matched observation at the bridge. The conceptual distinction is the same as in the two-store sensitivity: an observable can fit more than one internal mechanism. A threshold from a plotted upstream gauge is not a substitute for a local measured series.
++
++The reserve-location fixture prepositions fixed stock before two possible demand surges, then dispatches with the realized demand revealed. Each marginal is held at one half, and only the probability of simultaneous surges changes. The offline prototype presents expected shortfall, worst-case loss and worst-case regret separately. In the independent paired human-only versus hybrid design rehearsal, a positive descriptive mean is distinct from a robust randomization decision. For the prespecified one-sided exact sharp-null test with fair paired assignment, increasing any signed pair difference cannot increase the tail count. Valid completion bounds can therefore give an upper p-value without imputing an unobserved score. AI-only remains a separate descriptive benchmark, not a third randomized human arm.
++
+ ## Chapter 4 Results
+ 
+ ### Predictive performance and provenance
+@@ -563,6 +571,10 @@
+ 
+ The provisional April–June declaration roster contained related records and a composite storm window; none became an admitted monetary test case. Two authentic archived Guam forecasts likewise yielded no comparable score. In deliberately matched synthetic runoff, the physical offset helped when training was scarce; the same design lost under changed infiltration or routing. The tabletop replay distinguished feasible zero service, infeasible plans and absent outcomes while holding the scorer fixed. Table R1 reports the separate units and acceptance limits.
+ 
++### 4.17 Results with incomplete verification or unchanged marginal forecasts
++
++Appendix S gives explicit no-score and sensitivity results. The Ahero warning footprint includes the bridge sampling point, but the later published Muhoroni chart and ambiguous gauge identifiers do not establish a bridge hydrograph or lead time. The independent-store diagnostic shows that outlet agreement does not identify storage order. In the constructed examples, the monetary complete-case comparison can reverse on its full roster; reserve placement changes despite identical marginal forecasts; and the exact test cannot always reject even when every compatible descriptive mean favors the hybrid arm. These are not new independent funding, physical forecast, field delivery or participant effects.
++
+ ## Chapter 5 Discussion and limitations
+ 
+ The rainfall case series illustrates why a physical-source result and an operational result must remain separate. It compares two archived precipitation quantities on retrospective footprints, not what was available to responders or what rainfall implied for supply allocation.
+@@ -631,6 +643,12 @@
+ 
+ Forecast availability and observation support are separate requirements: an exact archive key cannot establish either dissemination or that a sampled field represents an event maximum. Likewise, a conserved synthetic process can give a useful prior under one generating law and still increase error under a changed loss or routing law. A simpler physics calibration can outperform a more flexible correction even when the correction beats a direct baseline. These checks argue for independent, prespecified comparisons, not for extrapolating the simulated gain. Separate stock paths and a common scorer reduce software ambiguity, but do not remove the need for institutional clearance, an independently run comparator and a matched review opportunity in a prospective study.
+ 
++### 5.10 Limits of what a subset, a curve or a single score can tell us
++
++Document authenticity does not by itself establish the use of a variable at a decision cutoff. An observed regional river-stage rise is not a bridge-level forecast verification point; and numerical ranges from a different target, revision or datum cannot narrow the analysis. A licensed or formally requested archive, if later obtained, still needs a station crosswalk, comparable native rows and explicit observation and receipt clocks.
++
++Selection objectives must remain visible in the prototype. Holding the same marginal probabilities does not preserve joint shortage, minimizing worst-case absolute unmet units is not minimizing regret, and equal total shortage can conceal very different service by zone. For funding, proposed data acquisition can prioritize influential *missing records* on the fixed roster, not selectively reframe the analysis or promote a candidate. For human comparison, completion bounds do not authorize reconstruction of withdrawn scores or relax institutional approval. The directional rehearsal is not a weak-null test or a two-sided extension.
++
+ ## Chapter 6 Conclusion
+ 
+ The archived rainfall comparison supports further physical verification against stronger baselines. Its scope does not extend to hydraulic response, forecast availability to decision-makers, or the prediction of obligations.
+@@ -660,6 +678,8 @@
+ These follow-up results strengthen the design of a future validation rather than change the main thesis conclusion. Retain an immediate-action comparator when checking the value of information, independently verify missed cases before asserting recall, and require original physical model editions before scoring lead or arrival. The new studies provide neither a comparable mature funding ledger nor participant or observed service outcomes.
+ 
+ For the next evaluation, audit which declarations share one generating episode, reject physical products with incompatible time support, and include simple simulator controls alongside transfer models. The offline replay can verify the mechanics of independent stock trajectories; it cannot estimate a human–AI effect. None of these extensions changes the historical Track A benchmark or releases the FY2025 reservation.
++
++The post-review evidence adds three practical safeguards: preserve fixed episode and session denominators when scores are missing, require the same physical station and measurement clock before scoring, and expose joint demand assumptions and competing objectives in the prototype. The studies diagnose rather than remove those limitations. Frozen Track A remains a retrospective anchor, the 143 reserved FY2025 outcomes remain unopened, and the proposed human study and operational deployment remain unevaluated.
+ 
+ ## References
+ 
+@@ -1268,3 +1288,17 @@
+ At 128 training simulations per seed, the simple intercept-only physics correction had lower median error than the fitted residual model in the wet subset under both shifts. The chosen comparison therefore depends on both the comparator and the mechanism defining the held domain. The model comparison uses idealized complete rainfall for every method, not an archived forecast available at dispatch.
+ 
+ In the tabletop replay, the closed zone has positive need. An otherwise feasible shipment to the open zone can still produce zero minimum coverage without being invalid. A shipment into the closed zone is infeasible and does not deplete stock. An unsubmitted round has no score under the fixture. These are software properties, not estimates of any group's decisions.
++
++## Appendix S Evidence when verification is incomplete
++
++**Table S1. Bounded comparisons and admissibility decisions.** The rows have different units, scopes and estimands; they are not pooled.
++
++| Workstream | Audited result | Interpretation boundary | Exact evidence |
++| --- | --- | --- | --- |
++| RQ1/RQ3: monetary comparison | Exact-only mean −5.00; initial full-roster range [−17.50, 10.83]; certified range [6.00, 10.83]; full score 9.67 | Nine fictional declarations in six episodes; positive sign favors baseline. No independent funding or promotion claim. | [Fixed-roster scores](https://github.com/leonmarienga/ML-thesis/blob/2efcde465268f6153c243b26783f3412e7ac30b3/research/funding_rl/paired_verification_bounds/RESULTS.csv) |
++| RQ2/RQ4: warning and gauge | Native KMD encoded issue 18 March 2026 at 16:44 UTC; WRA lists two positions for code 1GD03 about 4.57 km apart | Regional rainfall alert and river stage are not a bridge-level observation or original receipt. No physical score. | [Warning footprint](https://github.com/leonmarienga/ML-thesis/blob/2efcde465268f6153c243b26783f3412e7ac30b3/research/followup_20261128/ahero_warning_clock/REPORT.md); [Gauge admission](https://github.com/leonmarienga/ML-thesis/blob/2efcde465268f6153c243b26783f3412e7ac30b3/research/followup_20261128/nyando_gauge/REPORT.md) |
++| RQ2: internal-process identification | Correctly bounded internal anchor covers 180/180 with 35 ambiguous; forcing a nearest fit under ±1 perturbation covers 145/180 | Invented two-store dynamics; cases include equal-rate controls. No field or intervention forecast. | [Exact process ledger](https://github.com/leonmarienga/ML-thesis/blob/2efcde465268f6153c243b26783f3412e7ac30b3/research/synthetic/serial_store/REPORT.md) |
++| RQ4: reserve location | At 25% joint risk all depot minimizes expected unmet (7/4 units); at 35% all five local splits tie (2 units); 189 offline view states checked | Marginal surge risks both 50%; synthetic service and aggregate loss are not equitable or observed service. | [Archived decision grid](https://github.com/leonmarienga/ML-thesis/blob/2efcde465268f6153c243b26783f3412e7ac30b3/research/synthetic/joint_reserve/selection.csv); [Browser reproduction](https://github.com/leonmarienga/ML-thesis/blob/2efcde465268f6153c243b26783f3412e7ac30b3/research/followup_20261128/joint_reserve_view/verification.txt) |
++| RQ5: paired test with missing score | Six fictional pairs, one missing hybrid score: mean remains positive, exact one-sided p ranges from 1/64 to 1/8 | Sharp no-effect null only, direction fixed before scoring; no effect estimate for actual people and no participant evidence. | [Complete and incomplete cases](https://github.com/leonmarienga/ML-thesis/blob/2efcde465268f6153c243b26783f3412e7ac30b3/research/followup_20261128/rq5_missing_inference/RESULTS.csv) |
++
++These results support the next evidence checks, not expanded deployment. They should be read alongside the earlier admission checks and the original comparison controls rather than treated as new empirical validation.

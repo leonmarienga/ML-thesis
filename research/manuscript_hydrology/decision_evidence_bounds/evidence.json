@@ -1,0 +1,40 @@
+{
+  "commit": "2efcde465268f6153c243b26783f3412e7ac30b3",
+  "evidence": {
+    "ahero": {
+      "path": "research/followup_20261128/ahero_warning_clock/REPORT.md",
+      "sha256": "687eeb5553599bef302fe56bd6f43b467a9ca69626bb7197e5927c9a276c8fed",
+      "git_blob": "a55f5689796759046ef876c224e9a3254a942521"
+    },
+    "nyando": {
+      "path": "research/followup_20261128/nyando_gauge/REPORT.md",
+      "sha256": "8089d08be37d82dccc325e7350ec32334981ec1e53923a83c486bfaecd92a9ee",
+      "git_blob": "3f59d06b13a02a1d530ef534a26b479c93a24efa"
+    },
+    "paired": {
+      "path": "research/funding_rl/paired_verification_bounds/RESULTS.csv",
+      "sha256": "61152acd9d56950dd0b659bdc5d5c8e2e9098109d3ae9de06fb9e188c30fdc41",
+      "git_blob": "ce0b78402ce225da608ee9c2f334486649e36a39"
+    },
+    "serial": {
+      "path": "research/synthetic/serial_store/REPORT.md",
+      "sha256": "44c44793d7ccec518c0d6b03ad731ab01048e92069a9297e4f29e02a5cd8f01f",
+      "git_blob": "1dbaf2359a04d434345c70a6cc2637674ba54e1c"
+    },
+    "reserve": {
+      "path": "research/synthetic/joint_reserve/selection.csv",
+      "sha256": "128e8b6ebd09ee0da782a13f534bea0e994ea75cb03d70cfc623ba2f82d909f9",
+      "git_blob": "2e4b0825824166f7c1f409fdca1283f56e99aaba"
+    },
+    "rq5": {
+      "path": "research/followup_20261128/rq5_missing_inference/RESULTS.csv",
+      "sha256": "62de6c122d76426f7005f2cf6fe4f8b70bd12962c90b5b1701d81635f729d16a",
+      "git_blob": "c336c625d093d414b477db5ef30494a96e16bac0"
+    },
+    "viewer": {
+      "path": "research/followup_20261128/joint_reserve_view/verification.txt",
+      "sha256": "0e608803daccdc2101b28791f01064663a89d041637f5ffde354063290a63dab",
+      "git_blob": "2255c234cbd3ad724d136d64392b53d37acdbb4c"
+    }
+  }
+}
