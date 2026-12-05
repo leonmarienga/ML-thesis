@@ -1,0 +1,4 @@
+96 forcing configurations; 288 matched lag variants; exact mass conserved in all
+108 evaluation rows; exact expected loss, alert fraction and missed mass
+Lag-sensitive event configurations: H6=73, H12=0
+Lag-sensitive full-hydrograph maxima: 0

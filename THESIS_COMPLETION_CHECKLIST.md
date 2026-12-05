@@ -720,3 +720,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Portable 61-page supervisor-review release
 - **Assembled and clean-verified:** [archive receipts](research/manuscript_hydrology/route_study_revision/release/REPORT.md). 298 checksums, six exact source rebuilds, three executed notebook replays, no-network browser verification, six offline demos carried intact. Original 60-page package unmodified.
 - **Open:** supervisor review and formal institutional gates; authentic external funding, field comparison and human-study gates are not satisfied by this portable release.
+
+### 2026-12-05 — Travel-time shift and short-window flood warning (RQ2/RQ3)
+- **Implemented, executed and independently checked:** [synthetic routing and cost-window sensitivity](research/synthetic/routing_timing/REPORT.md). No peak magnitude changes across the lag variants, but 73/96 forcing cells change their six-hour threshold outcome. Nominal ensemble and single-lag alerts coincide in the declared grid; a bounded rule reduces worst modeled loss at cost 0.4 while raising nominal loss and alert workload.
+- **Open:** independent real forcing and discharge with issue/observation clocks, chronological time-to-threshold comparison, and transport/evacuation lead-time context. This synthetic result is not field validation. Candidate for the next substantive RQ2/RQ3 integration; sealed 61-page edition remains unchanged.

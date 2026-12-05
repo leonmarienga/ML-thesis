@@ -1,0 +1,1 @@
+Independent absolute-time convolution and integer decision loss agree on 96 diagnostics and all 108 evaluation rows.
