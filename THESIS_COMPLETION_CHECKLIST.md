@@ -677,3 +677,6 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Interval calibration under unequal episode multiplicity (RQ3)
 - **Implemented and independently checked (fictional):** [exact rational replay and independent CDF integration](research/synthetic/episode_interval_multiplicity/REPORT.md). In a matched 19-episode scenario the one-score-per-episode rule has 90% marginal coverage but 52.02% severe coverage; routine fourfold row duplication drops matched marginal coverage to 76.05%. Held prevalence shift lowers the episode method to 80.50%. All 27 rows preserved, no tuning on held data.
 - **Open:** use an independent episode frame and an explicit severe-case adequacy target before evaluating real prediction intervals. No historical retuning, promotion or embargo access.
+
+### 2026-12-05 — Full Ahero warning-week radar coverage census (RQ2/RQ4)
+- **Exact archive retrieval and independent point cross-check:** [six STAC rows grouped into three orbit passes](research/followup_20261128/ahero_warning_week_census/REPORT.md). Five are no-data across the 1.25 km bridge buffer and the sixth excludes the exact bridge sample. No valid local time series, flood onset, extent at the bridge, route passability or receipt can be inferred from catalog footprint alone.
