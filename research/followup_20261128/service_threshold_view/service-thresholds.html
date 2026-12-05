@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Minimum delivery is not full delivery</title>
+<style>
+:root{font:16px/1.52 system-ui,sans-serif;color:#142c33;background:#f6f7f3}*{box-sizing:border-box}
+body{margin:0}main{max-width:70rem;margin:auto;padding:clamp(.9rem,4vw,3rem)}
+header{background:#0d383d;color:white;padding:clamp(1rem,4vw,2.25rem);border-radius:1rem}
+.kicker{color:#aee4de;text-transform:uppercase;letter-spacing:.09em;font-size:.78rem;font-weight:700}
+h1{font-size:clamp(1.9rem,5vw,3.4rem);line-height:1.06;margin:.45rem 0}
+h2{font-size:1.3rem}h3{font-size:1.07rem;margin:0}
+.scope{border-inline-start:4px solid #317569;padding:.45rem .8rem}
+.controls,.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.8rem}
+.field,.card{min-width:0;border:1px solid #afc7c0;border-radius:.65rem;padding:1rem;background:white}
+label,output{display:block}label{font-weight:700}select,input{width:100%;margin-top:.5rem}
+select{background:#fff;color:#142c33;font:inherit;padding:.4rem}
+:focus-visible{outline:3px solid #175a91;outline-offset:2px}
+dl{display:grid;grid-template-columns:1fr auto;gap:.35rem .65rem;margin:.75rem 0 0}
+dt{overflow-wrap:anywhere}dd{margin:0;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:650}
+.joint{border-top:1px solid #b0c6bf;padding-top:.4rem}
+.bounds{color:#235b50;font-weight:650}.subtle{color:#425966}.law{font-variant-numeric:tabular-nums}
+details{margin-top:1.2rem}summary{cursor:pointer;font-weight:700}
+</style></head>
+<body><main>
+<header><div class="kicker">Disaster relief decision-support · RQ4 simulation</div>
+<h1>Minimum delivery is not full delivery</h1>
+<p>Compare three ways to route four crates. Each zone is assigned two crates. Both routes can carry two crates, and a route delivers its entire load or none of it.</p></header>
+<p class="scope"><strong>Fictional illustration, not a dispatch recommendation.</strong> Probabilities are assumptions, not measurements. A “met” service threshold means the selected number of crates arrived within the horizon.</p>
+<section aria-labelledby="inputs"><h2 id="inputs">Set the scenario</h2>
+<div class="controls">
+<div class="field"><label for="pair">Individual route success</label><select id="pair">
+<option value="0">Route A 80% · Route B 70%</option><option value="1">Route A 95% · Route B 95%</option>
+<option value="2">Route A 70% · Route B 60%</option><option value="3">Route A 95% · Route B 55%</option>
+</select></div>
+<div class="field"><label for="need">Crates each zone needs</label><select id="need">
+<option value="0">Zone 1: 1 · Zone 2: 1 (basic)</option><option value="1">Zone 1: 2 · Zone 2: 1 (mixed)</option>
+<option value="2">Zone 1: 2 · Zone 2: 2 (full)</option></select></div>
+<div class="field"><label for="joint">Chance both routes succeed</label><input type="range" step="1" id="joint" aria-describedby="allowed"><output for="joint" id="chosen"></output><small id="allowed"></small></div>
+</div><p id="law" class="law"></p></section>
+<section aria-labelledby="compare"><h2 id="compare">Compare plans</h2>
+<p>The bounds show what is possible without knowing how often the routes succeed together. The first three percentages in each card use the selected chance above.</p>
+<p id="volume" class="scope"></p>
+<div class="cards" id="cards"></div>
+</section>
+<details><summary>Model assumptions and limitations</summary>
+<p>Recipient labels are fixed before either route succeeds or fails. There are no retries, partial transit, redirects, or costs. Results do not measure real transport, humanitarian need, or relief effectiveness.</p>
+<p>If route A succeeds with probability p and route B with q, and both succeed with probability j, then all four joint-state probabilities must be nonnegative. This requires j to lie between max(0, p + q − 1) and min(p, q). Independence is not assumed. Total unmet volume is scored against the full two-crate allocation per zone, regardless of the selected service threshold.</p></details>
+<noscript><p>JavaScript is needed for interactive comparisons.</p></noscript>
+</main>
+<script>
+"use strict";
+const pairs = [[80,70],[95,95],[70,60],[95,55]], needs = [[1,1],[2,1],[2,2]];
+const get = id => document.getElementById(id), pair = get("pair"), need = get("need"), slider = get("joint");
+const origin = x => ["Route B serves Zone 1","Both routes serve both zones","Route A serves Zone 1"][x];
+function state(p,q,j,x,t) {
+  const amounts = [[0,0],[x,2-x],[2-x,x],[2,2]];
+  const mass = [100-p-q+j,p-j,q-j,j];
+  return amounts.reduce((acc,a,k) => {
+    const a1 = a[0] >= t[0], a2 = a[1] >= t[1];
+    return [acc[0]+a1*mass[k],acc[1]+a2*mass[k],acc[2]+(a1&&a2)*mass[k]];
+  },[0,0,0]);
+}
+function render() {
+  const [p,q]=pairs[+pair.value], j=+slider.value, t=needs[+need.value];
+  get("chosen").value = j+"%";
+  slider.setAttribute("aria-valuetext",j+" percent");
+  get("allowed").textContent = "Allowed range: "+slider.min+"–"+slider.max+"%";
+  get("law").textContent = "Neither: "+(100-p-q+j)+"% · A only: "+(p-j)+"% · B only: "+(q-j)+"% · Both: "+j+"%";
+  get("volume").textContent = "Expected total unmet volume: "+(4-(p+q)/50).toFixed(2)+" crates in every plan.";
+  get("cards").innerHTML = [0,1,2].map(x => {
+    const a=state(p,q,j,x,t), b=state(p,q,+slider.min,x,t)[2], c=state(p,q,+slider.max,x,t)[2];
+    return '<article class="card" data-plan="'+x+'"><h3>'+origin(x)+'</h3><dl>'+
+     '<dt>Zone 1 meets threshold</dt><dd data-zone="1">'+a[0]+'%</dd>'+
+     '<dt>Zone 2 meets threshold</dt><dd data-zone="2">'+a[1]+'%</dd>'+
+     '<dt class="joint">Both meet thresholds</dt><dd class="joint" data-both>'+a[2]+'%</dd>'+
+     '<dt class="bounds">Possible range for both</dt><dd class="bounds" data-range>'+Math.min(b,c)+'–'+Math.max(b,c)+'%</dd>'+
+     '</dl></article>';
+  }).join("");
+}
+function reset() {
+  const [p,q]=pairs[+pair.value];
+  slider.min=String(Math.max(0,p+q-100));slider.max=String(Math.min(p,q));
+  slider.value=slider.min;render();
+}
+pair.addEventListener("change",reset);need.addEventListener("change",render);
+slider.addEventListener("input",render);reset();
+</script></body></html>

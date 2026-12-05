@@ -645,3 +645,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Route correlation and service thresholds (RQ4)
 - **Implemented, tested, independently score-checked (fictional):** [report, exact replay, independent checker and 576 decisions](research/synthetic/service_threshold_routing/REPORT.md). At route marginals 0.80 and 0.70, the split raises the bounded chance of supplying both zones with at least one crate from 50–70% to 80–100%, while leaving total expected unmet stock at one crate. It is no better for both zones' full thresholds and trades off individual zone reliability under asymmetric requirements.
 - **Open:** integrate explicit basic/full indicators into a later review revision and use documented requirements before provisional operational scoring. No field outcome evidence and no change to the delivered review package, frozen Track A or FY2025 embargo.
+
+### 2026-12-05 — Add basic vs full delivery to offline prototype (RQ4)
+- **Implemented and browser-tested against an independently checked ledger:** [service-threshold explorer](research/followup_20261128/service_threshold_view/REPORT.md), 1,728 displayed rows across three screen widths; explicit per-zone and joint indicators and range of possible joint service. No online deployment or participant/field claims.
+- **Open:** bundle the module with a future versioned supervisor package if the scope is useful; retain the fictional badge and do not replace previously delivered archives in place.
