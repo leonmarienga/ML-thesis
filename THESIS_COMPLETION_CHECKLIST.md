@@ -673,3 +673,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — March Ahero Sentinel-1 flood-mask admission (RQ2/RQ4)
 - **Exact source and reproducible native clip:** [EODC catalog and three aligned rasters](research/followup_20261128/ahero_march_gfm/REPORT.md). A NEMA road-bridge river sampling coordinate is excluded (0/1/0), not valid dry. Separate witness 1.13 km away is flood-classified; nearest included classified pixel center 558.43 m away. Acquisition, processing and item creation clocks are preserved, not receipt.
 - **Open:** authenticated local road segment/vehicle access and any actual operational receipt; no inference of bridge inundation, passability, forecast accuracy, or relief effect. Keep delivered review archives fixed.
+
+### 2026-12-05 — Interval calibration under unequal episode multiplicity (RQ3)
+- **Implemented and independently checked (fictional):** [exact rational replay and independent CDF integration](research/synthetic/episode_interval_multiplicity/REPORT.md). In a matched 19-episode scenario the one-score-per-episode rule has 90% marginal coverage but 52.02% severe coverage; routine fourfold row duplication drops matched marginal coverage to 76.05%. Held prevalence shift lowers the episode method to 80.50%. All 27 rows preserved, no tuning on held data.
+- **Open:** use an independent episode frame and an explicit severe-case adequacy target before evaluating real prediction intervals. No historical retuning, promotion or embargo access.
