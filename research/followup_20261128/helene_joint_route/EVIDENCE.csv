@@ -1,0 +1,12 @@
+source,edition,scope,route,status,vehicle,limit_ft,quality
+sep29.html,2024-09-29,state-line crossing,I-40,closure_reported,unspecified,,indexed_primary_text
+sep29.html,2024-09-29,Unicoi TN MM 40,I-26,closure_reported,unspecified,,indexed_primary_text
+oct09.html,2024-10-09,state-line crossing,I-40,closure_reported,unspecified,,indexed_primary_text
+oct09.html,2024-10-09,Unicoi TN MM 40,I-26,closure_reported,unspecified,,indexed_primary_text
+oct11.html,2024-10-11,Cocke TN MM 440 eastbound,I-40,closure_reported,through traffic,,indexed_primary_text
+oct11.html,2024-10-11,Unicoi TN MM 40 eastbound,I-26,closure_reported,through traffic,,indexed_primary_text
+oct11.html,2024-10-11,via Virginia to NC,I-81 N then I-77 S,detour_advised,through traffic,,indexed_primary_text
+oct30.pdf,2024-10-30,Unicoi TN MM 39.0 to 40.2,I-26,restricted_open,wide load,12,indexed_map_reading
+oct30.pdf,2024-10-30,NC MM 3 both directions,I-40,closure_reported,unspecified,,indexed_map_reading
+nov01.html,2024-11-01,Unicoi TN MM 39 to 40,I-26,restricted_open,overweight or wide,10,indexed_primary_text
+nov01.html,2024-11-01,established detour,I-81 then I-77,detour_advised,overweight or over-dimension,,indexed_primary_text

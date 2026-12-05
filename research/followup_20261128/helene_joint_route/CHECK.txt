@@ -1,0 +1,8 @@
+2024-09-29 paired reported closures (reported scopes only)
+2024-10-09 paired reported closures (reported scopes only)
+2024-10-11 paired reported closures (reported scopes only)
+10 ft: not_ruled_out_by_width_alone -> not_ruled_out_by_width_alone
+11 ft: not_ruled_out_by_width_alone -> over_stated_limit
+12 ft: not_ruled_out_by_width_alone -> over_stated_limit
+13 ft: over_stated_limit -> over_stated_limit
+11 scoped records; zero end-to-end trips or verified first receipt

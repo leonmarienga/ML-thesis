@@ -700,3 +700,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Shared bridge versus separate detour failure dependence (RQ4)
 - **Implemented and independently checked:** [216 exact fictional allocation/network rows](research/synthetic/shared_bridge_redundancy/REPORT.md). The same 75%-reliable detour changes the probability of serving neither zone from 10.90% (shared plan) to 4.75% if independent, but to 11.50% if weak during bridge closure. Expected coverage alone misses this tradeoff.
 - **Open:** joint primary/detour route access and vehicle evidence; no assumption of independence from disjoint geometry and no operational effectiveness claim.
+
+### 2026-12-05 — Helene paired corridor disruption and evolving width rule (RQ2/RQ4)
+- **Indexed primary evidence and scoped replay:** [paired I-40/I-26 reports and I-81/I-77 detour advisories](research/followup_20261128/helene_joint_route/REPORT.md). Reports cover both obstructions during one episode; a later update reduced the stated I-26 width threshold from 12 to 10 ft and specified overweight exclusion.
+- **Open:** original source bytes, first-public clocks, travel-time/capacity and direct vehicle passage; no independent joint failure-frequency estimate.
