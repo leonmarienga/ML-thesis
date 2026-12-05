@@ -684,3 +684,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — 1992 cyclone funding types and EPA archival locator (RQ1/RQ3)
 - **Verified primary documents and exact reconciliation:** [four declarations in three episode groups](research/funding_rl/cyclone_1992_funding/REPORT.md). GAO's USD 558.894M sum is a scoped DoD/Corps cost estimate, not signed FEMA obligations. Guam's 75%/95% eligible public-assistance rule is distinct from 100% for a separate grant program. No comparable label admitted.
 - **New read-only locator:** NARA RG 412 EPA Region VII series 2328719, Box 14, “Mission assignments,” with separate vouchers and weekly cost series. 1993 regional archive contents/access or DR995 identity not verified. No external request or new costs.
+
+### 2026-12-05 — Target-free episode-link admission check (RQ1/RQ3)
+- **Implemented and cross-checked with a separate enumerator:** [screen, fixtures and results](research/funding_rl/episode_admission/REPORT.md). Six fixtures and 12 possible link configurations separate confirmed cross-split leakage, plausible leakage through off-frame aliases, and possible loss of distinct held-only episodes; five malformed inputs refused.
+- **Open:** authenticate a complete-enough prospective alias frame, chronology and comparable signed targets before a new evaluation. Authentic links were used with hypothetical roles, not to rescore historical cases or access embargoed outcomes.

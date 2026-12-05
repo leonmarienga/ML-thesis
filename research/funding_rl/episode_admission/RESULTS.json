@@ -1,0 +1,69 @@
+[
+  {
+    "conditional_held_group_range": [
+      2,
+      2
+    ],
+    "id": "andrew_in_two_splits",
+    "status_by_held": {
+      "DR-956-LA": "reject_confirmed_overlap",
+      "DR-957-GU": "no_overlap_within_manifest",
+      "DR-961-HI": "no_overlap_within_manifest"
+    }
+  },
+  {
+    "conditional_held_group_range": [
+      1,
+      1
+    ],
+    "id": "winter_storm_with_out_of_frame_candidate",
+    "status_by_held": {
+      "DR-4898-TN": "no_overlap_within_manifest",
+      "DR-4899-MS": "no_overlap_within_manifest",
+      "DR-4900-LA": "no_overlap_within_manifest"
+    }
+  },
+  {
+    "conditional_held_group_range": [
+      1,
+      1
+    ],
+    "id": "outside_bridge_one_pending",
+    "status_by_held": {
+      "H": "quarantine_possible_overlap",
+      "V": "no_overlap_within_manifest"
+    }
+  },
+  {
+    "conditional_held_group_range": [
+      0,
+      0
+    ],
+    "id": "outside_bridge_two_pending",
+    "status_by_held": {
+      "H": "quarantine_possible_overlap"
+    }
+  },
+  {
+    "conditional_held_group_range": [
+      1,
+      2
+    ],
+    "id": "held_only_pending_merge",
+    "status_by_held": {
+      "H1": "no_overlap_within_manifest",
+      "H2": "no_overlap_within_manifest"
+    }
+  },
+  {
+    "conditional_held_group_range": [
+      1,
+      1
+    ],
+    "id": "calibration_overlap",
+    "status_by_held": {
+      "H": "reject_confirmed_overlap",
+      "V": "no_overlap_within_manifest"
+    }
+  }
+]

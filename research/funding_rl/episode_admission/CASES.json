@@ -1,0 +1,8 @@
+[
+  {"id":"andrew_in_two_splits","basis":"authentic_link_hypothetical_roles","roles":{"DR-955-FL":"fit","DR-956-LA":"held","DR-961-HI":"held","DR-957-GU":"held"},"confirmed":[["DR-955-FL","DR-956-LA"]],"possible":[]},
+  {"id":"winter_storm_with_out_of_frame_candidate","basis":"authentic_links_hypothetical_roles","roles":{"DR-4898-TN":"held","DR-4899-MS":"held","DR-4900-LA":"held","DR-4908-SC":"outside"},"confirmed":[["DR-4898-TN","DR-4899-MS"],["DR-4898-TN","DR-4900-LA"]],"possible":[["DR-4898-TN","DR-4908-SC"]]},
+  {"id":"outside_bridge_one_pending","basis":"fictional","roles":{"T":"fit","H":"held","X":"outside","V":"held"},"confirmed":[["T","X"]],"possible":[["X","H"]]},
+  {"id":"outside_bridge_two_pending","basis":"fictional","roles":{"T":"fit","H":"held","X":"outside"},"confirmed":[],"possible":[["T","X"],["X","H"]]},
+  {"id":"held_only_pending_merge","basis":"fictional","roles":{"T":"fit","H1":"held","H2":"held","X":"outside"},"confirmed":[["H1","X"]],"possible":[["X","H2"]]},
+  {"id":"calibration_overlap","basis":"fictional","roles":{"C":"calibration","H":"held","V":"held"},"confirmed":[["C","H"]],"possible":[]}
+]
