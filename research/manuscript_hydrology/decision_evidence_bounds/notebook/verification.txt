@@ -1,0 +1,8 @@
+PASS: in-process Jupyter executed 7 code cells without error.
+PASS: in-process Jupyter executed 7 code cells without error.
+PASS: 7 standard-library cells match Jupyter counts and stdout.
+cb0e688331e81bc1e27c052492315f50c1296875aa8d2000a049418a2d6e86b4  Appendix_S.ipynb
+719cb015440062a9013ae557c46e303fcb11e9436518d9374c88e82074fc020e  Appendix_S.executed.ipynb
+afb396db0e24c2ac1f95f67c498383d85e2741447bd115f89006e97fc0c6c2ab  manifest.json
+PASS: Jupyter runs byte-identical; missing, mutated or extra staged evidence refused.
+PASS: 14 preserved numeric anchors across all 5 manuscript rows.
