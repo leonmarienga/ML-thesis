@@ -1,0 +1,6 @@
+PASS: in-process Jupyter executed 7 code cells without error.
+PASS: 7 standard-library cells match Jupyter counts and stdout.
+PASS: altered, missing and extra staged files refused.
+a599fc5ec8b82e123e994a3d2c2932c2bc943dbdadc0b2f0bc3adf10b92d19e4  Appendix_U.ipynb
+d884ab416451bea6c08c4584ecfdf66f55af64e8a9e1c429917cf785ce886d72  Appendix_U.executed.ipynb
+545422e72a15f28c3debff218bccc77fd342cc57c7b99fa12fbef4864ab38143  MANIFEST.tsv

@@ -712,3 +712,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Editable and fixed-layout joint route revision
 - **Rendered and checked:** [61-page A4 PDF and Word proof](research/manuscript_hydrology/route_study_revision/formatted/REPORT.md). 32 native tables, 11 figures, 132 editable math objects, 31 internal links, six new evidence targets, readable Table U1 on page 61.
 - **Open:** execute Appendix U notebook and verify a separate portable release before delivery. Formal submission, institutional study and independent data gates remain unchanged.
+
+### 2026-12-05 — Appendix U independent evidence replay
+- **Executed and independently checked in a clean copy:** [seven-cell Jupyter replay and 21 exact inputs](research/manuscript_hydrology/route_study_revision/notebook/README.md). Matched twice in-process and under the standard library, refused changed/missing/extra inputs, traced all six manuscript rows.
+- **Open:** add the rendered edition, notebook and exact evidence to a separate archive and verify a clean extraction. No physical reprocessing, model retraining, authorized held outcomes, or human data in this check.
