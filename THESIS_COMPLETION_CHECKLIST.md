@@ -661,3 +661,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Word and PDF of geographic support / service thresholds
 - **Rendered and reviewed (supervisor candidate):** [60-page A4 PDF and editable Word build validation](research/manuscript_hydrology/source_scope_review/formatted/REPORT.md); 31 native tables, 11 figures, 121 Word math objects, 30 checked internal links and 23 checked Q–T evidence destinations. Local exact output hashes in FORMAT.json.
 - **Open:** portable combined archive including executed evidence verification and offline demo; independent clean extraction and manifest verification before delivery. No institutional submission or formal approval.
+
+### 2026-12-05 — Appendix T portable reproduction
+- **Executed in two clean Jupyter runs and matched by stdlib replay:** [notebook and exact 16-file manifest](research/manuscript_hydrology/source_scope_review/notebook/README.md). Twelve date/scope rows and 576 simulated dispatch rows replayed; archived eight-seed swath medians recomputed without refitting; funding and browser receipts inspected; nine Table T1 result anchors verified. Edited, missing and extra files rejected.
+- **Open:** combined review package including the new notebook and offline demo, with final clean archive extraction. This is not full model retraining, a live browser rerun, or independent outcomes.

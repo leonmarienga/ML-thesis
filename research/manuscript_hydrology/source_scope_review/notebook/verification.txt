@@ -1,0 +1,10 @@
+PASS: in-process Jupyter executed 7 code cells without error.
+PASS: 7 standard-library cells match Jupyter counts and stdout.
+PASS: in-process Jupyter executed 7 code cells without error.
+
+Both isolated Jupyter runs produced identical notebook bytes.
+Changed, absent and extra staged evidence each refused before scoring.
+2d8b5e148536663e98bef96ad0776ad4b1bd5b595ef0fea9b663d53e4b4bd316  Appendix_T.executed.ipynb
+9e20b508ad8a39a3a3f4d522f340103db9fd301f44c184062e188a7898386375  Appendix_T.ipynb
+6559117f25c5be6b47171aff65930ce82b9455f0f502b0d6fd5c66085b57aacc  MANIFEST.tsv
+PASS: nine result anchors across four exact Table T1 rows, plus funding and browser scope.
