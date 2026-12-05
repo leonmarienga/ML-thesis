@@ -657,3 +657,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Manuscript source revision: geographic scope and service thresholds
 - **Drafted, integrated, structurally verified and browser-tested:** [six-chapter additive revision](research/manuscript_hydrology/source_scope_review/REPORT.md), §§3.18/4.18/5.11, Chapter 6 conclusion addendum, Appendix T/Table T1. 462 prior blocks preserved, 31 total tables, 11 figures, 121 MathML nodes; exact evidence links for RQ1–RQ4 and no new outcome claims.
 - **Open:** render this version in Word/PDF, bundle and clean-run the portable evidence; previous delivered 56-page review edition remains unchanged. Formal submission and prospective study retain institutional gates.
+
+### 2026-12-05 — Word and PDF of geographic support / service thresholds
+- **Rendered and reviewed (supervisor candidate):** [60-page A4 PDF and editable Word build validation](research/manuscript_hydrology/source_scope_review/formatted/REPORT.md); 31 native tables, 11 figures, 121 Word math objects, 30 checked internal links and 23 checked Q–T evidence destinations. Local exact output hashes in FORMAT.json.
+- **Open:** portable combined archive including executed evidence verification and offline demo; independent clean extraction and manifest verification before delivery. No institutional submission or formal approval.

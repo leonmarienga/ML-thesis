@@ -1,0 +1,14 @@
+# Geographic Support and Service Thresholds: editable Word and A4 PDF
+
+This separately versioned supervisor-review candidate renders the [integrated six-chapter source plus Appendices S and T](../REPORT.md). It is not a new institutional submission, approved template, or replacement for the previously delivered review ZIP. No independent funding gain, human-participant comparison, measured humanitarian benefit or FY2025 outcome access is implied.
+
+- The 60-page PDF and editable Word retain 31 native tables, 11 figures, 121 Word math objects (20 display), all six chapters and the full set of 20 appendices. All 30 internal links resolve to their headings in the PDF; the 23 external Q–T evidence destinations were checked. Appendix Tables P1–T1 reside on pp. 56–60, respectively.
+- Each page was rasterized and visually checked as a contact sheet and updated Tables S1 and T1 were reviewed at reading scale. The first proof exposed a short continuation page due to an unnecessary break before Appendix M. Removing only that break brought the final count to 60; the first 51 pages were raster-identical, and the reflowed final pages were reviewed. All pages have on-page text bounds.
+- The accepted local Word and PDF byte hashes appear in [FORMAT.json](FORMAT.json). [BUILD.json](BUILD.json) and [VISUAL.json](VISUAL.json) record the construction and rendering checks. The editable file is a review edition, not an assertion of compliance with university front matter.
+
+## Rebuild
+
+1. Obtain exact [Appendix T Markdown and figures](../REPORT.md). Use `python adapt.py R_FORMAT/build_word.py build_word.py`, with the sealed prior builder in [R_FORMAT](../../transfer_boundary/formatted/), then `python build_word.py FIGURE_STAGE revised.md resources.json unanchored.docx`.
+2. Use the [existing heading-anchor repair](../../consolidated/navigation/repair_heading_anchors.py) on `unanchored.docx` to produce `Thesis_Geographic_Support_And_Service_Thresholds.docx`. Render to PDF with the bundled LibreOfficeDev headless `writer_pdf_Export`.
+3. Execute `python verify_format.py WORD PDF Q_MANIFEST R_MANIFEST S_MANIFEST ../EVIDENCE.tsv`; use the Q manifest from the previous formatting directory, R from `transfer_boundary/evidence.json`, S from `decision_evidence_bounds/evidence.json`. Run `python visual_check.py PDF VISUAL_DIR` and inspect the rendered sheets. Dependencies as in the prior render: Python with python-docx, PyMuPDF and Pillow; Pandoc 3.1.11.1; Inkscape 1.4; LibreOfficeDev 26.8. Other tool versions may change rendering and bytes and require new content/layout checks.
+4. Before delivering this version, build and validate a separate portable supervisor-review bundle with the new evidence, executed notebooks and offline demo. This commit versions the build/check source and exact receipts, not the large binary files.
