@@ -1,0 +1,2 @@
+PASS: eight exact local captures, nine GAO/House numeric or category anchors, declaration and letter checks, ten evidence classes, two calendar horizons, zero eligible labels.
+Clean copy matched and one-byte GAO mutation refused before output.

@@ -1,0 +1,11 @@
+evidence	scope	category	declared_currency	missing_for_target	status
+Northridge-1008-1994-amendment	one_declaration	reimbursement_share	none	denominator; posted signed actions; dated coverage	metadata
+Northridge-1008-1995-amendment	one_declaration	notice_revision	none	posted signed actions; dated coverage	metadata
+Missouri-995-state-and-register	one_declaration	declaration_metadata	none	posted signed actions; dated coverage	metadata
+USGS-002	one_assignment	deliverable_identifier	none	authorization and postings; net amount; complete agency roster	locator
+GAO-RCED-96-113-intro	multi_year_declarations	aggregate_obligation	constant_1995_USD	signed rows; exact cohort target; vintages; original nominal costs	noncomparable
+GAO-RCED-96-113-Northridge	one_episode	public_assistance_estimate	constant_1995_USD	not same measure; signed ledger; complete agency coverage	noncomparable
+Presidential-request-Northridge	one_episode	supplemental_request	unspecified_basis	request not obligation; signed ledger; same horizon	noncomparable
+Presidential-Midwest-funding	multistate_episode	emergency_funding_total	unspecified_basis	not one declaration or single program; signed ledger	noncomparable
+House-104-861-IG-summary	pre_FY1994_open_assignments	payment_set_aside	unspecified_basis	open stock not increment; exact declarations; signed ledger	noncomparable
+GAO-RCED-95-125-flood	multistate_episode	economic_damage_estimate	unspecified_basis	not FEMA obligations; exact declaration and ledger	noncomparable
