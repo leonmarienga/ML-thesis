@@ -669,3 +669,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Portable 60-page supervisor-review archive
 - **Assembled, clean-extracted, reproduced and privately saved:** [Archive receipt and verification](research/manuscript_hydrology/source_scope_review/release/REPORT.md): 254 member checks, two seven-cell Jupyter runs and matching stdlib, four identical source rebuilds, 30 navigable HTML links, six offline demos (two newly tested). Binary SHA-256 eb1b7ed65158c85c207b9d31f4c3eab1afa2582c833b44f1939316734e358b12. Previous releases unchanged.
 - **Open:** user review and institutional template/declarations/supervisor approval; participant study remains gated. Independent comparable funding and field validation are not provided by this archive.
+
+### 2026-12-05 — March Ahero Sentinel-1 flood-mask admission (RQ2/RQ4)
+- **Exact source and reproducible native clip:** [EODC catalog and three aligned rasters](research/followup_20261128/ahero_march_gfm/REPORT.md). A NEMA road-bridge river sampling coordinate is excluded (0/1/0), not valid dry. Separate witness 1.13 km away is flood-classified; nearest included classified pixel center 558.43 m away. Acquisition, processing and item creation clocks are preserved, not receipt.
+- **Open:** authenticated local road segment/vehicle access and any actual operational receipt; no inference of bridge inundation, passability, forecast accuracy, or relief effect. Keep delivered review archives fixed.

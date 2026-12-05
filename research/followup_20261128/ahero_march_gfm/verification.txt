@@ -1,0 +1,5 @@
+Full source rasters aligned at 15000 by 15000, 20 m, WGS84-based African Equi7; clips checked sample-for-sample.
+Independent GDAL location command, from complete rasters (flood/exclusion/reference):
+34.920925 -0.172314	0,1,0
+34.92719852060074 -0.1643143905329018	1,0,0
+Isolated native-clip replay matched exact JSON and altered exclusion mask was rejected.
