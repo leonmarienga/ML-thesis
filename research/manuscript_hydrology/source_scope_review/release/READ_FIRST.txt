@@ -1,0 +1,46 @@
+GEOGRAPHIC SUPPORT AND SERVICE THRESHOLDS
+Leon Marienga | 5 December 2026 | Supervisor review candidate, not university filing
+
+Start with Thesis_Geographic_Support_And_Service_Thresholds.pdf (60 A4 pages).
+Use the matching editable Word file for comments, or open reading-copy.html in a
+browser without internet. All three versions cover six chapters and Appendices A–T.
+Figures are embedded. External citations require network access.
+Manuscript_Source.md is the exact research source before format-only changes.
+
+Read Chapter 4 for model and physical results, then pp. 59–60 for Tables S1 and T1.
+The 830/912 (91.01%) Track A result is an outcome-conditioned historical
+reconstruction, not prospective classification. All 143 reserved FY2025 outcomes
+remain embargoed. No new independently comparable FEMA funding result or human
+effect was established. Simulated service is not observed relief delivery.
+
+OFFLINE DEMOS
+viewer-service-thresholds.html: compare basic, mixed and full deliveries by zone.
+viewer-joint-reserve.html: compare stock placement under dependent surges.
+viewer-route-dependence.html, viewer-i40.html, viewer-joplin-evidence.html and
+prototype-rq5.html: previous decision and evidence demonstrations, carried intact.
+Open the HTML files directly after full extraction; do not open them inside the ZIP.
+
+REPRODUCTION
+From the extracted folder:
+  sha256sum -c SHA256SUMS
+  python -B -I -S replay-portable.py
+
+That replay compares the four S/T manuscript builds (generator and independent patch),
+the two notebook standard-library replays and their manuscript mapping. To rerun
+the seven cells in either notebook, use Python 3.12 with nbformat 5.11.1 and
+ipykernel 6.30.1 and execute.py in the corresponding appendix-s/notebook or
+appendix-t/notebook folder. Re-execution overwrites the existing executed copy;
+work in a scratch copy if you want to retain package checksums.
+Optional browser checks are in demo-checks/README.txt.
+
+Earlier archived evidence still has its own scope. Appendix Q:
+  python -I -S appendix-q/replay.py standard appendix-q/appendix_q.executed.ipynb appendix-q
+Appendix R:
+  python -I -B appendix-r/integrate.py appendix-r/parent.md appendix-r/stage Appendix_R_Replayed.md
+  cmp Appendix_R_Replayed.md appendix-s/parent.md
+Appendix P:
+  python -I -S appendix-p/replay.py standard appendix-p/appendix_p.ipynb appendix-p
+See Appendix_L_Replay.zip, notebook/, process-replay/, and appendix-r/runoff-transfer/
+and appendix-r/tabletop-replay/ for earlier bounded replays. They are not a
+complete model retraining or operational deployment. The prototype uses fictional
+inputs and does not substitute for a reviewed study with real participants.

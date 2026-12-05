@@ -1,0 +1,6 @@
+Optional: Node, Playwright Core and Chromium are required for these tests, not for using the demos.
+From the extracted root, set CHROMIUM_PATH and (if needed) PLAYWRIGHT_MODULE, then run:
+  node demo-checks/check-reading-copy.cjs "$PWD/reading-copy.html"
+  node demo-checks/check-reserve.cjs "$PWD/viewer-joint-reserve.html" "$PWD/appendix-s/notebook/stage/research/synthetic/joint_reserve"
+  node demo-checks/check-thresholds.cjs "$PWD/viewer-service-thresholds.html" "$PWD/appendix-t/notebook/stage/research/synthetic/service_threshold_routing/results.csv"
+These check the offline Chromium rendering, controls and fictional ledgers, not field usability or accessibility conformance.

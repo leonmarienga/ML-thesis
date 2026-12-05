@@ -665,3 +665,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Appendix T portable reproduction
 - **Executed in two clean Jupyter runs and matched by stdlib replay:** [notebook and exact 16-file manifest](research/manuscript_hydrology/source_scope_review/notebook/README.md). Twelve date/scope rows and 576 simulated dispatch rows replayed; archived eight-seed swath medians recomputed without refitting; funding and browser receipts inspected; nine Table T1 result anchors verified. Edited, missing and extra files rejected.
 - **Open:** combined review package including the new notebook and offline demo, with final clean archive extraction. This is not full model retraining, a live browser rerun, or independent outcomes.
+
+### 2026-12-05 — Portable 60-page supervisor-review archive
+- **Assembled, clean-extracted, reproduced and privately saved:** [Archive receipt and verification](research/manuscript_hydrology/source_scope_review/release/REPORT.md): 254 member checks, two seven-cell Jupyter runs and matching stdlib, four identical source rebuilds, 30 navigable HTML links, six offline demos (two newly tested). Binary SHA-256 eb1b7ed65158c85c207b9d31f4c3eab1afa2582c833b44f1939316734e358b12. Previous releases unchanged.
+- **Open:** user review and institutional template/declarations/supervisor approval; participant study remains gated. Independent comparable funding and field validation are not provided by this archive.

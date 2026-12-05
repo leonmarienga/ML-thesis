@@ -1,0 +1,18 @@
+# Geographic support and service thresholds: verified portable review archive
+
+The [60-page A4 PDF and editable Word](../formatted/REPORT.md) are bundled with a matching six-chapter offline illustrated reader, source Markdown and six demonstration pages. The old four demos are unchanged; two additions cover joint reserve placement and minimum/full delivery under shared route failure. Appendices S and T include executed notebooks, exact input rosters and source-reconstruction scripts. This is a review candidate, not a filing, report of supervisor acceptance or operational deployment.
+
+[Archive receipt](ARCHIVE.json): **11,591,571 bytes**, SHA-256 `eb1b7ed65158c85c207b9d31f4c3eab1afa2582c833b44f1939316734e358b12`. Two builds were byte-identical. A fresh extraction checked all 254 listed digests over 255 members. 168 carried members retained exact prior bytes, with the new reader, source, review checklist and formatted pair replacing their presentation slots in the new archive only. The saved private copy was retrieved and its digest verified against the build. No previous archive was changed.
+
+## Rehearsed from a clean extraction
+
+- Actual S/T in-process Jupyter execution passed seven cells each and preserved the archived notebook bytes. Their standard-library replays and four patch/generator manuscript builds matched exactly. Scope is bounded archival evidence and synthetic fixtures; no live NWS/FEMA acquisition, full model retraining, or participant/operational claim.
+- The assembled HTML reader decoded all 11 figures, rendered 31 tables and 121 MathML nodes, and resolved 30 internal links with working Appendix T keyboard navigation at 1180/390/320 CSS pixels. Browser rehearse verified 189 reserve viewer states (2,835 placements) and 1,728 threshold-view rows. No viewport overflow, external requests or page errors in the three tests. The older four demos were carried, not rerun in this packaging pass.
+- A changed staged guide was refused before a ZIP was created. Frozen historical Track A remains 830/912 (91.01%) with its four outcome-conditioned rules, and all 143 reserved FY2025 outcomes remain unopened.
+
+## Rebuild
+
+1. Use the exact [56-page previous archive](../../transfer_boundary/release/REPORT.md) (SHA-256 `41f04effdc38e57f67c1e6b8264ebd342ff35117d347695e412d47e39cdfdfa5`), plus the accepted [Word and PDF files](../formatted/FORMAT.json). A rebuild under a different renderer needs subsequent format verification/versioning.
+2. Rebuild the [integrated source](../REPORT.md). With the same eleven [figure pins](../../transfer_boundary/resources.json), run `python -B -I -S build_release_html.py revised.md FIGURE_STAGE resources.json reading-copy.html` and compare [HTML_BUILD.json](HTML_BUILD.json).
+3. Stage the exact [addition roster](ADDITIONS_SHA256SUMS) including S/T source replays, notebooks and stages from the documented commits, this version's [read-first guide](READ_FIRST.txt), [portable replay driver](replay-portable.py), the two exact checked demo artifacts, and the checklist at the notebook checkpoint `00675127ca97e4d7049cb504bc0ca4c4f092d7f6`. The S parent is the previous archive's original `Manuscript_Source.md`; the T parent is S's revised source. Root format receipt is the unchanged new formatted receipt. Run `python -B -I -S package_review.py OLD_ZIP STAGE DOCX PDF NEW_ZIP`.
+4. On a clean extraction, follow the guide to validate all digests and reproduce the notebook and HTML checks. Formal submission still requires the current university template and registered identity details, supervisor approval and applicable declarations. Research involving participants requires institutional approval.
