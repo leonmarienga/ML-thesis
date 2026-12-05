@@ -1,0 +1,29 @@
+{
+  "images": 11,
+  "new_external_targets": 6,
+  "office_math": 132,
+  "pages": 61,
+  "pdf_goto_links": 31,
+  "pdf_sha256": "d99849767ed3f98f5d324eacbd35dd6c3d17e5fbbc3a052f323e3509b91ae002",
+  "section_pages": [
+    [
+      "3.19 Joint route failure, episode aliases and the tabletop comparison",
+      18
+    ],
+    [
+      "4.19 Paired transport notices, conditional detour value and validation gates",
+      30
+    ],
+    [
+      "5.12 Separate failure mechanisms from route geometry and implementation readiness",
+      34
+    ],
+    [
+      "Appendix U Joint route disruption and validation boundaries",
+      61
+    ]
+  ],
+  "tables": 32,
+  "word_internal_links": 31,
+  "word_sha256": "7911db6a0994b51e23af96e17577e57dd500d9a0184627daad9dbf4a4e9b9ce9"
+}

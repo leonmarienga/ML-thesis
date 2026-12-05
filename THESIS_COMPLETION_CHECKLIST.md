@@ -708,3 +708,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Manuscript revision on joint route failure and study boundaries
 - **Integrated, independently reconstructed and structurally checked:** [six-chapter source revision](research/manuscript_hydrology/route_study_revision/REPORT.md), §§3.19/4.19/5.12, conclusion and Appendix U/Table U1. Both builds matched exactly; all 475 earlier source blocks retained and adjusted evidence rejected.
 - **Open:** produce and check the revised Word/PDF and portable reproduction if staging a further edition. The delivered 60-page supervisor-review package remains unchanged; no new academic clearance.
+
+### 2026-12-05 — Editable and fixed-layout joint route revision
+- **Rendered and checked:** [61-page A4 PDF and Word proof](research/manuscript_hydrology/route_study_revision/formatted/REPORT.md). 32 native tables, 11 figures, 132 editable math objects, 31 internal links, six new evidence targets, readable Table U1 on page 61.
+- **Open:** execute Appendix U notebook and verify a separate portable release before delivery. Formal submission, institutional study and independent data gates remain unchanged.
