@@ -1,0 +1,62 @@
+059 
+NOUS43 KPAH 152158
+PNSPAH
+KYZ001-002-006-008-011-013-016-020-021-161000-
+
+Public Information Statement
+National Weather Service Paducah, KY
+358 PM CST Wed Dec 15 2021
+
+...NWS DAMAGE SURVEY FOR 12/10/2021 LONG TRACK TORNADO EVENT...
+
+.OVERVIEW...
+
+After several days of extensive surveying, the National Weather
+Service in Paducah, KY has determined the following in western
+Kentucky from Fulton County to Muhlenberg County:
+
+.lONG TRACK TORNADO ACROSS WESTERN KENTUCKY...
+
+Rating:                 EF-4
+Estimated peak wind:    190 mph
+Path length /Statute/:  128 miles
+Path width /Maximum/:   1 mile or more
+Fatalities:             Total Unknown
+Injuries:               Total Unknown
+
+Start date:             December 10, 2021 
+Start time:             8:56 PM CST
+Start location:         5.5 miles southwest of Cayce, KY on the
+                        KY/TN line (Note: This tornado may extend
+                        back into northwest TN, but that is still
+                        being analyzed at this time.)
+
+End date:               December 10, 2021
+End time:               11:10 PM CST 
+End location:           7.5 miles northeast of Bremen, KY (Note:
+                        This tornado continued beyond the end point
+                        mentioned here, into the NWS Louisville
+                        area.)
+
+SURVEY_SUMMARY: Massive impacts along most of the tornado track.
+Worst damage found in the following locations: Cayce, Mayfield,
+north of Benton, south of Princeton, Dawson Springs, Barnsley, 
+Bremen, and possibly others. Additional details to follow as they 
+become available.
+
+EF Scale: The Enhanced Fujita Scale Classifies Tornadoes into the
+following categories.
+
+EF0...Weak......65 to 85 mph
+EF1...Weak......86 to 110 mph
+EF2...Strong....111 to 135 mph
+EF3...Strong....136 to 165 mph
+EF4...Violent...166 To 200 mph
+EF5...Violent...>200 mph
+
+NOTE:
+The information in this statement is PRELIMINARY and subject to
+change pending final review of the event and publication in
+NWS Storm Data. 
+
+$$

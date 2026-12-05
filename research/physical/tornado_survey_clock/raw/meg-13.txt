@@ -1,0 +1,71 @@
+987 
+NOUS44 KMEG 132208
+PNSMEG
+ARZ028-036-TNZ048>050-088-089-141015-
+
+Public Information Statement
+National Weather Service Memphis TN
+408 PM CST Mon Dec 13 2021
+
+...Preliminary NWS Damage Survey for 12/10/21 Tornado Event- West
+Tennessee Portion- Update 1...
+
+.OVERVIEW...
+
+A severe thunderstorm produced a long-track tornado that caused 
+damage from Newbern, TN to Paris Landing, TN and eventually 
+crossed the Tennessee River. 
+
+.Tornado in #1 Newbern to Paris Landing...
+
+Rating: EF-3
+Estimated Peak Wind: 160 mph
+Path Length /Statute/: 71.6 miles
+Path Width /Maximum/: 1038 yards 
+Fatalities: 0 
+Injuries: 5
+
+Start Date: Dec 10 2021
+Start Time: 1032 PM CST
+Start Location: SW Newbern 
+Start Lat/Lon: 36.12 / -89.26
+
+End Date: Dec 10 2021
+End Time: 1148 PM CST 
+End Location: Paris Landing 
+End Lat/Lon: 36.50 / -88.07
+
+SURVEY SUMMARY: 
+
+The first observed damage was a few miles southwest of Newbern, 
+TN near Washington Street. The tornado moved northeast, uprooting 
+and snapping numerous trees along its path. Several homes had 
+significant roof damage. The tornado initially produced EF-1 
+damage but while progressing northeast, it continued to strengthen
+as it approached Dresden, TN. Several buildings and homes in 
+downtown Dresden suffered significant damage or were completely 
+destroyed. The tornado slightly weakened and moved northeast 
+toward Paris Landing and eventually crossed the Tennessee River 
+into Stewart County in Middle Tennessee.
+
+
+&&
+
+
+EF Scale: The Enhanced Fujita Scale classifies tornadoes into the
+following categories:
+
+EF0...Weak......65 to 85 mph
+EF1...Weak......86 to 110 mph
+EF2...Strong. ..111 to 135 mph
+EF3...Strong....136 to 165 mph
+EF4...Violent...166 to 200 mph
+EF5...Violent...> 200 mph
+
+NOTE: Information in this statement is preliminary and subject to
+change pending final review of the event and publication in NWS
+Storm Data.
+
+$$
+
+SB/MW

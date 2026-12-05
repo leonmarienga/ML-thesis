@@ -1,0 +1,13 @@
+product	issue_utc	dat_id	miles	support	cutoff_utc	issued_by_cutoff	dat_present	dat_miles	recipient_availability
+meg-13	2021-12-13T22:08:00+00:00	1293083	71.6	segment	2021-12-12	0	no		unknown
+meg-13	2021-12-13T22:08:00+00:00	1293083	71.6	segment	2021-12-17	1	no		unknown
+meg-13	2021-12-13T22:08:00+00:00	1293083	71.6	segment	2022-01-01	1	yes	122.9058	unknown
+pah-15	2021-12-15T21:58:00+00:00	1290283	128	segment	2021-12-12	0	no		unknown
+pah-15	2021-12-15T21:58:00+00:00	1290283	128	segment	2021-12-17	1	yes	165.6503	unknown
+pah-15	2021-12-15T21:58:00+00:00	1290283	128	segment	2022-01-01	1	yes	165.5963	unknown
+meg-16	2021-12-16T22:02:00+00:00	1326700	80.3	support equivalence unverified	2021-12-12	0	no		unknown
+meg-16	2021-12-16T22:02:00+00:00	1326700	80.3	support equivalence unverified	2021-12-17	1	no		unknown
+meg-16	2021-12-16T22:02:00+00:00	1326700	80.3	support equivalence unverified	2022-01-01	1	yes	81.2371	unknown
+ohx-28	2021-12-28T15:40:00+00:00	1293083	122.9	named endpoints align	2021-12-12	0	no		unknown
+ohx-28	2021-12-28T15:40:00+00:00	1293083	122.9	named endpoints align	2021-12-17	0	no		unknown
+ohx-28	2021-12-28T15:40:00+00:00	1293083	122.9	named endpoints align	2022-01-01	1	yes	122.9058	unknown

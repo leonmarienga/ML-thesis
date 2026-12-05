@@ -649,3 +649,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Add basic vs full delivery to offline prototype (RQ4)
 - **Implemented and browser-tested against an independently checked ledger:** [service-threshold explorer](research/followup_20261128/service_threshold_view/REPORT.md), 1,728 displayed rows across three screen widths; explicit per-zone and joint indicators and range of possible joint service. No online deployment or participant/field claims.
 - **Open:** bundle the module with a future versioned supervisor package if the scope is useful; retain the fictional badge and do not replace previously delivered archives in place.
+
+### 2026-12-05 — Exact tornado survey issue dates and geography (RQ2)
+- **Documentary evidence verified with replay:** [four archived NWS issuances](research/physical/tornado_survey_clock/REPORT.md) give twelve source/cutoff comparisons against three prior DAT IDs. Newbern and Craighead statements predate the December 17 cutoff even though their DAT IDs are not returned at that midnight; Paducah's 128 miles describes only part of the long western Kentucky path.
+- **Blocked for strict decision-time modelling:** first-public data access, receipt, and geometry-equivalent comparisons not established. No independent outbreak, fitting, or funding improvement.
