@@ -692,3 +692,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — RQ5 synthetic tabletop advice boundary
 - **Implemented and tested in memory:** [gateway, common-score integration and isolated replay](research/followup_20261128/rq5_advice_boundary/REPORT.md). Across 56 arm, submission, clock and endpoint combinations, only the hybrid review could receive advice, with identical permitted review time and score semantics. Timeout remained unscored; an infeasible submitted plan scored zero separately.
 - **Open:** server-side authenticated context/clock and atomic state, full app network/cache and privacy tests, independent AI-only parity, fixed study protocol and institutional approval. This is not a live or approved participant workflow.
+
+### 2026-12-05 — RQ5 fictional tabletop application boundary
+- **Implemented and tested in-process at the request/response layer:** [WSGI application slice and replay](research/followup_20261128/rq5_app_boundary/REPORT.md). Thirteen rejected requests, matched permitted arm phases and scores, no-store response headers and one accepted final out of 16 concurrent same-process attempts.
+- **Open:** bind actual trusted sessions/assignment and transactional storage, connect frontend, verify real browser and privacy behavior, test separate AI-only rollout, and obtain institutional approval. Not a deployment or a human study.
