@@ -1,0 +1,14 @@
+file	url
+dat_service.json	https://services.dat.noaa.gov/arcgis/rest/services/nws_damageassessmenttoolkit/DamageViewer/FeatureServer?f=pjson
+file	url
+notice_2020.pdf	https://www.weather.gov/media/notification/pdf2/scn20-107dat.pdf
+file	url
+notice_2022.pdf	https://www.weather.gov/media/notification/pdf2/scn22-84_damage_assessment_toolkit.pdf
+file	url
+lmk.html	https://www.weather.gov/lmk/December112021Tornadoes
+file	url
+faq.html	https://www.ncei.noaa.gov/access/storm-events-database/faq
+lines_metadata.json	https://services.dat.noaa.gov/arcgis/rest/services/nws_damageassessmenttoolkit/DamageViewer/FeatureServer/1?f=pjson
+assessment.pdf	https://www.weather.gov/media/publications/assessments/NWS_Joint_Regional_Service_Assessment_Dec_10-11_2021.pdf
+meg.html	https://www.weather.gov/meg/dec102021tor
+pah.html	https://www.weather.gov/pah/December-10th-11th-2021-Tornado

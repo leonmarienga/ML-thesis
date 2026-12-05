@@ -1,0 +1,3 @@
+PASS: portable byte replay matched 18 ID–version rows; mutated response refused without output.
+PASS: 19 capture digests validated; 33 exact office rows, 36 token membership rows, two alternate-selector hits.
+NWS assessment PDF p59 and Louisville event-page length independently inspected.
