@@ -704,3 +704,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Helene paired corridor disruption and evolving width rule (RQ2/RQ4)
 - **Indexed primary evidence and scoped replay:** [paired I-40/I-26 reports and I-81/I-77 detour advisories](research/followup_20261128/helene_joint_route/REPORT.md). Reports cover both obstructions during one episode; a later update reduced the stated I-26 width threshold from 12 to 10 ft and specified overweight exclusion.
 - **Open:** original source bytes, first-public clocks, travel-time/capacity and direct vehicle passage; no independent joint failure-frequency estimate.
+
+### 2026-12-05 — Manuscript revision on joint route failure and study boundaries
+- **Integrated, independently reconstructed and structurally checked:** [six-chapter source revision](research/manuscript_hydrology/route_study_revision/REPORT.md), §§3.19/4.19/5.12, conclusion and Appendix U/Table U1. Both builds matched exactly; all 475 earlier source blocks retained and adjusted evidence rejected.
+- **Open:** produce and check the revised Word/PDF and portable reproduction if staging a further edition. The delivered 60-page supervisor-review package remains unchanged; no new academic clearance.

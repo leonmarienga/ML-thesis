@@ -1,0 +1,2 @@
+The final safeguards are therefore to treat uncertain episode links as an admission issue, separate reported road access from observed fulfillment, evaluate joint failure as well as mean service, and verify common scoring and advice isolation before seeking an approved human comparison. The scoped replays neither change the frozen historical benchmark nor establish a model improvement on independent funding outcomes, and all reserved FY2025 outcomes remain unopened.
+
