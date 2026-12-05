@@ -680,3 +680,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 ### 2026-12-05 — Full Ahero warning-week radar coverage census (RQ2/RQ4)
 - **Exact archive retrieval and independent point cross-check:** [six STAC rows grouped into three orbit passes](research/followup_20261128/ahero_warning_week_census/REPORT.md). Five are no-data across the 1.25 km bridge buffer and the sixth excludes the exact bridge sample. No valid local time series, flood onset, extent at the bridge, route passability or receipt can be inferred from catalog footprint alone.
+
+### 2026-12-05 — 1992 cyclone funding types and EPA archival locator (RQ1/RQ3)
+- **Verified primary documents and exact reconciliation:** [four declarations in three episode groups](research/funding_rl/cyclone_1992_funding/REPORT.md). GAO's USD 558.894M sum is a scoped DoD/Corps cost estimate, not signed FEMA obligations. Guam's 75%/95% eligible public-assistance rule is distinct from 100% for a separate grant program. No comparable label admitted.
+- **New read-only locator:** NARA RG 412 EPA Region VII series 2328719, Box 14, “Mission assignments,” with separate vouchers and weekly cost series. 1993 regional archive contents/access or DR995 identity not verified. No external request or new costs.
