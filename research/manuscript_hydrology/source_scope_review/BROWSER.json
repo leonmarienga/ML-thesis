@@ -1,0 +1,56 @@
+{
+  "browser": "158.0.8127.0",
+  "tested": [
+    {
+      "width": 1180,
+      "figures": 11,
+      "svg": 9,
+      "png": 2,
+      "visibleBounds": true,
+      "math": 121,
+      "tables": 31,
+      "chapters": 6,
+      "links": 26,
+      "resolved": true,
+      "overflow": false,
+      "t1": 5,
+      "scripts": 0,
+      "externalRequests": 0,
+      "browserErrors": 0
+    },
+    {
+      "width": 390,
+      "figures": 11,
+      "svg": 9,
+      "png": 2,
+      "visibleBounds": true,
+      "math": 121,
+      "tables": 31,
+      "chapters": 6,
+      "links": 26,
+      "resolved": true,
+      "overflow": false,
+      "t1": 5,
+      "scripts": 0,
+      "externalRequests": 0,
+      "browserErrors": 0
+    },
+    {
+      "width": 320,
+      "figures": 11,
+      "svg": 9,
+      "png": 2,
+      "visibleBounds": true,
+      "math": 121,
+      "tables": 31,
+      "chapters": 6,
+      "links": 26,
+      "resolved": true,
+      "overflow": false,
+      "t1": 5,
+      "scripts": 0,
+      "externalRequests": 0,
+      "browserErrors": 0
+    }
+  ]
+}

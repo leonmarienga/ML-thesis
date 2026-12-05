@@ -1,0 +1,11 @@
+# Six-chapter source revision: geographic support and service thresholds
+
+The update integrates four documented areas into the methodology (§3.18), results (§4.18), discussion (§5.11), conclusion and Appendix T. It preserves the previous source and evidence. The new section distinguishes exact FEMA record identifiers from comparable monetary labels, an issued tornado survey segment from a later full database line, average swath reconstruction error from peak error, and minimum from full delivery under route dependence. The exact commitment and content hashes of the five evidence documents are recorded in EVIDENCE.tsv and integrate.py.
+
+## Reproduce
+
+1. Rebuild the [Appendix S parent Markdown](../decision_evidence_bounds/REPORT.md) (SHA-256 `c980d46ca3914fd477471716e82f9164718b97a3b6d6a6b8c8d0e32d379323a0`). Stage the [five pinned evidence documents](EVIDENCE.tsv), by repository-relative path at `f5eaecc17abe1bf01ad6206ac9ee4443e865a4a5`.
+2. Run `python -B -I integrate.py parent.md EVIDENCE_STAGE revised.md`. Independently run `patch --batch --fuzz=0 -o via_patch.md parent.md SOURCE_SCOPE.patch` and `cmp revised.md via_patch.md`. Check `python -B -I verify.py parent.md revised.md | cmp CHECK.json`.
+3. Use [the already pinned eleven figures](../transfer_boundary/resources.json) to run `python -B -I build_html.py revised.md FIGURE_STAGE ../transfer_boundary/resources.json reading-copy.html | cmp HTML_BUILD.json`. Run `node browser.cjs /absolute/path/reading-copy.html` with Chromium and Playwright Core, using `CHROMIUM_PATH` and optionally `PLAYWRIGHT_MODULE`.
+
+The clean reassembly produces the same Markdown, and the independent Pandoc check retained all 462 earlier blocks, six chapters, 11 figures and the existing math and links. It adds one evidence table with four rows. The full HTML rebuilt byte-exact (31 tables, 121 MathML nodes); all images and internal links worked at 1180/390/320 CSS pixels with no viewport overflow, page errors or remote requests. A modified evidence file was refused. The active package is a separately versioned source and reading edition; it is not a new Word/PDF bundle or a formal submission. No claims about model promotion, human effects, operational relief, or FY2025 outcome access were added.

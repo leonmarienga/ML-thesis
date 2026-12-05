@@ -1,0 +1,65 @@
+--- parent.md
++++ revised.md
+@@ -321,6 +321,12 @@
+ 
+ The reserve-location fixture prepositions fixed stock before two possible demand surges, then dispatches with the realized demand revealed. Each marginal is held at one half, and only the probability of simultaneous surges changes. The offline prototype presents expected shortfall, worst-case loss and worst-case regret separately. In the independent paired human-only versus hybrid design rehearsal, a positive descriptive mean is distinct from a robust randomization decision. For the prespecified one-sided exact sharp-null test with fair paired assignment, increasing any signed pair difference cannot increase the tail count. Valid completion bounds can therefore give an upper p-value without imputing an unobserved score. AI-only remains a separate descriptive benchmark, not a third randomized human arm.
+ 
++### 3.18 Geographic support, survey clocks and explicit service minima
++
++For each candidate observation, record the documented issue time, database snapshot time, and recipient availability separately. A present-day identifier establishes a lookup key, not continuity of geography or availability. Compare documented start and end locations before treating a reported section as the full track. Public issue time is a documentary lower gate; decision-time use still requires evidence of access within the relevant setting. Identifying an assignment number similarly locates a record without establishing a signed monetary amount, its comparable accounting horizon, or the date it became known.
++
++The synthetic swath comparison evaluates missing-location MAE and peak error separately on disjoint base profiles under three shape regimes and two anchor masks. The allocation stress test fixes total load, route marginals and each zone’s two-crate allocation. In percentage points, joint route success j is bounded below by max(0, p + q − 100) and above by min(p, q). Expected unmet volume is identical across the three recipient plans. Compute both zone-specific and joint thresholds and report the entire extent of joint service across this dependence range, not only one nominal scenario.
++
+ ## Chapter 4 Results
+ 
+ ### Predictive performance and provenance
+@@ -575,6 +581,12 @@
+ 
+ Appendix S gives explicit no-score and sensitivity results. The Ahero warning footprint includes the bridge sampling point, but the later published Muhoroni chart and ambiguous gauge identifiers do not establish a bridge hydrograph or lead time. The independent-store diagnostic shows that outlet agreement does not identify storage order. In the constructed examples, the monetary complete-case comparison can reverse on its full roster; reserve placement changes despite identical marginal forecasts; and the exact test cannot always reject even when every compatible descriptive mean favors the hybrid arm. These are not new independent funding, physical forecast, field delivery or participant effects.
+ 
++### 4.18 Survey editions, anomalous swath cores and minimum delivery
++
++Four archived tornado survey statements pass a document issue-time check. By 17 December 2021 at 00 UTC, statements describe the Newbern and Craighead paths even though corresponding line IDs are absent from that database snapshot. The Paducah 128-mile extent is specifically not the complete 165.6503-mile database extent at that cutoff. None establishes availability to a particular decision-maker. Two older disaster searches found exact documentary locators, but neither produced an independently comparable signed FEMA Mission Assignment target. Appendix T records these admission results.
++
++In the fictional hidden-core, edge-anchor case with eight nominal training profiles per seed, the hybrid reduces median missing-cell error across seeds relative to direct fitting (1.008 to 0.612), while peak error rises (1.167 to 2.753). At 80% and 70% route success, the fictional balanced split raises the chance of both zones receiving at least one crate from 50–70% to 80–100%, but all plans remain at 50–70% for two crates per zone. The verified offline explorer reports both kinds of service and retains the uncertainty range.
++
+ ## Chapter 5 Discussion and limitations
+ 
+ The rainfall case series illustrates why a physical-source result and an operational result must remain separate. It compares two archived precipitation quantities on retrospective footprints, not what was available to responders or what rainfall implied for supply allocation.
+@@ -649,6 +661,10 @@
+ 
+ Selection objectives must remain visible in the prototype. Holding the same marginal probabilities does not preserve joint shortage, minimizing worst-case absolute unmet units is not minimizing regret, and equal total shortage can conceal very different service by zone. For funding, proposed data acquisition can prioritize influential *missing records* on the fixed roster, not selectively reframe the analysis or promote a candidate. For human comparison, completion bounds do not authorize reconstruction of withdrawn scores or relax institutional approval. The directional rehearsal is not a weak-null test or a two-sided extension.
+ 
++### 5.11 Guard against changing the geographic or humanitarian question
++
++An alignment based on storm date, a plausible track, and a shared calendar cutoff can silently replace a published office segment with a later cross-office measurement. Documentary availability and comparable support are different admission checks. Likewise, lower average reconstruction error can coexist with greater error at peak intensity when the synthetic generator misses a plausible anomaly. An appropriate transfer screen therefore preserves plain interpolation and measures both peak and spatial error under held shape shifts. In logistics, the same total quantity can favor different plans depending on documented per-zone minima. Show the relevant decision maker the zone trade-off, not a single nominal service claim.
++
+ ## Chapter 6 Conclusion
+ 
+ The archived rainfall comparison supports further physical verification against stronger baselines. Its scope does not extend to hydraulic response, forecast availability to decision-makers, or the prediction of obligations.
+@@ -681,6 +697,8 @@
+ 
+ The post-review evidence adds three practical safeguards: preserve fixed episode and session denominators when scores are missing, require the same physical station and measurement clock before scoring, and expose joint demand assumptions and competing objectives in the prototype. The studies diagnose rather than remove those limitations. Frozen Track A remains a retrospective anchor, the 143 reserved FY2025 outcomes remain unopened, and the proposed human study and operational deployment remain unevaluated.
+ 
++These additions sharpen the recommended verification workflow: authenticate exactly what spatial extent was measured or issued, do not turn an archival record locator into a monetary label, preserve both pointwise and peak errors in physics-informed transfer, and specify zone minimum and full service separately. They do not revise frozen Track A, open FY2025 outcomes, demonstrate field relief effectiveness, or estimate a human–AI effect.
++
+ ## References
+ 
+ Balcik, B., & Beamon, B. M. (2008). Facility location in humanitarian relief. *International Journal of Logistics Research and Applications, 11*(2), 101–121. https://doi.org/10.1080/13675560701561789
+@@ -1302,3 +1320,16 @@
+ | RQ5: paired test with missing score | Six fictional pairs, one missing hybrid score: mean remains positive, exact one-sided p ranges from 1/64 to 1/8 | Sharp no-effect null only, direction fixed before scoring; no effect estimate for actual people and no participant evidence. | [Complete and incomplete cases](https://github.com/leonmarienga/ML-thesis/blob/2efcde465268f6153c243b26783f3412e7ac30b3/research/followup_20261128/rq5_missing_inference/RESULTS.csv) |
+ 
+ These results support the next evidence checks, not expanded deployment. They should be read alongside the earlier admission checks and the original comparison controls rather than treated as new empirical validation.
++
++## Appendix T Geographic support and service thresholds
++
++**Table T1. Four separately scoped additions to the post-review evidence.** These quantities are not pooled.
++
++| Question | Verified or reproduced result | Boundary | Evidence |
++| --- | --- | --- | --- |
++| RQ1/RQ3: Older funding records | DR-1008-CA USGS-002 is an exact locator; neither the Northridge nor Missouri search produced a signed comparable label | Aggregate obligation, cost shares and damage are not declaration-level signed obligations | [Funding document audit](https://github.com/leonmarienga/ML-thesis/blob/f5eaecc17abe1bf01ad6206ac9ee4443e865a4a5/research/funding_rl/early_assignment_documents/REPORT.md) |
++| RQ2: Dated tornado statements | Four NWS issues and twelve cutoff comparisons; Dec 15 Paducah 128 miles vs 165.6503-mile DAT record at Dec 17 | Part of a path is not its full extent; issue time is not a recipient clock | [Dated survey comparison](https://github.com/leonmarienga/ML-thesis/blob/f5eaecc17abe1bf01ad6206ac9ee4443e865a4a5/research/physical/tornado_survey_clock/REPORT.md) |
++| RQ2: Synthetic transfer | Hidden-core edge-anchor missing-cell MAE 1.008 to 0.612; peak error 1.167 to 2.753 | Eight seeds on shared held fictional profiles; no skill claim on measured winds or independent events | [Synthetic swath comparison](https://github.com/leonmarienga/ML-thesis/blob/f5eaecc17abe1bf01ad6206ac9ee4443e865a4a5/research/synthetic/swath_survey_transfer/REPORT.md) |
++| RQ4: Recipient routing | Split 80–100% vs dedicated 50–70% for basic joint service; all 50–70% for full service; all expect one unmet crate | Bounds are exact only in the fictional all-or-nothing route model with the stated marginals; no field calibration | [Exact dispatch replay](https://github.com/leonmarienga/ML-thesis/blob/f5eaecc17abe1bf01ad6206ac9ee4443e865a4a5/research/synthetic/service_threshold_routing/REPORT.md); [Offline explorer verification](https://github.com/leonmarienga/ML-thesis/blob/f5eaecc17abe1bf01ad6206ac9ee4443e865a4a5/research/followup_20261128/service_threshold_view/REPORT.md) |
++
++A documented issue time preserves the identity of a historical product, but these checks do not establish contemporaneous use. The logistics explorer was verified against an exact ledger in an offline browser at three screen widths; this is not an accessibility study or deployment.

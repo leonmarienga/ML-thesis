@@ -653,3 +653,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Exact tornado survey issue dates and geography (RQ2)
 - **Documentary evidence verified with replay:** [four archived NWS issuances](research/physical/tornado_survey_clock/REPORT.md) give twelve source/cutoff comparisons against three prior DAT IDs. Newbern and Craighead statements predate the December 17 cutoff even though their DAT IDs are not returned at that midnight; Paducah's 128 miles describes only part of the long western Kentucky path.
 - **Blocked for strict decision-time modelling:** first-public data access, receipt, and geometry-equivalent comparisons not established. No independent outbreak, fitting, or funding improvement.
+
+### 2026-12-05 — Manuscript source revision: geographic scope and service thresholds
+- **Drafted, integrated, structurally verified and browser-tested:** [six-chapter additive revision](research/manuscript_hydrology/source_scope_review/REPORT.md), §§3.18/4.18/5.11, Chapter 6 conclusion addendum, Appendix T/Table T1. 462 prior blocks preserved, 31 total tables, 11 figures, 121 MathML nodes; exact evidence links for RQ1–RQ4 and no new outcome claims.
+- **Open:** render this version in Word/PDF, bundle and clean-run the portable evidence; previous delivered 56-page review edition remains unchanged. Formal submission and prospective study retain institutional gates.
