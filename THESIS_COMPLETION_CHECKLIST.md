@@ -688,3 +688,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Target-free episode-link admission check (RQ1/RQ3)
 - **Implemented and cross-checked with a separate enumerator:** [screen, fixtures and results](research/funding_rl/episode_admission/REPORT.md). Six fixtures and 12 possible link configurations separate confirmed cross-split leakage, plausible leakage through off-frame aliases, and possible loss of distinct held-only episodes; five malformed inputs refused.
 - **Open:** authenticate a complete-enough prospective alias frame, chronology and comparable signed targets before a new evaluation. Authentic links were used with hypothetical roles, not to rescore historical cases or access embargoed outcomes.
+
+### 2026-12-05 — RQ5 synthetic tabletop advice boundary
+- **Implemented and tested in memory:** [gateway, common-score integration and isolated replay](research/followup_20261128/rq5_advice_boundary/REPORT.md). Across 56 arm, submission, clock and endpoint combinations, only the hybrid review could receive advice, with identical permitted review time and score semantics. Timeout remained unscored; an infeasible submitted plan scored zero separately.
+- **Open:** server-side authenticated context/clock and atomic state, full app network/cache and privacy tests, independent AI-only parity, fixed study protocol and institutional approval. This is not a live or approved participant workflow.

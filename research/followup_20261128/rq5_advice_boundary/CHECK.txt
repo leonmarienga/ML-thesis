@@ -1,0 +1,1 @@
+56 arm, draft, clock and endpoint combinations; both arms also passed mutation and state checks
