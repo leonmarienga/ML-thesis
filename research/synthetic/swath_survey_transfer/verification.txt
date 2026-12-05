@@ -1,0 +1,2 @@
+PASS 576 seed-mask-law-support-method rows; augmented SVD fits and elemental losses match.
+Repeat output byte-identical and altered result key refused.
