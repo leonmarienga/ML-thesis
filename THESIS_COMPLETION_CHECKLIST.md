@@ -696,3 +696,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — RQ5 fictional tabletop application boundary
 - **Implemented and tested in-process at the request/response layer:** [WSGI application slice and replay](research/followup_20261128/rq5_app_boundary/REPORT.md). Thirteen rejected requests, matched permitted arm phases and scores, no-store response headers and one accepted final out of 16 concurrent same-process attempts.
 - **Open:** bind actual trusted sessions/assignment and transactional storage, connect frontend, verify real browser and privacy behavior, test separate AI-only rollout, and obtain institutional approval. Not a deployment or a human study.
+
+### 2026-12-05 — Shared bridge versus separate detour failure dependence (RQ4)
+- **Implemented and independently checked:** [216 exact fictional allocation/network rows](research/synthetic/shared_bridge_redundancy/REPORT.md). The same 75%-reliable detour changes the probability of serving neither zone from 10.90% (shared plan) to 4.75% if independent, but to 11.50% if weak during bridge closure. Expected coverage alone misses this tradeoff.
+- **Open:** joint primary/detour route access and vehicle evidence; no assumption of independence from disjoint geometry and no operational effectiveness claim.

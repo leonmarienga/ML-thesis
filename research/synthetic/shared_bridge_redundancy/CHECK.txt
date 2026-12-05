@@ -1,0 +1,10 @@
+weak_when_bridge_closed: detour not served=23/200, both=27/40, mean=39/25; bridge not served=109/1000, both=729/1000, mean=81/50
+independent: detour not served=19/400, both=243/400, mean=39/25; bridge not served=109/1000, both=729/1000, mean=81/50
+independent detour: break-even additional all-zero loss 40/41
+strong_when_bridge_closed: detour not served=1/40, both=117/200, mean=39/25; bridge not served=109/1000, both=729/1000, mean=81/50
+independent better 35
+independent worse 1
+strong_when_bridge_closed better 36
+weak_when_bridge_closed better 28
+weak_when_bridge_closed worse 8
+216 exact rows independently checked
