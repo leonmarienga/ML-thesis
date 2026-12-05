@@ -1,0 +1,8 @@
+Appendix S source rebuild and independent patch match.
+PASS: 7 standard-library cells match Jupyter counts and stdout.
+PASS: 14 preserved numeric anchors across all 5 manuscript rows.
+Appendix T source rebuild and independent patch match.
+PASS: 7 standard-library cells match Jupyter counts and stdout.
+PASS: nine result anchors across four exact Table T1 rows, plus funding and browser scope.
+Appendix U source rebuild and independent patch match.
+PASS: 7 standard-library cells match Jupyter counts and stdout.

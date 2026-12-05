@@ -1,0 +1,34 @@
+JOINT ROUTE RISK AND VALIDATION BOUNDARIES
+Leon Marienga | 5 December 2026 | Supervisor review candidate, not university filing
+
+Start with Thesis_Joint_Route_Risk_And_Validation.pdf (61 A4 pages).
+Use the matching editable Word file for comments, or open reading-copy.html
+for offline reading. All cover six chapters and Appendices A–U. Figures are
+embedded in the reader; following external citations requires internet access.
+
+Start with Chapter 4 or Table U1 on page 61 for the newest evidence. Track A
+remains an outcome-conditioned historical reconstruction (830/912, 91.01%),
+not a decision-time prediction. All 143 reserved FY2025 outcomes stay unopened.
+Neither the new route checks nor the tabletop fixtures establish real delivery,
+an independent FEMA funding improvement or a human–AI effect.
+
+SIX OFFLINE DEMOS
+Open the viewer files and prototype-rq5.html in a browser after extracting.
+They carry forward the earlier archive exactly; the tabletop demo is fictional.
+The manuscript's new tabletop server-boundary fixture is separate from the
+viewer and does not provide a licensed or approved participant application.
+
+REPRODUCTION
+  sha256sum -c SHA256SUMS
+  python -B -I -S replay-portable.py
+
+This checks the six S/T/U manuscript rebuilds and their archived notebook
+streams. For an actual Jupyter rerun, make a scratch copy of a notebook
+directory in appendix-s, appendix-t or appendix-u, then execute.py using
+Python 3.12, nbformat 5.11.1 and ipykernel 6.30.1. The notebook requires its
+exact local stage and replaces its executed copy. The three notebooks are
+bounded evidence replays, not all original model retraining, fresh data
+retrieval, native radar reprocessing, or a live web or participant test.
+
+Earlier recipes are preserved in appendix-s, appendix-t, appendix-q,
+appendix-r and Appendix_L_Replay.zip. Word/PDF proof receipt is format-receipt.json.

@@ -1,0 +1,38 @@
+[
+  {
+    "width": 1180,
+    "figures": 11,
+    "tables": 32,
+    "math": 132,
+    "links": 31,
+    "valid": true,
+    "overflow": false,
+    "appendix_u_keyboard": true,
+    "requests": 0,
+    "errors": 0
+  },
+  {
+    "width": 390,
+    "figures": 11,
+    "tables": 32,
+    "math": 132,
+    "links": 31,
+    "valid": true,
+    "overflow": false,
+    "appendix_u_keyboard": true,
+    "requests": 0,
+    "errors": 0
+  },
+  {
+    "width": 320,
+    "figures": 11,
+    "tables": 32,
+    "math": 132,
+    "links": 31,
+    "valid": true,
+    "overflow": false,
+    "appendix_u_keyboard": true,
+    "requests": 0,
+    "errors": 0
+  }
+]

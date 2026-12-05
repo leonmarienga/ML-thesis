@@ -716,3 +716,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Appendix U independent evidence replay
 - **Executed and independently checked in a clean copy:** [seven-cell Jupyter replay and 21 exact inputs](research/manuscript_hydrology/route_study_revision/notebook/README.md). Matched twice in-process and under the standard library, refused changed/missing/extra inputs, traced all six manuscript rows.
 - **Open:** add the rendered edition, notebook and exact evidence to a separate archive and verify a clean extraction. No physical reprocessing, model retraining, authorized held outcomes, or human data in this check.
+
+### 2026-12-05 — Portable 61-page supervisor-review release
+- **Assembled and clean-verified:** [archive receipts](research/manuscript_hydrology/route_study_revision/release/REPORT.md). 298 checksums, six exact source rebuilds, three executed notebook replays, no-network browser verification, six offline demos carried intact. Original 60-page package unmodified.
+- **Open:** supervisor review and formal institutional gates; authentic external funding, field comparison and human-study gates are not satisfied by this portable release.

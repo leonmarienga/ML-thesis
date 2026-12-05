@@ -1,0 +1,7 @@
+Appendix_S.executed.ipynb: OK
+PASS: in-process Jupyter executed 7 code cells without error.
+Appendix_T.executed.ipynb: OK
+PASS: in-process Jupyter executed 7 code cells without error.
+Appendix_U.executed.ipynb: OK
+PASS: in-process Jupyter executed 7 code cells without error.
+PASS: twice-built archive; clean source, browser, checksums and fail-closed packaging.
