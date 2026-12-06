@@ -732,3 +732,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — RQ5 executable independent AI-only comparator
 - **Implemented, executed and independently checked:** [small exact integer comparator](research/followup_20261128/rq5_independent_ai/REPORT.md). It reads only current packet and own stock. All 12 first actions are invariant to alternative futures; scripted hybrid changes do not alter AI-only. A separate future-informed bound beats myopic service in 10/36 fictional cases.
 - **Open:** persistent app integration, fair study comparison against real unaided/hybrid participants, AI deployment boundary and institutional approval. No learned model, participant effect or operational recommendation.
+
+### 2026-12-06 — Causal stock reservation under route uncertainty (RQ4/RQ5)
+- **Implemented, executed and independently checked:** [finite reservation policy comparison](research/synthetic/inventory_reserve/REPORT.md). 144 decisions and 432 exact utilities; nominal policy reverses under closure-heavy shift at lower immediate priority. Minimum-only protection can withhold immediate deliveries despite unchanged minimum service.
+- **Open:** validate beliefs and early-delay cost, test explicit immediate-volume guard and larger network, and distinguish simulated effects from real relief outcomes.
