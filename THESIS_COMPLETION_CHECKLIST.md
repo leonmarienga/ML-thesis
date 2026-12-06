@@ -795,3 +795,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — RQ2 British Columbia warning and gauge-clock control
 - **Primary records captured, checked and fail-closed:** [Stawamus bulletin vs provisional UTC series](research/streamflow_vintage/stawamus_clock/REPORT.md). Official −07:00 coastal interpretation is corroborated by original PDF metadata; stale −08:00 would move the issue heading one hour. The fixed 13-sample gauge window never matches the bulletin's current-condition value. No forecast error, release clock, causal diagnosis or field validation claimed.
 - **Open:** identify original sample/feed version and authenticated receipt before making a decision-time comparison. Nashville processing and the sealed review edition are separate.
+
+### 2026-12-06 — RQ2 Nashville fixed-quarter warning roster frozen
+- **Implemented, exact captures and independent replay:** [IEM archive and distinct advisory versions](research/streamflow_vintage/nashville_fixed_cohort/REPORT.md). All 4,512 planned product-hours have returned query coverage; 34 uncapped partitions, 405 distinct member identities, ten Nashville advisory editions of one event and no Nashville warning in the captured products. Missing H-VTEC projections not populated.
+- **Open:** full held USGS stage series comparison, historical level/datum evidence and receipt constraints. Warning roster frozen without reading held stage. No verification of all original dissemination or field skill.

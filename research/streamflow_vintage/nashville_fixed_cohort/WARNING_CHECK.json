@@ -1,0 +1,194 @@
+{
+  "all_member_entries": 405,
+  "by_state": {
+    "capped": 1,
+    "zip_response": 34
+  },
+  "captured_product_hours": 4512,
+  "distinct_member_identities": 405,
+  "gauge_candidates": {
+    "FLSOHX_202202230248.txt:e652979712d394c519594787676ead859c13e0ff7904c7939e720d4f468328ef": {
+      "authored_from_archive": "2022-02-23T02:48:00Z",
+      "authored_header_agrees": true,
+      "matched_segments": [
+        {
+          "h_vtec": [
+            "/NAST1.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.NO/"
+          ],
+          "p_vtec": [
+            [
+              "NEW",
+              "Y",
+              "0048"
+            ]
+          ]
+        }
+      ]
+    },
+    "FLSOHX_202202232113.txt:c6fe4d3f86c8582b84adcfd3fe751c592974c5c6b04f1cb35a815f622412d32d": {
+      "authored_from_archive": "2022-02-23T21:13:00Z",
+      "authored_header_agrees": true,
+      "matched_segments": [
+        {
+          "h_vtec": [
+            "/NAST1.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.NO/"
+          ],
+          "p_vtec": [
+            [
+              "EXT",
+              "Y",
+              "0048"
+            ]
+          ]
+        }
+      ]
+    },
+    "FLSOHX_202202241421.txt:ea3142720710392616242b47c3c8536bf258dc94500c3fddad26a4f359df16d1": {
+      "authored_from_archive": "2022-02-24T14:21:00Z",
+      "authored_header_agrees": true,
+      "matched_segments": [
+        {
+          "h_vtec": [
+            "/NAST1.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.NO/"
+          ],
+          "p_vtec": [
+            [
+              "CON",
+              "Y",
+              "0048"
+            ]
+          ]
+        }
+      ]
+    },
+    "FLSOHX_202202241957.txt:2662f3a6e5839b669f6e21642de190da1840528cc0d8c00f463e044e51c8c96b": {
+      "authored_from_archive": "2022-02-24T19:57:00Z",
+      "authored_header_agrees": true,
+      "matched_segments": [
+        {
+          "h_vtec": [
+            "/NAST1.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.NO/"
+          ],
+          "p_vtec": [
+            [
+              "EXT",
+              "Y",
+              "0048"
+            ]
+          ]
+        }
+      ]
+    },
+    "FLSOHX_202202251338.txt:c8c3d68681e569637c2bfde4c4819ee730f7579ea18b7d7981c5a7c4b8c4ab25": {
+      "authored_from_archive": "2022-02-25T13:38:00Z",
+      "authored_header_agrees": true,
+      "matched_segments": [
+        {
+          "h_vtec": [
+            "/NAST1.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.NO/"
+          ],
+          "p_vtec": [
+            [
+              "CON",
+              "Y",
+              "0048"
+            ]
+          ]
+        }
+      ]
+    },
+    "FLSOHX_202202260656.txt:f82d9cbf95c27fa6986eb4b1916aad953953344e4baddb017cdcb1c3fa476e60": {
+      "authored_from_archive": "2022-02-26T06:56:00Z",
+      "authored_header_agrees": true,
+      "matched_segments": [
+        {
+          "h_vtec": [
+            "/NAST1.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.NO/"
+          ],
+          "p_vtec": [
+            [
+              "CON",
+              "Y",
+              "0048"
+            ]
+          ]
+        }
+      ]
+    },
+    "FLSOHX_202202270350.txt:8e600a0172c650b0ae5714275af519ee7257c2b09352c157a97266602a645fff": {
+      "authored_from_archive": "2022-02-27T03:50:00Z",
+      "authored_header_agrees": true,
+      "matched_segments": [
+        {
+          "h_vtec": [
+            "/NAST1.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.NO/"
+          ],
+          "p_vtec": [
+            [
+              "CON",
+              "Y",
+              "0048"
+            ]
+          ]
+        }
+      ]
+    },
+    "FLSOHX_202202272116.txt:dab0f62a0c8bae06b369d15642cdcf4ad47ec01ee9a01c18be3ec56147b56767": {
+      "authored_from_archive": "2022-02-27T21:16:00Z",
+      "authored_header_agrees": true,
+      "matched_segments": [
+        {
+          "h_vtec": [
+            "/NAST1.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.NO/"
+          ],
+          "p_vtec": [
+            [
+              "CON",
+              "Y",
+              "0048"
+            ]
+          ]
+        }
+      ]
+    },
+    "FLSOHX_202202281348.txt:7db14af285ded53d3e0acc7e1ca51b94e0dc58e33c7c552417d42cfb46498d03": {
+      "authored_from_archive": "2022-02-28T13:48:00Z",
+      "authored_header_agrees": true,
+      "matched_segments": [
+        {
+          "h_vtec": [
+            "/NAST1.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.NO/"
+          ],
+          "p_vtec": [
+            [
+              "CON",
+              "Y",
+              "0048"
+            ]
+          ]
+        }
+      ]
+    },
+    "FLSOHX_202202281925.txt:68d0b018b1eb11564c9d9b8ca72d9d8cfb1f0b5507c15bfedb62d7b5e72a977a": {
+      "authored_from_archive": "2022-02-28T19:25:00Z",
+      "authored_header_agrees": true,
+      "matched_segments": [
+        {
+          "h_vtec": [
+            "/NAST1.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.NO/"
+          ],
+          "p_vtec": [
+            [
+              "CAN",
+              "Y",
+              "0048"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "planned_product_hours": 4512,
+  "source_receipt_established": false,
+  "stage_used": false
+}
