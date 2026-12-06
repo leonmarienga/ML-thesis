@@ -791,3 +791,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — RQ2 fixed-calendar Nashville warning panel
 - **Protocol frozen before retrieval:** [January–March 2022 archival validation plan](research/streamflow_vintage/nashville_fixed_cohort/DESIGN.md), 42 deterministic initial archive requests and separately prescribed stage and warning eligibility. The March 2021 positive control is excluded from evaluation.
 - **Open:** exact primary captures, overlap screen beyond the currently indexed research records, historical level/datum continuity, admitted outcomes and matching analysis. No results, independent-site test or decision-time receipt established.
+
+### 2026-12-06 — RQ2 British Columbia warning and gauge-clock control
+- **Primary records captured, checked and fail-closed:** [Stawamus bulletin vs provisional UTC series](research/streamflow_vintage/stawamus_clock/REPORT.md). Official −07:00 coastal interpretation is corroborated by original PDF metadata; stale −08:00 would move the issue heading one hour. The fixed 13-sample gauge window never matches the bulletin's current-condition value. No forecast error, release clock, causal diagnosis or field validation claimed.
+- **Open:** identify original sample/feed version and authenticated receipt before making a decision-time comparison. Nashville processing and the sealed review edition are separate.

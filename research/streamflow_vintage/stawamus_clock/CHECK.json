@@ -1,0 +1,17 @@
+{
+  "approval": "Provisional",
+  "archive_at_issue_m3s": "73.0",
+  "bulletin_issue_assuming_local": "2026-11-11T15:30:00+00:00",
+  "csv_sha256": "34997cee1c1f0577b032c4c98c4782781a12c2b32decc0ea72f0e7ec90c6295b",
+  "first_public_receipt_proven": false,
+  "gauge_sample_used_by_bulletin_identified": false,
+  "matches_at_reported_precision": 0,
+  "max_archive_m3s": "81.9",
+  "metadata_created": "2026-11-11T08:25:18-07",
+  "min_archive_m3s": "68.0",
+  "old_offset": "2026-11-11T16:30:00+00:00",
+  "pdf_sha256": "888e810e57d9f99b4edca8ac077daef8809d3b08f20cb1837a86d0a48574b97d",
+  "reported_flow_m3s": "88.6",
+  "reported_minus_archive_at_issue": "15.6",
+  "rows": 13
+}
