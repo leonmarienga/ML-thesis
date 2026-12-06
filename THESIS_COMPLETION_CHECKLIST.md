@@ -752,3 +752,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — Executed Appendix V evidence notebook
 - **Executed in clean copies and checked twice:** [seven-cell notebook, 27 manifest inputs](research/manuscript_hydrology/timing_reserve_revision/notebook/README.md). Replayed short-window routing, the matched stage archive, fictional independent AI-only and reserve policies, audit eligibility receipt and five manuscript claims. Altered, absent and extra evidence refused.
 - **Open:** assemble and verify the separate portable Word/PDF, notebook and prototype package. No full model retraining, unavailable primary-audit retrieval or human study implied by this notebook.
+
+### 2026-12-06 — Chapter 6 editorial synthesis
+- **Integrated and scope-verified:** [conclusion organized by all five research questions](research/manuscript_hydrology/timing_reserve_revision/synthesis/REPORT.md), with the prior 18 paragraphs traced, all other manuscript sections preserved exactly, and the policy and validation limits retained.
+- **Open:** re-render the synthesized source and verify the clean next portable review package. Prior 64-page technical proof, executed notebook, and sealed 61-page archive remain separate.
