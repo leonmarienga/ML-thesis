@@ -1,0 +1,7 @@
+pandoc 3.1.11.1
+Inkscape 1.4 (e7c3feb100, 2024-10-09)
+LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5
+
+3.12.16
+python-docx 1.2.0
+PyMuPDF 1.26.6

@@ -744,3 +744,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — Integrated warning timing, reserve and provenance revision
 - **Integrated source, independently reconstructed and checked:** [manuscript §§3.20/4.20/5.13, conclusion and Appendix V](research/manuscript_hydrology/timing_reserve_revision/REPORT.md). Five evidence streams, all 490 prior blocks preserved, 33 tables and 11 figures total; witness calculations and source links pinned.
 - **Drafted/integrated only:** this revision has not yet been rendered or given an executed Appendix V notebook. Preserve the sealed 61-page edition separately. Formal and field-validation gates unchanged.
+
+### 2026-12-06 — Editable and A4 manuscript proof for Appendix V
+- **Rendered and checked:** [64-page A4 PDF and editable Word proof](research/manuscript_hydrology/timing_reserve_revision/formatted/REPORT.md). 33 tables, 11 figures, 132 editable math objects, 32 active internal links, five new evidence links, complete Appendix V on page 64.
+- **Open:** clean executed Appendix V notebook and a separately versioned release with the matching prototype and sources. The sealed 61-page review archive is unchanged; no university submission.
