@@ -1,0 +1,11 @@
+record	kind	episode	declaration	date	amount	unit	source	eligible
+HQ_BALANCE	unliquidated_open_balance		-	2001-01-05	30679607	USD	GAO-01-9 p47	no
+HQ_COUNT	open_assignments_count		-	2001-01-05	33	assignments	GAO-01-9 p47	no
+SIX_STORMS	pooled_support_instances	mixed_storms	-		319	instances	GAO-01-9 p36	no
+OK_STAFF	estimated_provider_staffdays	ok_may_1999	-		77	staffdays	GAO-01-9 p19	no
+FLOYD_SPEND	multi_state_fema_spending	floyd_1999	-		1080000000	USD	GAO-03-926 note 2	no
+OK_DR	declaration_metadata	ok_may_1999	OK-DR-1272	1999-05-04			FR 99-12926	no
+NC_DR	declaration_metadata	floyd_1999	NC-DR-1292	1999-09-16			FR 99-26527	no
+NC_EM	declaration_metadata	floyd_1999	NC-EM-3146	1999-09-15			FR 99-26529	no
+VA_DR	declaration_metadata	floyd_1999	VA-DR-1293	1999-09-18			FR 99-25175	no
+PA_DR	declaration_metadata	dennis_1999	PA-DR-1298	1999-09-22			64 FR 55289	no

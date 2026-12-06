@@ -780,3 +780,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — RQ2 training-side screening of synthetic runoff transfer
 - **Implemented, executed and independently reproduced:** [four-regime transfer study](research/synthetic/runoff_transfer_robust/REPORT.md), 576 held MAEs with new fictional sequences; joint shift not supplied to validation. Nominal selection kept the fixed-offset failure; stress screening reduced some damage but did not beat direct consistently or retain the full nominal benefit. Learned prior improved a constructed equal-domain mean with 32 fit cases but not joint shift generally.
 - **Open:** real, independent rainfall/flow observations and forcing vintage gates, no architecture promoted. Earlier review archive unchanged.
+
+### 2026-12-06 — GAO 702026 historical accounting source screen (RQ1/RQ3)
+- **Official source checked and eligibility replayed:** [Defense support and FEMA headquarters scope audit](research/funding_rl/agency_appendix_discovery/REPORT.md), one new GAO workpaper search key and five declaration identities. Three Floyd identities are one storm. The 33-entry headquarters balance and separate Floyd spending aggregate have no declaration-level signed-action crosswalk.
+- **Blocked for model confirmation:** zero newly admitted monetary outcomes. Reopen on primary signed posting records, not additional pooled figures. Earlier review release unchanged.
