@@ -1,0 +1,13 @@
+# Editable Word and 64-page A4 proof
+
+The [warning-clock source revision](../REPORT.md) is rendered in a separate pair named `Thesis_Warning_Clock_And_Gauge_Evidence.docx` and `Thesis_Warning_Clock_And_Gauge_Evidence.pdf`. Sections 3.20, 4.20 and 5.13 begin on pages 18, 32 and 37. The method paragraph continues on page 19, the three new scientific source links in Results are on page 32, and the offline comparator link is on page 37. Chapter 6 begins on 37 and References on 38. Appendix V still occupies page 64.
+
+The [clock check](CLOCK_CHECK.json) verifies all four Word paragraphs and link targets exactly, allowing typographic apostrophes, and checks the new PDF links and key text at their intended sections. All 11 Word image payloads match the prior proof byte-for-byte after disregarding relationship-generated filenames. The [format receipt](FORMAT.json) confirms 33 native tables, 132 native math objects, 32 Word and PDF internal links, and all 64 pages with text within A4 bounds. All 64 pages were inspected as contact sheets, with the edited/boundary pages 18, 19, 32, 37 and page 64 also inspected at reading scale. Thirty body-page crops match the prior proof excluding page numbers. Exact Word and PDF digests are in FORMAT.json; export timestamps or toolchain changes can affect binary bytes.
+
+## Rebuild
+
+1. Rebuild `revised.md` from the [source instructions](../REPORT.md). Rebuild the formatter and figure staging from the [prior proof](https://github.com/leonmarienga/ML-thesis/blob/41582ab/research/manuscript_hydrology/timing_reserve_revision/synthesis/formatted/REPORT.md). The expected prior formatter SHA-256 is `33166a5be06f20d19483c4673e0bb57a7452af8a2d81d8cee3161539863ea593`. Use the same pinned figure root and resources manifest.
+2. Run `python -B -I -S adapt.py PRIOR_BUILD_WORD.py build_word.py`. Run the adapted script as `python build_word.py FIGURE_ROOT revised.md RESOURCES.json unanchored.docx`. Use the original heading repair on that file. Export the repaired Word to PDF using a fresh LibreOffice profile and the Writer PDF filter. The formatter's source pin and two edition labels are the only changes.
+3. Use the existing Appendix V format check and conclusion visual script, then run `python check_clock_proof.py NEW.docx NEW.pdf INSERTIONS.md PRIOR.docx`. The prior Word is required for exact image comparison. The proof used the [recorded toolchain](TOOLCHAIN.txt).
+
+This is a technical supervisor-review proof, not the sealed updated review package, an institutional submission, an operational warning validation, a new experiment or evidence of human effectiveness. The previously delivered review archive, frozen Track A and FY2025 embargo are unchanged.
