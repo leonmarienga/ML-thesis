@@ -815,3 +815,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-07 (Istanbul) — Portable warning-clock review edition
 - **Sealed, independently built and clean-tested:** [packaged source, Word, A4 PDF and browser reader](research/manuscript_hydrology/clock_control_revision/release/REPORT.md). 380 exact content entries; six unchanged fictional demos; four unchanged executed notebooks with their archived streams verified; source rebuilt via six generation steps. Earlier edition retained.
 - **Still open:** institutional template, title, identity and approvals before formal submission; a broader prospective receipt-verified warning evaluation and comparable signed funding observations remain outside the claims of this review edition. No new participant data or full model retraining.
+
+### 2026-12-07 (Istanbul) — Unified offline supervisor demonstration
+- **Implemented, browser-tested and sealed:** [four-stop walkthrough and six pinned demos](research/prototype/supervisor_walkthrough/REPORT.md). Eight keyboard navigation paths at each of desktop and two mobile widths; six meaningful control interactions; no network requests or JavaScript errors in the checks. Historical records, administrative obligations, fictional dispatch and the proposed advice study remain separate.
+- **Boundary:** navigation/test evidence rather than field deployment or human-effect validation. The formal thesis submission and prospective study still require their institutional gates. No change to the main review package.

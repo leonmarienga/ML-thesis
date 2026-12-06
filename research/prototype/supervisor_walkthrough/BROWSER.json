@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "width": 1180,
+      "launcher_no_overflow": true,
+      "skip_link": true,
+      "keyboard_round_trips": 8,
+      "interactive_demo_exercises": 6,
+      "network_requests": 0,
+      "page_errors": 0
+    },
+    {
+      "width": 390,
+      "launcher_no_overflow": true,
+      "skip_link": true,
+      "keyboard_round_trips": 8,
+      "interactive_demo_exercises": 6,
+      "network_requests": 0,
+      "page_errors": 0
+    },
+    {
+      "width": 320,
+      "launcher_no_overflow": true,
+      "skip_link": true,
+      "keyboard_round_trips": 8,
+      "interactive_demo_exercises": 6,
+      "network_requests": 0,
+      "page_errors": 0
+    }
+  ],
+  "launcher_navigation_without_javascript": true
+}

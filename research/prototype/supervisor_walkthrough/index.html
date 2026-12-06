@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Offline supervisor walkthrough for a disaster relief decision-support thesis">
+<title>Disaster relief thesis | Supervisor walkthrough</title>
+<style>
+:root{color-scheme:light;--paper:#fffdf7;--navy:#102a36;--muted:#425c64;--teal:#125f54;--rule:#c9d6d1}
+*{box-sizing:border-box}
+body{margin:0;background:#eaf0ed;color:var(--navy);font:1rem/1.55 system-ui,sans-serif}
+main{width:min(100% - 2rem,62rem);margin:1.75rem auto 3rem}
+header{background:var(--navy);color:#fff;border-radius:1.1rem;padding:clamp(1.2rem,4.5vw,3rem)}
+h1,h2,h3,p{margin:0}h1{font:700 clamp(1.85rem,6vw,3.4rem)/1.08 Georgia,serif;margin:.3em 0}
+h2{font:700 clamp(1.35rem,3.4vw,1.8rem)/1.18 Georgia,serif}
+h3{font-size:1.06rem;margin-bottom:.35rem}p+p{margin-top:.65rem}
+label,small{display:block}a{color:#075c53;text-underline-offset:.18em}
+a:focus-visible{outline:3px solid #965000;outline-offset:4px;border-radius:3px}
+header a{color:#fff}header a:focus-visible{outline-color:#ffe7ab}
+.kicker{font-size:.78rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:#a8e0cf}
+.subtitle{max-width:60ch;color:#e4f1ec}
+.rule{margin:1rem 0 1.35rem;border-left:.3rem solid #a96b16;background:#fff1d8;border-radius:.45rem;padding:1rem 1.2rem}
+ol{list-style:none;padding:0;display:grid;gap:.85rem}
+li.stage{background:var(--paper);border:1px solid var(--rule);border-radius:.9rem;padding:clamp(1rem,3vw,1.5rem)}
+.stage-head{display:flex;align-items:baseline;gap:.7rem;margin-bottom:.7rem}.num{font-weight:800;color:var(--teal)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.85rem;margin:.75rem 0}
+.card{border:1px solid var(--rule);border-radius:.6rem;padding:.8rem .92rem}
+.card a{display:inline-block;margin:.2rem 0;font-weight:700}
+.scope{color:var(--muted);font-size:.94rem}.question{padding-top:.6rem;border-top:1px solid var(--rule);font-size:.96rem}
+footer{padding:.4rem .25rem;color:var(--muted)}.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:0;background:white;padding:.45rem;z-index:3}
+@media (max-width:540px){main{margin-top:.75rem;width:calc(100% - 1rem)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#walkthrough">Skip to walkthrough</a>
+<main>
+<header>
+<p class="kicker">Master’s thesis · offline review</p>
+<h1>From disaster evidence<br> to a relief decision</h1>
+<p class="subtitle">A short supervisor walkthrough of what the framework can verify, what the models estimate, and what the fictional comparisons leave unresolved.</p>
+<p><a href="reading-copy.html#chapter-6-conclusion">Read the five research answers</a></p>
+</header>
+<aside class="rule" aria-label="Scope"><strong>Not a live decision tool.</strong> The demos are independent. An archived alert or obligation estimate is never passed into the fictional dispatch plans. Do not enter participant data or use a demo to allocate relief.</aside>
+<ol id="walkthrough" aria-label="Four walkthrough stops">
+<li class="stage">
+<div class="stage-head"><span class="num">01</span><h2>Check what the archive can prove</h2></div>
+<div class="cards"><section class="card">
+<h3>Joplin warning evidence</h3><p>Move the cutoff, then switch from issued products to the later review.</p>
+<a href="viewer-joplin-evidence.html">Open the Joplin explorer</a>
+<p class="scope">Authentic archived products. Authored time is not first receipt; a later assessment is not a decision-time feature.</p>
+</section></div>
+<p class="question"><strong>Ask:</strong> What could a responder actually have known at this cutoff?</p>
+</li>
+<li class="stage">
+<div class="stage-head"><span class="num">02</span><h2>Read an estimate in its own units</h2></div>
+<div class="cards"><section class="card">
+<h3>Historical FEMA obligations</h3><p>Change the nominal historical interval from 90% to 80%. Compare what changes and read the coverage limits.</p>
+<a href="viewer-i40.html#historical">Open the obligation evidence panel</a>
+<p class="scope">Historical obligation estimates are not economic losses or unmet need. The wider viewer also includes separate fictional panels.</p>
+</section><section class="card">
+<h3>Frozen benchmark</h3><p>See the original six funding bands and the restriction that used actual held-out amounts for four routing rules.</p>
+<a href="reading-copy.html#predictive-performance-and-provenance">Open the benchmark results</a>
+<p class="scope">The 91.01% figure is retrospective route agreement, not target-blind accuracy or a forecast.</p>
+</section></div>
+<p class="question"><strong>Ask:</strong> Would the same feature and label definitions be available for a new event?</p>
+</li>
+<li class="stage">
+<div class="stage-head"><span class="num">03</span><h2>Compare actions under uncertainty</h2></div>
+<div class="cards">
+<section class="card"><h3>Joint route access</h3><p>Keep each route’s opening chance fixed. Compare Lowest with Independence.</p><a href="viewer-route-dependence.html">Open route dependence</a><p class="scope">Fictional: equal marginal reliability can hide different joint failure risks.</p></section>
+<section class="card"><h3>Service thresholds</h3><p>Change the number of crates each zone needs. Compare each zone’s chance of meeting its threshold with the chance both do.</p><a href="viewer-service-thresholds.html">Open service thresholds</a><p class="scope">Fictional: a first delivery is not the same as meeting demand.</p></section>
+<section class="card"><h3>Reserve placement</h3><p>Switch between expected loss and minimax regret. Compare the model’s preferred placements within the toy scenario.</p><a href="viewer-joint-reserve.html">Open reserve placement</a><p class="scope">Fictional: the result depends on the stated objective and surge assumptions.</p></section>
+</div>
+<p class="question"><strong>Ask:</strong> Which trade-off is acceptable, and what would need to be observed before choosing a real policy?</p>
+</li>
+<li class="stage">
+<div class="stage-head"><span class="num">04</span><h2>See how an advice study could run</h2></div>
+<div class="cards"><section class="card">
+<h3>Scripted dispatch rehearsal</h3><p>Replay the assisted and unaided arms, then view the automated comparator. Step through the phases rather than treating the arm labels as evidence.</p>
+<a href="prototype-rq5.html">Open the study rehearsal</a>
+<p class="scope">No participant study or treatment effect. Real evaluation needs ethics approval and supervisor authorization.</p>
+</section></div>
+<p class="question"><strong>Ask:</strong> Are advice effects separable from the chance to revise a decision?</p>
+</li>
+</ol>
+<footer><p>Use your browser’s Back button to return to these steps. The walkthrough does not require an account or send inputs. Source links inside the demos may need internet access if you choose to follow them.</p></footer>
+</main>
+</body>
+</html>
