@@ -1,0 +1,4 @@
+http_status	url	result
+403	https://www.fema.gov/ig/h-16-95.shtm	legacy audit URL; full report not obtained
+403	https://www.fema.gov/sites/default/files/2020-07/fema_nfip_eval_bibliography.pdf	bibliography indexed by search; no direct bytes acquired
+403	https://usace.contentdm.oclc.org/digital/api/collection/p16021coll6/id/795/download	candidate USACE archive; no direct bytes acquired

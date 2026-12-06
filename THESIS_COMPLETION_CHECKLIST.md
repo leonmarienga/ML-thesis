@@ -736,3 +736,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — Causal stock reservation under route uncertainty (RQ4/RQ5)
 - **Implemented, executed and independently checked:** [finite reservation policy comparison](research/synthetic/inventory_reserve/REPORT.md). 144 decisions and 432 exact utilities; nominal policy reverses under closure-heavy shift at lower immediate priority. Minimum-only protection can withhold immediate deliveries despite unchanged minimum service.
 - **Open:** validate beliefs and early-delay cost, test explicit immediate-volume guard and larger network, and distinguish simulated effects from real relief outcomes.
+
+### 2026-12-06 — H-16-95 early funding source reconciliation (RQ1/RQ3)
+- **Verified source locator and exact document checks:** [1995 FEMA audit crosswalk](research/funding_rl/northridge_inspector/REPORT.md). House report cites H-16-95 pp. 69/71; state-share estimates cannot be converted into comparable federal obligations, and two distinct 1994 Georgia declarations prevent a name-only join.
+- **Open:** full audit pages and declaration-level signed accounting coverage. Zero newly admitted outcomes; no historical target substitution.
