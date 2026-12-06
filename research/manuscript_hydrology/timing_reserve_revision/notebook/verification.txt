@@ -1,0 +1,7 @@
+PASS: in-process Jupyter executed 7 code cells without error.
+PASS: 7 standard-library cells match Jupyter counts and stdout.
+Fresh staged input: notebook bytes and both execution logs identical. Altered, absent and extra evidence each refused.
+3.12.16 5.11.1 6.30.1
+6b09d28aa875c0454830fdf9a530ff57af92227ec6c19870b896e0e0ff62bf6c  Appendix_V.ipynb
+b54109d064f88fe49f3ce9fc8b6761792bfdf98f59d2dc3f7f36d9b00296541b  Appendix_V.executed.ipynb
+20d42523eb44ea5c153cfb9c022319cd6bdc9ee02fde3709a3e306854616575d  MANIFEST.tsv

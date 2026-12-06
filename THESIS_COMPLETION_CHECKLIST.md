@@ -748,3 +748,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — Editable and A4 manuscript proof for Appendix V
 - **Rendered and checked:** [64-page A4 PDF and editable Word proof](research/manuscript_hydrology/timing_reserve_revision/formatted/REPORT.md). 33 tables, 11 figures, 132 editable math objects, 32 active internal links, five new evidence links, complete Appendix V on page 64.
 - **Open:** clean executed Appendix V notebook and a separately versioned release with the matching prototype and sources. The sealed 61-page review archive is unchanged; no university submission.
+
+### 2026-12-06 — Executed Appendix V evidence notebook
+- **Executed in clean copies and checked twice:** [seven-cell notebook, 27 manifest inputs](research/manuscript_hydrology/timing_reserve_revision/notebook/README.md). Replayed short-window routing, the matched stage archive, fictional independent AI-only and reserve policies, audit eligibility receipt and five manuscript claims. Altered, absent and extra evidence refused.
+- **Open:** assemble and verify the separate portable Word/PDF, notebook and prototype package. No full model retraining, unavailable primary-audit retrieval or human study implied by this notebook.
