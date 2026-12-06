@@ -1,0 +1,1 @@
+PASS: 241 stage samples, two 30-minute transition brackets, unique sampled peak, two authored comparisons and same-minute advisory/cancellation verified independently.

@@ -1,0 +1,91 @@
+{
+  "archive_members": 12,
+  "comparisons": [
+    {
+      "action": "NEW",
+      "admitted_as_prewarning_comparison": true,
+      "archival_threshold_ft": "40.0",
+      "authored_to_first_transition_bounds_min": [
+        935,
+        965
+      ],
+      "crest_time_utc": "2021-03-29T12:00:00Z",
+      "event": "0021",
+      "first_sample_transition_phase": "before_start_bracket",
+      "flood_begin_utc": "2021-03-28T15:41:00Z",
+      "flood_end_utc": "2021-03-30T21:51:00Z",
+      "forecast_begin_minus_observed_bracket_min": [
+        -529,
+        -499
+      ],
+      "forecast_crest_minus_sampled_peak_ft": "1.35",
+      "forecast_crest_minus_sampled_peak_min": -780,
+      "forecast_end_minus_observed_bracket_min": [
+        411,
+        441
+      ],
+      "issued_utc": "2021-03-28T08:25:00Z",
+      "member": "FLWOHX_202103280825_77c55cf0dad2.txt",
+      "pil": "FLWOHX",
+      "sha256": "77c55cf0dad2ee4c94d60eebd919abf23b2fb16f0bbb7c4415c9ed23ca91f3f1",
+      "significance": "W",
+      "text_crest_ft": "41.9"
+    },
+    {
+      "action": "CON",
+      "admitted_as_prewarning_comparison": true,
+      "archival_threshold_ft": "40.0",
+      "authored_to_first_transition_bounds_min": [
+        500,
+        530
+      ],
+      "crest_time_utc": "2021-03-29T06:00:00Z",
+      "event": "0021",
+      "first_sample_transition_phase": "before_start_bracket",
+      "flood_begin_utc": "2021-03-28T18:48:00Z",
+      "flood_end_utc": "2021-03-30T21:51:00Z",
+      "forecast_begin_minus_observed_bracket_min": [
+        -342,
+        -312
+      ],
+      "forecast_crest_minus_sampled_peak_ft": "1.35",
+      "forecast_crest_minus_sampled_peak_min": -1140,
+      "forecast_end_minus_observed_bracket_min": [
+        411,
+        441
+      ],
+      "issued_utc": "2021-03-28T15:40:00Z",
+      "member": "FLSOHX_202103281540_42730c5d1857.txt",
+      "pil": "FLSOHX",
+      "sha256": "42730c5d1857de35e03bac049d2a91a24009800bca99f553fd4a8afe9567f341",
+      "significance": "W",
+      "text_crest_ft": "41.9"
+    }
+  ],
+  "entry": [
+    [
+      "2021-03-29T00:00:00Z",
+      "39.99"
+    ],
+    [
+      "2021-03-29T00:30:00Z",
+      "40.03"
+    ]
+  ],
+  "exit": [
+    [
+      "2021-03-30T14:30:00Z",
+      "40.10"
+    ],
+    [
+      "2021-03-30T15:00:00Z",
+      "39.93"
+    ]
+  ],
+  "sampled_at_or_above": 77,
+  "sampled_peak": [
+    "2021-03-30T01:00:00Z",
+    "40.55"
+  ],
+  "stage_rows": 241
+}
