@@ -1,0 +1,3 @@
+PASS: 3 alerts retained in 1 fund-defined crisis group; no decision-time public admissions.
+PASS: allocation and budget-category calculations reconcile separately; cross-measure, cross-scope/currency and duplicate sums refused.
+PASS: county feedback is not recipient delivery; Ahero demand, delivery, transfer and passability remain unknown.
