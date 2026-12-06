@@ -1,0 +1,131 @@
+{
+  "frozen_warning_commit": "f81aa302a91355e3e99e3bb8647e2cc500c18d9e",
+  "partitions": [
+    {
+      "end": "2022-01-06T00:00:00Z",
+      "name": "stage-01",
+      "returned": 336,
+      "sha256": "9fd42d5febf67c7c82bcd48efd2d5307f5dce244aee87879dc6dde6ed6a72cbc",
+      "start": "2021-12-30T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2021-12-30T00%3A00%3A00Z%2F2022-01-06T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-01-13T00:00:00Z",
+      "name": "stage-02",
+      "returned": 337,
+      "sha256": "1e89be15e22e6a1c557d03887cdad13a2cad5eeec4357d49c0927323719664db",
+      "start": "2022-01-06T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2022-01-06T00%3A00%3A00Z%2F2022-01-13T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-01-20T00:00:00Z",
+      "name": "stage-03",
+      "returned": 334,
+      "sha256": "0289dbeac171f6fe5d70f368e0bb1afe07aa95283b52e294a9ab2d06313697fe",
+      "start": "2022-01-13T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2022-01-13T00%3A00%3A00Z%2F2022-01-20T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-01-27T00:00:00Z",
+      "name": "stage-04",
+      "returned": 334,
+      "sha256": "6131fbff3a1c89ebf1ae4264b63b7af32704e146e709ad623a2352c8736ecc23",
+      "start": "2022-01-20T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2022-01-20T00%3A00%3A00Z%2F2022-01-27T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-02-03T00:00:00Z",
+      "name": "stage-05",
+      "returned": 336,
+      "sha256": "551a00223369b4c491f7841db97171c9c8d4fc14039d9ccfa071a3debe9f532c",
+      "start": "2022-01-27T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2022-01-27T00%3A00%3A00Z%2F2022-02-03T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-02-10T00:00:00Z",
+      "name": "stage-06",
+      "returned": 337,
+      "sha256": "0ca5fa7d9df5bb52d0c926e3282874cb8dfc7f8685a172fc1dc87bf36b540eff",
+      "start": "2022-02-03T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2022-02-03T00%3A00%3A00Z%2F2022-02-10T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-02-17T00:00:00Z",
+      "name": "stage-07",
+      "returned": 337,
+      "sha256": "a5a636ef74cb95fc6f6ec8687baa3c52239d81d17ba0b9f6d605387ed28cdc40",
+      "start": "2022-02-10T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2022-02-10T00%3A00%3A00Z%2F2022-02-17T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-02-24T00:00:00Z",
+      "name": "stage-08",
+      "returned": 337,
+      "sha256": "77442e85e5691999f124c83e15bb69ecda3419119fd96b100a267859d14fc0d7",
+      "start": "2022-02-17T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2022-02-17T00%3A00%3A00Z%2F2022-02-24T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-03-03T00:00:00Z",
+      "name": "stage-09",
+      "returned": 334,
+      "sha256": "9b4a8d91cf63375fb97d44b4e80d8efca8eebb8e503381f70967384eb9150c2b",
+      "start": "2022-02-24T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2022-02-24T00%3A00%3A00Z%2F2022-03-03T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-03-10T00:00:00Z",
+      "name": "stage-10",
+      "returned": 332,
+      "sha256": "ffa11df4aec0f8719cf45da785dea202db1cb6069366ac59dc05049089164745",
+      "start": "2022-03-03T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2022-03-03T00%3A00%3A00Z%2F2022-03-10T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-03-17T00:00:00Z",
+      "name": "stage-11",
+      "returned": 333,
+      "sha256": "ef40afdc70257fe32a9299c393ac49eda175cccdaebd269adf81d9cc8e8bfd8b",
+      "start": "2022-03-10T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2022-03-10T00%3A00%3A00Z%2F2022-03-17T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-03-24T00:00:00Z",
+      "name": "stage-12",
+      "returned": 335,
+      "sha256": "8967ac612e1fb61f59b211d8c3c6dde85ba3d35d308ff970d7f2ddc408c490de",
+      "start": "2022-03-17T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2022-03-17T00%3A00%3A00Z%2F2022-03-24T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-03-31T00:00:00Z",
+      "name": "stage-13",
+      "returned": 335,
+      "sha256": "25a5371a7a0a2de9664dd592d19d9df8b9b6dc5792eaa03f0d09526c3a004fa1",
+      "start": "2022-03-24T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2022-03-24T00%3A00%3A00Z%2F2022-03-31T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-04-03T00:00:00Z",
+      "name": "stage-14",
+      "returned": 144,
+      "sha256": "90fb66ac615cc3c0c8edbae0e7677783edcab12b64ff0413175df45c6fecdd45",
+      "start": "2022-03-31T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-03431500&parameter_code=00065&datetime=2022-03-31T00%3A00%3A00Z%2F2022-04-03T00%3A00%3A00Z&limit=1000&f=json"
+    }
+  ]
+}

@@ -799,3 +799,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — RQ2 Nashville fixed-quarter warning roster frozen
 - **Implemented, exact captures and independent replay:** [IEM archive and distinct advisory versions](research/streamflow_vintage/nashville_fixed_cohort/REPORT.md). All 4,512 planned product-hours have returned query coverage; 34 uncapped partitions, 405 distinct member identities, ten Nashville advisory editions of one event and no Nashville warning in the captured products. Missing H-VTEC projections not populated.
 - **Open:** full held USGS stage series comparison, historical level/datum evidence and receipt constraints. Warning roster frozen without reading held stage. No verification of all original dissemination or field skill.
+
+### 2026-12-06 — RQ2 Nashville fixed-quarter held stage results
+- **Executed and independently verified:** [whole-quarter USGS result and exact inputs](research/streamflow_vintage/nashville_fixed_cohort/stage_result/REPORT.md). 4,298/4,320 approved index samples; 34.60 ft sampled peak, no measured 40-ft exceedance; preserve 22 missing slots. Ten captured advisory stage reports matched rounded archive values at their stated source sample times; one advisory episode, not ten cases or forecast scores.
+- **Scientific boundary:** this is a negative control at one gauge, not an independent warning-performance cohort, nor evidence of receipt, funding, humanitarian need or effectiveness. Review edition unchanged.
