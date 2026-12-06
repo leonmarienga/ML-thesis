@@ -784,3 +784,6 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — GAO 702026 historical accounting source screen (RQ1/RQ3)
 - **Official source checked and eligibility replayed:** [Defense support and FEMA headquarters scope audit](research/funding_rl/agency_appendix_discovery/REPORT.md), one new GAO workpaper search key and five declaration identities. Three Floyd identities are one storm. The 33-entry headquarters balance and separate Floyd spending aggregate have no declaration-level signed-action crosswalk.
 - **Blocked for model confirmation:** zero newly admitted monetary outcomes. Reopen on primary signed posting records, not additional pooled figures. Earlier review release unchanged.
+
+### 2026-12-06 — Offline Nashville/Nyando evidence comparator
+- **Implemented, deterministic rebuild and browser tested:** [receipt-time and evidence-scope module](research/prototype/evidence_comparator/REPORT.md). 60 actual presentation states and 12 receipt gate fixtures; no actual receipt admitted and no recommendation emitted. Archive preserves two Nashville warning versions and fifteen separately typed Kenya records. No field validation, participant results, model retrain or changes to the sealed review edition.

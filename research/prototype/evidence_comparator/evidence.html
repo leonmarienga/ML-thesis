@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disaster evidence review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4f7;color:#142231;font:1rem/1.5 system-ui,sans-serif}main{max-width:61rem;margin:auto;padding:clamp(.85rem,3vw,2.5rem)}h1{line-height:1.1;font-size:clamp(1.85rem,5vw,3rem);margin:.3rem 0}.flag{color:#125251;font-weight:700;letter-spacing:.04em}h2{margin:0;font-size:1.25rem}p{margin:.35rem 0 .65rem}.controls,.panel,article{border:1px solid #aebfc6;border-radius:.8rem;padding:1rem;background:white;margin:1rem 0}.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.75rem}.controls label{display:grid;align-content:start;gap:.25rem;font-weight:700}select{width:100%;min-height:2.75rem;font:inherit;padding:.3rem;color:inherit;background:white;border:1px solid #6f8790;border-radius:.35rem}a{color:#075f78}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid #a84510;outline-offset:2px}small,.meta{font-size:.94rem}.panel{border-left:.35rem solid #125251}article{overflow-wrap:anywhere}code{font-size:.85rem}summary{cursor:pointer}
+</style></head><body><main>
+<header><div class="flag">OFFLINE THESIS DEMONSTRATION</div><h1>Disaster evidence review</h1><p>Compare what an archive establishes with what can be shown to have reached a decision-maker in time.</p></header>
+<div class="controls">
+<label>Case <select id="case"><option value="nashville">Nashville river warning (2021)</option><option value="nyando">Nyando and Kenya relief (2024–26)</option></select></label>
+<label>Review mode <select id="mode"><option value="strict">Proven available by cutoff</option><option value="archive">Archival review</option></select></label>
+<label>Cutoff (UTC) <select id="cutoff"></select></label>
+</div>
+<section class="panel" aria-labelledby="finding"><h2 id="finding" role="status"></h2><p id="meaning"></p><p><strong>No funding, warning, or dispatch recommendation is generated.</strong></p></section>
+<section id="records" aria-label="Evidence records"></section>
+<footer><p class="meta">This is a retrospective research demonstration, not a live service. Archived and decision-time views are a display convention, not an access-control boundary.</p></footer>
+</main>
+<script id="data" type="application/json">{"nashville":[{"archive":"FLWOHX_202103280825_77c55cf0dad2.txt","authored":"2021-03-28T08:25:00Z","digest":"77c55cf0dad2ee4c94d60eebd919abf23b2fb16f0bbb7c4415c9ed23ca91f3f1","disposition":"NEW","forecast":["40.0","41.9","2021-03-29T12:00:00Z"],"kind":"warning_edition","scope":"NAST1 \u2022 event 0021","source":"https://github.com/leonmarienga/ML-thesis/blob/51e3ba75d49540938ccd4f73e07efc9071549b6b/research/streamflow_vintage/nashville_202103/REPORT.md"},{"archive":"FLSOHX_202103281540_42730c5d1857.txt","authored":"2021-03-28T15:40:00Z","digest":"42730c5d1857de35e03bac049d2a91a24009800bca99f553fd4a8afe9567f341","disposition":"CON","forecast":["40.0","41.9","2021-03-29T06:00:00Z"],"kind":"warning_edition","scope":"NAST1 \u2022 event 0021","source":"https://github.com/leonmarienga/ML-thesis/blob/51e3ba75d49540938ccd4f73e07efc9071549b6b/research/streamflow_vintage/nashville_202103/REPORT.md"},{"kind":"subsequently_verified_stage","scope":"USGS 03431500 \u2022 local stage","source":"https://waterdata.usgs.gov/monitoring-location/USGS-03431500/","stage":[[["2021-03-29T00:00:00Z","39.99"],["2021-03-29T00:30:00Z","40.03"]],["2021-03-30T01:00:00Z","40.55"],241]}],"nyando":[{"alert_org":"International Aid Services","display_date":"2026-03-17","disposition":"not_activated","document_date":"2026-03-19","id":"derf-ias","kind":"fund_decision","public_at":null,"received":"2026-03-16","scope":"DERF:Kenya floods March 2026","source":"https://cisu.dk/media/edobtcsc/26-010-ro-kenya-flooding_decision-_not_to_activate_derf.pdf"},{"alert_org":"100% for the Children","display_date":"2026-03-16","disposition":"not_activated","document_date":null,"id":"derf-children","kind":"fund_decision","public_at":null,"received":"2026-03-16","scope":"DERF:Kenya floods March 2026","source":"https://cisu.dk/artikler/flash-floods-in-nairobi-and-other-parts-of-kenya-march-2026/"},{"alert_org":"Danish People's Aid","display_date":null,"disposition":"not_activated","document_date":"2026-03-20","id":"derf-dpa","kind":"fund_decision","public_at":null,"received":"2026-03-19","scope":"DERF:Kenya floods March 2026","source":"https://cisu.dk/media/dsuhx3wn/26-011-ro-flooding_crisis_in_kenya_decision-_not_to_activate_derf.pdf"},{"amount":700000,"currency":"DKK","display_date":null,"document_date":null,"id":"derf-kadibo-2024","kind":"grant_award","project_end":"2024-12-15","project_start":"2024-06-10","public_at":null,"scope":"DERF:Nyando and Kadibo 2024","source":"https://cisu.dk/en/cisu-in-the-world/grants/grant/?id=001a0817-d917-4554-a8c7-8952c3d3fba7"},{"amount":175000,"currency":"EUR","document_date":"2026-06-12","id":"eu-kenya","kind":"funding_announcement","public_at":null,"scope":"EEAS:Kenya March\u2013May flood support","source":"https://www.eeas.europa.eu/delegations/kenya/european-union-supports-over-12500-people-affected-devastating-floods_en"},{"amount":499977,"appeal_launch":"2026-05-12","currency":"CHF","id":"ifrc-allocation","kind":"operation_allocation","listed_date":"2026-11-24","operation_end":"2026-07-31","operation_start":"2026-03-13","public_at":null,"scope":"IFRC:MDRKE070","source":"https://go-api.ifrc.org/api/DownloadFile/94936/MDRKE070dfr"},{"amount":499362,"currency":"CHF","id":"ifrc-expenditure","kind":"operation_expenditure","public_at":null,"scope":"IFRC:MDRKE070","source":"https://go-api.ifrc.org/api/DownloadFile/94936/MDRKE070dfr"},{"amount":615,"currency":"CHF","id":"ifrc-closing","kind":"operation_closing_balance","public_at":null,"scope":"IFRC:MDRKE070","source":"https://go-api.ifrc.org/api/DownloadFile/94936/MDRKE070dfr"},{"count":15534,"id":"ifrc-headline-assisted","kind":"reported_headline_assisted","public_at":null,"scope":"IFRC:MDRKE070","source":"https://go-api.ifrc.org/api/DownloadFile/94936/MDRKE070dfr","unit":"people"},{"count":12500,"id":"ifrc-food-dref","kind":"reported_dref_sector_reach","public_at":null,"scope":"IFRC:MDRKE070","source":"https://go-api.ifrc.org/api/DownloadFile/94936/MDRKE070dfr","unit":"people"},{"count":37032,"id":"ifrc-food-combined","kind":"reported_multi_partner_sector_reach","public_at":null,"scope":"IFRC:MDRKE070 plus complementary partners","source":"https://go-api.ifrc.org/api/DownloadFile/94936/MDRKE070dfr","unit":"people"},{"count":33,"id":"ifrc-kisumu-feedback","kind":"reported_feedback_cases","public_at":null,"scope":"IFRC:MDRKE070 Kisumu county","source":"https://go-api.ifrc.org/api/DownloadFile/94936/MDRKE070dfr","unit":"feedback cases"},{"amount":499978,"currency":"CHF","id":"ifrc-budget-category-total","kind":"budget_category_total","public_at":null,"scope":"IFRC:MDRKE070","source":"https://go-api.ifrc.org/api/DownloadFile/94936/MDRKE070dfr"},{"amount":616,"currency":"CHF","id":"ifrc-planning-variance","kind":"budget_variance","public_at":null,"scope":"IFRC:MDRKE070","source":"https://go-api.ifrc.org/api/DownloadFile/94936/MDRKE070dfr"},{"amount":450242,"currency":"CHF","id":"ifrc-national-society-transfer-expense","kind":"national_society_transfer_expense","public_at":null,"scope":"IFRC:MDRKE070","source":"https://go-api.ifrc.org/api/DownloadFile/94936/MDRKE070dfr"}]}</script>
+<script>
+"use strict";
+function minuteUTC(value) {
+  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:00Z$/.test(value)) return NaN;
+  const parsed = Date.parse(value);
+  return Number.isFinite(parsed) && new Date(parsed).toISOString().replace(".000Z","Z") === value ? parsed : NaN;
+}
+function admitted(record, cutoff, context) {
+  const received = minuteUTC(record.receipt?.utc);
+  const boundary = minuteUTC(cutoff);
+  return record.receipt?.verified === true &&
+    typeof context === "string" && context.length > 0 &&
+    record.receipt.context === context &&
+    typeof record.receipt.provenance === "string" && record.receipt.provenance.trim().length > 0 &&
+    Number.isFinite(received) && Number.isFinite(boundary) && received <= boundary;
+}
+if (typeof module !== "undefined") module.exports = {admitted};
+
+const data=JSON.parse(document.querySelector("#data").textContent);
+const ranges={nashville:["2021-03-28T08:24:00Z","2021-03-28T08:25:00Z","2021-03-28T15:39:00Z","2021-03-28T15:40:00Z","2021-03-30T01:00:00Z"],
+ nyando:["2026-03-17T00:00:00Z","2026-03-19T00:00:00Z","2026-03-20T00:00:00Z","2026-06-12T23:59:00Z","2026-11-24T23:59:00Z"]};
+const by=id=>document.getElementById(id), records=by("records");
+function add(container,tag,message) {
+ const el=document.createElement(tag);el.textContent=message;container.append(el);return el;
+}
+function setCutoffs() {
+ const times=ranges[by("case").value];
+ by("cutoff").replaceChildren(...times.map(t=>new Option(t.replace("T"," ").slice(0,16)+" UTC",t)));
+}
+function card(r,cutoff) {
+ const a=document.createElement("article");
+ a.dataset.kind=r.kind;
+ add(a,"h2",r.kind.replaceAll("_"," ").replace(/^./,s=>s.toUpperCase()));
+ add(a,"p",r.scope);
+ if(r.alert_org) add(a,"p",r.alert_org);
+ if(r.disposition) add(a,"p",r.disposition==="not_activated"?"Not activated. This is not a zero-dollar record.":r.disposition==="NEW"?"Initial warning":"Continuation");
+ for(const [field,label] of [["authored","Authored UTC"],["received","Alert received by fund (date)"],["document_date","Document date"],["display_date","Index date"],["listed_date","Report listed date"],["project_start","Project start"],["project_end","Project end"],["operation_start","Operation start"],["operation_end","Operation end"],["appeal_launch","Appeal launch"]])
+   if (r[field]) add(a,"p",label+": "+r[field]);
+ if(r.authored) add(a,"p",minuteUTC(r.authored)<=minuteUTC(cutoff)?"Authored by cutoff; receipt not verified.":"Authored after cutoff; included only for archival review.");
+ if(r.forecast) add(a,"p","Warning threshold "+r.forecast[0]+" ft; text forecast crest "+r.forecast[1]+" ft at "+r.forecast[2]+".");
+ if(r.archive) {
+   const d=add(a,"details","");
+   add(d,"summary","Archived version and digest");add(d,"p",r.archive);add(d,"code",r.digest);
+ }
+ if(r.stage) {
+   const [entry,peak,count]=r.stage;
+   add(a,"p",count+" approved samples. Crossing bracket: "+entry.map(p=>p[0]+" ("+p[1]+" ft)").join(" to ")+".");
+   add(a,"p","Sampled peak "+peak[1]+" ft at "+peak[0]+". Observation time is not receipt time.");
+ }
+ if(r.amount!==undefined) add(a,"p",r.currency+" "+r.amount.toLocaleString("en-US"));
+ if(r.count!==undefined) add(a,"p",r.count.toLocaleString("en-US")+" "+r.unit);
+ const link=add(a,"a","Read source");link.href=r.source;
+ records.append(a);
+}
+function render() {
+ const key=by("case").value, cutoff=by("cutoff").value, archive=by("mode").value==="archive";
+ const rows=archive?data[key]:data[key].filter(r=>admitted(r,cutoff,key));
+ records.replaceChildren();
+ if (!archive) {
+   by("finding").textContent=rows.length+" records proven available by cutoff";
+   by("meaning").textContent="A document date, forecast issue time, gauge observation time, or archive entry does not establish receipt. Missing evidence of availability is not evidence of absence.";
+ } else {
+   by("finding").textContent=rows.length+" archive records, shown for review";
+   by("meaning").textContent=key==="nashville"?"Two editions from one selected event. Authored lead does not establish warning delivery or skill.":"Operation totals, separate awards, reported reach, and feedback have different scopes. Do not add them or treat them as local unmet need or recipient delivery.";
+ }
+ rows.forEach(r=>card(r,cutoff));
+}
+by("case").addEventListener("change",()=>{setCutoffs();render()});
+by("mode").addEventListener("change",render);
+by("cutoff").addEventListener("change",render);
+setCutoffs();render();
+</script></body></html>

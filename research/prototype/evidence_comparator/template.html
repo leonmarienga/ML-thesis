@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disaster evidence review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4f7;color:#142231;font:1rem/1.5 system-ui,sans-serif}main{max-width:61rem;margin:auto;padding:clamp(.85rem,3vw,2.5rem)}h1{line-height:1.1;font-size:clamp(1.85rem,5vw,3rem);margin:.3rem 0}.flag{color:#125251;font-weight:700;letter-spacing:.04em}h2{margin:0;font-size:1.25rem}p{margin:.35rem 0 .65rem}.controls,.panel,article{border:1px solid #aebfc6;border-radius:.8rem;padding:1rem;background:white;margin:1rem 0}.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.75rem}.controls label{display:grid;align-content:start;gap:.25rem;font-weight:700}select{width:100%;min-height:2.75rem;font:inherit;padding:.3rem;color:inherit;background:white;border:1px solid #6f8790;border-radius:.35rem}a{color:#075f78}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid #a84510;outline-offset:2px}small,.meta{font-size:.94rem}.panel{border-left:.35rem solid #125251}article{overflow-wrap:anywhere}code{font-size:.85rem}summary{cursor:pointer}
+</style></head><body><main>
+<header><div class="flag">OFFLINE THESIS DEMONSTRATION</div><h1>Disaster evidence review</h1><p>Compare what an archive establishes with what can be shown to have reached a decision-maker in time.</p></header>
+<div class="controls">
+<label>Case <select id="case"><option value="nashville">Nashville river warning (2021)</option><option value="nyando">Nyando and Kenya relief (2024–26)</option></select></label>
+<label>Review mode <select id="mode"><option value="strict">Proven available by cutoff</option><option value="archive">Archival review</option></select></label>
+<label>Cutoff (UTC) <select id="cutoff"></select></label>
+</div>
+<section class="panel" aria-labelledby="finding"><h2 id="finding" role="status"></h2><p id="meaning"></p><p><strong>No funding, warning, or dispatch recommendation is generated.</strong></p></section>
+<section id="records" aria-label="Evidence records"></section>
+<footer><p class="meta">This is a retrospective research demonstration, not a live service. Archived and decision-time views are a display convention, not an access-control boundary.</p></footer>
+</main>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+@@GATE@@
+const data=JSON.parse(document.querySelector("#data").textContent);
+const ranges={nashville:["2021-03-28T08:24:00Z","2021-03-28T08:25:00Z","2021-03-28T15:39:00Z","2021-03-28T15:40:00Z","2021-03-30T01:00:00Z"],
+ nyando:["2026-03-17T00:00:00Z","2026-03-19T00:00:00Z","2026-03-20T00:00:00Z","2026-06-12T23:59:00Z","2026-11-24T23:59:00Z"]};
+const by=id=>document.getElementById(id), records=by("records");
+function add(container,tag,message) {
+ const el=document.createElement(tag);el.textContent=message;container.append(el);return el;
+}
+function setCutoffs() {
+ const times=ranges[by("case").value];
+ by("cutoff").replaceChildren(...times.map(t=>new Option(t.replace("T"," ").slice(0,16)+" UTC",t)));
+}
+function card(r,cutoff) {
+ const a=document.createElement("article");
+ a.dataset.kind=r.kind;
+ add(a,"h2",r.kind.replaceAll("_"," ").replace(/^./,s=>s.toUpperCase()));
+ add(a,"p",r.scope);
+ if(r.alert_org) add(a,"p",r.alert_org);
+ if(r.disposition) add(a,"p",r.disposition==="not_activated"?"Not activated. This is not a zero-dollar record.":r.disposition==="NEW"?"Initial warning":"Continuation");
+ for(const [field,label] of [["authored","Authored UTC"],["received","Alert received by fund (date)"],["document_date","Document date"],["display_date","Index date"],["listed_date","Report listed date"],["project_start","Project start"],["project_end","Project end"],["operation_start","Operation start"],["operation_end","Operation end"],["appeal_launch","Appeal launch"]])
+   if (r[field]) add(a,"p",label+": "+r[field]);
+ if(r.authored) add(a,"p",minuteUTC(r.authored)<=minuteUTC(cutoff)?"Authored by cutoff; receipt not verified.":"Authored after cutoff; included only for archival review.");
+ if(r.forecast) add(a,"p","Warning threshold "+r.forecast[0]+" ft; text forecast crest "+r.forecast[1]+" ft at "+r.forecast[2]+".");
+ if(r.archive) {
+   const d=add(a,"details","");
+   add(d,"summary","Archived version and digest");add(d,"p",r.archive);add(d,"code",r.digest);
+ }
+ if(r.stage) {
+   const [entry,peak,count]=r.stage;
+   add(a,"p",count+" approved samples. Crossing bracket: "+entry.map(p=>p[0]+" ("+p[1]+" ft)").join(" to ")+".");
+   add(a,"p","Sampled peak "+peak[1]+" ft at "+peak[0]+". Observation time is not receipt time.");
+ }
+ if(r.amount!==undefined) add(a,"p",r.currency+" "+r.amount.toLocaleString("en-US"));
+ if(r.count!==undefined) add(a,"p",r.count.toLocaleString("en-US")+" "+r.unit);
+ const link=add(a,"a","Read source");link.href=r.source;
+ records.append(a);
+}
+function render() {
+ const key=by("case").value, cutoff=by("cutoff").value, archive=by("mode").value==="archive";
+ const rows=archive?data[key]:data[key].filter(r=>admitted(r,cutoff,key));
+ records.replaceChildren();
+ if (!archive) {
+   by("finding").textContent=rows.length+" records proven available by cutoff";
+   by("meaning").textContent="A document date, forecast issue time, gauge observation time, or archive entry does not establish receipt. Missing evidence of availability is not evidence of absence.";
+ } else {
+   by("finding").textContent=rows.length+" archive records, shown for review";
+   by("meaning").textContent=key==="nashville"?"Two editions from one selected event. Authored lead does not establish warning delivery or skill.":"Operation totals, separate awards, reported reach, and feedback have different scopes. Do not add them or treat them as local unmet need or recipient delivery.";
+ }
+ rows.forEach(r=>card(r,cutoff));
+}
+by("case").addEventListener("change",()=>{setCutoffs();render()});
+by("mode").addEventListener("change",render);
+by("cutoff").addEventListener("change",render);
+setCutoffs();render();
+</script></body></html>
