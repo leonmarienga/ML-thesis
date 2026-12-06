@@ -756,3 +756,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — Chapter 6 editorial synthesis
 - **Integrated and scope-verified:** [conclusion organized by all five research questions](research/manuscript_hydrology/timing_reserve_revision/synthesis/REPORT.md), with the prior 18 paragraphs traced, all other manuscript sections preserved exactly, and the policy and validation limits retained.
 - **Open:** re-render the synthesized source and verify the clean next portable review package. Prior 64-page technical proof, executed notebook, and sealed 61-page archive remain separate.
+
+### 2026-12-06 — Synthesized conclusion in the editable and A4 thesis proof
+- **Rendered, structurally checked, visually reviewed:** [separate 64-page Word/PDF edition](research/manuscript_hydrology/timing_reserve_revision/synthesis/formatted/REPORT.md). The five RQ answers and both conclusion headings are present. All 33 tables, 11 figures, 132 math objects, 32 internal links and the five Appendix V evidence links are preserved.
+- **Open:** seal and cleanly replay the separate portable edition with the exact synthesized source, offline viewer/demos and executed Appendix S/T/U/V notebooks. Prior release and institutional gates remain unchanged.

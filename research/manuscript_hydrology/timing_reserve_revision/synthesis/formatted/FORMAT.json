@@ -1,0 +1,34 @@
+{
+  "images": 11,
+  "new_external_targets": 5,
+  "office_math": 132,
+  "pages": 64,
+  "pages_under_70_words": [],
+  "pdf_internal_links": 32,
+  "pdf_sha256": "94067a3ece8b345be0a6f7c543aa2ee5eb256cc5c2c90f0d9095fdc025782263",
+  "section_pages": [
+    [
+      "3.20 Warning windows, independent dispatch decisions and accounting scope",
+      18
+    ],
+    [
+      "4.20 Timing, stock carryover and historical funding checks",
+      32
+    ],
+    [
+      "5.13 Protect the timing, denominator and unit of each decision",
+      36
+    ],
+    [
+      "Chapter 6 Conclusion",
+      37
+    ],
+    [
+      "Appendix V Timing and causal stock safeguards",
+      64
+    ]
+  ],
+  "tables": 33,
+  "word_internal_links": 32,
+  "word_sha256": "8264d458eafbbe79177579e5fe61b45da7549a300bcedc77dfbee2f44daed394"
+}
