@@ -1,0 +1,75 @@
+--- parent.md
++++ revised.md
+@@ -335,6 +335,14 @@
+ 
+ For the proposed tabletop comparison, offer both human arms the same initial decision and final review window. Only the hybrid arm may receive advice after the initial decision is locked, and both human arms must use the same evaluator. A timed-out session has no numeric outcome; an infeasible submitted plan is distinguishable and may score zero under the prespecified rule. A separate deterministic AI-only run remains a descriptive comparator, not a third randomized human arm. The application tests use fictional context and are not a deployment.
+ 
++### 3.20 Warning windows, independent dispatch decisions and accounting scope
++
++Five follow-up checks use separate evidence units (Table V1). The synthetic flood test holds the forcing path fixed and shifts a volume-conserving response by one, three or five hours. Peak flow is evaluated across the whole toy hydrograph, but a warning target is the occurrence of a threshold exceedance within six or twelve hours after issue. Under the stated loss model an alert costs a fixed amount and fully avoids one unit of missed-event loss. The nominal mixture, a single lag, uniform mixture, bounded policy and known-distribution lower bound separate representation of uncertainty from the decision made at a given cost.
++
++The authentic same-gauge pilot aligns hourly NOAA forecast stage and quarter-hour USGS approved local stage using the bulletin WMO heading as a clock proxy. It considers only samples strictly after heading up to the end of the window. It does not interpolate crossings, transform discharge to height or use approved backfills as contemporaneous features. The separate 2023 observation-only witness is selected using an already published crest. It tests that the sampling and bracketing code can find a positive, not forecast skill.
++
++In the two-packet fictional tabletop the AI-only comparator maximizes minimum coverage across all positive-need zones using the frozen integer scorer, then total useful deliveries, then lower shipment counts and a fixed tie-break. It reads the current packet and its own stock only. A distinct future-informed calculation is an upper bound, not another deployable option. The follow-up reservation comparison chooses first actions under fixed distributions over later route access. It measures first minimum coverage, first useful volume and weighted two-packet service separately. The funding audit uses document references and data-category exclusions rather than reconstructing federal obligations from estimated state shares.
++
+ ## Chapter 4 Results
+ 
+ ### Predictive performance and provenance
+@@ -603,6 +611,16 @@
+ 
+ Four cyclone declarations belonged to three episodes and furnished no comparable signed obligation label. The same-episode Andrew declarations exercise the overlap check under hypothetical split roles; they do not expand a held funding population. The fictional tabletop request rehearsal exposed advice only during hybrid review, recorded equal scores for matched feasible plans, and accepted one of 16 same-process concurrent final attempts. The rehearsal did not test actual authentication, distributed storage, independent AI advice quality or human effects. Appendix U lists the source and test boundaries.
+ 
++### 4.20 Timing, stock carryover and historical funding checks
++
++Across 96 synthetic forcing configurations, changing only travel time leaves the full-period peak unchanged but switches the six-hour threshold indicator in 73 cases. All twelve-hour indicators are unchanged. The nominal mixture and its single-lag control make the same alert choices in the declared cost grid. At cost 0.4 the bounded policy reduces the highest loss across the tested distributions from 0.37361 to 0.30417, while increasing nominal loss from 0.24340 to 0.30417 and the alert fraction from 50% to about 76%. These are modeled loss units, not provider warning performance.
++
++The authentic Saint Helena pilot has 20 complete paired threshold-window checks across five overlapping issues from one previously examined storm. Neither forecast nor observation contains a sampled event at the two reference thresholds. Separately, the January 2023 approved stage series brackets a sampled 16-foot transition from 15.93 ft at 15:45 UTC to 16.28 ft at 16:00 UTC. This selected witness has no paired forecast. The new evidence does not estimate sensitivity, crossing-time error or operational lead time.
++
++The AI-only comparator and its stock updates replay exactly over 36 constructed scenarios; the upper bound that knows the second packet improves summed minimum service in ten. First actions are invariant across the three possible futures for each of twelve fixed current contexts. In the causal reservation follow-up, at half weight on immediate minimum coverage the nominal reserve improves open-heavy mean utility by 5/18 relative to myopic but loses 5/144 under a closure-heavy shift. Protected and robust policies keep first minimum coverage in all twelve contexts at all three declared weights, yet lower first useful delivery in five contexts at each weight.
++
++The funding audit locates the Inspector General report H-16-95 and cites pages 69 and 71 from the later House report. The Houston and Georgia figures are estimated state shares; the audit summary does not assign either value to an authenticated federal ledger row. Two distinct 1994 Georgia flood declarations defeat a name-only link. No signed comparable funding outcome is added.
++
+ ## Chapter 5 Discussion and limitations
+ 
+ The rainfall case series illustrates why a physical-source result and an operational result must remain separate. It compares two archived precipitation quantities on retrospective footprints, not what was available to responders or what rainfall implied for supply allocation.
+@@ -687,6 +705,14 @@
+ 
+ A funding episode graph is an admission control, not evidence of additional outcomes. An unresolved link can connect the fit and held sets through a declaration that is not scored. Conservative quarantine protects the proposed split but can reduce the independent sample size. For the tabletop, in-process parity and replay are necessary software checks, not a substitute for approved recruitment, server-side assignment and clocks, transactional submissions, or a matched study design that tests whether advice improves decisions.
+ 
++### 5.13 Protect the timing, denominator and unit of each decision
++
++A close hydrological peak need not imply a useful warning. The warning horizon, travel-time uncertainty, historical product issuance, actual receipt, a compatible gauge datum and matched positive observations are different requirements. The all-negative stage pilot cannot validate warning sensitivity. Independent positive and negative forecast cases should be selected under a locked chronology before comparing crossing time or using model outputs as operational inputs.
++
++Likewise, preserving minimum coverage is not the same as preserving current delivery. If a route is closed, the all-need minimum may be zero for all options; a policy may withhold stock from a reachable zone without lowering that measure. A meaningful allocation review must show that tradeoff, test explicit immediate-volume protection and state what is known about future route access before committing stock. The scripted comparison establishes no human effect. A real comparison requires institutional approval, matched information and time, and independent execution of the three arms.
++
++An audit trail or reported state contribution is not a federal signed Mission Assignment posting. Historical name aliases and uncertainty about billed or closed amounts must remain explicit rather than be turned into zeros or proxy labels. These additions narrow the claims of the framework without changing the frozen historical reconstruction or lifting the holdout embargo.
++
+ ## Chapter 6 Conclusion
+ 
+ The archived rainfall comparison supports further physical verification against stronger baselines. Its scope does not extend to hydraulic response, forecast availability to decision-makers, or the prediction of obligations.
+@@ -723,6 +749,8 @@
+ 
+ The final safeguards are therefore to treat uncertain episode links as an admission issue, separate reported road access from observed fulfillment, evaluate joint failure as well as mean service, and verify common scoring and advice isolation before seeking an approved human comparison. The scoped replays neither change the frozen historical benchmark nor establish a model improvement on independent funding outcomes, and all reserved FY2025 outcomes remain unopened.
+ 
++The follow-up checks sharpen two practical limits: unchanged simulated peaks do not guarantee equivalent short-window warnings, and equal minimum service does not guarantee equal immediate deliveries. The authentic gauge and FEMA audit evidence narrowed the eligibility rules but did not supply independent warning validation or new comparable funding labels. The AI-only dispatch path is an executable research comparator, not evidence that any arm improves humanitarian outcomes.
++
+ ## References
+ 
+ Balcik, B., & Beamon, B. M. (2008). Facility location in humanitarian relief. *International Journal of Logistics Research and Applications, 11*(2), 101–121. https://doi.org/10.1080/13675560701561789
+@@ -1371,3 +1399,16 @@
+ | RQ4: joint failure | 10.90% shared versus 4.75% independent detour or 11.50% under weak detour success during bridge closure | Constructed dependence scenarios, not field probabilities or recommendation | [Exact detour ledger](https://github.com/leonmarienga/ML-thesis/blob/390428cbd1b2e65d123e4f378a51e846a1b69e83/research/synthetic/shared_bridge_redundancy/REPORT.md) |
+ | RQ5: matched scoring | Common score and timed review boundary; advice only in hybrid review; one final accepted across sixteen concurrent fixture requests | No human participants, durable multi-worker agreement or end-to-end production validation | [Fictional application boundary](https://github.com/leonmarienga/ML-thesis/blob/390428cbd1b2e65d123e4f378a51e846a1b69e83/research/followup_20261128/rq5_app_boundary/REPORT.md) |
+ 
++
++## Appendix V Timing and causal stock safeguards
++
++**Table V1. Follow-up checks and the claims they support.**
++
++| Question | Verified result | Boundary | Evidence |
++| --- | --- | --- | --- |
++| RQ2/RQ3: synthetic warning timing | Identical peaks, six-hour target varies in 73/96 configurations | No observed forecast or warning skill | [Routing timing](https://github.com/leonmarienga/ML-thesis/blob/346d71728e7a40d5e72d57d1f8fa574c7d48ee8c/research/synthetic/routing_timing/REPORT.md) |
++| RQ2/RQ3: authentic stage windows | Twenty complete negative pairs; separate unpaired positive observation | No threshold timing error or verified user receipt | [Saint Helena witness](https://github.com/leonmarienga/ML-thesis/blob/346d71728e7a40d5e72d57d1f8fa574c7d48ee8c/research/streamflow_vintage/shec1_threshold/REPORT.md) |
++| RQ5: independent comparator | Thirty-six causal AI paths; ten gaps against future information | Fictional cases only, not an experiment on people | [Independent AI-only dispatch](https://github.com/leonmarienga/ML-thesis/blob/346d71728e7a40d5e72d57d1f8fa574c7d48ee8c/research/followup_20261128/rq5_independent_ai/REPORT.md) |
++| RQ4/RQ5: reservation | Minimum coverage protected while immediate volume falls | Dependent on assumed access distributions and objective | [Causal stock reservation](https://github.com/leonmarienga/ML-thesis/blob/346d71728e7a40d5e72d57d1f8fa574c7d48ee8c/research/synthetic/inventory_reserve/REPORT.md) |
++| RQ1/RQ3: historical provenance | H-16-95 page locators; two Georgia candidates | State shares are not signed federal labels | [FEMA audit crosswalk](https://github.com/leonmarienga/ML-thesis/blob/346d71728e7a40d5e72d57d1f8fa574c7d48ee8c/research/funding_rl/northridge_inspector/REPORT.md) |
++

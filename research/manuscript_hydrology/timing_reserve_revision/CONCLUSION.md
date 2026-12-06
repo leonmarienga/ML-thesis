@@ -1,0 +1,2 @@
+The follow-up checks sharpen two practical limits: unchanged simulated peaks do not guarantee equivalent short-window warnings, and equal minimum service does not guarantee equal immediate deliveries. The authentic gauge and FEMA audit evidence narrowed the eligibility rules but did not supply independent warning validation or new comparable funding labels. The AI-only dispatch path is an executable research comparator, not evidence that any arm improves humanitarian outcomes.
+

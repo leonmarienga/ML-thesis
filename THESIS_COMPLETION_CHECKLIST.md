@@ -740,3 +740,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — H-16-95 early funding source reconciliation (RQ1/RQ3)
 - **Verified source locator and exact document checks:** [1995 FEMA audit crosswalk](research/funding_rl/northridge_inspector/REPORT.md). House report cites H-16-95 pp. 69/71; state-share estimates cannot be converted into comparable federal obligations, and two distinct 1994 Georgia declarations prevent a name-only join.
 - **Open:** full audit pages and declaration-level signed accounting coverage. Zero newly admitted outcomes; no historical target substitution.
+
+### 2026-12-06 — Integrated warning timing, reserve and provenance revision
+- **Integrated source, independently reconstructed and checked:** [manuscript §§3.20/4.20/5.13, conclusion and Appendix V](research/manuscript_hydrology/timing_reserve_revision/REPORT.md). Five evidence streams, all 490 prior blocks preserved, 33 tables and 11 figures total; witness calculations and source links pinned.
+- **Drafted/integrated only:** this revision has not yet been rendered or given an executed Appendix V notebook. Preserve the sealed 61-page edition separately. Formal and field-validation gates unchanged.
