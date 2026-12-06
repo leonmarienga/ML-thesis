@@ -1,0 +1,12 @@
+Run from the extracted archive root:
+  python -B -I -S reader-build/adapt_html.py reader-build/build_parent.py /tmp/build_html.py
+  python -B -I -S /tmp/build_html.py Manuscript_Source.md evidence reader-build/resources.json /tmp/thesis-reader.html
+  cmp reading-copy.html /tmp/thesis-reader.html
+
+The browser test requires Node, Playwright Core and Chromium:
+  node demo-checks/check-reading-copy.cjs "$PWD/reading-copy.html"
+
+The reader includes figures and native math without network dependencies.
+It may link to outside citations. Word proof rebuild instructions and the
+toolchain are recorded at research/manuscript_hydrology/timing_reserve_revision/
+synthesis/formatted/REPORT.md in the companion research repository.

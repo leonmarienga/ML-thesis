@@ -1,0 +1,16 @@
+# Warning Timing, Immediate Relief Safeguards and Conclusions: portable supervisor-review package
+
+This distinct revision includes the six chapters with the synthesized conclusion, a 64-page A4 PDF, editable Word manuscript, offline browser reader, six offline demonstrations, and executed Appendix S/T/U/V notebooks. The previous [61-page release](../../../route_study_revision/release/REPORT.md) remains intact. This edition is a research artifact for review, not a formal university submission.
+
+## Clean verification
+
+- [Archive identity](ARCHIVE.json): 12,037,478 bytes; SHA-256 `ad4f0f0285b89d9c77b615ed474fa023cc01ae2fbd3a1e909a22cdd77f555d5c`. Two independent ZIP constructions from the same pinned roster were byte-identical. Clean extraction matched all 362 hashes; 289 file contents were preserved from the prior ZIP. A staged guide with one altered line was refused before the ZIP was created.
+- [Portable replay](REPLAY.txt): four source generations and the Chapter 6 synthesis rebuilt by both their builders and zero-fuzz patches. All four seven-cell archived output streams matched the standard-library runs. [Actual Jupyter reruns](JUPYTER.txt) in clean scratch copies matched the four executed notebook binaries exactly, including Appendix V's 27 inputs. This is evidence replay, not full model retraining.
+- [Reader verification](BROWSER.json): recreated the exact HTML from extracted source and figures; 11 figures, 33 tables, 132 MathML nodes and 32 valid internal links at 1180, 390 and 320 pixels. Keyboard navigation reached Appendix V with no external requests, viewport overflow or JavaScript errors. All [six demo binaries](DEMO_IDENTITY.txt) match the previous ZIP; reserve and service-threshold demos were exercised again on the extracted copy. These are fictional demonstrations, not evidence of field effectiveness.
+- [Word/PDF structural and visual checks](../formatted/REPORT.md) were performed before staging; the exact pair and source hashes are retained in the archive. Archive verification was run again after clean replay and its contents remained unchanged.
+
+## Rebuild
+
+Use the prior exact ZIP and [staging recipe](stage-release.sh) with the corresponding Appendix V and prior route-study working directories. The [staged manifest](ADDITIONS_SHA256SUMS) pins all 73 files individually, including the exact manuscript binaries. The [reader adaptation](adapt_html.py) works on the earlier route-study HTML formatter. The [guide](READ_FIRST.txt) describes offline use and commands. Run `python -B -I -S package_review.py OLD.zip STAGE NEW.zip`, extract to an empty directory, then `sha256sum -c SHA256SUMS` and `python -B -I -S replay-portable.py`. The archive checklist is the Word/PDF proof checkpoint's checklist, and the live repository checklist records release completion. Office toolchain changes may change rebuilt output bytes, so the manifest identifies the sealed pair, not arbitrary re-exports.
+
+Frozen Track A is preserved. None of the 143 reserved FY2025 outcomes was accessed. The studies do not establish original public warning receipt, independent improvement for catastrophic FEMA obligations, real delivery effectiveness or human–AI treatment effects. Formal institutional requirements and prospective approvals remain separate.

@@ -1,0 +1,35 @@
+WARNING TIMING, IMMEDIATE RELIEF SAFEGUARDS AND CONCLUSIONS
+Leon Marienga | 6 December 2026 | Supervisor review candidate, not university filing
+
+Start with Thesis_Warning_Timing_And_Relief_Conclusions.pdf (64 A4 pages).
+The matching Word file is for comments; reading-copy.html works offline.
+Chapter 6 answers the five research questions. Appendix V on page 64
+maps the newest timing, stock and source checks to the claims they support.
+
+The frozen Track A 91.01% (830/912) concerns historical reconstruction
+with outcome-conditioned rules, not use before funding is known. All 143
+reserved FY2025 outcomes remain unopened. Funding obligations, damage
+and unmet humanitarian needs are distinct. Fictional dispatch scoring is
+not a human-participant study or evidence of delivery effectiveness.
+
+SIX OFFLINE DEMOS
+Open the viewer files and prototype-rq5.html in a browser after extracting.
+The earlier demos are unchanged. Follow-up research receipts and examples
+are separate from the demos; they are not operational warning or dispatch tools.
+External citations require internet access when followed.
+
+REPRODUCTION FROM THIS DIRECTORY
+  sha256sum -c SHA256SUMS
+  python -B -I -S replay-portable.py
+
+The portable replay reconstructs four source generations and the final
+Chapter 6 synthesis using both source builders and independent patches. It
+also verifies the four archived Appendix S/T/U/V notebook output streams.
+For an actual Jupyter kernel rerun, make a scratch copy of the notebooks
+and their local stages, then run execute.py in each notebook directory
+using Python 3.12, nbformat 5.11.1 and ipykernel 6.30.1.
+
+The evidence replay does not retrain the funding models, authenticate past
+alert receipt, retrieve the unavailable original full funding audit, or test
+real aid delivery. See format-receipt.json for Word and PDF structure and
+reader-build/README.txt for reproducible offline rendering.
