@@ -1,0 +1,1 @@
+Clean sibling tree: all three commands match reference bytes.

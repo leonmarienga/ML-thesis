@@ -724,3 +724,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-05 — Travel-time shift and short-window flood warning (RQ2/RQ3)
 - **Implemented, executed and independently checked:** [synthetic routing and cost-window sensitivity](research/synthetic/routing_timing/REPORT.md). No peak magnitude changes across the lag variants, but 73/96 forcing cells change their six-hour threshold outcome. Nominal ensemble and single-lag alerts coincide in the declared grid; a bounded rule reduces worst modeled loss at cost 0.4 while raising nominal loss and alert workload.
 - **Open:** independent real forcing and discharge with issue/observation clocks, chronological time-to-threshold comparison, and transport/evacuation lead-time context. This synthetic result is not field validation. Candidate for the next substantive RQ2/RQ3 integration; sealed 61-page edition remains unchanged.
+
+### 2026-12-06 — Authentic stage threshold timing witness (RQ2/RQ3)
+- **Implemented, tested and independently replayed:** [SHEC1 stage-window pilot](research/streamflow_vintage/shec1_threshold/REPORT.md). Five previously examined issues, 20 complete paired six/twelve-hour rows; no sampled 16- or 18-ft event in either series. Separately, outcome-selected approved observations bracket a January 2023 16-ft crossing between 15:45 and 16:00 UTC, with no forecast paired.
+- **Open:** non-outcome-selected independent paired positive and negative episodes, datum/threshold epoch and dissemination evidence before any arrival-time or warning-skill claim.

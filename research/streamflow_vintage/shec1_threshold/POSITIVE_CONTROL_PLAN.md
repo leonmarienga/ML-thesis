@@ -1,0 +1,3 @@
+# Separate positive observation-path witness
+
+The CNRFC station peak table already identifies a January 9 2023 event with 16.71 ft. Because it was selected with known severity, it cannot be included as an independent validation case or used to estimate occurrence or performance. Confirm only whether the USGS approved local-stage 00065 stream can bracket the first sampled at/above 16 ft in the fixed UTC interval January 9 00:00 to January 10 12:00. Record 18 ft in parallel; require every 15-minute slot and same series/station/units/approval as the 2024 trial. No extrapolation, no forecast claim; report missing or left-censored results intact. This does not change the primary 2024 protocol or sample.
