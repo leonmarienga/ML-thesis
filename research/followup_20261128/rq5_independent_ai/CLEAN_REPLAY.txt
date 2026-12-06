@@ -1,0 +1,1 @@
+Clean exact reproduction; modified scorer refused.
