@@ -776,3 +776,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — RQ2 Nashville matched positive warning control
 - **Authentic, implemented and independently replayed:** [Nashville stage/warning timing](research/streamflow_vintage/nashville_202103/REPORT.md), 241 approved half-hour samples, two authored pre-crossing warning editions belonging to one selected event and preserved same-minute duplicate-name products. Initial authored lead was about 16 h; onset was forecast 8 h 19–49 min early and crest 13 h early and 1.35 ft high. The continuation improved onset timing but worsened crest timing.
 - **Open:** receipt timing and independently selected validated warning cohort with negative cases. Not warning-skill or population-effect evidence; no change to sealed review archive.
+
+### 2026-12-06 — RQ2 training-side screening of synthetic runoff transfer
+- **Implemented, executed and independently reproduced:** [four-regime transfer study](research/synthetic/runoff_transfer_robust/REPORT.md), 576 held MAEs with new fictional sequences; joint shift not supplied to validation. Nominal selection kept the fixed-offset failure; stress screening reduced some damage but did not beat direct consistently or retain the full nominal benefit. Learned prior improved a constructed equal-domain mean with 32 fit cases but not joint shift generally.
+- **Open:** real, independent rainfall/flow observations and forcing vintage gates, no architecture promoted. Earlier review archive unchanged.
