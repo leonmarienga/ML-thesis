@@ -1,0 +1,13 @@
+Run from the extracted archive root:
+  scratch=$(mktemp -d)
+  python -B -I -S reader-build/adapt_html.py reader-build/build_parent.py "$scratch/parent.py"
+  python -B -I -S reader-build/adapt_clock_html.py "$scratch/parent.py" "$scratch/new.py"
+  python -B -I -S "$scratch/new.py" Manuscript_Source.md evidence reader-build/resources.json "$scratch/reader.html"
+  cmp reading-copy.html "$scratch/reader.html"
+
+With Playwright Core and Chromium installed:
+  node demo-checks/check-reading-copy.cjs "$PWD/reading-copy.html"
+
+The reader renders without network access. Following source links may require
+network access. Word and PDF rendering instructions are in the companion
+GitHub repository under research/manuscript_hydrology/clock_control_revision/formatted/.

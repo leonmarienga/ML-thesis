@@ -811,3 +811,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-06 — Word and A4 proof of warning-clock revision
 - **Implemented and tested:** [64-page proof and build record](research/manuscript_hydrology/clock_control_revision/formatted/REPORT.md). Visual review plus structural checks confirm the four exact Word paragraphs, four active evidence links in both formats, 33 tables, 11 original image payloads, 132 editable equations and 32 internal links.
 - **Remaining:** package the new source, proof and offline reader with the existing demos and scope-limited notebooks, then verify an exact clean extraction before release. The previously delivered review edition is unchanged; this is not an approved institutional submission.
+
+### 2026-12-07 (Istanbul) — Portable warning-clock review edition
+- **Sealed, independently built and clean-tested:** [packaged source, Word, A4 PDF and browser reader](research/manuscript_hydrology/clock_control_revision/release/REPORT.md). 380 exact content entries; six unchanged fictional demos; four unchanged executed notebooks with their archived streams verified; source rebuilt via six generation steps. Earlier edition retained.
+- **Still open:** institutional template, title, identity and approvals before formal submission; a broader prospective receipt-verified warning evaluation and comparable signed funding observations remain outside the claims of this review edition. No new participant data or full model retraining.

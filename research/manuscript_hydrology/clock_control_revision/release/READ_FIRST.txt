@@ -1,0 +1,25 @@
+WARNING CLOCK AND GAUGE EVIDENCE
+Technical supervisor-review copy, 6 December 2026. Not a formal submission.
+
+Start with Thesis_Warning_Clock_And_Gauge_Evidence.pdf (64 A4 pages).
+The matching DOCX is editable. Open reading-copy.html in a browser for a
+self-contained reader with embedded figures and equations. Literature and
+evidence links can require internet access. Start with Chapters 3–5 for the
+new evidence, or Chapter 6 for the five research answers and limitations.
+
+The Nashville fixed quarter is a same-gauge negative control, not an estimate
+of warning effectiveness. The Stawamus example distinguishes authored local
+time from the gauge-observation timestamp and public receipt. See provenance/.
+The six offline demos are unchanged and do not give field recommendations.
+
+To verify this archive, extract it into an empty directory and run:
+  sha256sum -c SHA256SUMS
+  python -B -I -S replay-portable.py
+Replay requires Python, Pandoc and GNU patch. It reconstructs the six source
+versions and compares the four archived Appendix S/T/U/V output streams.
+The four executed notebooks remain available in their original appendix
+folders. Neither these notebooks nor this archive retrain the full models.
+
+See reader-build/README.txt for reader reconstruction. The root checklist
+is the checklist at the formatted-proof checkpoint. Frozen Track A and the
+143 reserved FY2025 funding outcomes are not modified by this revision.
