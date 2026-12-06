@@ -787,3 +787,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 ### 2026-12-06 — Offline Nashville/Nyando evidence comparator
 - **Implemented, deterministic rebuild and browser tested:** [receipt-time and evidence-scope module](research/prototype/evidence_comparator/REPORT.md). 60 actual presentation states and 12 receipt gate fixtures; no actual receipt admitted and no recommendation emitted. Archive preserves two Nashville warning versions and fifteen separately typed Kenya records. No field validation, participant results, model retrain or changes to the sealed review edition.
+
+### 2026-12-06 — RQ2 fixed-calendar Nashville warning panel
+- **Protocol frozen before retrieval:** [January–March 2022 archival validation plan](research/streamflow_vintage/nashville_fixed_cohort/DESIGN.md), 42 deterministic initial archive requests and separately prescribed stage and warning eligibility. The March 2021 positive control is excluded from evaluation.
+- **Open:** exact primary captures, overlap screen beyond the currently indexed research records, historical level/datum continuity, admitted outcomes and matching analysis. No results, independent-site test or decision-time receipt established.
