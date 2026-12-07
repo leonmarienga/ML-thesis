@@ -859,3 +859,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-07 (Istanbul) — Skagit warning-side partial freeze
 - **Captured and independently verified:** [408 of 480 planned product-hours](research/streamflow_vintage/skagit_selected_positive/warning_result/REPORT.md), 27 admitted MVEW1 segments under two dated warning keys, 244 distinct office member identities. Partial archive only, not independent events or public receipt.
 - **Stage blocked pending warning coverage:** FLWSEW 16, 18 and 19 November UTC still returned HTTP 503 after identical-URL retries. Exact positive and failure bytes retained; no stage access, crossing or timing claim.
+
+### 2026-12-07 (Istanbul) — Skagit warning recovery and full archive freeze
+- **Captured and independently verified:** [all 480 planned archive product-hours](research/streamflow_vintage/skagit_selected_positive/warning_recovery/REPORT.md). Exactly three identical-URL reattempts recovered the previous holes; no change in 27 admitted gauge segments or two dated warning keys. Original failures retained.
+- **Historical scope:** 25 matching archived segments explicitly say 28.0 ft; the 2021 event-specific local gauge reference is not independently certified. No receipt, stage observation or timing claim. **Next:** execute the original ten USGS partitions after this freeze, verify cadence/gaps and analytic crossing. No Track A, FY2025 or release change.
