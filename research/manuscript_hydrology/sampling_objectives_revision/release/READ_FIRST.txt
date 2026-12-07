@@ -1,0 +1,22 @@
+GAUGE SAMPLING AND ALLOCATION OBJECTIVES
+Technical supervisor-review copy, 7 December 2026. Not a formal submission.
+
+Start with Thesis_Gauge_Sampling_And_Allocation_Objectives.pdf (65 A4 pages).
+The matching DOCX is editable. For an offline reading copy, open
+reading-copy.html. External source links can require internet access.
+
+Chapters 3–6 add a fixed-calendar Cedar Rapids control, a selected Skagit
+control and a comparison of two fictional allocation objectives. The Skagit
+data narrow sampled crossing intervals but do not establish warning receipt,
+the event crest or independent forecast skill. The allocation comparison
+distinguishes protecting a missing-request group from raising the overall
+guarantee. It does not establish field outcomes.
+
+Extract the archive into an empty directory. With Python, Pandoc and GNU patch:
+  sha256sum -c SHA256SUMS
+  python -B -I -S replay-portable.py
+This verifies seven source revisions via builders and patches, and checks the
+archived outputs of four Appendix S/T/U/V notebooks. The executed notebooks
+and six offline demonstrations are preserved unchanged. This is not full
+model retraining, a participant study or deployment. Frozen Track A and the
+143 reserved FY2025 outcomes are unchanged.
