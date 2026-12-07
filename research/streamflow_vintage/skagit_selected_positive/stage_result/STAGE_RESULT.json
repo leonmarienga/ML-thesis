@@ -1,0 +1,204 @@
+{
+  "analytic_stage_ft": "28.0",
+  "excluded_records": [
+    {
+      "approval_status": "Approved",
+      "qualifier": [
+        "EQUIP"
+      ],
+      "utc": "2021-11-16T04:35:00+00:00"
+    },
+    {
+      "approval_status": "Approved",
+      "qualifier": [
+        "EQUIP"
+      ],
+      "utc": "2021-11-16T11:43:00+00:00"
+    }
+  ],
+  "index_30m": {
+    "approved_samples": 255,
+    "at_or_above": 173,
+    "peak_ft": "36.80",
+    "peak_times": [
+      "2021-11-16T15:00:00+00:00"
+    ]
+  },
+  "index_30m_gap_runs": [
+    [
+      "2021-11-16T00:00:00+00:00",
+      "2021-11-16T14:30:00+00:00",
+      30
+    ],
+    [
+      "2021-11-16T16:00:00+00:00",
+      "2021-11-16T16:00:00+00:00",
+      1
+    ],
+    [
+      "2021-11-17T00:00:00+00:00",
+      "2021-11-17T00:00:00+00:00",
+      1
+    ],
+    [
+      "2021-11-18T18:30:00+00:00",
+      "2021-11-18T18:30:00+00:00",
+      1
+    ]
+  ],
+  "index_30m_sampled_runs": [
+    {
+      "entry_bracket": [
+        "2021-11-13T12:30:00+00:00",
+        "2021-11-13T13:00:00+00:00"
+      ],
+      "exit_bracket": [
+        "2021-11-13T22:00:00+00:00",
+        "2021-11-13T22:30:00+00:00"
+      ],
+      "first": "2021-11-13T13:00:00+00:00",
+      "last": "2021-11-13T22:00:00+00:00",
+      "samples": 19,
+      "touches_padding": false
+    },
+    {
+      "entry_bracket": [
+        "2021-11-15T02:00:00+00:00",
+        "2021-11-15T02:30:00+00:00"
+      ],
+      "exit_bracket": null,
+      "first": "2021-11-15T02:30:00+00:00",
+      "last": "2021-11-15T23:30:00+00:00",
+      "samples": 43,
+      "touches_padding": false
+    },
+    {
+      "entry_bracket": null,
+      "exit_bracket": null,
+      "first": "2021-11-16T15:00:00+00:00",
+      "last": "2021-11-16T15:30:00+00:00",
+      "samples": 2,
+      "touches_padding": false
+    },
+    {
+      "entry_bracket": null,
+      "exit_bracket": null,
+      "first": "2021-11-16T16:30:00+00:00",
+      "last": "2021-11-16T23:30:00+00:00",
+      "samples": 15,
+      "touches_padding": false
+    },
+    {
+      "entry_bracket": null,
+      "exit_bracket": null,
+      "first": "2021-11-17T00:30:00+00:00",
+      "last": "2021-11-18T18:00:00+00:00",
+      "samples": 84,
+      "touches_padding": false
+    },
+    {
+      "entry_bracket": null,
+      "exit_bracket": [
+        "2021-11-19T18:00:00+00:00",
+        "2021-11-19T18:30:00+00:00"
+      ],
+      "first": "2021-11-18T19:00:00+00:00",
+      "last": "2021-11-19T18:00:00+00:00",
+      "samples": 47,
+      "touches_padding": true
+    }
+  ],
+  "index_native": {
+    "approved_samples": 521,
+    "at_or_above": 356,
+    "peak_ft": "36.87",
+    "peak_times": [
+      "2021-11-16T14:35:01+00:00"
+    ]
+  },
+  "index_native_fall_brackets": [
+    [
+      "2021-11-13T22:00:00+00:00",
+      "28.00",
+      "2021-11-13T22:15:00+00:00",
+      "27.98"
+    ]
+  ],
+  "index_native_left_censored_after_gap": [
+    "2021-11-16T03:45:00+00:00",
+    "2021-11-16T13:17:00+00:00"
+  ],
+  "index_native_rise_brackets": [
+    [
+      "2021-11-13T12:45:00+00:00",
+      "27.99",
+      "2021-11-13T13:00:00+00:00",
+      "28.02"
+    ],
+    [
+      "2021-11-15T02:15:00+00:00",
+      "27.95",
+      "2021-11-15T02:30:00+00:00",
+      "28.00"
+    ]
+  ],
+  "index_off_grid": {
+    "approved_samples": 266,
+    "at_or_above": 183,
+    "peak_ft": "36.87",
+    "peak_times": [
+      "2021-11-16T14:35:01+00:00"
+    ]
+  },
+  "input_coverage": {
+    "certified_partitions": 10,
+    "exact_duplicate_boundary_rows": 7,
+    "raw_rows": 915
+  },
+  "native_long_gaps": [
+    [
+      "2021-11-15T23:45:00+00:00",
+      "2021-11-16T03:45:00+00:00",
+      14400
+    ],
+    [
+      "2021-11-16T04:15:00+00:00",
+      "2021-11-16T13:17:00+00:00",
+      32520
+    ]
+  ],
+  "native_spacing_seconds": {
+    "659": 1,
+    "780": 1,
+    "840": 2,
+    "841": 1,
+    "900": 891,
+    "1020": 1,
+    "1200": 1,
+    "1800": 5,
+    "14400": 1,
+    "32520": 1
+  },
+  "original_stage_datum_confirmed_by_this_audit": false,
+  "padded_30m": {
+    "approved_samples": 448,
+    "at_or_above": 210,
+    "peak_ft": "36.80",
+    "peak_times": [
+      "2021-11-16T15:00:00+00:00"
+    ]
+  },
+  "padded_off_grid": {
+    "approved_samples": 458,
+    "at_or_above": 220,
+    "peak_ft": "36.87",
+    "peak_times": [
+      "2021-11-16T14:35:01+00:00"
+    ]
+  },
+  "public_receipt_established": false,
+  "series": [
+    "8b12f3ae4f634c56874c1541ab9aa15f"
+  ],
+  "warning_skill_estimated": false
+}

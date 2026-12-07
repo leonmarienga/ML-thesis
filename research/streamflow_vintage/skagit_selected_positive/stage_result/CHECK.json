@@ -1,0 +1,11 @@
+{
+  "exact_pairs": 481,
+  "native_samples": 906,
+  "raw_rows": 915,
+  "exact_boundary_duplicates": 7,
+  "grid_runs": 6,
+  "gap_runs": 4,
+  "native_rises": 2,
+  "native_falls": 1,
+  "independent_audit": "grid and all native summaries, crossing brackets, qualification and gap intervals matched"
+}
