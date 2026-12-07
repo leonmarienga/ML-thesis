@@ -902,3 +902,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-07 (Istanbul) — Katrina accounting vintages and endpoint integrity
 - **Source-verified and replay-tested:** [GAO-06-834 screen](research/funding_rl/gao_2005_vintages/REPORT.md) pins 23 typed quantities. Rounded FEMA assignment snapshots changed in both directions; a $481M DOD figure denotes different obligation and reimbursement measures even at the same reported date. Counterparty blanks and an approved-reimbursement zero are not funding zeros.
 - **Blocked for model confirmation:** no declaration/action identifiers or complete signed posting-history coverage; zero newly admitted outcomes. No changes to the 65-page review edition, Track A or FY2025 embargo.
+
+### 2026-12-07 (Istanbul) — RQ5 durable fictional decision receipts
+- **Implemented and verified at the storage layer:** [SQLite phase/receipt adapter and cross-process replay](research/followup_20261128/rq5_storage_gate/REPORT.md) retain one final across concurrent workers, distinguish exact retries from conflicts, and recover correctly around an abrupt worker exit. The unchanged evaluator still distinguishes timed-out unscored from infeasible zero.
+- **Outstanding:** bind trusted case assignment and real request context, complete browser/cache checks and approval; no production integration, human data or effect. Previously sealed review edition unchanged.

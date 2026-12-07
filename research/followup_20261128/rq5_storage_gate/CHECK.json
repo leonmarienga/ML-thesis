@@ -1,0 +1,39 @@
+{
+  "distinct_final_ids": {
+    "durable_final_receipts": 1,
+    "statuses": {
+      "already_closed": 7,
+      "final_recorded": 1
+    },
+    "workers": 8
+  },
+  "exact_retries": {
+    "durable_final_receipts": 1,
+    "statuses": {
+      "final_recorded": 8
+    },
+    "workers": 8
+  },
+  "interrupted_worker": {
+    "postcommit_retry_recovers": true,
+    "precommit_rolls_back": true
+  },
+  "same_id_conflicts": {
+    "durable_final_receipts": 1,
+    "statuses": {
+      "final_recorded": 4,
+      "request_conflict": 4
+    },
+    "workers": 8
+  },
+  "semantics": {
+    "gateway_comparisons": 8,
+    "infeasible_primary": [
+      0,
+      1
+    ],
+    "invalid_cases": 8,
+    "no_stored_review_response": true,
+    "timed_out_primary": null
+  }
+}
