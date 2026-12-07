@@ -1,0 +1,11 @@
+provider	url	role	limitation
+NASA GPM	https://gpm.nasa.gov/applications/weather/atmospheric-river-brings-severe-flooding-and-landslides-british-columbia	IMERG description places the second regional pulse on Nov 13–16	Retrospective forcing context, not point rainfall or decision-time receipt
+USGS regional alert	https://water.usgs.gov/alerts/2021/item_2021-11-16_15%3A45%3A39.html	Reports rain on snow and Skagit drainage runoff	Selected positive context, not gauge-level measurements for this audit
+NOAA NWPS	https://water.noaa.gov/gauges/mvew1	Forecast point MVEW1 and linked USGS station	Current metadata is not a historical 2021 certification
+USGS station description	https://waterdata.usgs.gov/nwis/uv?legacy=1&site_no=12200500	Location and NGVD 1929 description	Legacy station description, no event series used
+USGS 2003 water-data report	https://pubs.usgs.gov/wdr/WDR-WA-03-1/pdf/ADR_14.pdf#page=22	Historical location and NGVD 1929	Continuity at the event epoch still to be checked
+Skagit County 2004 bulletin	https://skagitcounty.net/Departments/Home/press/121104a.htm	Older Mount Vernon 28-ft flood threshold	Do not equate historical and present categories without corroboration
+Skagit County flood archive	https://skagitcounty.net/Departments/Flood/rivergauge.htm	Outcome-bearing crest summary exposed during discovery	Disclosed; not an input to crossing calculation and not blind validation
+UC San Diego CW3E	https://cw3e.ucsd.edu/wp-content/uploads/2021/11/17Nov2021_Summary/17Nov2021_Summary.pdf#page=10	Outcome-bearing synopsis surfaced in search	Disclosed; not used in scoring or level selection
+Iowa State IEM	https://mesonet.agron.iastate.edu/wx/afos/list.phtml	Archive route for FLWSEW/FLSSEW	IEM archive bytes are not recipient receipts
+USGS OGC API	https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous	Exact stage source once warning roster is frozen	Approved archive samples are not real-time availability evidence

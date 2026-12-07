@@ -851,3 +851,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-07 (Istanbul) — Manuscript integration: evidence resolution and allocation guarantees
 - **Drafted and source-checked, not re-rendered:** [Chapter 3–6 addendum](research/manuscript_hydrology/control_objective_addendum/MANUSCRIPT_ADDENDUM.md) incorporates the Cedar Rapids fixed-quarter resolution check and the complete-policy RQ4 comparison, respecting field-versus-fictional boundaries. Verified numeric table and pinned sources accompany the draft.
 - **Release status:** the sealed 64-page Word/PDF package and offline demonstrations are unchanged. Integrate and render this addendum in a later version after substantive evidence, then rerun proof checks. University submission gates and archived funding limits remain open.
+
+### 2026-12-07 (Istanbul) — Selected positive Skagit warning-archive control
+- **Design frozen and request plan tested:** [MVEW1 / USGS 12200500](research/streamflow_vintage/skagit_selected_positive/PROTOCOL.md), fixed 13–19 November 2021 UTC window and flanks, 20 warning ZIP plus 10 stage partitions, historical-local-reference gate and 28.0-ft analytic threshold. Disclosed public knowledge of a crest means this is a selected positive control, not blind performance validation.
+- **Next:** capture and independently freeze the warning roster before any event stage retrieval. No in-window warning or stage outcomes queried for this design. No prediction, dissemination, funding, or field benefit inferred.
