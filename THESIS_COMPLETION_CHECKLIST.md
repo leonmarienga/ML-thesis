@@ -835,3 +835,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-07 (Istanbul) — Cedar Rapids archived warning-side intake
 - **Complete, exact response and independent replay:** [all 28 planned IEM partitions](research/streamflow_vintage/cedar_rapids_locked_cohort/warning_result/REPORT.md). 4,512 product-hours of successful requests; all ZIPs empty. Out-of-window FLWDVN positive route witness and single-date in-window same-archive index recorded as controls.
 - **Next:** original USGS stage window, separate historical local-stage/category continuity and no-score boundaries. No assertion of original dissemination, no estimated warning effectiveness, no stage outcomes used in warning selection. Review ZIP unchanged.
+
+### 2026-12-07 (Istanbul) — Cedar Rapids fixed-quarter stage and native-cadence check
+- **Executed and independently verified:** [whole-quarter exact USGS evaluation](research/streamflow_vintage/cedar_rapids_locked_cohort/stage_result/REPORT.md). 4,308/4,320 half-hour positions and 4,307 separately retained quarter-hour positions. Native sampled peak 5.39 ft versus 5.38 ft on the half-hour grid, with no sampled 12-ft exceedance; missing runs retained.
+- **Scientific boundary:** a cross-office negative control, not proof of absent warnings or an independent sensitivity estimate. 2022 operational category, recipient time and continuous absence are unverified. Complete for this scope; no new manuscript release or funding holdout reads.

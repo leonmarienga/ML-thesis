@@ -1,0 +1,146 @@
+{
+  "frozen_warning_commit": "ffe5006ef3549b357120adf274780a8f10004e5b",
+  "partitions": [
+    {
+      "end": "2022-01-06T00:00:00Z",
+      "headers_sha256": "b667f4aa0088399fdb8e2c0aa740abee42155da74a40d921cb578cc493871ca2",
+      "name": "stage-01",
+      "returned": 648,
+      "sha256": "59d07f77d8048ddcf64b90b3c5cb6b0088b3e10d5156e3681bd72cc5b0aacbce",
+      "start": "2021-12-30T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2021-12-30T00%3A00%3A00Z%2F2022-01-06T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-01-13T00:00:00Z",
+      "headers_sha256": "8feb9996a990f2bd172ebbcf34fa41e397cb202e275b0bd8260ac14e673a8a8f",
+      "name": "stage-02",
+      "returned": 673,
+      "sha256": "d1a543a65f43b70a3ca31b2529b94640fcb962db6c4d54f39b28bd070fd019ae",
+      "start": "2022-01-06T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2022-01-06T00%3A00%3A00Z%2F2022-01-13T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-01-20T00:00:00Z",
+      "headers_sha256": "c6104e61c002bce9c2068ee3105c3cca85e5372f7e7b27a2253331b1695d8e28",
+      "name": "stage-03",
+      "returned": 673,
+      "sha256": "1c06b3f8c0b1061af9bf8191998c4662b540d6fd02a381a39c1f6adbe7de8abf",
+      "start": "2022-01-13T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2022-01-13T00%3A00%3A00Z%2F2022-01-20T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-01-27T00:00:00Z",
+      "headers_sha256": "b559d4750eaa1d5a4138318dacb14377db528c073130d31692fc024977336a41",
+      "name": "stage-04",
+      "returned": 673,
+      "sha256": "b5d1dcff1b2e96474680fec5824daa8fe1bd89c1422db30c0d3cfd3fb95a70c4",
+      "start": "2022-01-20T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2022-01-20T00%3A00%3A00Z%2F2022-01-27T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-02-03T00:00:00Z",
+      "headers_sha256": "583729e711e93729ce8c5592947ecd25350e1eb5e9dcc8aa862368326c35d700",
+      "name": "stage-05",
+      "returned": 673,
+      "sha256": "a8ff4afa3246c221aa6798b27477ef833aae2948f7a1e500680617305136905d",
+      "start": "2022-01-27T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2022-01-27T00%3A00%3A00Z%2F2022-02-03T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-02-10T00:00:00Z",
+      "headers_sha256": "ec43bd60486c342964a7c57a3029f0d4dc33017e86932e2183cc093c88431c6e",
+      "name": "stage-06",
+      "returned": 673,
+      "sha256": "e96a7f794c51852d56758f943536bad9216baa9726b146b4ee0af57ba3fa7ca6",
+      "start": "2022-02-03T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2022-02-03T00%3A00%3A00Z%2F2022-02-10T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-02-17T00:00:00Z",
+      "headers_sha256": "dcb7c22e3bc524756eceeae4bfa8b51295ad779444fd6043533e66b8d9ebcf83",
+      "name": "stage-07",
+      "returned": 673,
+      "sha256": "80d8123db1a474916e4adeb04ca8ee7a11f621b42452775ed37d658865431285",
+      "start": "2022-02-10T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2022-02-10T00%3A00%3A00Z%2F2022-02-17T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-02-24T00:00:00Z",
+      "headers_sha256": "8bd22e51082b683d40baa7edb8c6d72721f7ebda50588763085d6979384db16f",
+      "name": "stage-08",
+      "returned": 673,
+      "sha256": "e3927a03df41166bf68bfa0e6483bbd98fba43554a4e6ea2d982f90a4bc0b028",
+      "start": "2022-02-17T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2022-02-17T00%3A00%3A00Z%2F2022-02-24T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-03-03T00:00:00Z",
+      "headers_sha256": "c201365d307f37fd167e0d83b3a579567bfa5fca8f7d41e78711c4cf3238e334",
+      "name": "stage-09",
+      "returned": 673,
+      "sha256": "5634d2be1331bbd74f83b0a2e01612dfaa3c4a410cfa8c0ca182059284aa2bca",
+      "start": "2022-02-24T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2022-02-24T00%3A00%3A00Z%2F2022-03-03T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-03-10T00:00:00Z",
+      "headers_sha256": "fcf5e7fa8165e68000c89bb2f5ff0832e720e13c69294ecfc5735014949ad2c4",
+      "name": "stage-10",
+      "returned": 673,
+      "sha256": "fa29ca1291df41c4e05821cf4707f2769d602928f14da6c09698654c6e39b483",
+      "start": "2022-03-03T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2022-03-03T00%3A00%3A00Z%2F2022-03-10T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-03-17T00:00:00Z",
+      "headers_sha256": "80c820a81608588b1fbc4a3d9aa01a792ea0fb8de2e41d062a8b2fd4e49d286b",
+      "name": "stage-11",
+      "returned": 673,
+      "sha256": "7fe907a22da513963cdddee33f3a5ddf529523eb1d0155593378a8c91926a2d6",
+      "start": "2022-03-10T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2022-03-10T00%3A00%3A00Z%2F2022-03-17T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-03-24T00:00:00Z",
+      "headers_sha256": "0b276cf341fad3a808a8358fc3f9f8298ec45be692d3d33dcc1c0fdb9f238d16",
+      "name": "stage-12",
+      "returned": 673,
+      "sha256": "6f70369cec1622da79e89af90c3ddfce2eeb55e34d9b72df15ac65e7194719fa",
+      "start": "2022-03-17T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2022-03-17T00%3A00%3A00Z%2F2022-03-24T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-03-31T00:00:00Z",
+      "headers_sha256": "b8a499b3577b9687f62e191aeda8df484364ff9bc2d350ff0b766256dc836aef",
+      "name": "stage-13",
+      "returned": 673,
+      "sha256": "22993af21794ee7819f5f4e6a1d4b5375ff5d9f402747303bf61762717c2ac43",
+      "start": "2022-03-24T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2022-03-24T00%3A00%3A00Z%2F2022-03-31T00%3A00%3A00Z&limit=1000&f=json"
+    },
+    {
+      "end": "2022-04-03T00:00:00Z",
+      "headers_sha256": "69933694d2ff2544179d734509f437fb5f4b80d1b065cfd496ecb1fbe8a85da9",
+      "name": "stage-14",
+      "returned": 289,
+      "sha256": "8242b65f247fb475e1d559df648a3a5f4d6530e4d9c4c6ca0f355e90f6369ee1",
+      "start": "2022-03-31T00:00:00Z",
+      "status": "preserved",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&datetime=2022-03-31T00%3A00%3A00Z%2F2022-04-03T00%3A00%3A00Z&limit=1000&f=json"
+    }
+  ],
+  "warning_receipt_sha256": "61724ce6e672c3ce3cbbe0d41e539cdd09680cf5fc8e381ea719b00af23f7b40"
+}

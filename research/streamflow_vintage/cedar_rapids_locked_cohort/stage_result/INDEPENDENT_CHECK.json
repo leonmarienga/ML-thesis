@@ -1,0 +1,9 @@
+{
+  "exact_pairs": 4513,
+  "native_samples": 9000,
+  "raw_rows": 9013,
+  "exact_boundary_duplicates": 13,
+  "grid_runs": 0,
+  "gap_runs": 2,
+  "independent_audit": "all four stage summaries, grid rows and intervals matched"
+}
