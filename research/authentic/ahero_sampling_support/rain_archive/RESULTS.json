@@ -1,0 +1,325 @@
+{
+  "availability": "retrospective_only_nominal_cycles_not_publication",
+  "inputs": {
+    "c3g_18_21": {
+      "mean_mm": 25.636895058,
+      "metadata": {
+        "gt": [
+          -180.0,
+          0.05000000074505806,
+          0.0,
+          60.0,
+          0.0,
+          -0.05000000074505806
+        ],
+        "max_nominal_edge_shift_deg": 5.364418029785156e-06,
+        "nodata": null,
+        "offset": null,
+        "scale": null,
+        "shape": [
+          2400,
+          7200
+        ],
+        "tifftag_datetime": "2026:07:19 06:15:00",
+        "unit_text": ""
+      },
+      "rain_count": 124,
+      "status": "complete",
+      "stored_affine_mean_mm": 25.636898695,
+      "stored_affine_minus_nominal_mm": 3.637e-06,
+      "stored_affine_valid_area_km2": 2956.091057465,
+      "stored_affine_valid_cells": 126,
+      "stored_affine_weighted_cells": 126,
+      "support_area_km2": 2956.091057462,
+      "valid_area_km2": 2956.091057462,
+      "weighted_cells": 124
+    },
+    "c3g_18_22": {
+      "mean_mm": 18.998639449,
+      "metadata": {
+        "gt": [
+          -180.0,
+          0.05000000074505806,
+          0.0,
+          60.0,
+          0.0,
+          -0.05000000074505806
+        ],
+        "max_nominal_edge_shift_deg": 5.364418029785156e-06,
+        "nodata": null,
+        "offset": null,
+        "scale": null,
+        "shape": [
+          2400,
+          7200
+        ],
+        "tifftag_datetime": "2026:07:19 06:15:03",
+        "unit_text": ""
+      },
+      "rain_count": 124,
+      "status": "complete",
+      "stored_affine_mean_mm": 18.998629779,
+      "stored_affine_minus_nominal_mm": -9.67e-06,
+      "stored_affine_valid_area_km2": 2956.091057465,
+      "stored_affine_valid_cells": 126,
+      "stored_affine_weighted_cells": 126,
+      "support_area_km2": 2956.091057462,
+      "valid_area_km2": 2956.091057462,
+      "weighted_cells": 124
+    },
+    "c3g_19_21": {
+      "mean_mm": 30.088637211,
+      "metadata": {
+        "gt": [
+          -180.0,
+          0.05000000074505806,
+          0.0,
+          60.0,
+          0.0,
+          -0.05000000074505806
+        ],
+        "max_nominal_edge_shift_deg": 5.364418029785156e-06,
+        "nodata": null,
+        "offset": null,
+        "scale": null,
+        "shape": [
+          2400,
+          7200
+        ],
+        "tifftag_datetime": "2026:07:19 06:15:40",
+        "unit_text": ""
+      },
+      "rain_count": 124,
+      "status": "complete",
+      "stored_affine_mean_mm": 30.088656381,
+      "stored_affine_minus_nominal_mm": 1.9171e-05,
+      "stored_affine_valid_area_km2": 2956.091057465,
+      "stored_affine_valid_cells": 126,
+      "stored_affine_weighted_cells": 126,
+      "support_area_km2": 2956.091057462,
+      "valid_area_km2": 2956.091057462,
+      "weighted_cells": 124
+    },
+    "c3g_19_22": {
+      "mean_mm": 22.724532676,
+      "metadata": {
+        "gt": [
+          -180.0,
+          0.05000000074505806,
+          0.0,
+          60.0,
+          0.0,
+          -0.05000000074505806
+        ],
+        "max_nominal_edge_shift_deg": 5.364418029785156e-06,
+        "nodata": null,
+        "offset": null,
+        "scale": null,
+        "shape": [
+          2400,
+          7200
+        ],
+        "tifftag_datetime": "2026:07:19 06:15:42",
+        "unit_text": ""
+      },
+      "rain_count": 124,
+      "status": "complete",
+      "stored_affine_mean_mm": 22.724578791,
+      "stored_affine_minus_nominal_mm": 4.6115e-05,
+      "stored_affine_valid_area_km2": 2956.091057465,
+      "stored_affine_valid_cells": 126,
+      "stored_affine_weighted_cells": 126,
+      "support_area_km2": 2956.091057462,
+      "valid_area_km2": 2956.091057462,
+      "weighted_cells": 124
+    },
+    "rnl_21": {
+      "mean_mm": 22.807209028,
+      "metadata": {
+        "gt": [
+          -180.0,
+          0.05000000074505806,
+          0.0,
+          60.0,
+          0.0,
+          -0.05000000074505806
+        ],
+        "max_nominal_edge_shift_deg": 5.364418029785156e-06,
+        "nodata": null,
+        "offset": null,
+        "scale": null,
+        "shape": [
+          2400,
+          7200
+        ],
+        "tifftag_datetime": "2026:11:09 13:33:29",
+        "unit_text": ""
+      },
+      "rain_count": 124,
+      "status": "complete",
+      "stored_affine_mean_mm": 22.807108234,
+      "stored_affine_minus_nominal_mm": -0.000100794,
+      "stored_affine_valid_area_km2": 2956.091057465,
+      "stored_affine_valid_cells": 126,
+      "stored_affine_weighted_cells": 126,
+      "support_area_km2": 2956.091057462,
+      "valid_area_km2": 2956.091057462,
+      "weighted_cells": 124
+    },
+    "rnl_22": {
+      "mean_mm": 24.302803774,
+      "metadata": {
+        "gt": [
+          -180.0,
+          0.05000000074505806,
+          0.0,
+          60.0,
+          0.0,
+          -0.05000000074505806
+        ],
+        "max_nominal_edge_shift_deg": 5.364418029785156e-06,
+        "nodata": null,
+        "offset": null,
+        "scale": null,
+        "shape": [
+          2400,
+          7200
+        ],
+        "tifftag_datetime": "2026:11:09 13:33:30",
+        "unit_text": ""
+      },
+      "rain_count": 124,
+      "status": "complete",
+      "stored_affine_mean_mm": 24.302829668,
+      "stored_affine_minus_nominal_mm": 2.5894e-05,
+      "stored_affine_valid_area_km2": 2956.091057465,
+      "stored_affine_valid_cells": 126,
+      "stored_affine_weighted_cells": 126,
+      "support_area_km2": 2956.091057462,
+      "valid_area_km2": 2956.091057462,
+      "weighted_cells": 124
+    },
+    "sat_21": {
+      "mean_mm": 29.292314461,
+      "metadata": {
+        "gt": [
+          -180.0,
+          0.05000000074505806,
+          0.0,
+          60.0,
+          0.0,
+          -0.05000000074505806
+        ],
+        "max_nominal_edge_shift_deg": 5.364418029785156e-06,
+        "nodata": null,
+        "offset": null,
+        "scale": null,
+        "shape": [
+          2400,
+          7200
+        ],
+        "tifftag_datetime": "2026:11:18 08:38:05",
+        "unit_text": ""
+      },
+      "rain_count": 124,
+      "status": "complete",
+      "stored_affine_mean_mm": 29.292237588,
+      "stored_affine_minus_nominal_mm": -7.6873e-05,
+      "stored_affine_valid_area_km2": 2956.091057465,
+      "stored_affine_valid_cells": 126,
+      "stored_affine_weighted_cells": 126,
+      "support_area_km2": 2956.091057462,
+      "valid_area_km2": 2956.091057462,
+      "weighted_cells": 124
+    },
+    "sat_22": {
+      "mean_mm": 38.446800511,
+      "metadata": {
+        "gt": [
+          -180.0,
+          0.05000000074505806,
+          0.0,
+          60.0,
+          0.0,
+          -0.05000000074505806
+        ],
+        "max_nominal_edge_shift_deg": 5.364418029785156e-06,
+        "nodata": null,
+        "offset": null,
+        "scale": null,
+        "shape": [
+          2400,
+          7200
+        ],
+        "tifftag_datetime": "2026:11:18 08:38:06",
+        "unit_text": ""
+      },
+      "rain_count": 124,
+      "status": "complete",
+      "stored_affine_mean_mm": 38.44685469,
+      "stored_affine_minus_nominal_mm": 5.418e-05,
+      "stored_affine_valid_area_km2": 2956.091057465,
+      "stored_affine_valid_cells": 126,
+      "stored_affine_weighted_cells": 126,
+      "support_area_km2": 2956.091057462,
+      "valid_area_km2": 2956.091057462,
+      "weighted_cells": 124
+    }
+  },
+  "pairs": [
+    {
+      "cycle": "18",
+      "day": "21",
+      "forecast_minus_rnl": 2.82968603,
+      "forecast_minus_sat": -3.655419403,
+      "forecast_mm": 25.636895058,
+      "rnl_mm": 22.807209028,
+      "sat_mm": 29.292314461
+    },
+    {
+      "cycle": "18",
+      "day": "22",
+      "forecast_minus_rnl": -5.304164325,
+      "forecast_minus_sat": -19.448161062,
+      "forecast_mm": 18.998639449,
+      "rnl_mm": 24.302803774,
+      "sat_mm": 38.446800511
+    },
+    {
+      "cycle": "19",
+      "day": "21",
+      "forecast_minus_rnl": 7.281428183,
+      "forecast_minus_sat": 0.79632275,
+      "forecast_mm": 30.088637211,
+      "rnl_mm": 22.807209028,
+      "sat_mm": 29.292314461
+    },
+    {
+      "cycle": "19",
+      "day": "22",
+      "forecast_minus_rnl": -1.578271098,
+      "forecast_minus_sat": -15.722267835,
+      "forecast_mm": 22.724532676,
+      "rnl_mm": 24.302803774,
+      "sat_mm": 38.446800511
+    }
+  ],
+  "two_day_totals": [
+    {
+      "cycle": "18",
+      "forecast_minus_rnl": -2.474478295,
+      "forecast_minus_sat": -23.103580465,
+      "forecast_mm": 44.635534507,
+      "rnl_mm": 47.110012802,
+      "sat_mm": 67.739114972
+    },
+    {
+      "cycle": "19",
+      "forecast_minus_rnl": 5.703157085,
+      "forecast_minus_sat": -14.925945085,
+      "forecast_mm": 52.813169887,
+      "rnl_mm": 47.110012802,
+      "sat_mm": 67.739114972
+    }
+  ]
+}

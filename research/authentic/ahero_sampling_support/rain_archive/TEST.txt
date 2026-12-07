@@ -1,0 +1,2 @@
+PASS: support_area; flat field; nodata abstention; off-grid split; scale and grid rejection.
+PASS: float32 nominal-cell metadata accepted; stored-affine check remains exact for flat field.

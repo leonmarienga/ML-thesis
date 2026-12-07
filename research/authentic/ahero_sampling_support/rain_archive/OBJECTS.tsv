@@ -1,0 +1,9 @@
+key	kind	nominal_cycle_utc	valid_date_label	url
+c3g_18_21	forecast	2026-03-18T00:00:00Z	2026-03-21	https://data.chc.ucsb.edu/products/CHIRPS-GEFS/v3/daily/global/2026/03/18/c3g_2026.03.21.tif
+c3g_18_22	forecast	2026-03-18T00:00:00Z	2026-03-22	https://data.chc.ucsb.edu/products/CHIRPS-GEFS/v3/daily/global/2026/03/18/c3g_2026.03.22.tif
+c3g_19_21	forecast	2026-03-19T00:00:00Z	2026-03-21	https://data.chc.ucsb.edu/products/CHIRPS-GEFS/v3/daily/global/2026/03/19/c3g_2026.03.21.tif
+c3g_19_22	forecast	2026-03-19T00:00:00Z	2026-03-22	https://data.chc.ucsb.edu/products/CHIRPS-GEFS/v3/daily/global/2026/03/19/c3g_2026.03.22.tif
+sat_21	final_sat	NA	2026-03-21	https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2026/chirps-v3.0.sat.2026.03.21.tif
+sat_22	final_sat	NA	2026-03-22	https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2026/chirps-v3.0.sat.2026.03.22.tif
+rnl_21	final_rnl	NA	2026-03-21	https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/rnl/2026/chirps-v3.0.rnl.2026.03.21.tif
+rnl_22	final_rnl	NA	2026-03-22	https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/rnl/2026/chirps-v3.0.rnl.2026.03.22.tif

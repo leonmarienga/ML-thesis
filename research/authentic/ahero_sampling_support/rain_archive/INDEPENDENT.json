@@ -1,0 +1,17 @@
+{
+  "archive_means_mm": {
+    "c3g_18_21": 25.636895058,
+    "c3g_18_22": 18.998639449,
+    "c3g_19_21": 30.088637211,
+    "c3g_19_22": 22.724532676,
+    "rnl_21": 22.807209028,
+    "rnl_22": 24.302803774,
+    "sat_21": 29.292314461,
+    "sat_22": 38.446800511
+  },
+  "archive_objects_verified": 8,
+  "method": "fine-cell Gauss-Legendre weights; nominal containment and stored-affine overlap verified",
+  "native_cells": 13833,
+  "paired_rows_checked": 4,
+  "two_day_totals_checked": 2
+}
