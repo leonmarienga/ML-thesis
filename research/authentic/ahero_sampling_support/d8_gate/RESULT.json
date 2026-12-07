@@ -1,0 +1,227 @@
+{
+  "attempts": [
+    {
+      "anchor_mask": {
+        "acc_reported": 14019,
+        "area_km2": 2995.838906367,
+        "crop_edge": false,
+        "global_row_col": [
+          9172,
+          12937
+        ],
+        "lon_lat": [
+          34.90625000000004,
+          -0.21874999999997158
+        ],
+        "mask_sha256": "2af59d176fc404e38a3c1144a73b749f0857e155aa414fd4fbf8850d6a634432",
+        "reverse_count": 14019,
+        "verified": true
+      },
+      "area_range_km2": [
+        2956.091057465,
+        2956.091057465
+      ],
+      "controls": {
+        "anchor": [
+          34.90625000000004,
+          -0.21874999999997158
+        ],
+        "anchor_acc": 14019,
+        "chain_to_next_steps": 12,
+        "downstream": [
+          34.877083333333374,
+          -0.260416666666643
+        ],
+        "downstream_acc": 16713,
+        "trace_stop": "edge"
+      },
+      "disposition": "geometry_pass",
+      "outlets": {
+        "east": {
+          "acc_reported": 13833,
+          "area_km2": 2956.091057465,
+          "crop_edge": false,
+          "global_row_col": [
+            9160,
+            12939
+          ],
+          "jaccard_vs_primary": 1.0,
+          "lon_lat": [
+            34.914583333333375,
+            -0.16874999999997442
+          ],
+          "mask_sha256": "4312f849631be3ce42a69594b2c5dc7e01c44c733ccbc743201ae3671861d287",
+          "offset_to_bridge_km": 0.808889571,
+          "reverse_count": 13833,
+          "verified": true
+        },
+        "north": {
+          "acc_reported": 13833,
+          "area_km2": 2956.091057465,
+          "crop_edge": false,
+          "global_row_col": [
+            9160,
+            12939
+          ],
+          "jaccard_vs_primary": 1.0,
+          "lon_lat": [
+            34.914583333333375,
+            -0.16874999999997442
+          ],
+          "mask_sha256": "4312f849631be3ce42a69594b2c5dc7e01c44c733ccbc743201ae3671861d287",
+          "offset_to_bridge_km": 0.808889571,
+          "reverse_count": 13833,
+          "verified": true
+        },
+        "primary": {
+          "acc_reported": 13833,
+          "area_km2": 2956.091057465,
+          "crop_edge": false,
+          "global_row_col": [
+            9160,
+            12939
+          ],
+          "jaccard_vs_primary": 1.0,
+          "lon_lat": [
+            34.914583333333375,
+            -0.16874999999997442
+          ],
+          "mask_sha256": "4312f849631be3ce42a69594b2c5dc7e01c44c733ccbc743201ae3671861d287",
+          "offset_to_bridge_km": 0.808889571,
+          "reverse_count": 13833,
+          "verified": true
+        },
+        "south": {
+          "acc_reported": 13833,
+          "area_km2": 2956.091057465,
+          "crop_edge": false,
+          "global_row_col": [
+            9160,
+            12939
+          ],
+          "jaccard_vs_primary": 1.0,
+          "lon_lat": [
+            34.914583333333375,
+            -0.16874999999997442
+          ],
+          "mask_sha256": "4312f849631be3ce42a69594b2c5dc7e01c44c733ccbc743201ae3671861d287",
+          "offset_to_bridge_km": 0.808889571,
+          "reverse_count": 13833,
+          "verified": true
+        },
+        "west": {
+          "acc_reported": 13833,
+          "area_km2": 2956.091057465,
+          "crop_edge": false,
+          "global_row_col": [
+            9160,
+            12939
+          ],
+          "jaccard_vs_primary": 1.0,
+          "lon_lat": [
+            34.914583333333375,
+            -0.16874999999997442
+          ],
+          "mask_sha256": "4312f849631be3ce42a69594b2c5dc7e01c44c733ccbc743201ae3671861d287",
+          "offset_to_bridge_km": 0.808889571,
+          "reverse_count": 13833,
+          "verified": true
+        }
+      },
+      "queries": {
+        "east": {
+          "candidates": [
+            {
+              "acc": 13833,
+              "distance_km": 0.907461462,
+              "global_row_col": [
+                9160,
+                12939
+              ]
+            }
+          ],
+          "query": [
+            34.921924999999995,
+            -0.172314
+          ],
+          "single_chain": true
+        },
+        "north": {
+          "candidates": [
+            {
+              "acc": 13833,
+              "distance_km": 0.760613997,
+              "global_row_col": [
+                9160,
+                12939
+              ]
+            }
+          ],
+          "query": [
+            34.920925,
+            -0.171314
+          ],
+          "single_chain": true
+        },
+        "primary": {
+          "candidates": [
+            {
+              "acc": 13833,
+              "distance_km": 0.808889571,
+              "global_row_col": [
+                9160,
+                12939
+              ]
+            }
+          ],
+          "query": [
+            34.920925,
+            -0.172314
+          ],
+          "single_chain": true
+        },
+        "south": {
+          "candidates": [
+            {
+              "acc": 13833,
+              "distance_km": 0.868792101,
+              "global_row_col": [
+                9160,
+                12939
+              ]
+            }
+          ],
+          "query": [
+            34.920925,
+            -0.173314
+          ],
+          "single_chain": true
+        },
+        "west": {
+          "candidates": [
+            {
+              "acc": 13833,
+              "distance_km": 0.714035604,
+              "global_row_col": [
+                9160,
+                12939
+              ]
+            }
+          ],
+          "query": [
+            34.919925,
+            -0.172314
+          ],
+          "single_chain": true
+        }
+      },
+      "window_native_ix": [
+        8988,
+        12876,
+        312,
+        348
+      ]
+    }
+  ],
+  "final_status": "geometry_pass"
+}

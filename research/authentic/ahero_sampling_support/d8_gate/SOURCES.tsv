@@ -1,0 +1,3 @@
+source	url	bytes	sha256
+HydroSHEDS v1 15s Africa direction	https://data.hydrosheds.org/file/hydrosheds-v1-dir/hyd_af_dir_15s.zip	55644074	8e66950c3fd2fab3ebfdac3ee67ac5542db058b2b622d88bb4c129e0140be4db
+HydroSHEDS v1 15s Africa cell-count accumulation	https://data.hydrosheds.org/file/hydrosheds-v1-acc/hyd_af_acc_15s.zip	129576953	dece94bccc9c0acf8a551ae50b4fb0173df44b0578c7397b4716d1b0ece88375

@@ -1,0 +1,39 @@
+{
+  "anchor_not_primary": 186,
+  "anchor_rounds": 229,
+  "checked_candidate_sets": 5,
+  "outlets": {
+    "east": {
+      "area_km2": 2956.091057465,
+      "hash": "4312f849631be3ce42a69594b2c5dc7e01c44c733ccbc743201ae3671861d287",
+      "rounds": 217
+    },
+    "north": {
+      "area_km2": 2956.091057465,
+      "hash": "4312f849631be3ce42a69594b2c5dc7e01c44c733ccbc743201ae3671861d287",
+      "rounds": 217
+    },
+    "primary": {
+      "area_km2": 2956.091057465,
+      "hash": "4312f849631be3ce42a69594b2c5dc7e01c44c733ccbc743201ae3671861d287",
+      "rounds": 217
+    },
+    "south": {
+      "area_km2": 2956.091057465,
+      "hash": "4312f849631be3ce42a69594b2c5dc7e01c44c733ccbc743201ae3671861d287",
+      "rounds": 217
+    },
+    "west": {
+      "area_km2": 2956.091057465,
+      "hash": "4312f849631be3ce42a69594b2c5dc7e01c44c733ccbc743201ae3671861d287",
+      "rounds": 217
+    }
+  },
+  "primary_bounds_lon_lat": [
+    34.887500000000045,
+    -0.349999999999973,
+    35.729166666666714,
+    0.12083333333335844
+  ],
+  "primary_native_cells": 13833
+}

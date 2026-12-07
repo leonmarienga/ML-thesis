@@ -887,3 +887,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-07 (Istanbul) — Ahero bridge spatial-support gate
 - **Executed and independently verified:** [official HydroBASINS level-12 geometry and pour-point check](research/authentic/ahero_sampling_support/vector_gate/REPORT.md). All 15 coordinate tests fall in one containing polygon; published outlet area 3,009.3 km², 22 contributing units. The product outlet is 5.415 km from the road-bridge proxy, so the coarse basin cannot certify bridge-specific support or separate Ogira from the bridge.
 - **Next:** lock and verify a bridge-proxy D8 delineation before opening any rainfall values. No event stage, forecast skill, road passability or humanitarian outcome inferred. The sealed review package, Track A and the FY2025 embargo are unchanged.
+
+### 2026-12-07 (Istanbul) — Native Ahero Bridge proxy footprint
+- **Executed and independently verified:** [HydroSHEDS native D8 footprint](research/authentic/ahero_sampling_support/d8_gate/REPORT.md). The sole qualifying cell is 0.809 km from the bridge proxy, identical across four coordinate shifts. The 13,833 upstream cells match provider accumulation exactly and cover 2,956.09 km². Independent forward closure and ellipsoidal area checks passed; this is not a surveyed gauge catchment.
+- **Next:** freeze exact common precipitation support and release-time criteria. No rainfall values, road passability, or warning performance examined. Review package, Track A and FY2025 embargo unchanged.
