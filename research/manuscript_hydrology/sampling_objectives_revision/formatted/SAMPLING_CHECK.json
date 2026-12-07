@@ -1,0 +1,109 @@
+{
+  "byte_identical_word_images": 11,
+  "conclusion_research_question_placement": [
+    "RQ2",
+    "RQ4"
+  ],
+  "exact_new_word_paragraphs": 9,
+  "internal_body_raster_match_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    29,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "new_external_links": {
+    "Cedar Rapids control": [
+      33
+    ],
+    "Skagit provenance comparison": [
+      33
+    ],
+    "fully recovered warning roster": [
+      33
+    ],
+    "reporting and route-access experiment": [
+      30
+    ],
+    "selected Skagit control": [
+      33
+    ]
+  },
+  "original_word_paragraphs_unchanged": 1508,
+  "pdf_section_pages": [
+    [
+      "3.18 Geographic support, survey clocks and explicit service minima",
+      18
+    ],
+    [
+      "Chapter 4 Results",
+      19
+    ],
+    [
+      "4.11 Conditional response gains and the gap between activation and delivery",
+      30
+    ],
+    [
+      "Chapter 5 Discussion and limitations",
+      33
+    ],
+    [
+      "Chapter 6 Conclusion",
+      38
+    ],
+    [
+      "6.1 Findings by research question",
+      38
+    ],
+    [
+      "References",
+      39
+    ],
+    [
+      "Appendix V Timing and causal stock safeguards",
+      65
+    ]
+  ],
+  "pdf_text_pages": {
+    "12:45\u201313:00 UTC": 33,
+    "4,125 checked scores": 30,
+    "40.79 ft NAVD88": 33,
+    "5.38 to 5.39 ft": 33,
+    "January\u2013March 2022": 19,
+    "all 125 deterministic mappings": 17,
+    "analytic bracketing at native cadence": 38,
+    "distinct reasons to abstain": 38,
+    "improved its lower bound": 39
+  },
+  "rendered_pdf_pages": 65,
+  "word_section_labels": [
+    "3.17 Fixed denominators, identification bounds and decision objectives",
+    "3.20 Warning windows, independent dispatch decisions and accounting scope",
+    "4.10 Provenance checks and the cost of optimizing one allocation objective",
+    "4.20 Timing, stock carryover and historical funding checks",
+    "4.20 Timing, stock carryover and historical funding checks",
+    "4.20 Timing, stock carryover and historical funding checks",
+    "5.13 Protect the timing, denominator and unit of each decision",
+    "6.1 Findings by research question",
+    "6.1 Findings by research question"
+  ]
+}
