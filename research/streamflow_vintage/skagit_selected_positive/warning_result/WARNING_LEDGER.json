@@ -1,0 +1,505 @@
+{
+  "candidates": [
+    {
+      "archive_utc": "2021-11-13T07:18:00Z",
+      "event_key": "2021-KSEW-FL-W-0068",
+      "h": [
+        "/MVEW1.3.ER.211113T1157Z.211114T0006Z.211114T0600Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0068"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111130718.txt:21079b4ec93ae27f29c43aabc4b11fbf6607a73a8542aef2d6714937de017aad"
+    },
+    {
+      "archive_utc": "2021-11-13T11:39:00Z",
+      "event_key": "2021-KSEW-FL-W-0068",
+      "h": [
+        "/MVEW1.1.ER.211113T1250Z.211113T1805Z.211114T0053Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0068"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111131139.txt:6c34707ee1f9bb08c699eace7063b2a0301b08bbb7233b48390c5f4a87384909"
+    },
+    {
+      "archive_utc": "2021-11-13T20:25:00Z",
+      "event_key": "2021-KSEW-FL-W-0068",
+      "h": [
+        "/MVEW1.1.ER.211113T1233Z.211113T1755Z.211114T0031Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0068"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111132025.txt:e712bf3ca41d804a1177c3972c7accc753f80cdd16c59ab828898ca9cf26adb3"
+    },
+    {
+      "archive_utc": "2021-11-13T23:54:00Z",
+      "event_key": "2021-KSEW-FL-W-0068",
+      "h": [
+        "/MVEW1.1.ER.211113T1233Z.211113T1801Z.211113T2344Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0068"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111132354.txt:944e99d6f8159df9083de2800b6dc2c743ea27eed1fea2c6dfcae7b87c2e7d1d"
+    },
+    {
+      "archive_utc": "2021-11-14T06:42:00Z",
+      "event_key": "2021-KSEW-FL-W-0068",
+      "h": [
+        "/MVEW1.1.ER.211113T1233Z.211117T0000Z.211117T1250Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "CAN",
+          "W",
+          "0068"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111140642.txt:e519d6ae5fd67cc118f2d2253b983dc936a50b58cff779d6078e4722e96e5d20"
+    },
+    {
+      "archive_utc": "2021-11-14T23:52:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0603Z.211117T0000Z.211117T1641Z.NR/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "CON",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111142352.txt:72846bbed8bbc8bba32ee97820aa01f782681ee8188fc5e6d88c5564ba2fca78"
+    },
+    {
+      "archive_utc": "2021-11-14T23:55:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0603Z.211117T0000Z.211117T1641Z.NR/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "COR",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111142355.txt:0902d0f0fb909101f97f26f8d48c807a156b757a65413bfc1b8c0a9ddb37f226"
+    },
+    {
+      "archive_utc": "2021-11-15T07:37:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211117T0000Z.211118T0154Z.NR/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111150737.txt:c9476488feee147f5fc100d318e830fd1c928aa63cbc7a39e8e4d2a0f92ecfc9"
+    },
+    {
+      "archive_utc": "2021-11-15T13:08:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211116T1800Z.211117T2051Z.NR/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111151308.txt:8b145781b1e4037e91d5aa15a5c4704d29ac7e7844196ee5aa3e07f72f6da023"
+    },
+    {
+      "archive_utc": "2021-11-15T18:15:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211116T1800Z.211117T2332Z.NR/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 2,
+      "source_id": "FLSSEW_202111151815.txt:0b09e4fb26c09b500643a7ff070d9d9d1a287b6b5ca3a49de0337eef308dba9a"
+    },
+    {
+      "archive_utc": "2021-11-16T01:29:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211117T0000Z.211118T0132Z.NR/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 1,
+      "source_id": "FLSSEW_202111160129.txt:ebcae5ce0343ad371aca4d20a731340c488e34dacbb08169b1cb09e5dcaf6c7d"
+    },
+    {
+      "archive_utc": "2021-11-16T10:52:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211116T1200Z.211118T1250Z.NR/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111161052.txt:163ead161a2e95c93ee701c00f5c2c543109f58d9f7cbdd0c437f4716d45f3a1"
+    },
+    {
+      "archive_utc": "2021-11-16T18:31:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211116T1317Z.211117T1722Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 1,
+      "source_id": "FLSSEW_202111161831.txt:05b324a663f91e1d313304da20d63e58e3ed0d243fee5c719a82429af5c92510"
+    },
+    {
+      "archive_utc": "2021-11-16T21:32:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211116T1317Z.211118T2311Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111162132.txt:e7a806753c29815db6d7660d01ea48094da8dea312ef089e563d8cfe86747c6d"
+    },
+    {
+      "archive_utc": "2021-11-17T02:12:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211116T1201Z.211119T0136Z.NR/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111170212.txt:b599db970554492d9328e3a45da5540c57590016a0c502036f3dd8879da7ddde"
+    },
+    {
+      "archive_utc": "2021-11-17T10:10:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211116T1201Z.211118T2131Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111171010.txt:817c697d9049bf172232b8fb65c52940a7c80b04a52e95e95ff65acd08fc17ea"
+    },
+    {
+      "archive_utc": "2021-11-17T16:16:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211116T1201Z.211118T2131Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "CON",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111171616.txt:94641da7eb540fcf3de0ca50e811270ca37fc2d3a88ac7e031db00d0ab46bd97"
+    },
+    {
+      "archive_utc": "2021-11-17T23:11:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211116T1201Z.211118T2131Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "CON",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111172311.txt:d342edb3152fbc7ce7f1bfa0bc87035b2c3e8fd40b47eb831fab1bb00b2771ca"
+    },
+    {
+      "archive_utc": "2021-11-18T04:41:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211116T1201Z.211119T1218Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111180441.txt:ec2bae95cf07cf1ff23c8c015790c815c3f27b26ab96e86902241edd5717a5f3"
+    },
+    {
+      "archive_utc": "2021-11-18T12:09:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.2.ER.211115T0230Z.211116T1201Z.211119T1218Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "CON",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 1,
+      "source_id": "FLSSEW_202111181209.txt:eca7f771cb684e31a69785617d7eade14843199ccb2e3cacf0cbbf763ceeb60c"
+    },
+    {
+      "archive_utc": "2021-11-18T18:58:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.2.ER.211115T0230Z.211116T1201Z.211119T1218Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "CON",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111181858.txt:5259964bf23890b995f2ff2ba7f6d20bddeb820fff2971f48e76387729254929"
+    },
+    {
+      "archive_utc": "2021-11-19T02:48:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211116T1201Z.211119T1630Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111190248.txt:2d3efe5b8dd12003af4dbb15136cca483eaeac2cb9eef7dd247e53ef537b27f3"
+    },
+    {
+      "archive_utc": "2021-11-19T12:14:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.1.ER.211115T0230Z.211116T1201Z.211119T1629Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111191214.txt:861a75cc0dc6914efe80041f7a46b22c3ee4318d83fa6336751b8b77bbb8f97e"
+    },
+    {
+      "archive_utc": "2021-11-19T21:44:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211116T1201Z.211119T1916Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "EXT",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111192144.txt:b29af571c9e538e268f4b52548cc77d4824f061bf62445c887e9bbacdc5ed38a"
+    },
+    {
+      "archive_utc": "2021-11-20T03:14:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0230Z.211116T1201Z.211119T2021Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "CAN",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLSSEW_202111200314.txt:731942d4a60f99f8e7899968079bf75d0e5d6b16a7398fdad4ae4b6da05ca6d0"
+    },
+    {
+      "archive_utc": "2021-11-13T01:12:00Z",
+      "event_key": "2021-KSEW-FL-W-0068",
+      "h": [
+        "/MVEW1.2.ER.211113T1154Z.211113T2353Z.211114T0839Z.NO/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "NEW",
+          "W",
+          "0068"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLWSEW_202111130112.txt:5fe3bd83dc12fef53666c2d1485035a30823e4689c880c4dec4ebbabe128041d"
+    },
+    {
+      "archive_utc": "2021-11-14T20:49:00Z",
+      "event_key": "2021-KSEW-FL-W-0079",
+      "h": [
+        "/MVEW1.3.ER.211115T0603Z.211117T0000Z.211117T1641Z.NR/"
+      ],
+      "header_agrees": true,
+      "other_h_count": 0,
+      "p": [
+        [
+          "NEW",
+          "W",
+          "0079"
+        ]
+      ],
+      "segment": 0,
+      "source_id": "FLWSEW_202111142049.txt:fc27ac6673226a2690124e639cfac28c238ca5fbfec4265d7c8bc746eccd2a27"
+    }
+  ],
+  "captured_product_hours": 408,
+  "dated_event_keys": [
+    "2021-KSEW-FL-W-0068",
+    "2021-KSEW-FL-W-0079"
+  ],
+  "distinct_office_member_ids": 244,
+  "planned_product_hours": 480,
+  "public_receipt_established": false,
+  "stage_read": false,
+  "trailing_boundary_exclusions": 0,
+  "uncovered": [
+    "FLWSEW_2021111600_2021111700",
+    "FLWSEW_2021111800_2021111900",
+    "FLWSEW_2021111900_2021112000"
+  ]
+}

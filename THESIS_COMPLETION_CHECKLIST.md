@@ -855,3 +855,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-07 (Istanbul) — Selected positive Skagit warning-archive control
 - **Design frozen and request plan tested:** [MVEW1 / USGS 12200500](research/streamflow_vintage/skagit_selected_positive/PROTOCOL.md), fixed 13–19 November 2021 UTC window and flanks, 20 warning ZIP plus 10 stage partitions, historical-local-reference gate and 28.0-ft analytic threshold. Disclosed public knowledge of a crest means this is a selected positive control, not blind performance validation.
 - **Next:** capture and independently freeze the warning roster before any event stage retrieval. No in-window warning or stage outcomes queried for this design. No prediction, dissemination, funding, or field benefit inferred.
+
+### 2026-12-07 (Istanbul) — Skagit warning-side partial freeze
+- **Captured and independently verified:** [408 of 480 planned product-hours](research/streamflow_vintage/skagit_selected_positive/warning_result/REPORT.md), 27 admitted MVEW1 segments under two dated warning keys, 244 distinct office member identities. Partial archive only, not independent events or public receipt.
+- **Stage blocked pending warning coverage:** FLWSEW 16, 18 and 19 November UTC still returned HTTP 503 after identical-URL retries. Exact positive and failure bytes retained; no stage access, crossing or timing claim.
