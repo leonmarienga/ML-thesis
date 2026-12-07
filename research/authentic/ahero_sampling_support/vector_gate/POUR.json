@@ -1,0 +1,20 @@
+{
+  "distance_to_next_pour_km": 5.655438,
+  "distances_to_common_pour_km": {
+    "bridge_esIA:center": 5.415161,
+    "ogira_minutes_hypothesis:center": 14.808312,
+    "ogira_roster:center": 12.016324
+  },
+  "joined_polygon": 1121149050,
+  "next_down": 1121150160,
+  "points_lon_lat": {
+    "1121149050": [
+      34.906250000000284,
+      -0.21875
+    ],
+    "1121150160": [
+      34.87708333333353,
+      -0.260416666666629
+    ]
+  }
+}

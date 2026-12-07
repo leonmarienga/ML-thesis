@@ -1,0 +1,10 @@
+{
+  "direct_dbf_rows": 230028,
+  "graph_checks": {
+    "1121149050": {
+      "downstream_nodes": 640,
+      "reverse_expansion_rounds": 9
+    }
+  },
+  "verified_point_tests": 15
+}
