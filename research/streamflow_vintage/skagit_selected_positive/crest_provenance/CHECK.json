@@ -1,0 +1,26 @@
+{
+  "api_annual_flow_cfs": "127000",
+  "api_annual_stage_ft_local": "36.99",
+  "clock_reconstruction_attempted": false,
+  "converted_peak_surface_elevation_ft_navd88": "40.79",
+  "datum_offset_ft": "3.80",
+  "flow_qualifiers": [
+    "EQUIP",
+    "REGULATED"
+  ],
+  "hwm_difference_ft_navd88": {
+    "downstream_stake": "-0.37",
+    "nearby_debris_mark": "-0.16",
+    "nearby_wash_mark": "0.03"
+  },
+  "noaa_minus_qualified_usgs_stage_ft": "0.33",
+  "noaa_provisional_crest_ft_local": "37.32",
+  "official_api_dates_requested": "water year 2022 only",
+  "original_warning_recipient_time_established": false,
+  "qualified_peak_admitted_to_clean_continuous_series": false,
+  "same_qualified_continuous_row_utc": "2021-11-16T11:43:00+00:00",
+  "stage_qualifier": [
+    "EQUIP"
+  ],
+  "unchanged_admitted_native_sample_maximum_ft": "36.87"
+}

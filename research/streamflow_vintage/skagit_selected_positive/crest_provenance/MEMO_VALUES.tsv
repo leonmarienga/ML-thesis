@@ -1,0 +1,9 @@
+quantity	value	unit	source_locator
+usgs_peak_surface_elevation	40.79	ft NAVD88	Table 1.1 and Table 3.1
+usgs_peak_discharge	127000	ft^3/s	Table 1.1
+usgs_peak_clock	2021-11-16T03:43:00-08:00	PST	Table 1.1
+nearby_debris_mark	40.63	ft NAVD88	Table 3.1 and Appendix HWM 4
+nearby_wash_mark	40.82	ft NAVD88	Table 3.1 and Appendix HWM 3
+downstream_stake	40.42	ft NAVD88	Table 3.1, approximately 890 ft downstream
+station_datum_offset	3.80	ft	USGS public station note, current metadata
+noaa_listed_provisional_crest	37.32	ft local stage	NOAA MVEW1 recent crests, 16 Nov 2021

@@ -1,0 +1,18 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const source=JSON.parse(fs.readFileSync('PEAK.json'));
+const out=JSON.parse(fs.readFileSync('CHECK.json'));
+const memo=new Map(fs.readFileSync('MEMO_VALUES.tsv','utf8').trimEnd().split('\n').slice(1).map(l=>l.split('\t').slice(0,2)));
+const height=source.features.find(x=>x.properties.parameter_code==='00065').properties;
+const c=v=>{const m=/^(\d+)\.(\d\d)$/.exec(v);assert(m);return Number(m[1])*100+Number(m[2]);};
+const eq=(key,n)=>assert.equal(Math.round(Number(out[key])*100),n);
+assert.deepEqual(height.qualifier,['EQUIP']);
+assert.equal(Date.parse(height.time+'T'+height.time_of_day),Date.parse(memo.get('usgs_peak_clock')));
+const navd=c(height.value)+c(memo.get('station_datum_offset'));
+assert.equal(navd,c(memo.get('usgs_peak_surface_elevation')));
+eq('converted_peak_surface_elevation_ft_navd88',navd);
+for(const [key,value] of Object.entries(out.hwm_difference_ft_navd88)) assert.equal(Math.round(Number(value)*100),c(memo.get(key))-navd);
+eq('noaa_minus_qualified_usgs_stage_ft',c(memo.get('noaa_listed_provisional_crest'))-c(height.value));
+assert.equal(out.qualified_peak_admitted_to_clean_continuous_series,false);
+assert.equal(out.original_warning_recipient_time_established,false);
+console.log(JSON.stringify({independent_peak_arithmetic:true,exact_clock_match:true,qualified_stage_not_admitted:true}));

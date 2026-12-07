@@ -1,0 +1,29 @@
+HTTP/1.1 200 OK
+date: Mon, 07 Dec 2026 09:13:45 GMT
+
+HTTP/2 400 
+date: Mon, 07 Dec 2026 09:13:46 GMT
+content-type: application/json; charset=utf-8
+access-control-allow-origin: *
+access-control-expose-headers: *
+age: 1
+api-version: 1.24.0
+cache-control: public, max-age=3600
+content-crs: <http://www.opengis.net/def/crs/OGC/1.3/CRS84>
+content-language: en-US
+referrer-policy: origin-when-cross-origin
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+vary: Accept-Encoding
+via: 1.1 42eb5dfcc641e959ebaf60f01fc7d582.cloudfront.net (CloudFront), https/1.1 api-umbrella (ApacheTrafficServer [cMsSfW])
+x-amz-cf-id: KFP3Ln7WEgSBsDMERbKQMyNq_ALtNl1uf0A9SKaCh28Jh7cgW1h1Gg==
+x-amz-cf-pop: HIO52-P4
+x-api-umbrella-request-id: d29v3t9mdgd7vtbuso90
+x-build-version: 1.24.0-5526a1b7
+x-cache: Error from cloudfront
+x-content-type-options: nosniff
+x-vcap-request-id: a7578fdb-b9f0-4644-5ae8-693aef09aa2a
+x-xss-protection: 1; mode=block
+x-frame-options: SAMEORIGIN
+x-envoy-upstream-service-time: 354
+server: envoy
+
