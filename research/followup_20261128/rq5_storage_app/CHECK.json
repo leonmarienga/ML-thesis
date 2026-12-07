@@ -1,0 +1,14 @@
+{
+  "durable_final_receipts": 1,
+  "infeasible_primary": [
+    0,
+    1
+  ],
+  "no_store_on_every_response": true,
+  "preclock_rejections": 18,
+  "replies_checked": 39,
+  "storage_or_clock_and_id_error_checks": 4,
+  "tested_no_network_listener": true,
+  "timed_out_primary": null,
+  "workflow_responses": 17
+}

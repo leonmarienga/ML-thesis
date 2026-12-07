@@ -906,3 +906,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-07 (Istanbul) — RQ5 durable fictional decision receipts
 - **Implemented and verified at the storage layer:** [SQLite phase/receipt adapter and cross-process replay](research/followup_20261128/rq5_storage_gate/REPORT.md) retain one final across concurrent workers, distinguish exact retries from conflicts, and recover correctly around an abrupt worker exit. The unchanged evaluator still distinguishes timed-out unscored from infeasible zero.
 - **Outstanding:** bind trusted case assignment and real request context, complete browser/cache checks and approval; no production integration, human data or effect. Previously sealed review edition unchanged.
+
+### 2026-12-07 (Istanbul) — RQ5 durable fictional request integration
+- **Implemented and replay-checked in process:** [versioned WSGI/SQLite boundary](research/followup_20261128/rq5_storage_app/REPORT.md) checked 39 responses, exact retry and conflicts across app instances, separated advice visibility by fictional arm/phase, and confirmed null timeout versus infeasible zero by separate durable readback.
+- **Outstanding:** reviewer interaction and browser/cache verification, deployed clock and identity model, academic/ethics approval. The 65-page review release is unchanged; no participant data or causal effect claimed.
