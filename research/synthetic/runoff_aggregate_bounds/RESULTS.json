@@ -1,0 +1,2188 @@
+{
+  "12,4,4": {
+    "episodes": 225,
+    "modes": {
+      "alternate": {
+        "high": "111/64",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          4,
+          4,
+          4,
+          0
+        ],
+        "low": "3763/4096",
+        "low_ties": 1,
+        "low_witness": [
+          2,
+          1,
+          1,
+          4,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "12839/12288"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "21/8",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          4,
+          4,
+          4,
+          0
+        ],
+        "low": "97/64",
+        "low_ties": 1,
+        "low_witness": [
+          2,
+          1,
+          1,
+          3,
+          2,
+          3
+        ],
+        "point_peaks": [
+          "287/192"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "21/8",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          4,
+          4,
+          4,
+          0
+        ],
+        "low": "3763/4096",
+        "low_ties": 1,
+        "low_witness": [
+          2,
+          1,
+          1,
+          4,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "287/192",
+          "12839/12288"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      }
+    }
+  },
+  "12,4,8": {
+    "episodes": 225,
+    "modes": {
+      "alternate": {
+        "high": "111/64",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          4,
+          4,
+          4,
+          0,
+          0
+        ],
+        "low": "55/64",
+        "low_ties": 3,
+        "low_witness": [
+          4,
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "185/192"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "21/8",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          4,
+          4,
+          4,
+          0,
+          0
+        ],
+        "low": "3/2",
+        "low_ties": 40,
+        "low_witness": [
+          3,
+          2,
+          3,
+          0,
+          1,
+          3
+        ],
+        "point_peaks": [
+          "35/24"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "21/8",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          4,
+          4,
+          4,
+          0,
+          0
+        ],
+        "low": "55/64",
+        "low_ties": 3,
+        "low_witness": [
+          4,
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "35/24",
+          "185/192"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      }
+    }
+  },
+  "12,4,None": {
+    "episodes": 1751,
+    "modes": {
+      "alternate": {
+        "high": "111/64",
+        "high_ties": 4,
+        "high_witness": [
+          0,
+          0,
+          0,
+          4,
+          4,
+          4
+        ],
+        "low": "1517/2048",
+        "low_ties": 1,
+        "low_witness": [
+          3,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "3367/4096"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "21/8",
+        "high_ties": 4,
+        "high_witness": [
+          0,
+          0,
+          0,
+          4,
+          4,
+          4
+        ],
+        "low": "63/64",
+        "low_ties": 1,
+        "low_witness": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "63/64"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "21/8",
+        "high_ties": 4,
+        "high_witness": [
+          0,
+          0,
+          0,
+          4,
+          4,
+          4
+        ],
+        "low": "1517/2048",
+        "low_ties": 1,
+        "low_witness": [
+          3,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "63/64",
+          "3367/4096"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      }
+    }
+  },
+  "12,8,4": {
+    "episodes": 675,
+    "modes": {
+      "alternate": {
+        "high": "37/16",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          4,
+          8,
+          0,
+          0
+        ],
+        "low": "3763/4096",
+        "low_ties": 1,
+        "low_witness": [
+          2,
+          1,
+          1,
+          4,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "12839/12288"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "17/4",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          4,
+          8,
+          0,
+          0
+        ],
+        "low": "97/64",
+        "low_ties": 1,
+        "low_witness": [
+          2,
+          1,
+          1,
+          3,
+          2,
+          3
+        ],
+        "point_peaks": [
+          "287/192"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      },
+      "union": {
+        "high": "17/4",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          4,
+          8,
+          0,
+          0
+        ],
+        "low": "3763/4096",
+        "low_ties": 1,
+        "low_witness": [
+          2,
+          1,
+          1,
+          4,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "287/192",
+          "12839/12288"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "ambiguous",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      }
+    }
+  },
+  "12,8,8": {
+    "episodes": 675,
+    "modes": {
+      "alternate": {
+        "high": "33/16",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          8,
+          4,
+          0,
+          0
+        ],
+        "low": "55/64",
+        "low_ties": 3,
+        "low_witness": [
+          4,
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "185/192"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "7/2",
+        "high_ties": 45,
+        "high_witness": [
+          0,
+          0,
+          8,
+          0,
+          0,
+          4
+        ],
+        "low": "3/2",
+        "low_ties": 40,
+        "low_witness": [
+          3,
+          2,
+          3,
+          0,
+          1,
+          3
+        ],
+        "point_peaks": [
+          "35/24"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "ambiguous",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "7/2",
+        "high_ties": 45,
+        "high_witness": [
+          0,
+          0,
+          8,
+          0,
+          0,
+          4
+        ],
+        "low": "55/64",
+        "low_ties": 3,
+        "low_witness": [
+          4,
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "35/24",
+          "185/192"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "ambiguous",
+          "3": "ambiguous",
+          "4": "none"
+        }
+      }
+    }
+  },
+  "12,8,None": {
+    "episodes": 5852,
+    "modes": {
+      "alternate": {
+        "high": "37/16",
+        "high_ties": 5,
+        "high_witness": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          8
+        ],
+        "low": "1517/2048",
+        "low_ties": 1,
+        "low_witness": [
+          3,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "3367/4096"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "17/4",
+        "high_ties": 5,
+        "high_witness": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          8
+        ],
+        "low": "63/64",
+        "low_ties": 1,
+        "low_witness": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "63/64"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "ambiguous",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      },
+      "union": {
+        "high": "17/4",
+        "high_ties": 5,
+        "high_witness": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          8
+        ],
+        "low": "1517/2048",
+        "low_ties": 1,
+        "low_witness": [
+          3,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "point_peaks": [
+          "63/64",
+          "3367/4096"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "ambiguous",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      }
+    }
+  },
+  "18,4,12": {
+    "episodes": 19,
+    "modes": {
+      "alternate": {
+        "high": "525/256",
+        "high_ties": 3,
+        "high_witness": [
+          4,
+          4,
+          4,
+          4,
+          0,
+          2
+        ],
+        "low": "111/64",
+        "low_ties": 11,
+        "low_witness": [
+          4,
+          4,
+          4,
+          0,
+          2,
+          4
+        ],
+        "point_peaks": [
+          "111/64"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "45/16",
+        "high_ties": 3,
+        "high_witness": [
+          4,
+          4,
+          4,
+          4,
+          0,
+          2
+        ],
+        "low": "21/8",
+        "low_ties": 16,
+        "low_witness": [
+          4,
+          4,
+          4,
+          0,
+          2,
+          4
+        ],
+        "point_peaks": [
+          "21/8"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "45/16",
+        "high_ties": 3,
+        "high_witness": [
+          4,
+          4,
+          4,
+          4,
+          0,
+          2
+        ],
+        "low": "111/64",
+        "low_ties": 11,
+        "low_witness": [
+          4,
+          4,
+          4,
+          0,
+          2,
+          4
+        ],
+        "point_peaks": [
+          "21/8",
+          "111/64"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      }
+    }
+  },
+  "18,4,6": {
+    "episodes": 19,
+    "modes": {
+      "alternate": {
+        "high": "2181/1024",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          2,
+          4,
+          4,
+          4,
+          4
+        ],
+        "low": "7833/4096",
+        "low_ties": 1,
+        "low_witness": [
+          4,
+          1,
+          1,
+          4,
+          4,
+          4
+        ],
+        "point_peaks": [
+          "8103/4096"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "91/32",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          2,
+          4,
+          4,
+          4,
+          4
+        ],
+        "low": "171/64",
+        "low_ties": 1,
+        "low_witness": [
+          4,
+          1,
+          1,
+          4,
+          4,
+          4
+        ],
+        "point_peaks": [
+          "175/64"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "91/32",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          2,
+          4,
+          4,
+          4,
+          4
+        ],
+        "low": "7833/4096",
+        "low_ties": 1,
+        "low_witness": [
+          4,
+          1,
+          1,
+          4,
+          4,
+          4
+        ],
+        "point_peaks": [
+          "175/64",
+          "8103/4096"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      }
+    }
+  },
+  "18,4,None": {
+    "episodes": 426,
+    "modes": {
+      "alternate": {
+        "high": "2181/1024",
+        "high_ties": 2,
+        "high_witness": [
+          0,
+          2,
+          4,
+          4,
+          4,
+          4
+        ],
+        "low": "95/64",
+        "low_ties": 1,
+        "low_witness": [
+          4,
+          4,
+          3,
+          2,
+          2,
+          3
+        ],
+        "point_peaks": [
+          "3367/2048"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "91/32",
+        "high_ties": 2,
+        "high_witness": [
+          0,
+          2,
+          4,
+          4,
+          4,
+          4
+        ],
+        "low": "15/8",
+        "low_ties": 1,
+        "low_witness": [
+          4,
+          3,
+          3,
+          2,
+          3,
+          3
+        ],
+        "point_peaks": [
+          "63/32"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "91/32",
+        "high_ties": 2,
+        "high_witness": [
+          0,
+          2,
+          4,
+          4,
+          4,
+          4
+        ],
+        "low": "95/64",
+        "low_ties": 1,
+        "low_witness": [
+          4,
+          4,
+          3,
+          2,
+          2,
+          3
+        ],
+        "point_peaks": [
+          "63/32",
+          "3367/2048"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      }
+    }
+  },
+  "18,8,12": {
+    "episodes": 1708,
+    "modes": {
+      "alternate": {
+        "high": "191/64",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          4,
+          8,
+          6,
+          0,
+          0
+        ],
+        "low": "49/32",
+        "low_ties": 6,
+        "low_witness": [
+          7,
+          2,
+          3,
+          0,
+          3,
+          3
+        ],
+        "point_peaks": [
+          "111/64"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "37/8",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          4,
+          8,
+          6,
+          0,
+          0
+        ],
+        "low": "5/2",
+        "low_ties": 72,
+        "low_witness": [
+          5,
+          3,
+          4,
+          0,
+          1,
+          5
+        ],
+        "point_peaks": [
+          "21/8"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      },
+      "union": {
+        "high": "37/8",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          4,
+          8,
+          6,
+          0,
+          0
+        ],
+        "low": "49/32",
+        "low_ties": 6,
+        "low_witness": [
+          7,
+          2,
+          3,
+          0,
+          3,
+          3
+        ],
+        "point_peaks": [
+          "21/8",
+          "111/64"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      }
+    }
+  },
+  "18,8,6": {
+    "episodes": 1708,
+    "modes": {
+      "alternate": {
+        "high": "193/64",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          6,
+          4,
+          8,
+          0
+        ],
+        "low": "7193/4096",
+        "low_ties": 1,
+        "low_witness": [
+          4,
+          1,
+          1,
+          6,
+          3,
+          3
+        ],
+        "point_peaks": [
+          "8103/4096"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "ambiguous",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "39/8",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          6,
+          4,
+          8,
+          0
+        ],
+        "low": "163/64",
+        "low_ties": 1,
+        "low_witness": [
+          4,
+          1,
+          1,
+          5,
+          3,
+          4
+        ],
+        "point_peaks": [
+          "175/64"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      },
+      "union": {
+        "high": "39/8",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          6,
+          4,
+          8,
+          0
+        ],
+        "low": "7193/4096",
+        "low_ties": 1,
+        "low_witness": [
+          4,
+          1,
+          1,
+          6,
+          3,
+          3
+        ],
+        "point_peaks": [
+          "175/64",
+          "8103/4096"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      }
+    }
+  },
+  "18,8,None": {
+    "episodes": 21652,
+    "modes": {
+      "alternate": {
+        "high": "205/64",
+        "high_ties": 4,
+        "high_witness": [
+          0,
+          0,
+          0,
+          2,
+          8,
+          8
+        ],
+        "low": "5795/4096",
+        "low_ties": 1,
+        "low_witness": [
+          6,
+          2,
+          3,
+          2,
+          2,
+          3
+        ],
+        "point_peaks": [
+          "3367/2048"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "ambiguous",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "43/8",
+        "high_ties": 4,
+        "high_witness": [
+          0,
+          0,
+          0,
+          2,
+          8,
+          8
+        ],
+        "low": "15/8",
+        "low_ties": 1,
+        "low_witness": [
+          4,
+          3,
+          3,
+          2,
+          3,
+          3
+        ],
+        "point_peaks": [
+          "63/32"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      },
+      "union": {
+        "high": "43/8",
+        "high_ties": 4,
+        "high_witness": [
+          0,
+          0,
+          0,
+          2,
+          8,
+          8
+        ],
+        "low": "5795/4096",
+        "low_ties": 1,
+        "low_witness": [
+          6,
+          2,
+          3,
+          2,
+          2,
+          3
+        ],
+        "point_peaks": [
+          "63/32",
+          "3367/2048"
+        ],
+        "status": {
+          "1": "all",
+          "2": "ambiguous",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      }
+    }
+  },
+  "24,4,16": {
+    "episodes": 0,
+    "modes": {}
+  },
+  "24,4,8": {
+    "episodes": 0,
+    "modes": {}
+  },
+  "24,4,None": {
+    "episodes": 1,
+    "modes": {
+      "alternate": {
+        "high": "10101/4096",
+        "high_ties": 1,
+        "high_witness": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "low": "10101/4096",
+        "low_ties": 1,
+        "low_witness": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "point_peaks": [
+          "10101/4096"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "189/64",
+        "high_ties": 1,
+        "high_witness": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "low": "189/64",
+        "low_ties": 1,
+        "low_witness": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "point_peaks": [
+          "189/64"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "189/64",
+        "high_ties": 1,
+        "high_witness": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "low": "10101/4096",
+        "low_ties": 1,
+        "low_witness": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "point_peaks": [
+          "189/64",
+          "10101/4096"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "none",
+          "4": "none"
+        }
+      }
+    }
+  },
+  "24,8,16": {
+    "episodes": 2025,
+    "modes": {
+      "alternate": {
+        "high": "259/64",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          8,
+          8,
+          8,
+          0,
+          0
+        ],
+        "low": "147/64",
+        "low_ties": 15,
+        "low_witness": [
+          8,
+          4,
+          4,
+          0,
+          4,
+          4
+        ],
+        "point_peaks": [
+          "481/192"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      },
+      "nominal": {
+        "high": "49/8",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          8,
+          8,
+          8,
+          0,
+          0
+        ],
+        "low": "7/2",
+        "low_ties": 120,
+        "low_witness": [
+          7,
+          4,
+          5,
+          0,
+          1,
+          7
+        ],
+        "point_peaks": [
+          "91/24"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "all",
+          "4": "ambiguous"
+        }
+      },
+      "union": {
+        "high": "49/8",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          8,
+          8,
+          8,
+          0,
+          0
+        ],
+        "low": "147/64",
+        "low_ties": 15,
+        "low_witness": [
+          8,
+          4,
+          4,
+          0,
+          4,
+          4
+        ],
+        "point_peaks": [
+          "91/24",
+          "481/192"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      }
+    }
+  },
+  "24,8,8": {
+    "episodes": 2025,
+    "modes": {
+      "alternate": {
+        "high": "259/64",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          8,
+          8,
+          8,
+          0
+        ],
+        "low": "10623/4096",
+        "low_ties": 1,
+        "low_witness": [
+          6,
+          1,
+          1,
+          8,
+          4,
+          4
+        ],
+        "point_peaks": [
+          "35779/12288"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      },
+      "nominal": {
+        "high": "49/8",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          8,
+          8,
+          8,
+          0
+        ],
+        "low": "229/64",
+        "low_ties": 1,
+        "low_witness": [
+          6,
+          1,
+          1,
+          7,
+          4,
+          5
+        ],
+        "point_peaks": [
+          "763/192"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "all",
+          "4": "ambiguous"
+        }
+      },
+      "union": {
+        "high": "49/8",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          8,
+          8,
+          8,
+          0
+        ],
+        "low": "10623/4096",
+        "low_ties": 1,
+        "low_witness": [
+          6,
+          1,
+          1,
+          8,
+          4,
+          4
+        ],
+        "point_peaks": [
+          "763/192",
+          "35779/12288"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      }
+    }
+  },
+  "24,8,None": {
+    "episodes": 32661,
+    "modes": {
+      "alternate": {
+        "high": "259/64",
+        "high_ties": 4,
+        "high_witness": [
+          0,
+          0,
+          0,
+          8,
+          8,
+          8
+        ],
+        "low": "33/16",
+        "low_ties": 1,
+        "low_witness": [
+          8,
+          4,
+          3,
+          3,
+          3,
+          3
+        ],
+        "point_peaks": [
+          "10101/4096"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      },
+      "nominal": {
+        "high": "49/8",
+        "high_ties": 4,
+        "high_witness": [
+          0,
+          0,
+          0,
+          8,
+          8,
+          8
+        ],
+        "low": "11/4",
+        "low_ties": 1,
+        "low_witness": [
+          6,
+          4,
+          3,
+          4,
+          3,
+          4
+        ],
+        "point_peaks": [
+          "189/64"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      },
+      "union": {
+        "high": "49/8",
+        "high_ties": 4,
+        "high_witness": [
+          0,
+          0,
+          0,
+          8,
+          8,
+          8
+        ],
+        "low": "33/16",
+        "low_ties": 1,
+        "low_witness": [
+          8,
+          4,
+          3,
+          3,
+          3,
+          3
+        ],
+        "point_peaks": [
+          "189/64",
+          "10101/4096"
+        ],
+        "status": {
+          "1": "all",
+          "2": "all",
+          "3": "ambiguous",
+          "4": "ambiguous"
+        }
+      }
+    }
+  },
+  "6,4,2": {
+    "episodes": 90,
+    "modes": {
+      "alternate": {
+        "high": "15/16",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0
+        ],
+        "low": "1/4",
+        "low_ties": 9,
+        "low_witness": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "point_peaks": [
+          "37/192"
+        ],
+        "status": {
+          "1": "none",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "7/4",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0
+        ],
+        "low": "1/2",
+        "low_ties": 9,
+        "low_witness": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "point_peaks": [
+          "7/24"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "7/4",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0
+        ],
+        "low": "1/4",
+        "low_ties": 9,
+        "low_witness": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "point_peaks": [
+          "7/24",
+          "37/192"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      }
+    }
+  },
+  "6,4,4": {
+    "episodes": 90,
+    "modes": {
+      "alternate": {
+        "high": "13/16",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          4,
+          2,
+          0,
+          0
+        ],
+        "low": "1/4",
+        "low_ties": 9,
+        "low_witness": [
+          1,
+          1,
+          2,
+          0,
+          1,
+          1
+        ],
+        "point_peaks": [
+          "37/192"
+        ],
+        "status": {
+          "1": "none",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "3/2",
+        "high_ties": 18,
+        "high_witness": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          2
+        ],
+        "low": "1/2",
+        "low_ties": 9,
+        "low_witness": [
+          1,
+          1,
+          2,
+          0,
+          1,
+          1
+        ],
+        "point_peaks": [
+          "7/24"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "3/2",
+        "high_ties": 18,
+        "high_witness": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          2
+        ],
+        "low": "1/4",
+        "low_ties": 9,
+        "low_witness": [
+          1,
+          1,
+          2,
+          0,
+          1,
+          1
+        ],
+        "point_peaks": [
+          "7/24",
+          "37/192"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      }
+    }
+  },
+  "6,4,None": {
+    "episodes": 426,
+    "modes": {
+      "alternate": {
+        "high": "15/16",
+        "high_ties": 5,
+        "high_witness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          4
+        ],
+        "low": "0",
+        "low_ties": 1,
+        "low_witness": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "point_peaks": [
+          "0"
+        ],
+        "status": {
+          "1": "none",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "7/4",
+        "high_ties": 5,
+        "high_witness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          4
+        ],
+        "low": "0",
+        "low_ties": 1,
+        "low_witness": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "point_peaks": [
+          "0"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "7/4",
+        "high_ties": 5,
+        "high_witness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          4
+        ],
+        "low": "0",
+        "low_ties": 2,
+        "low_witness": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "point_peaks": [
+          "0",
+          "0"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      }
+    }
+  },
+  "6,8,2": {
+    "episodes": 90,
+    "modes": {
+      "alternate": {
+        "high": "15/16",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0
+        ],
+        "low": "1/4",
+        "low_ties": 9,
+        "low_witness": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "point_peaks": [
+          "37/192"
+        ],
+        "status": {
+          "1": "none",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "7/4",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0
+        ],
+        "low": "1/2",
+        "low_ties": 9,
+        "low_witness": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "point_peaks": [
+          "7/24"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "7/4",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0
+        ],
+        "low": "1/4",
+        "low_ties": 9,
+        "low_witness": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "point_peaks": [
+          "7/24",
+          "37/192"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      }
+    }
+  },
+  "6,8,4": {
+    "episodes": 90,
+    "modes": {
+      "alternate": {
+        "high": "13/16",
+        "high_ties": 1,
+        "high_witness": [
+          0,
+          0,
+          4,
+          2,
+          0,
+          0
+        ],
+        "low": "1/4",
+        "low_ties": 9,
+        "low_witness": [
+          1,
+          1,
+          2,
+          0,
+          1,
+          1
+        ],
+        "point_peaks": [
+          "37/192"
+        ],
+        "status": {
+          "1": "none",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "3/2",
+        "high_ties": 18,
+        "high_witness": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          2
+        ],
+        "low": "1/2",
+        "low_ties": 9,
+        "low_witness": [
+          1,
+          1,
+          2,
+          0,
+          1,
+          1
+        ],
+        "point_peaks": [
+          "7/24"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "3/2",
+        "high_ties": 18,
+        "high_witness": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          2
+        ],
+        "low": "1/4",
+        "low_ties": 9,
+        "low_witness": [
+          1,
+          1,
+          2,
+          0,
+          1,
+          1
+        ],
+        "point_peaks": [
+          "7/24",
+          "37/192"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      }
+    }
+  },
+  "6,8,None": {
+    "episodes": 462,
+    "modes": {
+      "alternate": {
+        "high": "5/4",
+        "high_ties": 6,
+        "high_witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        "low": "0",
+        "low_ties": 1,
+        "low_witness": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "point_peaks": [
+          "0"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "none",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "nominal": {
+        "high": "5/2",
+        "high_ties": 6,
+        "high_witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        "low": "0",
+        "low_ties": 1,
+        "low_witness": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "point_peaks": [
+          "0"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      },
+      "union": {
+        "high": "5/2",
+        "high_ties": 6,
+        "high_witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        "low": "0",
+        "low_ties": 2,
+        "low_witness": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "point_peaks": [
+          "0",
+          "0"
+        ],
+        "status": {
+          "1": "ambiguous",
+          "2": "ambiguous",
+          "3": "none",
+          "4": "none"
+        }
+      }
+    }
+  }
+}
