@@ -910,3 +910,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-07 (Istanbul) — RQ5 durable fictional request integration
 - **Implemented and replay-checked in process:** [versioned WSGI/SQLite boundary](research/followup_20261128/rq5_storage_app/REPORT.md) checked 39 responses, exact retry and conflicts across app instances, separated advice visibility by fictional arm/phase, and confirmed null timeout versus infeasible zero by separate durable readback.
 - **Outstanding:** reviewer interaction and browser/cache verification, deployed clock and identity model, academic/ethics approval. The 65-page review release is unchanged; no participant data or causal effect claimed.
+
+### 2026-12-07 (Istanbul) — RQ5 two-viewport Chromium reviewer flow
+- **Implemented and browser-tested:** [fictional review interface and two proof screenshots](research/followup_20261128/rq5_storage_viewer/REPORT.md). Two clean replays verified keyboard flow, hybrid-only advice and clearing after failure/cutoff, same-plan retry versus a changed plan, and one durable final per viewport. All requests were locally intercepted; SQLite readback distinguished null timeout from infeasible zero.
+- **Outstanding:** package an explicitly fictional reviewer walkthrough and integrate within a separately versioned manuscript; real server identity, proxy/cache deployment and ethics approval remain open. No participants, deployment or field measure.

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fictional dispatch review</title>
+<link rel="icon" href="data:,">
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#112c32;background:#edf3f2}
+*{box-sizing:border-box}
+body{margin:0}
+header{background:#15363b;color:#fff;padding:2rem max(calc((100vw - 55rem)/2),1rem)}
+h1{margin:.2rem 0;font-size:clamp(1.65rem,4.5vw,2.5rem)}
+header p{margin:.25rem 0;color:#ddeded}
+.eyebrow{font-size:.82rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+main{max-width:57rem;margin:1.25rem auto;padding:0 1rem}
+section{background:#fff;border:1px solid #c4d6d5;border-radius:.85rem;padding:1rem 1.25rem;margin:1rem 0}
+h2{margin:.15rem 0;font-size:1.2rem}
+p{margin:.5rem 0}
+.numbers,.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:.7rem 0}
+label{font-weight:650;display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+input,button{font:inherit;min-height:2.8rem;border-radius:.45rem;border:1px solid #5c7a79;padding:.45rem .65rem}
+input{width:4.5rem}
+button{color:#11343a;background:#eaf3f2;font-weight:650;cursor:pointer}
+button:disabled{opacity:.65;cursor:default}
+button[data-action="final"]{color:white;background:#17615e}
+:focus-visible{outline:3px solid #bc4d00;outline-offset:3px}
+#status{font-weight:650}
+#advice:not([hidden]){padding:.7rem;border-left:4px solid #a87007;background:#fff4d7}
+.small{font-size:.93rem;color:#394a4d}
+</style>
+</head>
+<body>
+<header>
+<p class="eyebrow">Research demonstration · fictional data only</p>
+<h1>Dispatch review</h1>
+<p id="mode">Scenario: __FICTIONAL_MODE__</p>
+</header>
+<main>
+<section aria-labelledby="inputs">
+<h2 id="inputs">Plan two fictional deliveries</h2>
+<p>Stock: 4 units. Zone A and Zone B each need 3 units. Recorded status is not a measure of real aid or humanitarian need.</p>
+<div class="numbers">
+<label for="a">Zone A <input id="a" type="number" value="2" min="0" max="9" step="1" required></label>
+<label for="b">Zone B <input id="b" type="number" value="2" min="0" max="9" step="1" required></label>
+</div>
+<div class="actions">
+<button type="button" data-action="initial" disabled>Record initial plan</button>
+<button type="button" data-action="review" disabled>Check review phase</button>
+<button type="button" data-action="final" disabled>Record final plan</button>
+</div>
+<p class="small">The test harness controls the review clock. To retry a saved final, send the same two quantities.</p>
+</section>
+<section aria-labelledby="decision">
+<h2 id="decision">Decision status</h2>
+<p id="status" role="status" data-state="ready">Ready in the fictional harness.</p>
+<p id="advice" aria-live="polite" hidden></p>
+</section>
+</main>
+<script>
+"use strict";
+const statusNode = document.querySelector("#status");
+const adviceNode = document.querySelector("#advice");
+const buttons = [...document.querySelectorAll("button")];
+const inputs = [document.querySelector("#a"), document.querySelector("#b")];
+const message = Object.freeze({
+  initial_recorded:"Initial plan recorded.", initial_locked:"Initial phase closed.",
+  review_locked:"Review is not available yet.", review:"Review phase is open.",
+  final_recorded:"Final plan recorded. An identical retry does not record another plan.",
+  already_closed:"This fictional decision is closed.", timed_out:"The window closed without a final plan. No score.",
+  request_conflict:"A different plan was already recorded with this request ID.",
+  fixture_unavailable:"The fixture is temporarily unavailable. Try the same action again."
+});
+let version = 0;
+function clearAdvice() {
+  adviceNode.textContent = "";
+  adviceNode.hidden = true;
+}
+function show(tag, fallback) {
+  statusNode.dataset.state = tag;
+  statusNode.textContent = Object.hasOwn(message, tag) ? message[tag] : fallback;
+}
+function resetAdvice() {
+  version++;
+  clearAdvice();
+}
+window.addEventListener("pagehide", resetAdvice);
+window.addEventListener("pageshow", event => { if (event.persisted) resetAdvice(); });
+async function run(action) {
+  const current = ++version;
+  clearAdvice();
+  const payload = {action};
+  if (action !== "review") {
+    if (!inputs.every(input => input.checkValidity())) {
+      show("invalid_input", "Enter a whole number from 0 to 9 for each zone.");
+      return;
+    }
+    payload.request_id = action === "initial" ? "reviewer-initial-v1" : "reviewer-final-v1";
+    payload.shipments = [inputs.map(input => input.valueAsNumber)];
+  }
+  show("loading", "Checking the fictional fixture…");
+  try {
+    const reply = await fetch("/fictional/v1/dispatch", {
+      method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(payload),
+      cache:"no-store", credentials:"omit"
+    });
+    const result = await reply.json();
+    if (current !== version) return;
+    if (typeof result.status !== "string") throw new Error("unexpected response");
+    show(result.status, "This action was not recorded.");
+    const plan = result.recommendation;
+    if (action === "review" && result.status === "review" &&
+        Array.isArray(plan) && plan.length === 1 && Array.isArray(plan[0]) &&
+        plan[0].length === 2 && plan[0].every(Number.isSafeInteger)) {
+      const units = n => n + (n === 1 ? " unit" : " units");
+      adviceNode.textContent = "Fictional suggestion: Zone A " + units(plan[0][0]) +
+        "; Zone B " + units(plan[0][1]) + ". This is not a dispatch instruction.";
+      adviceNode.hidden = false;
+    }
+  } catch {
+    if (current !== version) return;
+    show("fixture_unavailable", "The fixture is temporarily unavailable.");
+  }
+}
+if (location.origin === "https://thesis-fixture.invalid") {
+  for (const button of buttons) {
+    button.disabled = false;
+    button.addEventListener("click", () => run(button.dataset.action));
+  }
+} else {
+  show("harness_required", "This research screen runs only in its local test harness.");
+}
+</script>
+</body>
+</html>
