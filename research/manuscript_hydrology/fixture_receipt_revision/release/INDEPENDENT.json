@@ -1,0 +1,35 @@
+{
+  "archive_sha256": "d711c8f674d59d77657aa7832419077e4c322e018312d319b0dc29ae1240e98e",
+  "checked_members": 431,
+  "demos": [
+    "prototype-rq5.html",
+    "viewer-i40.html",
+    "viewer-joint-reserve.html",
+    "viewer-joplin-evidence.html",
+    "viewer-route-dependence.html",
+    "viewer-service-thresholds.html"
+  ],
+  "executed_notebooks": [
+    "appendix-s/notebook/Appendix_S.executed.ipynb",
+    "appendix-t/notebook/Appendix_T.executed.ipynb",
+    "appendix-u/notebook/Appendix_U.executed.ipynb",
+    "appendix-v/notebook/Appendix_V.executed.ipynb"
+  ],
+  "new": 28,
+  "new_sources": 6,
+  "previous_unchanged": 396,
+  "protected": 182,
+  "removed": [
+    "Thesis_Gauge_Sampling_And_Allocation_Objectives.docx",
+    "Thesis_Gauge_Sampling_And_Allocation_Objectives.pdf"
+  ],
+  "replaced": [
+    "Manuscript_Source.md",
+    "READ_FIRST.txt",
+    "THESIS_COMPLETION_CHECKLIST.md",
+    "format-receipt.json",
+    "reader-build/README.txt",
+    "reading-copy.html",
+    "replay-portable.py"
+  ]
+}

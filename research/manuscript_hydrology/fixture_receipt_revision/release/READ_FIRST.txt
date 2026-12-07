@@ -1,0 +1,20 @@
+REFERENCE SENSITIVITY AND DURABLE REVIEW
+Technical supervisor-review copy, 8 December 2026. Not a formal submission.
+
+Start with Thesis_Reference_Sensitivity_And_Durable_Review.pdf (67 A4 pages).
+The matching DOCX is editable. Open reading-copy.html for offline reading.
+External evidence links can require internet access.
+
+The added material separates sensitivity to two rainfall reference products
+from forecast skill, separates historical accounting vintages from comparable
+signed obligations, and documents a fictional durable review workflow. The
+two reviewer-exhibit screenshots show tested browser states, not deployments
+or participant decisions. The six inherited demos are distinct from this exhibit.
+
+Extract into an empty directory. With Python, Pandoc and GNU patch, run:
+  sha256sum -c SHA256SUMS
+  python -B -I -S replay-portable.py
+The replay checks eight source versions and four archived notebook streams.
+It does not retrain models or rerun a human study. Frozen Track A and the
+143 reserved FY2025 outcomes are unchanged. See the completion checklist for
+claim boundaries and remaining scientific and institutional gates.
