@@ -1,0 +1,98 @@
+--- parent.md
++++ revised.md
+@@ -349,6 +349,14 @@
+ 
+ Two additional gauge checks kept the warning archive and stage inputs separate. Cedar Rapids (USGS 05464500) used January–March 2022 as a fixed-calendar negative control; Skagit near Mount Vernon (USGS 12200500) used 13–19 November 2021 UTC, end-exclusive, as a selected positive control with publicly known crest context. For both, the warning roster was frozen before requesting stage. Retain approved local stage on the half-hour grid and at its native timestamps, omit qualified and missing samples, and compare brackets without interpolating. The Skagit annual peak and nearby surveyed elevations are source comparisons, not replacements for continuous samples.
+ 
++### 3.21 Fixed rainfall support, accounting vintages and durable review
++
++The [Ahero archive comparison](https://github.com/leonmarienga/ML-thesis/blob/44bff24dd4b39a1ab9b58057d9e2a5c9ad2d1390/research/authentic/ahero_sampling_support/rain_archive/REPORT.md) uses one retrospectively selected March 2026 flood episode. Before reading rainfall values, fix the native drainage mask around a modeled outlet near Ahero Bridge, the nominal March 18 and 19 forecast cycles, and their March 21 and 22 valid-date labels. Weight each precipitation cell by its intersection area with the same 2,956.09 km² footprint. Compare the daily values and sum across the two days only when all eight rasters cover that footprint. The footprint is a modeled proxy, not a surveyed basin boundary or a measurement of river stage. The final satellite-disaggregated (SAT) and reanalysis-disaggregated (RNL) references distribute the same five-day total differently, so they are sensitivity references rather than independent ground truths.
++
++The [release-clock screen](https://github.com/leonmarienga/ML-thesis/blob/c6c26f7b666798240ba6db2f26aa937c1b499e9b/research/authentic/ahero_sampling_support/issue_clocks/REPORT.md) separates forecast cycle and valid date from original publication. Admit decision-time availability only when the exact version and forecast surface can be linked to an independently timed receipt or publication. Similarly, for historical funding, record the reporting date, signed action date and posting or revision date separately. An obligation comparable to the thesis endpoint requires authenticated declaration, assignment and action identifiers together with a complete signed posting history through the fixed horizon. A later report about a prior event is not a substitute for either clock.
++
++The new RQ5 fixture exercises a single two-zone decision with a fixed clock, the pinned scorer, and independent unaided and hybrid contexts. The [SQLite adapter](https://github.com/leonmarienga/ML-thesis/blob/91719b5b28074e1ed53d3fc1920c063a14436d1c/research/followup_20261128/rq5_storage_gate/REPORT.md) commits a scored or unscored outcome together with the associated write receipt when there is one. A repeated write with the same case, request ID and canonical payload returns its previous status; a different payload for that ID is refused. The [in-process request harness](https://github.com/leonmarienga/ML-thesis/blob/adbc693581f7d60c60cb338f8efdf30cbfc3606b/research/followup_20261128/rq5_storage_app/REPORT.md) checks the phase and advice boundary. An isolated Chromium client then sends the same requests through that handler, with elapsed time and fictional arm supplied by the harness rather than by the page.
++
+ ## Chapter 4 Results
+ 
+ ### Predictive performance and provenance
+@@ -639,6 +647,25 @@
+ 
+ The [Skagit provenance comparison](https://github.com/leonmarienga/ML-thesis/blob/64c6af758e70109ddaba39f76fd7830babac6d04/research/streamflow_vintage/skagit_selected_positive/crest_provenance/REPORT.md) matches the USGS annual stage of 36.99 ft to the equipment-qualified continuous row excluded from that calculation. The station's 3.80-ft offset reproduces the survey's USGS-attributed water-surface elevation of 40.79 ft NAVD88. Two nearby post-event marks are 0.16 ft lower and 0.03 ft higher than that elevation; they are not readings at a known clock time. NOAA's separate provisional 37.32-ft listing is unresolved. The arithmetic does not replace an excluded observation, reconstruct the crest, certify the local reference at both crossings or establish warning receipt.
+ 
++### 4.21 Reference sensitivity, dated ledgers and reproducible review
++
++The Ahero panel admitted the eight exact fields over the complete fixed footprint (Table T23). Both archived cycles were below both final references on March 22. Moving to the later archived cycle reduced the absolute two-day difference to SAT from 23.10 to 14.93 mm, but increased it against RNL from 2.47 to 5.70 mm. The later field was below SAT and above RNL. The final reference surfaces share their five-day total by construction (Climate Hazards Center, n.d.); the result is a one-episode dependence on reference choice, not a measured forecast improvement.
++
++**Table T23.** Area-weighted archived and reference rainfall on the Ahero bridge-proxy catchment, by date label (mm). Totals were computed before rounding. The forecast dates are nominal cycles, not verified public release times.
++
++| Field | 21 March 2026 | 22 March 2026 | Two-day total |
++| --- | ---: | ---: | ---: |
++| CHIRPS3-GEFS, nominal 18 March | 25.64 | 19.00 | 44.64 |
++| CHIRPS3-GEFS, nominal 19 March | 30.09 | 22.72 | 52.81 |
++| Final CHIRPS3 SAT | 29.29 | 38.45 | 67.74 |
++| Final CHIRPS3 RNL | 22.81 | 24.30 | 47.11 |
++
++The provider dates the default Early Estimates transition to October 2025, distinct from the July 2026 retirement of legacy CHIRPS2-GEFS production (Climate Hazards Center, n.d.). An April report used CHIRPS3-GEFS for a different regional anomaly window (GEOGLAM, 2026, Figure 1). That documents use before July, not release of any of the four Ahero forecasts. Their surviving copies have later archive modifications; no original object-level availability was authenticated.
++
++The [Katrina accounting screen](https://github.com/leonmarienga/ML-thesis/blob/53cbdd4303094c54159c6e14a9194317bea78b2a/research/funding_rl/gao_2005_vintages/REPORT.md) verified 23 published quantities but admitted no signed declaration-level outcome. Rounded FEMA assignment totals for the Department of Defense fell in the reported vintages while those for the Army Corps of Engineers rose. On 5 April 2006, $481 million denoted one measure of obligations incurred by the Department of Defense and a different, broader reimbursement measure in the same audit (U.S. Government Accountability Office, 2006, pp. 13–16). A missing performer record or zero approved reimbursement was not a signed obligation zero. The fixed 20× candidate was not rescored or promoted.
++
++In each storage race, eight worker attempts left at most one final decision and one final receipt. An interruption before commit left neither; an interruption after commit preserved both. The request-layer replay checked 39 public responses, including exact retries, refused conflicts, and advice limited to eligible hybrid review. The [Chromium reviewer replay](https://github.com/leonmarienga/ML-thesis/blob/09b969194d82306243869f6a7e5c22ce0a7a3a87/research/followup_20261128/rq5_storage_viewer/REPORT.md) used independent contexts at two viewport widths. A deliberately failed request cleared the displayed advice. Retrying after reload preserved one final receipt per viewport. Direct database readback distinguished a scored infeasible submission (zero) from an unsubmitted timeout (no score).
++
+ ## Chapter 5 Discussion and limitations
+ 
+ The rainfall case series illustrates why a physical-source result and an operational result must remain separate. It compares two archived precipitation quantities on retrospective footprints, not what was available to responders or what rainfall implied for supply allocation.
+@@ -735,6 +762,12 @@
+ 
+ The controls illustrate distinct reasons to abstain. Denser sampling can narrow the time interval of a recorded crossing without resolving gaps or establishing the timing of a public warning. A surveyed elevation can corroborate a vertical reference without converting a qualified reading into a clean time-series outcome. Likewise, protecting zones conditional on a missing request is not the same as improving the worst expected performance across all requests. If protecting that group is an ethical requirement, specify it separately and report the resulting change in total service and coverage elsewhere.
+ 
++### 5.14 What the archive and the reviewer workflow validate
++
++A rainfall archive can support an aligned comparison without establishing what was available to a responder. The Ahero contrast reverses when the reference changes; neither reference can authenticate local gauge rainfall or bridge passability. Likewise, the FEMA audit distinguishes amended authority, performer obligations, and reimbursements without recovering a certified declaration total. Keep the catastrophic funding test closed to substitutes even when several official sources agree on a rounded amount.
++
++The observed browser, receipt, and rollback behavior applies to the scripted fixture on a local machine. It does not establish browser or proxy cache behavior in a deployment, trusted production enrollment or clock handling, independent AI advice effectiveness, or any human effect. Keep no-score timeouts separate from infeasible zero scores in a future study, preserve assignment and decision clocks in the audit trail, and obtain approval before enrolling participants.
++
+ ## Chapter 6 Conclusion
+ 
+ This thesis presents a reproducible framework for disaster-relief decisions under uncertainty. Its main contribution is not a single model or allocation rule. It is a way to keep historical FEMA obligations, evidence of physical hazards, estimates of humanitarian need, and simulated service outcomes separate while showing how each can inform a decision. The five research questions establish both what the framework can support and where further evidence is needed.
+@@ -755,6 +788,8 @@
+ 
+ **RQ5: Prototype and human oversight.** The offline prototype makes evidence provenance, uncertainty and policy choices inspectable. The common scorer and fictional independent AI-only rollout verify software behavior and separate stock trajectories, not how people make decisions. No human-only versus AI-only versus hybrid effect was measured. Any prospective comparison requires institutional approval, independent arm execution, equal decision time and information where appropriate, advice isolation, and fixed handling of missing responses.
+ 
++The new RQ2 comparison strengthens the case for reporting reference dependence and abstaining when original availability is unresolved. The RQ1 and RQ3 accounting audit admits no additional target; the RQ5 browser and receipt tests advance reproducibility and do not replace the proposed human comparison.
++
+ ### 6.2 Defensible use and next validation
+ 
+ The current package is appropriate for supervisor review as a research artifact, not for automated funding, warnings or dispatch. Three evidence gaps determine the next tests: independent signed obligations for the funding model, decision-time physical records from independent episodes, and observed needs and delivery outcomes for logistics. The framework can already make those gaps visible and reproduce the comparisons made under stated assumptions. Its value is to show decision-makers what the evidence warrants, what depends on their priorities, and where the system must withhold a recommendation.
+@@ -771,10 +806,14 @@
+ 
+ Chen, T., & Guestrin, C. (2016). XGBoost: A scalable tree boosting system. *Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining* (pp. 785–794). https://doi.org/10.1145/2939672.2939785
+ 
++Climate Hazards Center. (n.d.). *CHIRPS-GEFS* and *More about Early Estimates*. University of California, Santa Barbara. https://chc.ucsb.edu/data/chirps-gefs and https://chc.ucsb.edu/monitoring/early-estimates/info
++
+ Coxon, G., Zheng, Y., Barbedo, R., Cooper, H., Fileni, F., Fowler, H. J., Fry, M., Green, A., Gribbin, T., Harfoot, H., Lewis, E., Neto, G. G. R., Qiu, X., Salwey, S., & Wendt, D. E. (2026). CAMELS-GB v2: Hydrometeorological time series and landscape attributes for 671 catchments in Great Britain. *Earth System Science Data, 18*, 4345–4371. https://doi.org/10.5194/essd-18-4345-2026
+ 
+ Federal Emergency Management Agency. (2024). *Mission Assignments* (FEMA Policy 104-010-3). https://www.fema.gov/sites/default/files/documents/fema_policy-104-010-3_mission-assignments_2024.pdf
+ 
++GEOGLAM. (2026, April 2). *Crop Monitor for Early Warning, No. 114*. https://www.cropmonitor.org/crop-monitor-for-early-warning-202604
++
+ Geurts, P., Ernst, D., & Wehenkel, L. (2006). Extremely randomized trees. *Machine Learning, 63*, 3–42. https://doi.org/10.1007/s10994-006-6226-1
+ 
+ Holguín-Veras, J., Pérez, N., Jaller, M., Van Wassenhove, L. N., & Aros-Vera, F. (2013). On the appropriate objective function for post-disaster humanitarian logistics models. *Journal of Operations Management, 31*(5), 262–280. https://doi.org/10.1016/j.jom.2013.06.002
+@@ -799,6 +838,8 @@
+ 
+ Tellman, B., Sullivan, J. A., Kuhn, C., Kettner, A. J., Doyle, C. S., Brakenridge, G. R., Erickson, T. A., & Slayback, D. A. (2021). Satellite imaging reveals increased proportion of population exposed to floods. *Nature, 596*, 80–86. https://doi.org/10.1038/s41586-021-03695-w
+ 
++U.S. Government Accountability Office. (2006). *Disaster relief: Governmentwide framework needed to collect and consolidate information to report on billions in federal funding for the 2005 Gulf Coast hurricanes* (GAO-06-834). https://www.gao.gov/assets/gao-06-834.pdf
++
+ Vaccaro, M., Almaatouq, A., & Malone, T. (2024). When combinations of humans and AI are useful: A systematic review and meta-analysis. *Nature Human Behaviour, 8*, 2293–2303. https://doi.org/10.1038/s41562-024-02024-1
+ 
+ ## Appendix A Reproduction and claim tracing
+@@ -827,6 +868,8 @@
+ 
+ Appendix N links to its own verified evidence and scripts. The formatted Process and Implementation review package and its notebooks stop at Appendix M; the new source-only revision does not claim to re-run the full external hydraulic solver or extend that packaged notebook.
+ 
++The separate archive-reference, accounting-vintage and durable-review checks linked in Sections 3.21 and 4.21 have their own provenance and replay records. They do not extend the four previously executed Appendix S/T/U/V notebooks or retrain the funding models. In the browser proof, the local harness stands in for a server; the static view is not a deployed application.
++
+ ## Appendix B Allocation frontier
+ 
+ ![Figure B1. Tested transport allocation frontier](figures/B1-archived-transport-frontier.png)

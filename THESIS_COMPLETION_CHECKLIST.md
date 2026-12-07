@@ -914,3 +914,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-07 (Istanbul) — RQ5 two-viewport Chromium reviewer flow
 - **Implemented and browser-tested:** [fictional review interface and two proof screenshots](research/followup_20261128/rq5_storage_viewer/REPORT.md). Two clean replays verified keyboard flow, hybrid-only advice and clearing after failure/cutoff, same-plan retry versus a changed plan, and one durable final per viewport. All requests were locally intercepted; SQLite readback distinguished null timeout from infeasible zero.
 - **Outstanding:** package an explicitly fictional reviewer walkthrough and integrate within a separately versioned manuscript; real server identity, proxy/cache deployment and ethics approval remain open. No participants, deployment or field measure.
+
+### 2026-12-08 (Istanbul) — Reference sensitivity and durable review manuscript source
+- **Integrated and independently rebuilt:** [separate six-chapter successor source and browser-checked reader](research/manuscript_hydrology/fixture_receipt_revision/REPORT.md) add the Ahero reference-sensitive comparison, dated GAO funding limitations and fictional RQ5 browser/storage behavior with six pinned receipts. Preserves all 511 previous source blocks, 11 figures and all previous mathematical content.
+- **Outstanding:** render and independently check Word/PDF, create the portable review package, and verify clean extraction. Previously delivered 65-page package remains the latest author handoff; nothing submitted.

@@ -1,0 +1,26 @@
+{
+  "added": {
+    "Header": 3,
+    "Para": 15,
+    "Table": 1
+  },
+  "counts_after": {
+    "Header": 136,
+    "Image": 11,
+    "Link": 216,
+    "Math": 26,
+    "Table": 34
+  },
+  "counts_before": {
+    "Header": 133,
+    "Image": 11,
+    "Link": 210,
+    "Math": 26,
+    "Table": 33
+  },
+  "parent_sha256": "6c089c750b161ad2c1ed828e3f38a60fba612aee07d7909b9fba34608c2ddcbe",
+  "preserved_parent_blocks": 511,
+  "reverts_to_exact_parent": true,
+  "revision_sha256": "86fc4c8779623fa198d3afd4e2e949a283997afd8dce25d45c8ba9403a87f56d",
+  "source_receipts_verified": 6
+}
