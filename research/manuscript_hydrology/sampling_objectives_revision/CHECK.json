@@ -1,0 +1,21 @@
+{
+  "final_counts": {
+    "Header": 133,
+    "Image": 11,
+    "Link": 210,
+    "Math": 26,
+    "Table": 33
+  },
+  "new_paragraphs": 9,
+  "original_counts": {
+    "Header": 133,
+    "Image": 11,
+    "Link": 205,
+    "Math": 26,
+    "Table": 33
+  },
+  "output_sha256": "6c089c750b161ad2c1ed828e3f38a60fba612aee07d7909b9fba34608c2ddcbe",
+  "parent_bytes_exact_after_revert": true,
+  "parent_sha256": "46f2a8c8040907d6eadbe6f58f2e3a4e7ce1ba017b094b4f84fce6a30904c056",
+  "preserved_parent_blocks": 502
+}
