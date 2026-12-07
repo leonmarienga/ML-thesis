@@ -831,3 +831,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-07 (Istanbul) — Cedar Rapids cross-office RQ2 protocol
 - **Frozen before held acquisition:** [CIDI4/KDVN and USGS 05464500, January–March 2022](research/streamflow_vintage/cedar_rapids_locked_cohort/PROTOCOL.md). Verified official metadata distinguishes CIDI4 from CEDI4; locked 42 initial archive requests and historical datum/threshold abstention rules before reading quarter observations or warnings.
 - **Next:** capture and certify the warning-side roster, then retrieve the approved stage archive. No results, historic public receipt, forecast skill or benefit inferred. The prior same-gauge Nashville experiment was not rerun.
+
+### 2026-12-07 (Istanbul) — Cedar Rapids archived warning-side intake
+- **Complete, exact response and independent replay:** [all 28 planned IEM partitions](research/streamflow_vintage/cedar_rapids_locked_cohort/warning_result/REPORT.md). 4,512 product-hours of successful requests; all ZIPs empty. Out-of-window FLWDVN positive route witness and single-date in-window same-archive index recorded as controls.
+- **Next:** original USGS stage window, separate historical local-stage/category continuity and no-score boundaries. No assertion of original dissemination, no estimated warning effectiveness, no stage outcomes used in warning selection. Review ZIP unchanged.
