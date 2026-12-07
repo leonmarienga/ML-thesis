@@ -918,3 +918,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-08 (Istanbul) — Reference sensitivity and durable review manuscript source
 - **Integrated and independently rebuilt:** [separate six-chapter successor source and browser-checked reader](research/manuscript_hydrology/fixture_receipt_revision/REPORT.md) add the Ahero reference-sensitive comparison, dated GAO funding limitations and fictional RQ5 browser/storage behavior with six pinned receipts. Preserves all 511 previous source blocks, 11 figures and all previous mathematical content.
 - **Outstanding:** render and independently check Word/PDF, create the portable review package, and verify clean extraction. Previously delivered 65-page package remains the latest author handoff; nothing submitted.
+
+### 2026-12-08 (Istanbul) — Reference sensitivity and durable review formatted proof
+- **Formatted and verified:** [editable Word and 67-page A4 proof](research/manuscript_hydrology/fixture_receipt_revision/formatted/REPORT.md) retain the parent text and figures, 132 exact native formula objects and 32 working internal links. A separate fresh render matched every PDF page's content, links and pixels; Office timestamp metadata differs.
+- **Outstanding:** seal the successor portable package with its verified reader and inherited demos/notebooks, then validate clean extraction and replay. The prior 65-page author handoff remains unchanged.

@@ -1,0 +1,77 @@
+{
+  "new_word_paragraphs_and_table_cells": 39,
+  "parent_word_paragraphs_preserved": 1517,
+  "pdf_new_evidence_links": {
+    "https://github.com/leonmarienga/ML-thesis/blob/09b969194d82306243869f6a7e5c22ce0a7a3a87/research/followup_20261128/rq5_storage_viewer/REPORT.md": [
+      35
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/44bff24dd4b39a1ab9b58057d9e2a5c9ad2d1390/research/authentic/ahero_sampling_support/rain_archive/REPORT.md": [
+      19
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/53cbdd4303094c54159c6e14a9194317bea78b2a/research/funding_rl/gao_2005_vintages/REPORT.md": [
+      34
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/91719b5b28074e1ed53d3fc1920c063a14436d1c/research/followup_20261128/rq5_storage_gate/REPORT.md": [
+      19
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/adbc693581f7d60c60cb338f8efdf30cbfc3606b/research/followup_20261128/rq5_storage_app/REPORT.md": [
+      20
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/c6c26f7b666798240ba6db2f26aa937c1b499e9b/research/authentic/ahero_sampling_support/issue_clocks/REPORT.md": [
+      19
+    ]
+  },
+  "pdf_new_text_pages": {
+    "3.21 Fixed rainfall support, accounting vintages and durable review": 19,
+    "4.21 Reference sensitivity, dated ledgers and reproducible review": 34,
+    "5.14 What the archive and the reviewer workflow validate": 39,
+    "T23. Archived rainfall on the Ahero bridge-proxy catchment": 3,
+    "Table T23. Area-weighted archived and reference rainfall": 34,
+    "The Katrina accounting screen verified 23 published quantities": 34,
+    "The new RQ2 comparison strengthens the case": 41,
+    "The request-layer replay checked 39 public responses": 35,
+    "The separate archive-reference, accounting-vintage and durable-review checks": 44
+  },
+  "pdf_outline_pages": {
+    "3.21 Fixed rainfall support, accounting vintages and durable review": 19,
+    "4.21 Reference sensitivity, dated ledgers and reproducible review": 34,
+    "5.14 What the archive and the reviewer workflow validate": 39,
+    "Appendix V Timing and causal stock safeguards": 67,
+    "Chapter 6 Conclusion": 40,
+    "References": 41
+  },
+  "pdf_pages_a4": 67,
+  "pdf_pages_raster_match_excluding_footer": [
+    2,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    30,
+    31,
+    32,
+    33,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67
+  ],
+  "pdf_sha256": "df9aebe23ff7e8b1944dc7e2c391557ba1710d04ca0fc7fe3e9dd90b436939a4",
+  "word_and_pdf_internal_links": 32,
+  "word_mathematics_exact": 132,
+  "word_preserved_media": 11,
+  "word_sha256": "9f99821c374039e73bb5afcb8d8e151ab8c70d0d705a3fc48c5ab19813983d52",
+  "word_tables": 34
+}

@@ -1,0 +1,9 @@
+{
+  "rebuild_pdf_sha256": "e4b09596032e3f0fafd40bd978efc5ea117283d5add1287784f174f301dcf6b1",
+  "rebuild_word_sha256": "1faee90af9deb31104caa8618e0c0a68d7f6ded489f5bb0e508de3d03582131d",
+  "same_docx_payload_except": [
+    "docProps/core.xml"
+  ],
+  "same_pdf_text_links_and_page_rasters": 67,
+  "same_structural_qa": true
+}
