@@ -1,0 +1,24 @@
+id	pdf_page	episode	agency	vintage	vintage_type	quantity	usd_m	anchor
+d01	17	Katrina	DOD	2005-09-28	report_asof	fema_assignment_snapshot	2200	$2.2 billion
+d02	17	Katrina	DOD	2005-11-03	amendment_date	fema_assignment_snapshot	1700	$1.7 billion
+d03	17	Katrina	DOD	2006-03-15	amendment_date	fema_assignment_snapshot	1100	$1.1 billion
+d04	17	Katrina	DOD	2006-04-05	report_asof	performer_obligation	481	$481 million of actual obligations
+d05	17	Katrina	DOD	2006-04-05	report_asof	performer_obligation_mixed	638	$638 million as of April 5, 2006
+d06	17	Katrina	DOD	2006-04-05	report_asof	performer_obligation_not_formal_ma	157	$157 million of the $638 million
+c01	17	Katrina	COE	2005-09-28	report_asof	fema_assignment_snapshot	3300	$3.3 billion
+c02	18	Katrina	COE	2005-10-20	amendment_date	fema_assignment_snapshot	3700	$3.7 billion
+c03	18	Katrina	COE	2006-04-05	amendment_date	fema_assignment_snapshot	4000	$4 billion
+c04	18	Katrina	COE	2006-04-07	report_asof	performer_obligation	3000	$3 billion for Hurricane
+g01	18	Katrina+Rita	USCG	2006-04	month_asof	fema_assignment_snapshot	192	$192 million as of April
+g02	18	Katrina+Rita	USCG	2006-04	month_asof	performer_obligation	85	$85 million in
+h01	18	Katrina	HUD	2006-03	month_end_asof	fema_assignment_snapshot	83	$83 million for HUD
+h02	18	Katrina	HUD	2006-03	month_end_asof	performer_obligation	47	$47 million in
+u01	18	Katrina	HHS	2006-01-18	fema_report_asof	counterparty_missing_from_books	90	$90 million
+e01	19	Katrina	EPA	2006-03	month_asof	counterparty_missing_from_books	11.5	$11.5 million in mission assignments
+e02	19	Katrina	EPA	2006-03	month_asof	counterparty_not_informed_subset	10	$10 million of the $11.5 million
+b01	20	Katrina	DOD	2006-03-29	report_asof	fema_approved_reimbursement	210	$210 million for DOD
+b02	20	Katrina	DOD	2006-04-05	report_asof	performer_reimbursement	324	$324 million in
+b03	20	Katrina	DOD	2006-04-05	report_asof	performer_reimbursement_mixed	481	$481 million from FEMA
+b04	20	Katrina	DOD	2006-04-05	report_asof	performer_reimbursement_not_formal_ma	157	$157 million of the $481 million
+f01	20	Katrina	USFS	2006-03-29	report_asof	fema_approved_reimbursement	0	did not report any expenditures for mission assignment work performed by the Forest Service as of March 29, 2006
+f02	20	Katrina	USFS	2006-01-31	report_asof	performer_expenditure	170	$170 million in expenditures

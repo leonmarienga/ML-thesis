@@ -898,3 +898,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 ### 2026-12-07 (Istanbul) — Ahero original-availability screen
 - **Verified product history, blocked exact availability:** [Source clock screen](research/authentic/ahero_sampling_support/issue_clocks/REPORT.md) separates the October 2025 Early Estimates input transition from the July 2026 legacy-production cutoff and verifies dated pre-July v3 use in a nonmatching GEOGLAM example. The CHC legacy link returned 404 in one bounded check. No original receipt for any of the four archived daily forecast fields; no new scores, model promotion or field claim.
+
+### 2026-12-07 (Istanbul) — Katrina accounting vintages and endpoint integrity
+- **Source-verified and replay-tested:** [GAO-06-834 screen](research/funding_rl/gao_2005_vintages/REPORT.md) pins 23 typed quantities. Rounded FEMA assignment snapshots changed in both directions; a $481M DOD figure denotes different obligation and reimbursement measures even at the same reported date. Counterparty blanks and an approved-reimbursement zero are not funding zeros.
+- **Blocked for model confirmation:** no declaration/action identifiers or complete signed posting-history coverage; zero newly admitted outcomes. No changes to the 65-page review edition, Track A or FY2025 embargo.

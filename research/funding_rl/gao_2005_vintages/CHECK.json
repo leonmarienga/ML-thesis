@@ -1,0 +1,20 @@
+{
+  "approved_reimbursement_zero_is_obligation_zero": false,
+  "n_new_admitted_outcomes": 0,
+  "n_page_verified_rows": 23,
+  "rounded_snapshot_differences_are_postings": false,
+  "source_sha256": "1648d863f00dd7553f45461e764cb83f8d2a3f2f343927ab6fa52538311aad01",
+  "typed_quantities": {
+    "counterparty_missing_from_books": 2,
+    "counterparty_not_informed_subset": 1,
+    "fema_approved_reimbursement": 2,
+    "fema_assignment_snapshot": 8,
+    "performer_expenditure": 1,
+    "performer_obligation": 4,
+    "performer_obligation_mixed": 1,
+    "performer_obligation_not_formal_ma": 1,
+    "performer_reimbursement": 1,
+    "performer_reimbursement_mixed": 1,
+    "performer_reimbursement_not_formal_ma": 1
+  }
+}
