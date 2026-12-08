@@ -1,0 +1,48 @@
+{
+  "admitted_funding_labels": 0,
+  "ambiguous_join_keys": 13,
+  "body_total": 438,
+  "checked_appendix_rows": 97,
+  "columns_agree_in_two_indexes_including_printed_page": 6,
+  "distinct_state_type_date_agency_keys": 78,
+  "federal_operation_count_in_body": 341,
+  "independent_disaster_episodes": 1,
+  "largest_collision": {
+    "key": [
+      "LA",
+      "DFA",
+      "2005-08-30",
+      "U.S. Army Corps of Engineers"
+    ],
+    "row_numbers": [
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "rows_by_printed_page": {
+    "174": 28,
+    "175": 26,
+    "176": 31,
+    "177": 12
+  },
+  "rows_lost_under_metadata_deduplication": 19,
+  "rows_with_ambiguous_join_key": 32,
+  "source_mode": "Two search-index text renderings of the same OIG report; original PDF bytes not obtained",
+  "state_request_rows_in_body": 97,
+  "state_type_counts": {
+    "AL": {
+      "DFA": 5,
+      "TA": 1
+    },
+    "LA": {
+      "DFA": 43,
+      "TA": 4
+    },
+    "MS": {
+      "DFA": 37,
+      "TA": 7
+    }
+  }
+}

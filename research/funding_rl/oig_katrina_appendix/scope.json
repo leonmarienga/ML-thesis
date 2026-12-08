@@ -1,0 +1,27 @@
+{
+  "source_id": "DHS-OIG-06-32",
+  "document_month": "2006-03",
+  "episode": "Hurricane Katrina (one episode)",
+  "appendix_printed_pages": [174, 175, 176, 177],
+  "primary_index": "https://www.oig.dhs.gov/sites/default/files/assets/Mgmt/OIG_06-32_Mar06.pdf#page=84",
+  "alternate_index_same_report": "https://www.disastersrus.org/katrina/OIG_06-32_Mar06.pdf#page=1",
+  "source_mode": "Two search-index text renderings of the same OIG report; original PDF bytes not obtained",
+  "body_printed_pages": [76, 77, 185, 186],
+  "body_counts": {
+    "LA": {"total":156,"federal_operation":109,"state_request":47,"state_request_period_start":"2005-08-29"},
+    "MS": {"total":237,"federal_operation":193,"state_request":44,"state_request_period_start":"2005-08-30"},
+    "AL": {"total":45,"federal_operation":39,"state_request":6,"state_request_period_start":"2005-09-01"}
+  },
+  "body_audit_organization_count": 57,
+  "appendix_period_through": "2005-09-30",
+  "expected_type_totals":{"LA":{"DFA":43,"TA":4},"MS":{"DFA":37,"TA":7},"AL":{"DFA":5,"TA":1}},
+  "historical_outcome_admission": {
+    "printed_type_and_date_are_metadata_only": true,
+    "authoritative_declaration_id_exposed": false,
+    "persistent_mission_identifier_exposed": false,
+    "signed_posting_delta_exposed": false,
+    "finance_vintage_exposed": false,
+    "complete_amendment_and_deobligation_history_exposed": false,
+    "do_not_impute_missing_funding": true
+  }
+}
