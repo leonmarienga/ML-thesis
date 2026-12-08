@@ -1,0 +1,46 @@
+{
+  "archive_versions": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "python": "3.12.14",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  },
+  "archived_libraries": {
+    "exact_prediction_bytes": true,
+    "exact_summary_bytes_after_version_only_normalization": true,
+    "raw_summary_sha256": "18ca4a1e1cadb99763ac0a99bed2ceb1dd87a3a4608970e8d16279e4d168a045",
+    "version_fields_different": [
+      "python"
+    ],
+    "versions": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "python": "3.12.16",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1"
+    }
+  },
+  "documented_libraries": {
+    "exact_prediction_bytes": true,
+    "exact_summary_bytes_after_version_only_normalization": true,
+    "raw_summary_sha256": "887acd8d374612a4584a6ed8ceced7571b148c3eb7380eddf122cc61fb7485d3",
+    "version_fields_different": [
+      "python",
+      "numpy",
+      "pandas",
+      "scipy",
+      "sklearn"
+    ],
+    "versions": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "python": "3.12.16",
+      "scipy": "1.17.0",
+      "sklearn": "1.8.0"
+    }
+  },
+  "ledger_rows": 4888,
+  "ledger_sha256": "fab1c877f7c62079f4d6131bb7aa7e37aa0ee5a2d80c39ed3fb5979cac39d126",
+  "pinned_summary_sha256": "17862e48ccaa0948f112d3d72ded0e855f8308a42344a3e48c441ccf5a3d15ba"
+}
