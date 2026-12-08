@@ -1,0 +1,75 @@
+{
+  "added_word_paragraphs_and_cells": 48,
+  "appendix_v_page": 69,
+  "chapters": 6,
+  "new_link_pages": {
+    "https://github.com/leonmarienga/ML-thesis/blob/000420aec5c971bb59942f5fd0c3d948d9dd09f1/research/funding_rl/reviewer_cards/REPORT.md": [
+      35
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/546355e4166ea4ecd838b92a7b2a94e9598debbb/research/prototype/montpelier_vintage/REPORT.md": [
+      20,
+      20
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/847e4338970f9814a16201557d34253c1bd67e3b/research/funding_rl/oig_katrina_appendix/REPORT.md": [
+      35
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/9c0c23138d49e2b7688326a66300c651478bbca9/research/synthetic/proxy_calibration_shift/REPORT.md": [
+      20
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/e1c4bced51d8d0c8f03a9a7b64859e72f88986de/research/synthetic/bundle_mix_bounds/REPORT.md": [
+      20
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/fef3fafc1accf887e809e3a064717b6b65b471a5/research/streamflow_vintage/montpelier_stage_keys/REPORT.md": [
+      20
+    ],
+    "https://proceedings.neurips.cc/paper/2019/hash/8fb21ee7a2207526da55a679f0332de2-Abstract.html": [
+      44
+    ],
+    "https://www.oig.dhs.gov/sites/default/files/assets/Mgmt/OIG_06-32_Mar06.pdf": [
+      44
+    ]
+  },
+  "new_or_protected_text_pages": {
+    "143 reserved FY2025": [
+      41
+    ],
+    "3.22 Observation identity, calibration support and useful delivery": [
+      20
+    ],
+    "4,888 archived predictions": [
+      35
+    ],
+    "4.22 Source identity, uncertainty and commodity-specific service": [
+      35
+    ],
+    "47,253 plan": [
+      35
+    ],
+    "5.15 Evidence requirements for guarantees and fallbacks": [
+      41
+    ],
+    "91.01%": [
+      1,
+      10,
+      20,
+      36,
+      41
+    ],
+    "Evidence thresholds revision, 8 December 2026": [
+      1
+    ],
+    "Table T24. Exact fictional upper-bound coverage": [
+      35
+    ]
+  },
+  "new_table_data_cells": 20,
+  "pdf_pages_a4": 69,
+  "pdf_sha256": "fd1287c588ea8a8752a4a3804101cb12553d0fa035eb5437e5ff329a8f0d33f9",
+  "references_page": 42,
+  "word_and_pdf_internal_links": 32,
+  "word_figure_payloads": 11,
+  "word_inherited_paragraphs_preserved": 1556,
+  "word_native_math_objects": 132,
+  "word_sha256": "fd26f2d5c3844e71ad6c186f697aacc58af5ed14605f56e78b0dba205e2f574b",
+  "word_tables": 35
+}
