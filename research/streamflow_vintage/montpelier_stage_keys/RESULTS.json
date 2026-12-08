@@ -1,0 +1,67 @@
+{
+  "compatible_labels": 3,
+  "label_comparisons": 5,
+  "rows": [
+    {
+      "archived": "12.13",
+      "artifact": "KTAR guidance and NOAA chart",
+      "feature": "175c4f1f-b9c5-43d6-90fc-d2380e724e01",
+      "matched": true,
+      "printed": "12.13",
+      "raw_difference_ft": "0.00",
+      "rounded": "12.13",
+      "snapshot_last_modified": "2025-08-15T12:30:12.289928+00:00",
+      "time": "2023-07-10T14:45:00+00:00",
+      "timeseries": "ac9575b5fb074890b62f7c78d5ed480d"
+    },
+    {
+      "archived": "12.13",
+      "artifact": "KBTV July 10 warning",
+      "feature": "175c4f1f-b9c5-43d6-90fc-d2380e724e01",
+      "matched": true,
+      "printed": "12.1",
+      "raw_difference_ft": "0.03",
+      "rounded": "12.1",
+      "snapshot_last_modified": "2025-08-15T12:30:12.289928+00:00",
+      "time": "2023-07-10T14:45:00+00:00",
+      "timeseries": "ac9575b5fb074890b62f7c78d5ed480d"
+    },
+    {
+      "archived": "20.33",
+      "artifact": "KTAR guidance",
+      "feature": "e962d041-cc30-4c7f-a38e-a9c21b6097af",
+      "matched": true,
+      "printed": "20.33",
+      "raw_difference_ft": "0.00",
+      "rounded": "20.33",
+      "snapshot_last_modified": "2025-08-15T12:30:12.289928+00:00",
+      "time": "2023-07-11T07:45:00+00:00",
+      "timeseries": "ac9575b5fb074890b62f7c78d5ed480d"
+    },
+    {
+      "archived": "20.65",
+      "artifact": "FEMA chart",
+      "feature": "3571c8fa-dc41-4f82-b22d-fca963ac2b5b",
+      "matched": false,
+      "printed": "20.58",
+      "raw_difference_ft": "0.07",
+      "rounded": "20.65",
+      "snapshot_last_modified": "2025-08-15T12:30:12.289928+00:00",
+      "time": "2023-07-11T09:45:00+00:00",
+      "timeseries": "ac9575b5fb074890b62f7c78d5ed480d"
+    },
+    {
+      "archived": "21.07",
+      "artifact": "KBTV July 11 statement",
+      "feature": "de772333-25e4-4eeb-9117-b1c6bb419cfc",
+      "matched": false,
+      "printed": "21.2",
+      "raw_difference_ft": "-0.13",
+      "rounded": "21.1",
+      "snapshot_last_modified": "2025-08-15T12:30:12.289928+00:00",
+      "time": "2023-07-11T13:45:00+00:00",
+      "timeseries": "ac9575b5fb074890b62f7c78d5ed480d"
+    }
+  ],
+  "source_keys": 4
+}
