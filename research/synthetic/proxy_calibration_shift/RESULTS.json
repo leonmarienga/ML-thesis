@@ -1,0 +1,572 @@
+[
+  {
+    "all_episodes": {
+      "coverage_given_issued": "49/50",
+      "issuance": "1",
+      "issued_and_covered": "49/50",
+      "mean_upper_padding_given_issued": "14/5"
+    },
+    "calibration_p_severe_given_z0": "0",
+    "calibration_p_severe_given_z1": "1",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "exact_same",
+    "policy": "pool",
+    "severe_episodes": {
+      "coverage_given_issued": "4/5",
+      "issuance": "1",
+      "issued_and_covered": "4/5",
+      "mean_upper_padding_given_issued": "14/5"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "1",
+      "issued_and_covered": "9/10",
+      "mean_upper_padding_given_issued": "11/10"
+    },
+    "calibration_p_severe_given_z0": "0",
+    "calibration_p_severe_given_z1": "1",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "exact_same",
+    "policy": "stratify",
+    "severe_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "1",
+      "issued_and_covered": "9/10",
+      "mean_upper_padding_given_issued": "29/10"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "1",
+      "issued_and_covered": "9/10",
+      "mean_upper_padding_given_issued": "11/10"
+    },
+    "calibration_p_severe_given_z0": "0",
+    "calibration_p_severe_given_z1": "1",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "exact_same",
+    "policy": "fallback",
+    "severe_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "1",
+      "issued_and_covered": "9/10",
+      "mean_upper_padding_given_issued": "29/10"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "24/25",
+      "issuance": "1",
+      "issued_and_covered": "24/25",
+      "mean_upper_padding_given_issued": "13/5"
+    },
+    "calibration_p_severe_given_z0": "0",
+    "calibration_p_severe_given_z1": "1",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "exact_same",
+    "policy": "pool",
+    "severe_episodes": {
+      "coverage_given_issued": "3/5",
+      "issuance": "1",
+      "issued_and_covered": "3/5",
+      "mean_upper_padding_given_issued": "13/5"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "9/10",
+      "issued_and_covered": "81/100",
+      "mean_upper_padding_given_issued": "9/10"
+    },
+    "calibration_p_severe_given_z0": "0",
+    "calibration_p_severe_given_z1": "1",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "exact_same",
+    "policy": "stratify",
+    "severe_episodes": {
+      "coverage_given_issued": null,
+      "issuance": "0",
+      "issued_and_covered": "0",
+      "mean_upper_padding_given_issued": null
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "87/100",
+      "issuance": "1",
+      "issued_and_covered": "87/100",
+      "mean_upper_padding_given_issued": "107/100"
+    },
+    "calibration_p_severe_given_z0": "0",
+    "calibration_p_severe_given_z1": "1",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "exact_same",
+    "policy": "fallback",
+    "severe_episodes": {
+      "coverage_given_issued": "3/5",
+      "issuance": "1",
+      "issued_and_covered": "3/5",
+      "mean_upper_padding_given_issued": "13/5"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "1",
+      "issued_and_covered": "9/10",
+      "mean_upper_padding_given_issued": "14/5"
+    },
+    "calibration_p_severe_given_z0": "0",
+    "calibration_p_severe_given_z1": "1",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "exact_shift",
+    "policy": "pool",
+    "severe_episodes": {
+      "coverage_given_issued": "4/5",
+      "issuance": "1",
+      "issued_and_covered": "4/5",
+      "mean_upper_padding_given_issued": "14/5"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "1",
+      "issued_and_covered": "9/10",
+      "mean_upper_padding_given_issued": "19/10"
+    },
+    "calibration_p_severe_given_z0": "0",
+    "calibration_p_severe_given_z1": "1",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "exact_shift",
+    "policy": "stratify",
+    "severe_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "1",
+      "issued_and_covered": "9/10",
+      "mean_upper_padding_given_issued": "29/10"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "1",
+      "issued_and_covered": "9/10",
+      "mean_upper_padding_given_issued": "19/10"
+    },
+    "calibration_p_severe_given_z0": "0",
+    "calibration_p_severe_given_z1": "1",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "exact_shift",
+    "policy": "fallback",
+    "severe_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "1",
+      "issued_and_covered": "9/10",
+      "mean_upper_padding_given_issued": "29/10"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "4/5",
+      "issuance": "1",
+      "issued_and_covered": "4/5",
+      "mean_upper_padding_given_issued": "13/5"
+    },
+    "calibration_p_severe_given_z0": "0",
+    "calibration_p_severe_given_z1": "1",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "exact_shift",
+    "policy": "pool",
+    "severe_episodes": {
+      "coverage_given_issued": "3/5",
+      "issuance": "1",
+      "issued_and_covered": "3/5",
+      "mean_upper_padding_given_issued": "13/5"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "1/2",
+      "issued_and_covered": "9/20",
+      "mean_upper_padding_given_issued": "9/10"
+    },
+    "calibration_p_severe_given_z0": "0",
+    "calibration_p_severe_given_z1": "1",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "exact_shift",
+    "policy": "stratify",
+    "severe_episodes": {
+      "coverage_given_issued": null,
+      "issuance": "0",
+      "issued_and_covered": "0",
+      "mean_upper_padding_given_issued": null
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "3/4",
+      "issuance": "1",
+      "issued_and_covered": "3/4",
+      "mean_upper_padding_given_issued": "7/4"
+    },
+    "calibration_p_severe_given_z0": "0",
+    "calibration_p_severe_given_z1": "1",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "exact_shift",
+    "policy": "fallback",
+    "severe_episodes": {
+      "coverage_given_issued": "3/5",
+      "issuance": "1",
+      "issued_and_covered": "3/5",
+      "mean_upper_padding_given_issued": "13/5"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "5677969181368262480403738774311232098673666413/5906828083852194069212009043904236461532119040",
+      "issuance": "1",
+      "issued_and_covered": "5677969181368262480403738774311232098673666413/5906828083852194069212009043904236461532119040",
+      "mean_upper_padding_given_issued": "6147010281987350782693353827498646615648718583/2362731233540877627684803617561694584612847616"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "noisy_same",
+    "policy": "pool",
+    "severe_episodes": {
+      "coverage_given_issued": "1460413488725774276545939497943027695416543819/2362731233540877627684803617561694584612847616",
+      "issuance": "1",
+      "issued_and_covered": "1460413488725774276545939497943027695416543819/2362731233540877627684803617561694584612847616",
+      "mean_upper_padding_given_issued": "6147010281987350782693353827498646615648718583/2362731233540877627684803617561694584612847616"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "1",
+      "issued_and_covered": "9/10",
+      "mean_upper_padding_given_issued": "895658302420551894066430258786903997/702407841988816301957796787132825600"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "noisy_same",
+    "policy": "stratify",
+    "severe_episodes": {
+      "coverage_given_issued": "166097331247886322279583484205957263787/230389772172331747042157346179566796800",
+      "issuance": "1",
+      "issued_and_covered": "166097331247886322279583484205957263787/230389772172331747042157346179566796800",
+      "mean_upper_padding_given_issued": "15046322786637120812289331970065612733/5759744304308293676053933654489169920"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "1",
+      "issued_and_covered": "9/10",
+      "mean_upper_padding_given_issued": "895658302420551894066430258786903997/702407841988816301957796787132825600"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "noisy_same",
+    "policy": "fallback",
+    "severe_episodes": {
+      "coverage_given_issued": "166097331247886322279583484205957263787/230389772172331747042157346179566796800",
+      "issuance": "1",
+      "issued_and_covered": "166097331247886322279583484205957263787/230389772172331747042157346179566796800",
+      "mean_upper_padding_given_issued": "15046322786637120812289331970065612733/5759744304308293676053933654489169920"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "60109586544775429043707740003775597681537/65283245842751923841865705613442047541248",
+      "issuance": "1",
+      "issued_and_covered": "60109586544775429043707740003775597681537/65283245842751923841865705613442047541248",
+      "mean_upper_padding_given_issued": "817749638181278286648169806158075227623/398068572211901974645522595203914924032"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "noisy_same",
+    "policy": "pool",
+    "severe_episodes": {
+      "coverage_given_issued": "85301687955041099240882806464204554121061/261132983371007695367462822453768190164992",
+      "issuance": "1",
+      "issued_and_covered": "85301687955041099240882806464204554121061/261132983371007695367462822453768190164992",
+      "mean_upper_padding_given_issued": "817749638181278286648169806158075227623/398068572211901974645522595203914924032"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "9/10",
+      "issuance": "41/50",
+      "issued_and_covered": "369/500",
+      "mean_upper_padding_given_issued": "2709458451575688355554288580024681393/2879872152154146838026966827244584960"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "noisy_same",
+    "policy": "stratify",
+    "severe_episodes": {
+      "coverage_given_issued": "35239416333559343864088147132208623/4607795443446634940843146923591335936",
+      "issuance": "1/10",
+      "issued_and_covered": "35239416333559343864088147132208623/46077954434466349408431469235913359360",
+      "mean_upper_padding_given_issued": "2709458451575688355554288580024681393/2879872152154146838026966827244584960"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "6987003480691160585560665109047735242001993/8160405730343990480233213201680255942656000",
+      "issuance": "1",
+      "issued_and_covered": "6987003480691160585560665109047735242001993/8160405730343990480233213201680255942656000",
+      "mean_upper_padding_given_issued": "113573948402006228142153962480692757195083/99517143052975493661380648800978731008000"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "noisy_same",
+    "policy": "fallback",
+    "severe_episodes": {
+      "coverage_given_issued": "153942455959565073660682172330423502834441/522265966742015390734925644907536380329984",
+      "issuance": "1",
+      "issued_and_covered": "153942455959565073660682172330423502834441/522265966742015390734925644907536380329984",
+      "mean_upper_padding_given_issued": "1585523297128307144108859613565228166916483/816040573034399048023321320168025594265600"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "955421795424423448166179752244143054389639339/1181365616770438813842401808780847292306423808",
+      "issuance": "1",
+      "issued_and_covered": "955421795424423448166179752244143054389639339/1181365616770438813842401808780847292306423808",
+      "mean_upper_padding_given_issued": "6147010281987350782693353827498646615648718583/2362731233540877627684803617561694584612847616"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "noisy_shift",
+    "policy": "pool",
+    "severe_episodes": {
+      "coverage_given_issued": "1460413488725774276545939497943027695416543819/2362731233540877627684803617561694584612847616",
+      "issuance": "1",
+      "issued_and_covered": "1460413488725774276545939497943027695416543819/2362731233540877627684803617561694584612847616",
+      "mean_upper_padding_given_issued": "6147010281987350782693353827498646615648718583/2362731233540877627684803617561694584612847616"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "47253980549084393078001166517552212243/57597443043082936760539336544891699200",
+      "issuance": "1",
+      "issued_and_covered": "47253980549084393078001166517552212243/57597443043082936760539336544891699200",
+      "mean_upper_padding_given_issued": "10767475727310123433986774276725057201/5759744304308293676053933654489169920"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "noisy_shift",
+    "policy": "stratify",
+    "severe_episodes": {
+      "coverage_given_issued": "166097331247886322279583484205957263787/230389772172331747042157346179566796800",
+      "issuance": "1",
+      "issued_and_covered": "166097331247886322279583484205957263787/230389772172331747042157346179566796800",
+      "mean_upper_padding_given_issued": "15046322786637120812289331970065612733/5759744304308293676053933654489169920"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "47253980549084393078001166517552212243/57597443043082936760539336544891699200",
+      "issuance": "1",
+      "issued_and_covered": "47253980549084393078001166517552212243/57597443043082936760539336544891699200",
+      "mean_upper_padding_given_issued": "10767475727310123433986774276725057201/5759744304308293676053933654489169920"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "noisy_shift",
+    "policy": "fallback",
+    "severe_episodes": {
+      "coverage_given_issued": "166097331247886322279583484205957263787/230389772172331747042157346179566796800",
+      "issuance": "1",
+      "issued_and_covered": "166097331247886322279583484205957263787/230389772172331747042157346179566796800",
+      "mean_upper_padding_given_issued": "15046322786637120812289331970065612733/5759744304308293676053933654489169920"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "21436090037717680247745639249060141251597/32641622921375961920932852806721023770624",
+      "issuance": "1",
+      "issued_and_covered": "21436090037717680247745639249060141251597/32641622921375961920932852806721023770624",
+      "mean_upper_padding_given_issued": "817749638181278286648169806158075227623/398068572211901974645522595203914924032"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "noisy_shift",
+    "policy": "pool",
+    "severe_episodes": {
+      "coverage_given_issued": "85301687955041099240882806464204554121061/261132983371007695367462822453768190164992",
+      "issuance": "1",
+      "issued_and_covered": "85301687955041099240882806464204554121061/261132983371007695367462822453768190164992",
+      "mean_upper_padding_given_issued": "817749638181278286648169806158075227623/398068572211901974645522595203914924032"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "23634529101182648151745621398479045907/28798721521541468380269668272445849600",
+      "issuance": "1/2",
+      "issued_and_covered": "23634529101182648151745621398479045907/57597443043082936760539336544891699200",
+      "mean_upper_padding_given_issued": "2709458451575688355554288580024681393/2879872152154146838026966827244584960"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "noisy_shift",
+    "policy": "stratify",
+    "severe_episodes": {
+      "coverage_given_issued": "35239416333559343864088147132208623/4607795443446634940843146923591335936",
+      "issuance": "1/10",
+      "issued_and_covered": "35239416333559343864088147132208623/46077954434466349408431469235913359360",
+      "mean_upper_padding_given_issued": "2709458451575688355554288580024681393/2879872152154146838026966827244584960"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "1980285373374605334737598280706228672762779/3264162292137596192093285280672102377062400",
+      "issuance": "1",
+      "issued_and_covered": "1980285373374605334737598280706228672762779/3264162292137596192093285280672102377062400",
+      "mean_upper_padding_given_issued": "244413890511010754005861131465984793614763/163208114606879809604664264033605118853120"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "noisy_shift",
+    "policy": "fallback",
+    "severe_episodes": {
+      "coverage_given_issued": "153942455959565073660682172330423502834441/522265966742015390734925644907536380329984",
+      "issuance": "1",
+      "issued_and_covered": "153942455959565073660682172330423502834441/522265966742015390734925644907536380329984",
+      "mean_upper_padding_given_issued": "1585523297128307144108859613565228166916483/816040573034399048023321320168025594265600"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "955421795424423448166179752244143054389639339/1181365616770438813842401808780847292306423808",
+      "issuance": "1",
+      "issued_and_covered": "955421795424423448166179752244143054389639339/1181365616770438813842401808780847292306423808",
+      "mean_upper_padding_given_issued": "6147010281987350782693353827498646615648718583/2362731233540877627684803617561694584612847616"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "noisy_degraded",
+    "policy": "pool",
+    "severe_episodes": {
+      "coverage_given_issued": "1460413488725774276545939497943027695416543819/2362731233540877627684803617561694584612847616",
+      "issuance": "1",
+      "issued_and_covered": "1460413488725774276545939497943027695416543819/2362731233540877627684803617561694584612847616",
+      "mean_upper_padding_given_issued": "6147010281987350782693353827498646615648718583/2362731233540877627684803617561694584612847616"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "64650678183121138585709927971460417413/92155908868932698816862938471826718720",
+      "issuance": "1",
+      "issued_and_covered": "64650678183121138585709927971460417413/92155908868932698816862938471826718720",
+      "mean_upper_padding_given_issued": "18325816160124998834246630283444697753/11519488608616587352107867308978339840"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "noisy_degraded",
+    "policy": "stratify",
+    "severe_episodes": {
+      "coverage_given_issued": "27829719442704217646030947980710413227/57597443043082936760539336544891699200",
+      "issuance": "1",
+      "issued_and_covered": "27829719442704217646030947980710413227/57597443043082936760539336544891699200",
+      "mean_upper_padding_given_issued": "2959296873035468194640603425015049021/1439936076077073419013483413622292480"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "64650678183121138585709927971460417413/92155908868932698816862938471826718720",
+      "issuance": "1",
+      "issued_and_covered": "64650678183121138585709927971460417413/92155908868932698816862938471826718720",
+      "mean_upper_padding_given_issued": "18325816160124998834246630283444697753/11519488608616587352107867308978339840"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 9,
+    "deployment": "noisy_degraded",
+    "policy": "fallback",
+    "severe_episodes": {
+      "coverage_given_issued": "27829719442704217646030947980710413227/57597443043082936760539336544891699200",
+      "issuance": "1",
+      "issued_and_covered": "27829719442704217646030947980710413227/57597443043082936760539336544891699200",
+      "mean_upper_padding_given_issued": "2959296873035468194640603425015049021/1439936076077073419013483413622292480"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "21436090037717680247745639249060141251597/32641622921375961920932852806721023770624",
+      "issuance": "1",
+      "issued_and_covered": "21436090037717680247745639249060141251597/32641622921375961920932852806721023770624",
+      "mean_upper_padding_given_issued": "817749638181278286648169806158075227623/398068572211901974645522595203914924032"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "noisy_degraded",
+    "policy": "pool",
+    "severe_episodes": {
+      "coverage_given_issued": "85301687955041099240882806464204554121061/261132983371007695367462822453768190164992",
+      "issuance": "1",
+      "issued_and_covered": "85301687955041099240882806464204554121061/261132983371007695367462822453768190164992",
+      "mean_upper_padding_given_issued": "817749638181278286648169806158075227623/398068572211901974645522595203914924032"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "189604824054464575371926293394815496601/299506703824031271154804550033436835840",
+      "issuance": "13/20",
+      "issued_and_covered": "189604824054464575371926293394815496601/460779544344663494084314692359133593600",
+      "mean_upper_padding_given_issued": "2709458451575688355554288580024681393/2879872152154146838026966827244584960"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "noisy_degraded",
+    "policy": "stratify",
+    "severe_episodes": {
+      "coverage_given_issued": "35239416333559343864088147132208623/4607795443446634940843146923591335936",
+      "issuance": "2/5",
+      "issued_and_covered": "35239416333559343864088147132208623/11519488608616587352107867308978339840",
+      "mean_upper_padding_given_issued": "2709458451575688355554288580024681393/2879872152154146838026966827244584960"
+    }
+  },
+  {
+    "all_episodes": {
+      "coverage_given_issued": "14592713990708058316319528200800908976526157/26113298337100769536746282245376819016499200",
+      "issuance": "1",
+      "issued_and_covered": "14592713990708058316319528200800908976526157/26113298337100769536746282245376819016499200",
+      "mean_upper_padding_given_issued": "310221217382881072785563692497624255287947/233154449438399728006663234333721598361600"
+    },
+    "calibration_p_severe_given_z0": "1/82",
+    "calibration_p_severe_given_z1": "1/2",
+    "calibration_positive_proxy_count": 4,
+    "deployment": "noisy_degraded",
+    "policy": "fallback",
+    "severe_episodes": {
+      "coverage_given_issued": "51979848054006849598715925268233343305699/261132983371007695367462822453768190164992",
+      "issuance": "1",
+      "issued_and_covered": "51979848054006849598715925268233343305699/261132983371007695367462822453768190164992",
+      "mean_upper_padding_given_issued": "656466456849183556774597073194375008892241/408020286517199524011660660084012797132800"
+    }
+  }
+]
