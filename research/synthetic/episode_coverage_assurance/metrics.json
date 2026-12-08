@@ -1,0 +1,143 @@
+{
+  "designs": [
+    {
+      "coverage_null": "4/5",
+      "family": 1,
+      "alpha_per_check": "1/20",
+      "min_episodes_for_0_to_3_misses": [
+        14,
+        22,
+        30,
+        37
+      ],
+      "power": {
+        "9/10": {
+          "first_n_at_80": 82,
+          "last_below_80_through_600": 93
+        },
+        "19/20": {
+          "first_n_at_80": 30,
+          "last_below_80_through_600": 36
+        },
+        "39/40": {
+          "first_n_at_80": 22,
+          "last_below_80_through_600": 21
+        }
+      }
+    },
+    {
+      "coverage_null": "4/5",
+      "family": 2,
+      "alpha_per_check": "1/40",
+      "min_episodes_for_0_to_3_misses": [
+        17,
+        26,
+        34,
+        41
+      ],
+      "power": {
+        "9/10": {
+          "first_n_at_80": 107,
+          "last_below_80_through_600": 112
+        },
+        "19/20": {
+          "first_n_at_80": 41,
+          "last_below_80_through_600": 47
+        },
+        "39/40": {
+          "first_n_at_80": 26,
+          "last_below_80_through_600": 25
+        }
+      }
+    },
+    {
+      "coverage_null": "4/5",
+      "family": 3,
+      "alpha_per_check": "1/60",
+      "min_episodes_for_0_to_3_misses": [
+        19,
+        28,
+        36,
+        44
+      ],
+      "power": {
+        "9/10": {
+          "first_n_at_80": 117,
+          "last_below_80_through_600": 128
+        },
+        "19/20": {
+          "first_n_at_80": 44,
+          "last_below_80_through_600": 50
+        },
+        "39/40": {
+          "first_n_at_80": 28,
+          "last_below_80_through_600": 35
+        }
+      }
+    },
+    {
+      "coverage_null": "9/10",
+      "family": 1,
+      "alpha_per_check": "1/20",
+      "min_episodes_for_0_to_3_misses": [
+        29,
+        46,
+        61,
+        76
+      ],
+      "power": {
+        "19/20": {
+          "first_n_at_80": 179,
+          "last_below_80_through_600": 202
+        },
+        "39/40": {
+          "first_n_at_80": 61,
+          "last_below_80_through_600": 75
+        }
+      }
+    },
+    {
+      "coverage_null": "9/10",
+      "family": 2,
+      "alpha_per_check": "1/40",
+      "min_episodes_for_0_to_3_misses": [
+        36,
+        54,
+        70,
+        85
+      ],
+      "power": {
+        "19/20": {
+          "first_n_at_80": 231,
+          "last_below_80_through_600": 254
+        },
+        "39/40": {
+          "first_n_at_80": 85,
+          "last_below_80_through_600": 99
+        }
+      }
+    },
+    {
+      "coverage_null": "9/10",
+      "family": 3,
+      "alpha_per_check": "1/60",
+      "min_episodes_for_0_to_3_misses": [
+        39,
+        58,
+        75,
+        91
+      ],
+      "power": {
+        "19/20": {
+          "first_n_at_80": 252,
+          "last_below_80_through_600": 275
+        },
+        "39/40": {
+          "first_n_at_80": 91,
+          "last_below_80_through_600": 105
+        }
+      }
+    }
+  ],
+  "exact_vs_independent_dp_checks": 543
+}

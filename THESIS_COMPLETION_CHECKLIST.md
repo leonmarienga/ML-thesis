@@ -1039,3 +1039,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Implemented, executed and independently checked on fictional integer dispatches:** [advice diagnostic](research/followup_20261128/rq5_advice_quality/REPORT.md) reused the exact shared scorer, with 904 reference checks and eight control cases. Identical adoption counts can correspond to opposite changes in total coverage. Scope distinguishes already-matched, score-equivalent, infeasible, revised and missing records.
 - **Not a human performance or effectiveness estimate:** authenticated human study, randomized second-look control, fixed automated arm and institutional approvals remain outstanding. Preserve frozen Track A, FY2025 embargo and the delivered review edition.
+
+### 2026-12-08 — Catastrophic episode interval-coverage assurance
+
+- **Executed and independently checked under hypothetical assumptions:** [exact coverage planning audit](research/synthetic/episode_coverage_assurance/REPORT.md) separates flawless-case minimum counts from powered coverage validation. For one 90% floor and true coverage 95%, the first 80%-power count is 179, while some larger counts below 203 still fall short. Six fixed designs and 543 checks.
+- **No model or cohort promoted:** episode dependence, authentic ascertainment, locked interval width/abstention criteria and truly independent signed observations remain necessary. No FY2025, frozen benchmark or sealed-package changes.
