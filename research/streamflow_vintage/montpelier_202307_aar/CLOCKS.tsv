@@ -1,0 +1,9 @@
+key	physical_page	kind	artifact	recipient	date	local	basis	received	utc
+obs	35	observation_label	MONV1-graphic-v1		2023-07-10	10:45	EDT-explicit	0	2023-07-10T14:45:00Z
+issue	35	forecast_issue_label	MONV1-graphic-v1		2023-07-10	11:08	EDT-chart-axis	0	2023-07-10T15:08:00Z
+render	35	graphic_creation_label	MONV1-graphic-v1		2023-07-10	11:46	EDT-chart-axis	0	2023-07-10T15:46:00Z
+briefing	34	briefing_cover_label	NERFC-jul10-daily-graphic		2023-07-10	12:56	zone-unspecified	0	
+post_rfc	34	publisher_date	NERFC-jul10-social-screenshot		2023-07-10		date-only	0	
+post_wfo	35	publisher_date	BTV-jul10-social-screenshot		2023-07-10		date-only	0	
+partner	37	interview_context		Vermont-State-EOC-manager			retrospective	0	
+channels	38	interview_context		state-partners-grouped			retrospective	0	

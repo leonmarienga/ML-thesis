@@ -1,0 +1,25 @@
+{
+  "exact_recipient_clocks": 0,
+  "image_byte_matches": 2,
+  "independent_events": 0,
+  "issue_to_graph_min": 38,
+  "kinds": {
+    "briefing_cover_label": 1,
+    "forecast_issue_label": 1,
+    "graphic_creation_label": 1,
+    "interview_context": 2,
+    "observation_label": 1,
+    "publisher_date": 2
+  },
+  "normal_page_text_hashes": {
+    "34": "ebe26a91cea3d1d2c8544b04fdcbe700fbcfaaa669afe79a4e6a2053177be863",
+    "35": "f524b4aa9607d1e4b362062de00c0c58a0b7bc4b3ca40965041863b117094673",
+    "37": "af65ec8b87a6515adaab208a8dceed0eb093cc8394b4f90b6de905c6a8ab6f87",
+    "38": "344da0c38605a2146d7e6be4281b0463b3065299b2405be51236ba88afc8e073"
+  },
+  "observation_to_graph_min": 61,
+  "observation_to_issue_min": 23,
+  "positive_fixture": 1,
+  "rejected_fixtures": 6,
+  "typed_rows": 8
+}
