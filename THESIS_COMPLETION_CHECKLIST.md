@@ -1019,3 +1019,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Implemented and independently score-checked on a fictional fixture:** [exact stock-signal audit](research/synthetic/cold_chain_recourse/REPORT.md) verifies nine implementable policy/law cells and three clairvoyant bounds. Demand-only information keeps expected shortage at three units; knowing exact usable stock before dispatch lowers it to two under these assumptions. Shortage ties can hide substantial differences in minimum-zone coverage.
 - **Not recommended for field use without validation:** inventory timing, thermal loss fraction, transport limits and probabilities are design inputs, not field measurements. No outcome, benchmark, embargo or sealed package was changed.
+
+### 2026-12-08 — Prototype export evidence isolation
+
+- **Implemented and tested:** [offline export gate](research/prototype/export_lanes/REPORT.md) checks all transitive inputs to historical briefs, fictional policy comparisons and retrospective archives. Tested cutoff, exact version, supported domain, reserved population, missing dependencies and malformed JSON. Reports a typed disposition and never an operational authorization.
+- **Outstanding:** wire into the interactive renderer against an independently authenticated immutable evidence registry; no edits to the sealed edition, no FY2025 reads and no new historical, participant or funding results.
