@@ -1024,3 +1024,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Implemented and tested:** [offline export gate](research/prototype/export_lanes/REPORT.md) checks all transitive inputs to historical briefs, fictional policy comparisons and retrospective archives. Tested cutoff, exact version, supported domain, reserved population, missing dependencies and malformed JSON. Reports a typed disposition and never an operational authorization.
 - **Outstanding:** wire into the interactive renderer against an independently authenticated immutable evidence registry; no edits to the sealed edition, no FY2025 reads and no new historical, participant or funding results.
+
+### 2026-12-08 — Digest-bound offline export reviewer
+
+- **Implemented, tested and reproduced:** [fixture-only viewer](research/prototype/bound_export/REPORT.md) renders the export gate’s typed decision for five cards. Three mutated registries refused. Ten desktop/mobile keyboard interactions passed with no external requests or horizontal overflow. A withheld row has no selected evidence IDs.
+- **Outstanding:** independently authenticate a real immutable evidence registry before wiring production inputs. This separate demo does not modify the sealed review archive, frozen Track A or FY2025 escrow.

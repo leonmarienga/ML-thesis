@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Evidence export review</title>
+<style>
+body{margin:auto;padding:1.2rem;max-width:44rem;background:#f5f7f9;color:#152544;font:1rem/1.5 system-ui,sans-serif}
+aside{padding:1rem;background:#fff2d6;border-left:.3rem solid #806214}
+details{background:white;margin:.8rem 0;border:1px solid #a9b5c6;border-radius:.45rem}
+summary{cursor:pointer;padding:.75rem;font-weight:700}summary:focus-visible{outline:.2rem solid #006bb3}
+small{font-weight:400;display:block}pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:.75rem}
+</style>
+<main><h1>Evidence export review</h1>
+<aside><strong>Fictional test records only.</strong> No operational recommendation, real outcome or verified public receipt.</aside>
+<p>Historical brief cutoff in this example: <time>09:10:00 UTC</time>. Expand a row to inspect its export manifest.</p>
+<details><summary>At-cutoff copy <small>Historical brief structure (fixture)</small></summary><pre id="manifest-0">{
+  &quot;dependencies&quot;: [],
+  &quot;export_type&quot;: &quot;historical_event_brief&quot;,
+  &quot;fixture_only&quot;: true,
+  &quot;lane_requested&quot;: &quot;event_brief&quot;,
+  &quot;operational_recommendation&quot;: false,
+  &quot;registry_sha256&quot;: &quot;d04bddcb5237f0ffa769415da9efb7fbe344c134279ab1c22753e5cba663131a&quot;,
+  &quot;selected&quot;: [
+    &quot;demo-forecast&quot;
+  ],
+  &quot;status&quot;: &quot;admit&quot;
+}</pre></details>
+<details><summary>Later correction <small>Withheld: receipt not established by cutoff</small></summary><pre id="manifest-1">{
+  &quot;fixture_only&quot;: true,
+  &quot;lane_requested&quot;: &quot;event_brief&quot;,
+  &quot;operational_recommendation&quot;: false,
+  &quot;reason&quot;: &quot;receipt not established by cutoff&quot;,
+  &quot;registry_sha256&quot;: &quot;d04bddcb5237f0ffa769415da9efb7fbe344c134279ab1c22753e5cba663131a&quot;,
+  &quot;status&quot;: &quot;withhold&quot;
+}</pre></details>
+<details><summary>Post-event survey <small>Retrospective archive structure (fixture)</small></summary><pre id="manifest-2">{
+  &quot;dependencies&quot;: [],
+  &quot;export_type&quot;: &quot;retrospective_archive&quot;,
+  &quot;fixture_only&quot;: true,
+  &quot;lane_requested&quot;: &quot;archive&quot;,
+  &quot;operational_recommendation&quot;: false,
+  &quot;registry_sha256&quot;: &quot;d04bddcb5237f0ffa769415da9efb7fbe344c134279ab1c22753e5cba663131a&quot;,
+  &quot;selected&quot;: [
+    &quot;demo-survey&quot;
+  ],
+  &quot;status&quot;: &quot;admit&quot;
+}</pre></details>
+<details><summary>Fictional policy <small>Fictional policy comparison</small></summary><pre id="manifest-3">{
+  &quot;dependencies&quot;: [],
+  &quot;export_type&quot;: &quot;fictional_policy_comparison&quot;,
+  &quot;fixture_only&quot;: true,
+  &quot;lane_requested&quot;: &quot;simulation&quot;,
+  &quot;operational_recommendation&quot;: false,
+  &quot;registry_sha256&quot;: &quot;d04bddcb5237f0ffa769415da9efb7fbe344c134279ab1c22753e5cba663131a&quot;,
+  &quot;selected&quot;: [
+    &quot;demo-policy&quot;
+  ],
+  &quot;status&quot;: &quot;admit&quot;
+}</pre></details>
+<details><summary>Mixed brief <small>Withheld: incompatible evidence type</small></summary><pre id="manifest-4">{
+  &quot;fixture_only&quot;: true,
+  &quot;lane_requested&quot;: &quot;event_brief&quot;,
+  &quot;operational_recommendation&quot;: false,
+  &quot;reason&quot;: &quot;incompatible evidence type&quot;,
+  &quot;registry_sha256&quot;: &quot;d04bddcb5237f0ffa769415da9efb7fbe344c134279ab1c22753e5cba663131a&quot;,
+  &quot;status&quot;: &quot;withhold&quot;
+}</pre></details></main></html>
