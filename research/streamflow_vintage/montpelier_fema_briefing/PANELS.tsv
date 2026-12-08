@@ -1,0 +1,4 @@
+panel	image_index	NWS_id	latest_stage_ft	latest_local_EDT	observed_role
+Winooski at Montpelier	017	MONV1	20.58	05:45	latest shown observation only
+Center Rutland	011	CENV1	15.75	05:45	neighboring panel not Montpelier
+Essex Junction	014	ESSV1	17.71	06:30	neighboring panel not Montpelier

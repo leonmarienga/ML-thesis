@@ -934,3 +934,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-08 (Istanbul) — Montpelier warning artifacts and recipient-time gate
 - **Authentic, source-pinned, tested:** [Two NWS report editions](research/streamflow_vintage/montpelier_202307_aar/REPORT.md) reproduce one chart's observation, issue and graph clocks. The 38-minute issue-to-graph gap is documented; eight rows yield zero admissible exact recipient clocks. Both editions have the same relevant page text and screenshot bytes.
 - **Outstanding:** exact publisher/recipient event logs or an independently matched edition; derivative federal briefing merits a bounded check. Neither retrospective interviews nor screenshots establish measured warning lead, field effect, or independent operational skill. No funding or embargo access and no sealed-release change.
+
+### 2026-12-08 (Istanbul) — Federal reuse of the MONV1 chart
+- **Source-verified and replay-tested:** [July 11 FEMA briefing](research/streamflow_vintage/montpelier_fema_briefing/REPORT.md) carries a different forecast edition. The displayed 20.58-ft MONV1 sample is 110 minutes after that edition's forecast issue. The nearby 15.75-ft plot is Center Rutland, not Montpelier.
+- **Boundary:** graph, cover and stored PDF property clocks are not dispatch/publication/receipt logs. No operational lead time, forecast score, aid effect, or new funding label. Frozen Track A, 143 reserved outcomes and the 67-page archive are unchanged.
