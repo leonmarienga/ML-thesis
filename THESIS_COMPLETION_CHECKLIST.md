@@ -1034,3 +1034,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Verified at document level and replayed:** [Austin/San Antonio preliminary summary audit](research/physical/harvey_lsr_clock/REPORT.md) preserves 11 displayed rows and nine distinct keys. An event-time gate falsely admits eight and nine rows of this summary at the two pre-header cutoffs; after its issue the nine rows still lack exact endpoint receipts.
 - **Not an independent disaster or feature promotion:** one event, mixed accumulation windows, two display duplicate groups, and no earlier matched versions. Do not treat road reports as physical observations, ignore an accumulation clock conflict, or enter the rows as funding/need evidence. No protected or sealed artifacts changed.
+
+### 2026-12-08 — RQ5 advice quality and exact uptake
+
+- **Implemented, executed and independently checked on fictional integer dispatches:** [advice diagnostic](research/followup_20261128/rq5_advice_quality/REPORT.md) reused the exact shared scorer, with 904 reference checks and eight control cases. Identical adoption counts can correspond to opposite changes in total coverage. Scope distinguishes already-matched, score-equivalent, infeasible, revised and missing records.
+- **Not a human performance or effectiveness estimate:** authenticated human study, randomized second-look control, fixed automated arm and institutional approvals remain outstanding. Preserve frozen Track A, FY2025 embargo and the delivered review edition.

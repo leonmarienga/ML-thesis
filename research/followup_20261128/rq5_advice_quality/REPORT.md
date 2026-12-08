@@ -1,0 +1,17 @@
+# RQ5 secondary diagnostic: uptake is not decision quality
+
+**Fictional scripted evidence only.** This is a separately versioned analysis supplement, not participant performance, an ethics approval, a change to the primary outcome, or a change to the sealed thesis edition.
+
+## Related work and definitions
+
+[Narayanan and Feigh (2026)](https://doi.org/10.1080/10447318.2026.2618568) examined 80 participants supervising two decision-support systems in simulated storm-relief placement. Their independent-agent baseline was still AI-assisted; it is not an unaided human comparison. Their reported sensitivity to advice errors motivates separating the quality of an offer from whether it is used. [Schemmer et al. (2023)](https://doi.org/10.1145/3581641.3584066) provide a related appropriate-reliance framework. No raw records or effects were transferred.
+
+Use the same scenario, information cutoff, stock, routes, weights and arrival assumptions for the initial, offered and final plans. Validate feasibility before quality. Report total, least-served and high-vulnerability zone coverage. In this fixture, equal demand is 100 units per zone, the first zone is designated high-vulnerability, and the deviation tolerance is one percentage point inclusive. Helpfulness means some component exceeds tolerance and none deteriorates beyond tolerance; harmfulness reverses the sign; opposing changes are a trade-off; neither is equivalent. Fix tolerances before authentic data. A missing initial/offer has no scored opportunity, and an infeasible offer is its own category. An infeasible final plan is not quietly corrected. The shared scorer's primary infeasibility convention is unchanged; the separate coverage-change diagnostic is undefined if either initial or final plan is invalid or missing.
+
+Exact adoption means the final shipment vector equals the offered vector and the initial vector differs. Plans can tie on all score components without being the same plan. Report pre-existing agreement, unchanged decisions, other revisions and missingness separately. Do not call an arbitrary other revision partial adoption unless a defensible plan-distance rule is preregistered.
+
+## Executed results
+
+Two scripts each adopt two offers over five visits (two of four visits with an offer different from the initial plan). One takes both helpful offers and improves by 3.4 percentage points in total coverage averaged across all five visits; the other takes both harmful offers and declines by 4.0 points. Thus the same headline adoption rate can hide opposite revision outcomes. Eight edge cases cover tolerance boundaries, plan/score identity, trade-offs, invalid advice and missing records. The archived shared scoring source (Git blob 473dd01760a5d1dc8f5ea433461aa82081f9a2ea) was reused without modification. A separate scalar implementation matched 904 scenario/plan evaluations on a 216-plan grid plus boundary cases under nominal, stock-cap, hard-closure and partial-yield constraints.
+
+Replay: `python -B audit.py | cmp - metrics.json`. This is an exact diagnostic under chosen fixtures, not a sample from any participant population. A real analysis would use a randomized, matched unaided second-look comparator with equivalent time and scenario information, a fixed automated policy, and outcomes grouped by participant and episode. Comparing hybrid initial and final scores alone does not identify a treatment effect. Preserve current approvals, privacy withdrawals, frozen Track A, and the 143-declaration FY2025 embargo.

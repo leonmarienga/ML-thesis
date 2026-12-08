@@ -1,0 +1,31 @@
+{
+  "scripted": {
+    "accept_helpful": {
+      "all_visits": 5,
+      "distinct_opportunities": 4,
+      "exact_adoptions": 2,
+      "adopted_helpful": 2,
+      "adopted_harmful": 0,
+      "mean_total_coverage_change_pp": "17/5"
+    },
+    "accept_harmful": {
+      "all_visits": 5,
+      "distinct_opportunities": 4,
+      "exact_adoptions": 2,
+      "adopted_helpful": 0,
+      "adopted_harmful": 2,
+      "mean_total_coverage_change_pp": "-4"
+    }
+  },
+  "controls": [
+    "trade-off",
+    "equal score not same plan",
+    "equal score already matched",
+    "infeasible stock offer",
+    "closed route",
+    "missing final",
+    "missing initial",
+    "tolerance inclusive"
+  ],
+  "exact_shared_scorer_checks": 904
+}
