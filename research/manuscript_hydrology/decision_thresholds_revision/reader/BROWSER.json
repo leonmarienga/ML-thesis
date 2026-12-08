@@ -1,0 +1,35 @@
+[
+  {
+    "width": 1180,
+    "table_focused": true,
+    "table_has_horizontal_scroll": false,
+    "keyboard_table_scroll": false,
+    "appendix_keyboard": true,
+    "images_decoded": 11,
+    "reader_width_ok": true,
+    "remote_attempts": 0,
+    "page_errors": 0
+  },
+  {
+    "width": 390,
+    "table_focused": true,
+    "table_has_horizontal_scroll": false,
+    "keyboard_table_scroll": false,
+    "appendix_keyboard": true,
+    "images_decoded": 11,
+    "reader_width_ok": true,
+    "remote_attempts": 0,
+    "page_errors": 0
+  },
+  {
+    "width": 320,
+    "table_focused": true,
+    "table_has_horizontal_scroll": false,
+    "keyboard_table_scroll": false,
+    "appendix_keyboard": true,
+    "images_decoded": 11,
+    "reader_width_ok": true,
+    "remote_attempts": 0,
+    "page_errors": 0
+  }
+]

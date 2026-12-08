@@ -980,3 +980,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Rendered, visually inspected and independently replayed:** [69-page A4 PDF and editable Word proof](research/manuscript_hydrology/decision_thresholds_revision/formatted/REPORT.md). 35 tables, all 11 inherited figure payloads, 132 identical native Word math objects and 32 resolving internal links. T24 stays together on page 35. Two fresh exports have exactly matching 69 PDF page rasters, outlines, text and links; the tested Word builds are byte-identical.
 - **Outstanding for release:** separately seal the 69-page review archive, including scope-limited notebook and interactive reader/prototype checks. Do not replace the verified 67-page sealed archive before the newer package passes clean verification. University and scientific approval gates remain unchanged.
+
+### 2026-12-08 — Evidence Thresholds Revision offline reading copy
+
+- **Implemented, clean-built and independently verified:** [illustrated offline reader](research/manuscript_hydrology/decision_thresholds_revision/reader/REPORT.md) renders byte-for-byte in two fresh builds. Preserves all 34 prior tables, all 11 embedded figures and 132 MathML equations. T24 has 20 verified data cells; 32 internal links resolve. Chromium offline checks at 1180, 390 and 320 px passed; five content/provenance mutations were rejected.
+- **Outstanding:** deterministic standalone review archive with clean source/reader/notebook replay, unchanged inherited demos, independent file integrity validation and separate private Library read-back. No change to the verified 67-page fallback, frozen Track A, FY2025 embargo or university submission gates.
