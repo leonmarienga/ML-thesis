@@ -1,0 +1,325 @@
+{
+  "fictional_truth_contrast": "1/3",
+  "planned_packets_per_arm": 6,
+  "results": [
+    {
+      "box": {
+        "bounds": [
+          "1/3",
+          "1/3"
+        ],
+        "sign": "positive",
+        "width": "0"
+      },
+      "budget": {
+        "bounds": [
+          "1/3",
+          "1/3"
+        ],
+        "sign": "positive",
+        "width": "0"
+      },
+      "inconsistent_receipt_sessions": [],
+      "mask": "complete",
+      "receipt": {
+        "bounds": [
+          "1/3",
+          "1/3"
+        ],
+        "sign": "positive",
+        "width": "0"
+      },
+      "session_support": {
+        "H1": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "H2": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "U1": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "U2": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        }
+      }
+    },
+    {
+      "box": {
+        "bounds": [
+          "1/6",
+          "1/3"
+        ],
+        "sign": "positive",
+        "width": "1/6"
+      },
+      "budget": {
+        "bounds": [
+          "1/6",
+          "1/3"
+        ],
+        "sign": "positive",
+        "width": "1/6"
+      },
+      "inconsistent_receipt_sessions": [],
+      "mask": "one_hybrid",
+      "receipt": {
+        "bounds": [
+          "1/3",
+          "1/3"
+        ],
+        "sign": "positive",
+        "width": "0"
+      },
+      "session_support": {
+        "H1": {
+          "budget_paths": 9,
+          "hidden": 1,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "H2": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "U1": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "U2": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        }
+      }
+    },
+    {
+      "box": {
+        "bounds": [
+          "1/36",
+          "25/36"
+        ],
+        "sign": "positive",
+        "width": "2/3"
+      },
+      "budget": {
+        "bounds": [
+          "1/9",
+          "1/2"
+        ],
+        "sign": "positive",
+        "width": "7/18"
+      },
+      "inconsistent_receipt_sessions": [],
+      "mask": "split_arms",
+      "receipt": {
+        "bounds": [
+          "7/36",
+          "1/2"
+        ],
+        "sign": "positive",
+        "width": "11/36"
+      },
+      "session_support": {
+        "H1": {
+          "budget_paths": 90,
+          "hidden": 2,
+          "receipt_paths": 31,
+          "receipt_present": true
+        },
+        "H2": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "U1": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "U2": {
+          "budget_paths": 130,
+          "hidden": 2,
+          "receipt_paths": 25,
+          "receipt_present": true
+        }
+      }
+    },
+    {
+      "box": {
+        "bounds": [
+          "1/36",
+          "25/36"
+        ],
+        "sign": "positive",
+        "width": "2/3"
+      },
+      "budget": {
+        "bounds": [
+          "1/9",
+          "1/2"
+        ],
+        "sign": "positive",
+        "width": "7/18"
+      },
+      "inconsistent_receipt_sessions": [],
+      "mask": "split_receipt_unavailable",
+      "receipt": {
+        "bounds": [
+          "1/9",
+          "1/2"
+        ],
+        "sign": "positive",
+        "width": "7/18"
+      },
+      "session_support": {
+        "H1": {
+          "budget_paths": 90,
+          "hidden": 2,
+          "receipt_paths": 31,
+          "receipt_present": true
+        },
+        "H2": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "U1": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "U2": {
+          "budget_paths": 130,
+          "hidden": 2,
+          "receipt_paths": 130,
+          "receipt_present": false
+        }
+      }
+    },
+    {
+      "box": {
+        "bounds": [
+          "1/18",
+          "5/9"
+        ],
+        "sign": "positive",
+        "width": "1/2"
+      },
+      "budget": {
+        "bounds": [
+          "1/18",
+          "13/36"
+        ],
+        "sign": "positive",
+        "width": "11/36"
+      },
+      "inconsistent_receipt_sessions": [],
+      "mask": "one_session_missing",
+      "receipt": {
+        "bounds": [
+          "1/18",
+          "13/36"
+        ],
+        "sign": "positive",
+        "width": "11/36"
+      },
+      "session_support": {
+        "H1": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "H2": {
+          "budget_paths": 1278,
+          "hidden": 3,
+          "receipt_paths": 217,
+          "receipt_present": true
+        },
+        "U1": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "U2": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        }
+      }
+    },
+    {
+      "box": {
+        "bounds": [
+          "1/6",
+          "1/3"
+        ],
+        "sign": "positive",
+        "width": "1/6"
+      },
+      "budget": {
+        "bounds": [
+          "1/6",
+          "1/3"
+        ],
+        "sign": "positive",
+        "width": "1/6"
+      },
+      "inconsistent_receipt_sessions": [
+        "H1"
+      ],
+      "mask": "inconsistent_receipt",
+      "receipt": null,
+      "session_support": {
+        "H1": {
+          "budget_paths": 9,
+          "hidden": 1,
+          "receipt_paths": 0,
+          "receipt_present": true
+        },
+        "H2": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "U1": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        },
+        "U2": {
+          "budget_paths": 1,
+          "hidden": 0,
+          "receipt_paths": 1,
+          "receipt_present": true
+        }
+      }
+    }
+  ]
+}
