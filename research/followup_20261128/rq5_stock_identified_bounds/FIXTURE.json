@@ -1,0 +1,22 @@
+{
+  "stock": 9,
+  "cases": [
+    {"need":[2,2],"cap":[2,2]},
+    {"need":[3,3],"cap":[3,2]},
+    {"need":[2,4],"cap":[2,4]}
+  ],
+  "sessions": {
+    "H1":{"arm":"hybrid","plans":[[2,2],[1,1],[1,2]]},
+    "U1":{"arm":"unaided","plans":[[2,1],[2,0],[0,4]]},
+    "H2":{"arm":"hybrid","plans":[[1,1],[2,2],[1,2]]},
+    "U2":{"arm":"unaided","plans":[[1,1],[0,1],[1,2]]}
+  },
+  "masks": [
+    {"name":"complete","hide":{}},
+    {"name":"one_hybrid","hide":{"H1":[0]}},
+    {"name":"split_arms","hide":{"H1":[1,2],"U2":[0,2]}},
+    {"name":"split_receipt_unavailable","hide":{"H1":[1,2],"U2":[0,2]},"omit_receipt":["U2"]},
+    {"name":"one_session_missing","hide":{"H2":[0,1,2]}},
+    {"name":"inconsistent_receipt","hide":{"H1":[0]},"override_receipt":{"H1":5}}
+  ]
+}
