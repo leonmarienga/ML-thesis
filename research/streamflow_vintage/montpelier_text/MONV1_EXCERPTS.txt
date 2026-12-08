@@ -1,0 +1,298 @@
+===== RVFBTV_202307101508.txt =====
+FGUS51 KTAR 101516
+:Winooski River - Montpelier, VT
+:Flood Stage 15.0 ft
+:Latest Observed Value: 12.13 ft at Jul-10 10:45 am
+:Crest 19.80 at Jul-11 2am
+:
+.ER MONV1 20230710 E DC202307101108/DH14/HGIFF/DIH6
+:STAGE FCST     2AM      8AM      2PM      8PM
+.E1 :0710:       ::       ::/    13.9/    18.2
+.E2 :0711:/    19.8/    17.3/    12.8/    10.8
+.E3 :0712:/     9.5/     8.7/     8.1/     7.6
+.E4 :0713:/     7.3/     7.0
+: Local QPF - 6 hr timestep
+: 1.24/ 1.27/ 0.39/ 0.23/ 0.06/ 0.00/ 0.00/ 0.00/ 0.02/ 0.02/ 0.01/ 0.00/
+: MONV1 Above major flood at 2023-07-10 20:00:00
+: RIVER STAGE IS AFFECTED BY POWER GENERATION AT LOW FLOWS
+
+===== RVFBTV_202307110755.txt =====
+FGUS51 KTAR 110759
+:Winooski River - Montpelier, VT
+:Flood Stage 15.0 ft
+:Latest Observed Value: 20.33 ft at Jul-11 03:45 am
+:Crest 20.32 at Jul-11 8am
+:
+.ER MONV1 20230711 E DC202307110355/DH08/HGIFF/DIH6
+:STAGE FCST     2AM      8AM      2PM      8PM
+.E1 :0711:       ::/    20.3/    15.9/    11.4
+.E2 :0712:/     9.4/     8.6/     8.1/     7.6
+.E3 :0713:/     7.3/     7.0/     6.7/     6.6
+.E4 :0714:/     6.8
+: Local QPF - 6 hr timestep
+: 0.15/ 0.03/ 0.00/ 0.00/ 0.00/ 0.00/ 0.02/ 0.00/ 0.00/ 0.01/ 0.27/ 0.28/
+: MONV1 Above major flood at 2023-07-11 08:00:00
+: RIVER STAGE IS AFFECTED BY POWER GENERATION AT LOW FLOWS
+
+===== FLWBTV_202307101526.txt =====
+WGUS41 KBTV 101526
+/O.NEW.KBTV.FL.W.0007.230710T1932Z-230711T2105Z/
+/MONV1.3.ER.230710T1932Z.230711T0600Z.230711T1504Z.NO/
+1126 AM EDT Mon Jul 10 2023
+
+...FLOOD WARNING IN EFFECT FROM THIS AFTERNOON TO TOMORROW 
+AFTERNOON...
+
+* WHAT...Major flooding is forecast.
+
+* WHERE...Winooski River at Montpelier.
+
+* WHEN...From this afternoon to tomorrow afternoon.
+
+* IMPACTS...At 15.0 feet, Flooding will begin on State Street at the 
+  Bailey Avenue bridge. Flooding may occur along Route 302 between 
+  Montpelier and Barre. Downstream from Montpelier to Waterbury, low 
+  lying local roads and farmland will flood. Water will approach the 
+  State of Vermont office complex in Waterbury.
+  At 16.0 feet, Route 2 will flood at Bailey Avenue bridge, and the 
+  entrance to the Montpelier High School. Parking lots behind state 
+  office buildings next to the river will flood between Taylor 
+  Street and Bailey Avenue, and the approach to Taylor Street bridge 
+  will be inundated. Low lying fields and farmland will be inundated.
+  At 17.5 feet, Water covers the streets in downtown Montpelier. 
+  Local roads along the Winooski from Montpelier to Waterbury will 
+  be covered in water, and there will be widespread field flooding.
+
+* ADDITIONAL DETAILS...
+  - At 10:45 AM EDT Monday the stage was 12.1 feet.
+  - Bankfull stage is 15.0 feet.
+  - Forecast...The river is expected to rise above flood stage
+    late this afternoon to a crest of 19.8 feet just after
+    midnight tonight. It will then fall below flood stage late
+    tomorrow morning.
+  - Flood stage is 15.0 feet.
+  - Flood History...No available flood history.
+  - http://www.weather.gov/safety/flood
+
+&&
+
+LAT...LON 4429 7265 4427 7260 4427 7258 4425 7252
+      4428 7249 4427 7245 4423 7250 4423 7254
+      4420 7249 4418 7250 4423 7257 4424 7257
+      4425 7261 4427 7267
+
+
+
+===== FLSBTV_202307102318.txt =====
+WGUS81 KBTV 102318
+/O.EXT.KBTV.FL.W.0007.000000T0000Z-230711T1629Z/
+/MONV1.3.ER.230710T2015Z.230711T0600Z.230711T1029Z.NO/
+718 PM EDT Mon Jul 10 2023
+
+...FLOOD WARNING NOW IN EFFECT UNTIL EARLY TOMORROW AFTERNOON...
+
+* WHAT...Major flooding is occurring and major flooding is forecast.
+
+* WHERE...Winooski River at Montpelier.
+
+* WHEN...Until early tomorrow afternoon.
+
+* IMPACTS...At 17.5 feet, Water covers the streets in downtown 
+  Montpelier. Local roads along the Winooski from Montpelier to 
+  Waterbury will be covered in water, and there will be widespread 
+  field flooding.
+  At 22.0 feet, Downtown Montpelier will be inundated, and local 
+  roads will be covered by water. Route 2 and railroad tracks along 
+  the river will be covered with water. There will be widespread 
+  field flooding throughout the Winooski River valley. This stage is 
+  equivalent to the FEMA 1 Percent Annual Chance Flood.
+
+* ADDITIONAL DETAILS...
+  - At 6:45 PM EDT Monday the stage was 18.9 feet.
+  - Bankfull stage is 15.0 feet.
+  - Recent Activity...The maximum river stage in the 24 hours
+    ending at 6:45 PM EDT Monday was 18.9 feet.
+  - Forecast...The river is expected to rise to a crest of 22.7
+    feet just after midnight tonight. It will then fall below
+    flood stage tomorrow morning. This is a serious situation!
+    Sections of the City of Montpelier are expected to be
+    inundated by high water this evening into tonight.
+  - Flood stage is 15.0 feet.
+  - http://www.weather.gov/safety/flood
+
+&&
+
+LAT...LON 4429 7265 4427 7260 4427 7258 4425 7252
+      4428 7249 4427 7245 4423 7250 4423 7254
+      4420 7249 4418 7250 4423 7257 4424 7257
+      4425 7261 4427 7267
+
+
+
+===== FLSBTV_202307110319.txt =====
+WGUS81 KBTV 110319
+/O.EXT.KBTV.FL.W.0007.000000T0000Z-230711T1845Z/
+/MONV1.3.ER.230710T2015Z.230711T0600Z.230711T1245Z.NO/
+1119 PM EDT Mon Jul 10 2023
+
+...FLOOD WARNING NOW IN EFFECT UNTIL EARLY TOMORROW AFTERNOON...
+
+* WHAT...Major flooding is occurring and major flooding is forecast.
+
+* WHERE...Winooski River at Montpelier.
+
+* WHEN...Until early tomorrow afternoon.
+
+* IMPACTS...At 17.5 feet, Water covers the streets in downtown 
+  Montpelier. Local roads along the Winooski from Montpelier to 
+  Waterbury will be covered in water, and there will be widespread 
+  field flooding.
+  At 22.0 feet, Downtown Montpelier will be inundated, and local 
+  roads will be covered by water. Route 2 and railroad tracks along 
+  the river will be covered with water. There will be widespread 
+  field flooding throughout the Winooski River valley. This stage is 
+  equivalent to the FEMA 1 Percent Annual Chance Flood.
+
+* ADDITIONAL DETAILS...
+  - At 10:45 PM EDT Monday the stage was 20.9 feet.
+  - Bankfull stage is 11.0 feet.
+  - Recent Activity...The maximum river stage in the 24 hours
+    ending at 10:45 PM EDT Monday was 20.9 feet.
+  - Forecast...The river is expected to rise to a crest of 22.4
+    feet just after midnight tonight. It will then fall below
+    flood stage tomorrow morning.
+  - Flood stage is 15.0 feet.
+  - Flood History...This level is about 3 feet higher than the
+    crest observed during Irene during August 2011, though well
+    below the record crest of 27.10 feet observed in November of
+    1927.
+  - http://www.weather.gov/safety/flood
+
+&&
+
+LAT...LON 4429 7265 4427 7260 4427 7258 4425 7252
+      4428 7249 4427 7245 4423 7250 4423 7254
+      4420 7249 4418 7250 4423 7257 4424 7257
+      4425 7261 4427 7267
+
+
+
+===== FLSBTV_202307111451.txt =====
+WGUS81 KBTV 111451
+/O.EXT.KBTV.FL.W.0007.000000T0000Z-230712T0112Z/
+/MONV1.3.ER.230710T2015Z.230711T1300Z.230711T1912Z.NO/
+1051 AM EDT Tue Jul 11 2023
+
+...FLOOD WARNING NOW IN EFFECT UNTIL LATE THIS EVENING...
+
+* WHAT...Major flooding is occurring and major flooding is forecast.
+
+* WHERE...Winooski River at Montpelier.
+
+* WHEN...Until late this evening.
+
+* IMPACTS...Downtown Montpelier will continue to be inundated, and 
+  local roads will be covered by water until the level drops below 
+  18 feet. Route 2 and railroad tracks along the river will continue 
+  to be covered with water, and widespread field flooding will 
+  continue throughout the Winooski River valley. This stage is 
+  equivalent to the FEMA 1 Percent Annual Chance Flood.
+
+* ADDITIONAL DETAILS...
+  - At 9:45 AM EDT Tuesday the stage was 21.2 feet.
+  - Bankfull stage is 15.0 feet.
+  - Recent Activity...The maximum river stage in the 24 hours
+    ending at 9:45 AM EDT Tuesday was 21.4 feet.
+  - Forecast...The river is expected to fall below flood stage
+    late this afternoon and continue falling to 6.8 feet early
+    Friday morning.
+  - Flood stage is 15.0 feet.
+  - Flood History...No available flood history.
+  - http://www.weather.gov/safety/flood
+
+&&
+
+LAT...LON 4429 7265 4427 7260 4427 7258 4425 7252
+      4428 7249 4427 7245 4423 7250 4423 7254
+      4420 7249 4418 7250 4423 7257 4424 7257
+      4425 7261 4427 7267
+
+
+
+===== FLSBTV_202307111626.txt =====
+WGUS81 KBTV 111626
+/O.EXT.KBTV.FL.W.0007.000000T0000Z-230712T0600Z/
+/MONV1.3.ER.230710T2015Z.230711T1300Z.230712T0200Z.NO/
+1226 PM EDT Tue Jul 11 2023
+
+...FLOOD WARNING NOW IN EFFECT UNTIL JUST AFTER MIDNIGHT TONIGHT...
+
+* WHAT...Major flooding is occurring.
+
+* WHERE...Winooski River at Montpelier.
+
+* WHEN...Until just after midnight tonight.
+
+* IMPACTS...Downtown Montpelier will continue to be inundated, and 
+  local roads will be covered by water until the level drops below 
+  18 feet. Route 2 and railroad tracks along the river will continue 
+  to be covered with water, and widespread field flooding will 
+  continue throughout the Winooski River valley. Below 18 feet, 
+  Route 2 will continue flood at Bailey Avenue bridge, as well as 
+  the entrance to the Montpelier High School, parking lots behind 
+  state office buildings next to the river, and low lying fields and 
+  farmland will continue to be inundated. These impacts will remain 
+  until the stage falls below 15 feet.
+
+* ADDITIONAL DETAILS...
+  - At 11:45 AM EDT Tuesday the stage was 20.5 feet.
+  - Bankfull stage is 15.0 feet.
+  - Recent Activity...The maximum river stage in the 24 hours
+    ending at 11:45 AM EDT Tuesday was 21.4 feet.
+  - Forecast...The river is expected to rise to a crest of 20.5
+    feet this afternoon. It will then fall below flood stage late
+    this evening.
+  - Flood stage is 15.0 feet.
+  - Flood History...The observed maximum river stage of 21.4 feet
+    is the 2nd highest crest in history. This is higher than what
+    was observed during Tropical Storm Irene where the stage
+    reached 19.05 feet on 8/29/2011, but still well shy of the
+    1927 flood which reached 27.1 feet on 11/03/1927.
+  - http://www.weather.gov/safety/flood
+
+&&
+
+LAT...LON 4429 7265 4427 7260 4427 7258 4425 7252
+      4428 7249 4427 7245 4423 7250 4423 7254
+      4420 7249 4418 7250 4423 7257 4424 7257
+      4425 7261 4427 7267
+
+
+
+===== FLSBTV_202307120209.txt =====
+WGUS81 KBTV 120209
+/O.CAN.KBTV.FL.W.0007.000000T0000Z-230712T0209Z/
+/MONV1.3.ER.230710T2015Z.230711T1300Z.000000T0000Z.NO/
+1009 PM EDT Tue Jul 11 2023
+
+...FLOOD WARNING IS CANCELLED...
+
+The Flood Warning is cancelled for
+  the Winooski River At Montpelier.
+
+* ADDITIONAL DETAILS...
+  - At 9:45 PM EDT Tuesday the stage was 14.6 feet.
+  - Bankfull stage is 15.0 feet.
+  - Forecast...The river level has fallen below flood stage and
+    is expected to continue falling through the night.
+  - http://www.weather.gov/safety/flood
+
+&&
+
+LAT...LON 4429 7265 4427 7260 4427 7258 4425 7252
+      4428 7249 4427 7245 4423 7250 4423 7254
+      4420 7249 4418 7250 4423 7257 4424 7257
+      4425 7261 4427 7267
+
+
+

@@ -938,3 +938,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-08 (Istanbul) — Federal reuse of the MONV1 chart
 - **Source-verified and replay-tested:** [July 11 FEMA briefing](research/streamflow_vintage/montpelier_fema_briefing/REPORT.md) carries a different forecast edition. The displayed 20.58-ft MONV1 sample is 110 minutes after that edition's forecast issue. The nearby 15.75-ft plot is Center Rutland, not Montpelier.
 - **Boundary:** graph, cover and stored PDF property clocks are not dispatch/publication/receipt logs. No operational lead time, forecast score, aid effect, or new funding label. Frozen Track A, 143 reserved outcomes and the 67-page archive are unchanged.
+
+### 2026-12-08 (Istanbul) — Original Montpelier guidance and local warning editions
+- **Authentic, captured and independently reproduced:** [12 exact partitions](research/streamflow_vintage/montpelier_text/REPORT.md) contain 121 distinct products, ten MONV1 guidance records and six versions of one local warning. Both screenshot issues match source guidance by station clock and stage anchor. The later graphic's displayed observation is two hours newer than the bulletin's embedded sample, without changing the forecast issue.
+- **Boundary:** SHEF creation, WMO header, warning validity and graphic creation are distinct clocks. Still no dispatch/receipt, warning skill, funding label or humanitarian effect. Frozen Track A, reserved FY2025 outcomes and 67-page review release unchanged.
