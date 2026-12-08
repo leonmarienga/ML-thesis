@@ -1,0 +1,35 @@
+[
+  {
+    "width": 320,
+    "cutoffs": 3,
+    "actualAdmissions": 0,
+    "archivalRows": 5,
+    "mismatches": 2,
+    "keyboard": true,
+    "requests": 0,
+    "errors": 0,
+    "noOverflow": true
+  },
+  {
+    "width": 390,
+    "cutoffs": 3,
+    "actualAdmissions": 0,
+    "archivalRows": 5,
+    "mismatches": 2,
+    "keyboard": true,
+    "requests": 0,
+    "errors": 0,
+    "noOverflow": true
+  },
+  {
+    "width": 1180,
+    "cutoffs": 3,
+    "actualAdmissions": 0,
+    "archivalRows": 5,
+    "mismatches": 2,
+    "keyboard": true,
+    "requests": 0,
+    "errors": 0,
+    "noOverflow": true
+  }
+]

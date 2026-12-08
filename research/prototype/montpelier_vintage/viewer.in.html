@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Montpelier | Evidence timing</title>
+<style>
+*{box-sizing:border-box} [hidden]{display:none!important}
+body{font:1rem/1.52 system-ui,sans-serif;color:#12272a;background:#edf4f3;margin:0} main{max-width:1050px;margin:auto;padding:clamp(1rem,4vw,3rem)}
+header{max-width:760px;margin-bottom:1.5rem} h1{font-size:clamp(1.85rem,5vw,3.2rem);margin:.25rem 0;line-height:1.06} h2{font-size:1.32rem;margin:0 0 .35rem}
+p{margin:.35rem 0 .85rem} .label{color:#075650;text-transform:uppercase;font-size:.78rem;font-weight:800;letter-spacing:.12em}
+section,.control{background:#fff;border:1px solid #b5cac8;border-radius:14px;padding:clamp(.85rem,3vw,1.3rem);margin-bottom:1rem}
+fieldset{margin:0 0 .7rem;border:0;padding:0} legend,label{font-weight:700} .modes{display:flex;flex-wrap:wrap;gap:.55rem .9rem}
+.modes label{display:inline-flex;align-items:center;gap:.35rem}
+select{display:block;max-width:100%;min-height:44px;font:inherit;padding:.35rem;border:1px solid #466865;border-radius:5px}
+:focus-visible{outline:3px solid #914411;outline-offset:3px}
+.status{background:#dcefea;border-left:5px solid #087268;padding:.72rem .85rem;font-weight:750;overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:650} .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:.7rem;margin-top:.8rem}
+article{padding:.7rem;border:1px solid #afc3c2;border-radius:9px;overflow-wrap:anywhere}
+article h3{margin:0 0 .3rem;font-size:1rem} article p{margin:.15rem 0} .diff{border-left:5px solid #a74e09}
+small{color:#354f50} footer{font-size:.88rem} a{color:#005b57}
+</style>
+</head>
+<body><main>
+<header><div class="label">Research prototype · historical case</div>
+<h1>What was available at forecast time?</h1>
+<p>Montpelier, Vermont, July 2023. Compare the values printed in three historical products with the approved USGS archive. A reading can appear on a later chart without belonging to the earlier forecast.</p>
+</header>
+<div class="control">
+<fieldset><legend>Evidence view</legend><div class="modes">
+<label><input type="radio" name="mode" value="review" checked> Archive comparison</label>
+<label><input type="radio" name="mode" value="cutoff"> Available by cutoff</label>
+</div></fieldset>
+<div id="cutoff-picker" hidden><label for="profile">Choose a cutoff</label><select id="profile"></select></div>
+</div>
+<section id="review"><h2>Compare versions</h2><p>Readings below are displayed, not used as inputs. Matching values do not prove receipt.</p><div class="cards" id="comparison"></div></section>
+<section id="cutoff" hidden><h2>Evidence eligible at the selected cutoff</h2>
+<p class="status" id="decision" role="status" aria-live="polite"></p>
+<p id="clock"></p>
+<details id="reasons"><summary>Why each candidate was withheld</summary><div class="cards" id="blocked"></div></details>
+</section>
+<footer>Historical evidence only. No prediction, dispatch, warning receipt, or study with participants is inferred.
+<p>Evidence: <a href="https://github.com/leonmarienga/ML-thesis/blob/35255a5683ca581c395472f8bd2640189176c7e5/research/streamflow_vintage/montpelier_text/REPORT.md">forecast and warning editions</a>
+ · <a href="https://github.com/leonmarienga/ML-thesis/blob/c53e4cf9d4e10460dd2d5d4c43222cf8079a5c48/research/streamflow_vintage/montpelier_fema_briefing/REPORT.md">FEMA chart</a>
+ · <a href="https://github.com/leonmarienga/ML-thesis/blob/fef3fafc1accf887e809e3a064717b6b65b471a5/research/streamflow_vintage/montpelier_stage_keys/REPORT.md">approved stage comparisons</a>.</p></footer>
+</main>
+<script id="fixture" type="application/json">@@DATA@@</script>
+<script>
+@@GATE@@
+const f = JSON.parse(document.querySelector("#fixture").textContent);
+const $ = id => document.getElementById(id);
+const text = (el, s) => {el.textContent=s; return el;};
+const reasons = {
+  wrong_context:"Different station or decision context",
+  unknown_clock:"Missing or invalid clock",
+  after_cutoff:"Sample is later than the cutoff",
+  wrong_version:"Different observation version",
+  invalid_value:"Not a finite gauge-stage value in feet",
+  no_exact_receipt:"No exact receipt for this version and decision recipient",
+  invalid_receipt_clock:"Invalid receipt time",
+  receipt_after_cutoff:"Receipt is later than the cutoff",
+  eligible:"Eligible within this fixture"
+};
+function article(id, name, summary, extra, mismatch) {
+  const node=document.createElement("article");
+  node.dataset.key=id;
+  if (mismatch) node.classList.add("diff");
+  node.append(text(document.createElement("h3"),name),text(document.createElement("p"),summary),
+              text(document.createElement("small"),extra));
+  return node;
+}
+for(const p of f.profiles) {
+  const option=text(document.createElement("option"),p.label);
+  option.value=p.key;
+  $("profile").append(option);
+}
+for(const r of f.records.filter(x=>typeof x.match==="boolean")) {
+  $("comparison").append(article(r.version,r.label,
+    `${r.value} ft printed · ${r.approved} ft approved archive`,
+    r.sample+" · "+(r.match?"Agrees at printed precision":
+      "Different versions; archive at printed precision "+r.approvedAtPrintedPrecision+" ft"),!r.match));
+}
+function render() {
+  const cutoffMode=document.querySelector("input[name=mode]:checked").value==="cutoff";
+  $("review").hidden=cutoffMode; $("cutoff").hidden=!cutoffMode; $("cutoff-picker").hidden=!cutoffMode;
+  if(!cutoffMode) return;
+  const p=f.profiles.find(x=>x.key===$("profile").value);
+  const state=decisions.feature(f.records,p);
+  $("decision").textContent=state.code==="eligible"?
+      "One eligible feature in this fixture; no prediction.":
+      "No feature admitted. No decision recommendation.";
+  $("clock").textContent="Cutoff "+p.cutoff+" · "+p.label+". A source issue date is not an exact receipt.";
+  $("blocked").replaceChildren(...state.rows.map((rr,i)=>{
+     const r=f.records[i];
+     return article(r.version,r.label,reasons[rr.code],r.sample+" · "+r.version,false);
+  }));
+}
+for(const x of document.querySelectorAll("input[name=mode],#profile")) x.addEventListener("change",render);
+render();
+</script>
+</body></html>

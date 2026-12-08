@@ -946,3 +946,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-08 (Istanbul) — Four exact USGS stage sample-version comparisons
 - **Executed and independently verified:** [four locked MONV1 clock keys](research/streamflow_vintage/montpelier_stage_keys/REPORT.md) returned one approved, unqualified observation each. Two keys agree; July 11 archive 20.65 ft differs from the FEMA chart's 20.58 ft, and 21.07 ft rounds to 21.1 rather than the local statement's 21.2 ft. The two cases use different exact UTC keys.
 - **Boundary:** current approved stage and historical displayed stage are distinct versions. No revision cause or original receipt was established; no full event series, crest, prediction score, funding record, reserved outcome or package change.
+
+### 2026-12-08 (Istanbul) — Prototype observation-vintage cutoff guard
+- **Implemented and cleanly tested:** [offline Montpelier viewer](research/prototype/montpelier_vintage/REPORT.md) preserves five published labels and four approved archive sample keys. It rejects the late FEMA overlay at forecast issue, then still withholds it as a different version at graph creation. No authentic feature passes without exact receipt evidence.
+- **Verification:** exact deterministic build from four source pins; 23 gate inputs, three feature-resolution outcomes and three cutoff choices at three Chromium widths. Separate research companion only, no deployment, authenticated receipts, participant data, skill result or sealed-package replacement.

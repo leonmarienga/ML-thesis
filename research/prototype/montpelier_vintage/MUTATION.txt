@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/d54d9e54d47e/thesis-completion/prototype/montpelier_vintage/rebuild.e6rQFl/build.py", line 16, in <module>
+    assert hashlib.sha256(raw).hexdigest()==want,f"Refuse altered {key} source"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Refuse altered stage source
