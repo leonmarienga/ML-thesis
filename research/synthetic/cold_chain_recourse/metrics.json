@@ -1,0 +1,182 @@
+[
+  {
+    "law": "uniform",
+    "info": "blind",
+    "shortageNumerator": 12,
+    "shortageDenominator": 4,
+    "fairnessNumeratorRange": [
+      30,
+      30
+    ],
+    "fairnessDenominator": 60,
+    "optimalPolicies": 2,
+    "early": [
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "law": "uniform",
+    "info": "demand",
+    "shortageNumerator": 12,
+    "shortageDenominator": 4,
+    "fairnessNumeratorRange": [
+      24,
+      36
+    ],
+    "fairnessDenominator": 60,
+    "optimalPolicies": 4,
+    "early": [
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "law": "uniform",
+    "info": "demandStock",
+    "shortageNumerator": 8,
+    "shortageDenominator": 4,
+    "fairnessNumeratorRange": [
+      36,
+      42
+    ],
+    "fairnessDenominator": 60,
+    "optimalPolicies": 4,
+    "early": [
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "law": "uniform",
+    "info": "clairvoyantEarly",
+    "shortageNumerator": 8,
+    "shortageDenominator": 4
+  },
+  {
+    "law": "aLow_bHigh",
+    "info": "blind",
+    "shortageNumerator": 6,
+    "shortageDenominator": 2,
+    "fairnessNumeratorRange": [
+      15,
+      15
+    ],
+    "fairnessDenominator": 30,
+    "optimalPolicies": 2,
+    "early": [
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "law": "aLow_bHigh",
+    "info": "demand",
+    "shortageNumerator": 6,
+    "shortageDenominator": 2,
+    "fairnessNumeratorRange": [
+      12,
+      18
+    ],
+    "fairnessDenominator": 30,
+    "optimalPolicies": 4,
+    "early": [
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "law": "aLow_bHigh",
+    "info": "demandStock",
+    "shortageNumerator": 4,
+    "shortageDenominator": 2,
+    "fairnessNumeratorRange": [
+      18,
+      21
+    ],
+    "fairnessDenominator": 30,
+    "optimalPolicies": 36,
+    "early": [
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "law": "aLow_bHigh",
+    "info": "clairvoyantEarly",
+    "shortageNumerator": 4,
+    "shortageDenominator": 2
+  },
+  {
+    "law": "aHigh_bLow",
+    "info": "blind",
+    "shortageNumerator": 6,
+    "shortageDenominator": 2,
+    "fairnessNumeratorRange": [
+      15,
+      15
+    ],
+    "fairnessDenominator": 30,
+    "optimalPolicies": 2,
+    "early": [
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "law": "aHigh_bLow",
+    "info": "demand",
+    "shortageNumerator": 6,
+    "shortageDenominator": 2,
+    "fairnessNumeratorRange": [
+      12,
+      18
+    ],
+    "fairnessDenominator": 30,
+    "optimalPolicies": 4,
+    "early": [
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "law": "aHigh_bLow",
+    "info": "demandStock",
+    "shortageNumerator": 4,
+    "shortageDenominator": 2,
+    "fairnessNumeratorRange": [
+      18,
+      21
+    ],
+    "fairnessDenominator": 30,
+    "optimalPolicies": 36,
+    "early": [
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "law": "aHigh_bLow",
+    "info": "clairvoyantEarly",
+    "shortageNumerator": 4,
+    "shortageDenominator": 2
+  }
+]

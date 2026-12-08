@@ -1014,3 +1014,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Verified at document level and arithmetically checked:** [nine USGS mapped-footprint rows](research/physical/harvey_hwm_footprint/REPORT.md) sum to 452 reported marks over 1,297 reach miles; the highest row density is 3.82 times the lowest. Nine rows describe one disaster, not nine independent events. Retain mapped-area/observation coverage masks; do not use reconstructed products to validate a model against marks it assimilated.
 - **No decision-time or funding target admitted:** post-event identification and survey, exact version availability and recipient receipt are distinct; no point values or outcome ledgers opened. Observed peaks and map-domain gaps are not contemporaneous flood duration, road access or signed obligations. Frozen Track A, FY2025 embargo and sealed supervisor-review edition unchanged.
+
+### 2026-12-08 — Cold-chain stock visibility and safe recourse
+
+- **Implemented and independently score-checked on a fictional fixture:** [exact stock-signal audit](research/synthetic/cold_chain_recourse/REPORT.md) verifies nine implementable policy/law cells and three clairvoyant bounds. Demand-only information keeps expected shortage at three units; knowing exact usable stock before dispatch lowers it to two under these assumptions. Shortage ties can hide substantial differences in minimum-zone coverage.
+- **Not recommended for field use without validation:** inventory timing, thermal loss fraction, transport limits and probabilities are design inputs, not field measurements. No outcome, benchmark, embargo or sealed package was changed.
