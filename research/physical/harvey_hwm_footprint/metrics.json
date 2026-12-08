@@ -1,0 +1,24 @@
+{
+  "admitted_decision_time_features": 0,
+  "density_marks_per_100_miles": {
+    "Big Cow Creek": 21.621622,
+    "Brazos River": 26.900585,
+    "Coastal basins aggregate": 55.128205,
+    "Cow Bayou": 82.608696,
+    "Neches River": 25.19084,
+    "Pine Island Bayou": 50.0,
+    "Sabine River": 32.824427,
+    "San Bernard River": 34.343434,
+    "San Jacinto River and tributaries": 26.30273
+  },
+  "event_count": 1,
+  "max_group": "Cow Bayou",
+  "max_over_min": "703/184",
+  "min_group": "Big Cow Creek",
+  "pooled_per_100_miles": 34.849653,
+  "report_groups": 9,
+  "table_marks": 452,
+  "table_miles": 1297,
+  "top_two_mark_share": "235/452",
+  "unweighted_group_mean_per_100_miles": 39.435615
+}
