@@ -1,0 +1,7 @@
+id	document_date	locator	url	verification
+CHJ-V2	2025-01-15	table section 2.1 page 14; failure section 2.3 page 16	https://saih.chj.es/docs/20241029-1104Informe-Episodio-C-version2.pdf	publisher PDF index, table row and narrative; direct binary not retrieved
+MIN-PROCESS	2024-11-04	pages 1–2; public update cadence, correspondence versus measurement chronology	https://www.chj.es/es-es/ciudadano/Atencionalciudadano/Documents/PDF2-20241104_NdP.%20Proceso%20de%20informaci%C3%B3n%20sobre%20medici%C3%B3n%20de%20caudales.pdf	publisher PDF text; native mail logs not included
+MIN-TIMELINE	2024-11-04	erratum edition pages 1–2; measurement labels and sensor loss	https://www.chj.es/es-es/ciudadano/Atencionalciudadano/Documents/PDF3-20241104_NdP_CHJ_Barranco_Poyo%20%282%29.pdf	publisher PDF text; impossible printed November date not resolved by this source
+SAIH-PRESENT	unknown	current station name and code	https://saih.chj.es/aforos/13873	indexed entry; recent access-verification gate; no epoch, raw historical rows or timestamps reproduced
+AEMET-STUDY	unknown	section 4.2.1 and figure 4.6: meteorological warnings; section 3 UTC applies only there	https://www.aemet.es/documentos/es/conocermas/recursos_en_linea/publicaciones_y_estudios/estudios/estudio_28_oct_4_nov_2024.pdf	publisher PDF text; original messages and exact receipt not identified
+CHJ-INDEX	unknown	information hub publishes links to both Ministry PDFs	https://www.chj.es/es-es/ciudadano/Atencionalciudadano/Paginas/Info-DANA.aspx	publisher public index

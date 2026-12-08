@@ -1,0 +1,21 @@
+{
+  "document_rows": 8,
+  "event_peak_certified": false,
+  "last_report_label": "18:55",
+  "native_decision_time_admitted": 0,
+  "preliminary_terminal_discharge_m3_per_s": "2282.90",
+  "preliminary_terminal_stage_m": "4.899",
+  "printed_noon_value_matches_but_join_allowed": false,
+  "record_role_dispositions": {
+    "noon-email": "wrong_record_role",
+    "noon-sample-label": "wrong_record_role",
+    "pm-email": "wrong_record_role",
+    "poyo-terminal": "wrong_record_role",
+    "poyo-terminal-stage": "wrong_record_role",
+    "terminal-note": "wrong_record_role",
+    "weather-red-north": "wrong_record_role",
+    "weather-red-south": "wrong_record_role"
+  },
+  "source_register_rows": 6,
+  "teaching_controls": 11
+}

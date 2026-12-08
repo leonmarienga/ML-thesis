@@ -1,0 +1,9 @@
+id	source	date_token	time_token	role	amount_token	unit	admission_limit
+poyo-terminal	CHJ-V2	29-10-24	18:55	last_recorded_preliminary_discharge	2.282,90*	m3/s	stopped_after_damage
+poyo-terminal-stage	CHJ-V2	29-10-24	18:55	last_recorded_preliminary_stage	4,899*	m	stopped_after_damage
+terminal-note	MIN-PROCESS	2024-10-29	18:55	agency_failure_summary	2.282	m3/s	no_native_record
+pm-email	MIN-PROCESS	2024-10-29	18:43	agency_reported_flow_email	1.686	m3/s	no_message_or_receipt
+noon-email	MIN-PROCESS	2024-10-29	12:09	agency_reported_flow_email	264	m3/s	no_message_or_receipt
+noon-sample-label	MIN-TIMELINE	ambiguous_printed_november	12:07	agency_reported_gauge_summary	264	m3/s	not_an_exact_join
+weather-red-south	AEMET-STUDY	2024-10-29	07:36	reported_rainfall_warning_red_observed		none	not_discharge_or_receipt
+weather-red-north	AEMET-STUDY	2024-10-29	09:41	reported_rainfall_warning_red_update		none	not_discharge_or_receipt
