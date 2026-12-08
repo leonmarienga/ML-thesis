@@ -1,0 +1,8 @@
+[WARNING] Could not convert TeX math 
+  f(x,w)=\min_{z:\,\sum_k s_k d_{kz}>0}
+  \frac{\sum_k s_k x_{kz}a_{kz}(w)}{\sum_k s_k d_{kz}}.
+  , rendering as TeX
+[WARNING] Could not convert TeX math 
+  f(x,w)=\min_{z:\,\sum_k s_k d_{kz}>0}
+  \frac{\sum_k s_k x_{kz}a_{kz}(w)}{\sum_k s_k d_{kz}}.
+  , rendering as TeX

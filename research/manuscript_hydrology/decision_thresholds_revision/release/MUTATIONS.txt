@@ -1,0 +1,2 @@
+changed_allowed_file rejected
+extra_file rejected

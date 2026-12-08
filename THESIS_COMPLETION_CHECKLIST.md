@@ -1,5 +1,8 @@
 # Thesis completion checklist
 
+**Current verified review candidate (8 December 2026):** [Evidence Thresholds Revision](research/manuscript_hydrology/decision_thresholds_revision/release/REPORT.md), a sealed 69-page supervisor-review package. Older package and gate entries below remain historical. Formal submission, independent funding validation and human-participant approvals remain separate.
+
+
 **Study:** AI-Assisted Decision-Support Framework for Disaster Relief Resource Allocation Under Uncertainty  
 **Evidence baseline:** [b0b6edb2](https://github.com/leonmarienga/ML-thesis/commit/b0b6edb229d112dd6d11896a512bf1112414e4f6) · **Inventory date:** 2026-11-28 · **Live reconciliation:** 2026-12-07 (Istanbul)
 
@@ -985,3 +988,9 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Implemented, clean-built and independently verified:** [illustrated offline reader](research/manuscript_hydrology/decision_thresholds_revision/reader/REPORT.md) renders byte-for-byte in two fresh builds. Preserves all 34 prior tables, all 11 embedded figures and 132 MathML equations. T24 has 20 verified data cells; 32 internal links resolve. Chromium offline checks at 1180, 390 and 320 px passed; five content/provenance mutations were rejected.
 - **Outstanding:** deterministic standalone review archive with clean source/reader/notebook replay, unchanged inherited demos, independent file integrity validation and separate private Library read-back. No change to the verified 67-page fallback, frozen Track A, FY2025 embargo or university submission gates.
+
+### 2026-12-08 — Sealed Evidence Thresholds Revision (69 pages)
+
+- **Supervisor-review candidate verified, not formally submitted:** [release and clean audit](research/manuscript_hydrology/decision_thresholds_revision/release/REPORT.md). Deterministic 12,695,037-byte archive, 466 checked payloads, 421 unchanged predecessor files, 182 protected demo/appendix files, 69 page PDF, editable DOCX and accessible offline reading features. Exact private storage read-back matched.
+- **Reproducibility scope:** fresh replay generated nine source versions and checked four executed notebook streams. All six demos opened offline at two widths; the reserve and service viewers passed their deeper three-width checks. No all-model retraining, production deployment or study participation asserted.
+- **Still outstanding:** independent, decision-time and signed funding evidence; broader software integration and full all-model reproducibility where source permits; institution-specific front matter and supervisor/ethics approvals. Continue scientifically justified extensions separately; do not repeatedly rebuild a passing review edition without a material change.

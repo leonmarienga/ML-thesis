@@ -1,0 +1,23 @@
+EVIDENCE THRESHOLDS REVISION
+Technical supervisor-review candidate, 8 December 2026. Not a formal submission.
+
+Start with Thesis_Evidence_Thresholds_Revision.pdf (69 A4 pages). The matching
+DOCX is editable. Open reading-copy.html for offline reading. Explicit evidence
+links open remote sources if you choose to follow them.
+
+This edition adds decision-time observation version checks, limits on historical
+accounting joins, fictional calibration under shift, fictional commodity-specific
+minimum-service guarantees, and a targeted funding experiment runtime check.
+These additions do not establish new decision-time accuracy, empirical coverage,
+human performance, or operational benefit.
+
+Extract into an empty directory. With Python, Pandoc and GNU patch, run:
+  sha256sum -c SHA256SUMS
+  python -B -I -S replay-portable.py
+The replay checks nine source versions and four archived notebook streams. It
+does not retrain models. Browser-reader instructions are in reader-build/README.txt.
+The six inherited offline demos and the two static fictional exhibit screenshots
+remain distinct from actual dispatch and participant research.
+
+Frozen Track A and the 143 reserved FY2025 outcomes remain unchanged. The
+completion checklist records the scientific and university approval gates.
