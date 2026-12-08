@@ -1044,3 +1044,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Executed and independently checked under hypothetical assumptions:** [exact coverage planning audit](research/synthetic/episode_coverage_assurance/REPORT.md) separates flawless-case minimum counts from powered coverage validation. For one 90% floor and true coverage 95%, the first 80%-power count is 179, while some larger counts below 203 still fall short. Six fixed designs and 543 checks.
 - **No model or cohort promoted:** episode dependence, authentic ascertainment, locked interval width/abstention criteria and truly independent signed observations remain necessary. No FY2025, frozen benchmark or sealed-package changes.
+
+### 2026-12-08 — Maria mission estimate and amendment-state reconciliation
+
+- **Verified documentary chronology, with exact arithmetic replay:** [GAO-19-281 Coast Guard task](research/funding_rl/maria_uscg_vintage/REPORT.md) contains seven issue/amendment entries, three cost-estimate levels and both direction changes in projected period. The two cost increases reconcile; adding the displayed levels is invalid.
+- **No label or decision-time feature admitted:** signed transactions, original-version receipts, declaration-wide scope and net actual obligations remain unavailable. GAO electricity restoration concerns a different task and agency. No change to benchmark, holdout or review edition.

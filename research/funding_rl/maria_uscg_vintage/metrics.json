@@ -1,0 +1,24 @@
+{
+  "printed_rows": 7,
+  "shown_cost_levels": 3,
+  "shown_periods": 6,
+  "level_sum_wrong_usd": 82200000,
+  "latest_shown_estimate_usd": 35000000,
+  "increase_across_shown_estimates_usd": 15000000,
+  "ambiguity_days_before_preceding_shown_projected_end": [
+    10,
+    80,
+    18,
+    29,
+    8
+  ],
+  "delta_projected_end_days": [
+    152,
+    -12,
+    30,
+    30,
+    30
+  ],
+  "admitted_signed_deltas": 0,
+  "admitted_decision_time_rows": 0
+}
