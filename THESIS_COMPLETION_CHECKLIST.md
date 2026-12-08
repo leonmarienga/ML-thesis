@@ -1049,3 +1049,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Verified documentary chronology, with exact arithmetic replay:** [GAO-19-281 Coast Guard task](research/funding_rl/maria_uscg_vintage/REPORT.md) contains seven issue/amendment entries, three cost-estimate levels and both direction changes in projected period. The two cost increases reconcile; adding the displayed levels is invalid.
 - **No label or decision-time feature admitted:** signed transactions, original-version receipts, declaration-wide scope and net actual obligations remain unavailable. GAO electricity restoration concerns a different task and agency. No change to benchmark, holdout or review edition.
+
+### 2026-12-08 — Post-seal supervisor-review evidence synthesis
+
+- **Written and source-verified:** [standalone chapter-ready supplement](research/manuscript_hydrology/postseal_synthesis/REVIEW_SUPPLEMENT.md) integrates the recent authentic, synthetic, coverage, human-comparison and prototype evidence into methodology, results, discussion and conclusions. Nine exact report links, one eight-row table and five headings were checked against their sources and the Markdown parse; standalone HTML rendered.
+- **Distinct from the sealed package:** approved 69-page supervisor-review archive unchanged. Combined edition, typography, reproducibility release and formal submission gates not claimed complete. Frozen Track A and FY2025 embargo preserved.
