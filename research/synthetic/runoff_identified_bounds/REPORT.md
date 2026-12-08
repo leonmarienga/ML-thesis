@@ -1,0 +1,18 @@
+# Partial identification of cumulative future runoff
+
+This follow-up to [early-flow point updates](https://github.com/leonmarienga/ML-thesis/blob/c19c56375105c6e6651ab29bb73968337d570ddc/research/synthetic/early_flow_update/REPORT.md) asks whether uncertain total forcing and two early readings support useful bounds, rather than estimating a unique fast-path fraction. It uses fictional impulses, not field observations. The forcing interval is deliberately centered on the generated true volume, an idealized information assumption. All three methods share the same cutoff (after bin 1) and estimate the same total for bins 2–5; the simpler methods intentionally ignore one or both readings.
+
+With initial masses x and y, the total and sensor bounds define linear inequalities. Minimizing and maximizing the future volume over the resulting polygon gives model-conditional extrema. For two readings with zero error and fixed unequal rates, the observation matrix has determinant k_fast × k_slow × (k_fast − k_slow); with measurement error the solution is a set, not a point. An empty set means the supplied constraints are incompatible, not that future flow is zero. A nonempty set does not establish that the assumptions were correct.
+
+| Designed world | Forcing only: covered | One reading: covered | Two readings: covered | Two readings: empty | Mean width on identical feasible rows (forcing / one / two) |
+|---|---:|---:|---:|---:|---|
+| Nominal | 36/36 | 36/36 | 36/36 | 0 | 15.340 / 8.276 / 6.264 (n=36) |
+| Bounded sensor error | 36/36 | 36/36 | 36/36 | 0 | 15.340 / 8.310 / 4.654 (n=36) |
+| Upward sensor drift | 36/36 | 30/36 | 0/36 | 6 | 17.093 / 9.077 / 2.785 (n=30) |
+| Shifted release rates | 30/36 | 21/36 | 0/36 | 27 | 13.513 / 3.672 / 0.571 (n=9) |
+
+In the two misspecified worlds, coverage is zero even among nonempty two-reading intervals (0/30 for drift, 0/9 for shift). At the prespecified fictional 18-unit threshold, adding both readings increases nominal conclusive decisions from 12 to 28 out of 36. Under drift it returns 24 conclusive decisions, one incorrect, despite no interval containing the true total. Under rate shift it returns eight conclusive decisions, none incorrect at this threshold despite zero numeric coverage. The distinction matters: a threshold can agree by accident even when interval estimates are wrong. The different matched subsets are why widths should not be compared across rows as though cases were the same.
+
+**Disposition:** preserve this as a failure-mode test, not a promoted interval estimator. An operational design would need independently justified forcing bounds, instrument error or drift limits, and a credible family of release rates. If the true errors or rates fall outside those bounds, even consistent early observations can yield confidently wrong intervals. Future uncertainty work can profile across separately justified rate and drift ranges; enlarging a range after observing these outcomes does not validate it on independent events. There are 36 matched factorial cells per world, not 144 independent episodes. No funding label, human outcome or field performance is inferred.
+
+**Reproduction:** protocol SHA-256 fixed before execution: `10c401b1c95af13e4b9e35a4ee4eab4b15a6568b4ffe8991b5b44de5a93271e3`. With SciPy 1.17.0, run `OPENBLAS_NUM_THREADS=1 python -B audit.py | cmp - metrics.json`. Exact rational vertex enumeration and independent HiGHS optimization agreed on 864 minimization/maximization checks (including infeasibility). Two complete runs matched byte-for-byte. The machine-readable ledger retains exact rational inputs and intervals. The frozen historical benchmark, reserved FY2025 outcomes and sealed review edition are unchanged.

@@ -1059,3 +1059,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Executed and checked against independent storage recurrence:** [fictional impulse-routing sensitivity](research/synthetic/early_flow_update/REPORT.md) compares fixed, direct and half-step updates. 216 matched factor cells per domain and 20,736 bin checks. Half-step improves future-bin MAE in all four worlds; direct loses when forcing volume is underestimated. Half-step worsens cumulative-volume MAE under kernel and forcing shift.
 - **Retain for further scoped investigation only:** known forcing and a trustworthy early measurement are unverified in historical disasters. No field promotion, funding evidence, frozen changes or FY2025 reads.
+
+### 2026-12-09 — Partial identification of future runoff
+- **Executed and verified in two implementations:** [synthetic future-volume bounds](research/synthetic/runoff_identified_bounds/REPORT.md) compare forcing only, one reading and two readings at one cutoff. Exact polygon optimization and HiGHS agreed in 864 extrema or infeasibility checks. The second reading narrowed the nominal interval while retaining all 36 generated totals.
+- **Retain as a failure-mode test, no field promotion:** nonempty two-reading intervals covered no true totals under prescribed drift or release-rate shift. Use separately defensible forcing, drift and rate ranges before historical scoring; empty sets require abstention. No benchmark, embargo or sealed-package changes.
