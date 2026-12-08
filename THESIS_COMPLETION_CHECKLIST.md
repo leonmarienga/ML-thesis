@@ -1054,3 +1054,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Written and source-verified:** [standalone chapter-ready supplement](research/manuscript_hydrology/postseal_synthesis/REVIEW_SUPPLEMENT.md) integrates the recent authentic, synthetic, coverage, human-comparison and prototype evidence into methodology, results, discussion and conclusions. Nine exact report links, one eight-row table and five headings were checked against their sources and the Markdown parse; standalone HTML rendered.
 - **Distinct from the sealed package:** approved 69-page supervisor-review archive unchanged. Combined edition, typography, reproducibility release and formal submission gates not claimed complete. Frozen Track A and FY2025 embargo preserved.
+
+### 2026-12-08 — Early-flow physics update and forcing uncertainty
+
+- **Executed and checked against independent storage recurrence:** [fictional impulse-routing sensitivity](research/synthetic/early_flow_update/REPORT.md) compares fixed, direct and half-step updates. 216 matched factor cells per domain and 20,736 bin checks. Half-step improves future-bin MAE in all four worlds; direct loses when forcing volume is underestimated. Half-step worsens cumulative-volume MAE under kernel and forcing shift.
+- **Retain for further scoped investigation only:** known forcing and a trustworthy early measurement are unverified in historical disasters. No field promotion, funding evidence, frozen changes or FY2025 reads.

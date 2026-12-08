@@ -1,0 +1,89 @@
+{
+  "scores": {
+    "nominal": {
+      "prior_half": {
+        "episodes": 216,
+        "bin_mae": 0.922631,
+        "future_volume_mae": 2.168711,
+        "future_volume_bias": -0.0
+      },
+      "direct": {
+        "episodes": 216,
+        "bin_mae": 0.196828,
+        "future_volume_mae": 0.462658,
+        "future_volume_bias": 0.0
+      },
+      "shrink_half": {
+        "episodes": 216,
+        "bin_mae": 0.485919,
+        "future_volume_mae": 1.142188,
+        "future_volume_bias": 0.0
+      }
+    },
+    "biased_sensor": {
+      "prior_half": {
+        "episodes": 216,
+        "bin_mae": 0.922631,
+        "future_volume_mae": 2.168711,
+        "future_volume_bias": -0.0
+      },
+      "direct": {
+        "episodes": 216,
+        "bin_mae": 0.793463,
+        "future_volume_mae": 1.865092,
+        "future_volume_bias": -1.865092
+      },
+      "shrink_half": {
+        "episodes": 216,
+        "bin_mae": 0.679672,
+        "future_volume_mae": 1.597617,
+        "future_volume_bias": -0.932546
+      }
+    },
+    "kernel_shift": {
+      "prior_half": {
+        "episodes": 216,
+        "bin_mae": 0.950827,
+        "future_volume_mae": 1.643194,
+        "future_volume_bias": -0.11427
+      },
+      "direct": {
+        "episodes": 216,
+        "bin_mae": 0.817949,
+        "future_volume_mae": 3.516302,
+        "future_volume_bias": 1.844799
+      },
+      "shrink_half": {
+        "episodes": 216,
+        "bin_mae": 0.686772,
+        "future_volume_mae": 2.513737,
+        "future_volume_bias": 0.865265
+      }
+    },
+    "assumed_volume_low": {
+      "prior_half": {
+        "episodes": 216,
+        "bin_mae": 1.526252,
+        "future_volume_mae": 6.4196,
+        "future_volume_bias": -6.4196
+      },
+      "direct": {
+        "episodes": 216,
+        "bin_mae": 1.538382,
+        "future_volume_mae": 7.691911,
+        "future_volume_bias": -7.691911
+      },
+      "shrink_half": {
+        "episodes": 216,
+        "bin_mae": 1.467706,
+        "future_volume_mae": 7.055755,
+        "future_volume_bias": -7.055755
+      }
+    }
+  },
+  "independent_curve_cells": 20736,
+  "passes_all_domain_gate": {
+    "direct": false,
+    "shrink_half": true
+  }
+}
