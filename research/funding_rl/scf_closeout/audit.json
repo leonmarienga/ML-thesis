@@ -1,0 +1,19 @@
+{
+  "admitted_label_rows": 0,
+  "fictional_counterexamples": [
+    {
+      "assignments": 20,
+      "closed_assignments": 17,
+      "initial_total": 200,
+      "signed_delta": 0
+    },
+    {
+      "assignments": 20,
+      "closed_assignments": 17,
+      "initial_total": 200,
+      "signed_delta": -85
+    }
+  ],
+  "rounded_inactive_to_total_ratio": "14/109",
+  "source_rows": 9
+}

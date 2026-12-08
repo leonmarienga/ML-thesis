@@ -1,0 +1,10 @@
+id	value	unit	kind	scope	as_of	pdf_page	precision
+scf_total	109000000	USD	reported_obligation	2017 SCF deployment	2018-10	10	rounded
+scf_inactive	14000000	USD	open_inactive_obligation	2017 SCF deployment	2018-10	10	approximate
+review_trigger	180	day	policy_inactivity_threshold	SCF mission assignment	2017 policy cited by OIG	10	as stated
+elapsed	240	day	reported_postdeployment_elapsed	2017 SCF deployment	2018-10	10	as stated
+fema_closed	85	percent	management_reported_assignment_count_share	Harvey Irma Maria SCF response	2020-04-07 memo; status cutoff unstated	19	as stated
+fema_pending	15	percent	management_remainder_count_share	Harvey Irma Maria SCF response	2020-04-07 memo; status cutoff unstated	19	as stated
+volunteers	4063	person	deployment_count	2017 SCF activation	2017 activation	5	as stated
+tier3	2740	person	deployment_count_tier3	2017 SCF activation	2017 activation	5	as stated
+tier4	1323	person	deployment_count_tier4	2017 SCF activation	2017 activation	5	as stated

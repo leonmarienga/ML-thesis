@@ -1063,3 +1063,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Partial identification of future runoff
 - **Executed and verified in two implementations:** [synthetic future-volume bounds](research/synthetic/runoff_identified_bounds/REPORT.md) compare forcing only, one reading and two readings at one cutoff. Exact polygon optimization and HiGHS agreed in 864 extrema or infeasibility checks. The second reading narrowed the nominal interval while retaining all 36 generated totals.
 - **Retain as a failure-mode test, no field promotion:** nonempty two-reading intervals covered no true totals under prescribed drift or release-rate shift. Use separately defensible forcing, drift and rate ranges before historical scoring; empty sets require abstention. No benchmark, embargo or sealed-package changes.
+
+### 2026-12-09 — SCF workforce closeout evidence (2017 hurricane season)
+- **Source verified; arithmetic replayed:** [DHS OIG closeout audit](research/funding_rl/scf_closeout/REPORT.md) preserves nine public claims. Approximately $14M in inactive open obligations was not a signed reduction. A later 85% count of closed assignments has a different clock and described scope; it does not identify released dollars.
+- **Zero new labels or qualifying episodes:** no signed declaration-linked ledger or complete coverage in the public report. Frozen Track A, FY2025 reservation and review package unchanged.
