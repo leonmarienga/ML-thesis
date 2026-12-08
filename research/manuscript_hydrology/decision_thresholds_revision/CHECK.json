@@ -1,0 +1,19 @@
+{
+  "base_blocks_preserved_or_explicit_metadata_updated": 530,
+  "chapters": 6,
+  "exact_reversible_zero_fuzz_patch": true,
+  "figures": 11,
+  "pandoc_math_nodes": 26,
+  "parent_sha256": "86fc4c8779623fa198d3afd4e2e949a283997afd8dce25d45c8ba9403a87f56d",
+  "pinned_source_receipts": 7,
+  "revision_sha256": "be1f7617d4cf446fe687b1a1efd3f76fee91768ea1aa8b5386e570e38dafc910",
+  "structure_delta": {
+    "added_Header": 3,
+    "added_Para": 14,
+    "added_Table": 1,
+    "cover_revision": 1,
+    "table_inventory_new_item": 1
+  },
+  "table_t24_cells_checked": 20,
+  "total_tables": 35
+}
