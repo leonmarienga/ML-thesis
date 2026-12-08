@@ -1,0 +1,24 @@
+{
+  "rows": 11,
+  "unique_display_keys": 9,
+  "header_issue_utc": "2017-08-28T23:41:00+00:00",
+  "mean_rain_inches_raw": "24.127",
+  "mean_rain_inches_deduplicated": "23.061",
+  "checks": {
+    "2017-08-28T12:00:00+00:00": {
+      "event_clock_only": 8,
+      "summary_clock_gate": 0,
+      "matched_receipt_gate": 0
+    },
+    "2017-08-28T18:00:00+00:00": {
+      "event_clock_only": 9,
+      "summary_clock_gate": 0,
+      "matched_receipt_gate": 0
+    },
+    "2017-08-29T00:00:00+00:00": {
+      "event_clock_only": 9,
+      "summary_clock_gate": 9,
+      "matched_receipt_gate": 0
+    }
+  }
+}

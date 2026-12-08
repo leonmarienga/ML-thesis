@@ -1,0 +1,12 @@
+ordinal,event_local,place,county,lat,lon,kind,quantity_inches,window_label,source_type
+1,2017-08-28 09:36,6 SW Bastrop,Bastrop,30.05,-97.38,rainfall,18.85,72h,CoCoRaHS
+2,2017-08-28 07:00,5 E Giddings,Lee,30.18,-96.85,rainfall,20.97,storm-total,cooperative observer
+3,2017-08-28 07:00,9 E Smithville,Fayette,30.01,-97.01,rainfall,29.09,since Friday 07:00,CoCoRaHS
+4,2017-08-28 07:00,5 NNW Smithville,Bastrop,30.08,-97.18,rainfall,21.05,72h,CoCoRaHS
+5,2017-08-28 07:00,9 E Smithville,Fayette,30.01,-97.01,rainfall,29.09,since Friday 07:00,CoCoRaHS
+6,2017-08-28 07:00,3 SW La Grange,Fayette,29.88,-96.92,rainfall,22.81,72h,CoCoRaHS
+7,2017-08-28 07:00,3 NE Cistern,Fayette,29.85,-97.18,rainfall,26.62,since Friday 07:00,CoCoRaHS
+8,2017-08-28 07:00,3 NE Cistern,Fayette,29.85,-97.18,rainfall,26.62,since Friday 07:00,CoCoRaHS
+9,2017-08-28 06:00,1 WSW Fayetteville,Fayette,29.90,-96.69,rainfall,22.04,printed clock conflict,CoCoRaHS
+10,2017-08-28 00:02,5 E Waelder,Gonzales,29.69,-97.21,flash-flood report,,not applicable,county official
+11,2017-08-27 12:18,La Grange,Fayette,29.91,-96.88,flash-flood report,,not applicable,highway department

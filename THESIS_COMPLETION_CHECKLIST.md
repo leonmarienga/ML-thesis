@@ -1029,3 +1029,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Implemented, tested and reproduced:** [fixture-only viewer](research/prototype/bound_export/REPORT.md) renders the export gate’s typed decision for five cards. Three mutated registries refused. Ten desktop/mobile keyboard interactions passed with no external requests or horizontal overflow. A withheld row has no selected evidence IDs.
 - **Outstanding:** independently authenticate a real immutable evidence registry before wiring production inputs. This separate demo does not modify the sealed review archive, frozen Track A or FY2025 escrow.
+
+### 2026-12-08 — Harvey local storm report release-time boundary
+
+- **Verified at document level and replayed:** [Austin/San Antonio preliminary summary audit](research/physical/harvey_lsr_clock/REPORT.md) preserves 11 displayed rows and nine distinct keys. An event-time gate falsely admits eight and nine rows of this summary at the two pre-header cutoffs; after its issue the nine rows still lack exact endpoint receipts.
+- **Not an independent disaster or feature promotion:** one event, mixed accumulation windows, two display duplicate groups, and no earlier matched versions. Do not treat road reports as physical observations, ignore an accumulation clock conflict, or enter the rows as funding/need evidence. No protected or sealed artifacts changed.
