@@ -950,3 +950,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-08 (Istanbul) — Prototype observation-vintage cutoff guard
 - **Implemented and cleanly tested:** [offline Montpelier viewer](research/prototype/montpelier_vintage/REPORT.md) preserves five published labels and four approved archive sample keys. It rejects the late FEMA overlay at forecast issue, then still withholds it as a different version at graph creation. No authentic feature passes without exact receipt evidence.
 - **Verification:** exact deterministic build from four source pins; 23 gate inputs, three feature-resolution outcomes and three cutoff choices at three Chromium widths. Separate research companion only, no deployment, authenticated receipts, participant data, skill result or sealed-package replacement.
+
+### 2026-12-08 (Istanbul) — Non-substitutable commodities under aggregate demand reporting
+- **Executed and independently verified:** [hidden commodity-mix experiment](research/synthetic/bundle_mix_bounds/REPORT.md) exactly checks 47,253 policy/world scores. With identical regional supply and demand, nominal four-per-zone shipments guarantee only 8/12 useful units and 2/4 minimum zone service. One exact local breakdown raises both guarantees at an extreme but not at interior readings; some total-optimal ties protect the worst zone less.
+- **Boundary:** integer stylization with explicit stock, cap and no substitution, not inferred demand or observed aid effect. No predictive gain, policy promotion, FY2025 access or supervisor-package change.
