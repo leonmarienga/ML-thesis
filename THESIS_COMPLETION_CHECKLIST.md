@@ -1093,3 +1093,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Paired synthetic peak error under severity-linked gauge failure
 - **Executed and independently replayed:** [paired censored-peak study](research/synthetic/paired_censored_peaks/REPORT.md) checks 1,008 rows across 84 scenario variants from 12 synthetic cohorts. Complete-case rankings reversed for 4/12 severity-linked variants at each matched reading condition. Shared-target bounds stayed finite without upper peak caps; valid late lower readings resolved 4/12 comparisons, versus 0/12 without readings.
 - **Synthetic sensitivity, no model promotion:** the bounds are finite-cohort identification, not confidence intervals, population outage rates or authentic peak validation. Historical Track A, sealed review edition and all 143 FY2025 reservations remain unchanged.
+
+
+### 2026-12-09 — Sandy retroactive DLA instrument replacement
+- **Three DHS OIG reports triangulated; chronology and costs replayed:** [DR-4085 DLA vintage audit](research/funding_rl/sandy_dla_vintage/REPORT.md) identifies two exact instrument IDs and a retrospective replacement. Using the start of performance as the replacement date falsely admits it at 21 calendar cutoffs. The $20M/$10M scopes, $6.37M cost issue, state-signature subset and $459M statewide obligation snapshot are separate.
+- **No signed declaration label admitted:** amounts and posting dates for the actual reductions, full roster, and public/recipient clocks remain unresolved. Fixed 20× candidate, frozen Track A, the review package and the FY2025 embargo remain unchanged.

@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "fuel": "https://www.oig.dhs.gov/sites/default/files/assets/GrantReports/2016/OIG-16-04-D-Nov15.pdf",
+    "signature": "https://www.govinfo.gov/content/pkg/GOVPUB-HS-PURL-gpo46135/pdf/GOVPUB-HS-PURL-gpo46135.pdf",
+    "aggregate": "https://www.govinfo.gov/content/pkg/GOVPUB-HS-PURL-gpo50171/pdf/GOVPUB-HS-PURL-gpo50171.pdf"
+  },
+  "records": {
+    "original": {"id":"4085DR-NY-DOD-10","action_date":"2012-11-01","instrument_notional_usd":20000000,"state_cost_share_pct":25,"fema_expenditure_usd":0,"source":"fuel","pdf_pages":[7,13]},
+    "replacement":{"id":"4085DR-NY-DOD-31","supersedes":"4085DR-NY-DOD-10","action_date":"2012-11-23","performance_start":"2012-11-02","performance_end":"2012-11-14","instrument_notional_usd":10000000,"state_cost_share_pct":0,"source":"fuel","pdf_pages":[8,13]},
+    "reimbursement":{"id":"4085DR-NY-DOD-31","audit_total_usd":6370809,"questioned_ineligible_usd":1811840,"questioned_unsupported_usd":4558969,"source":"fuel","pdf_pages":[8,19]},
+    "closeout":{"ids":["4085DR-NY-DOD-10","4085DR-NY-DOD-31"],"status":"auditor_reports_remaining_funds_deobligated_before_fieldwork_ended","amount_usd":null,"posting_date":null,"source":"fuel","pdf_pages":[14]},
+    "late_state_approvals":{"id_list_public_in_report":false,"assignments":12,"approx_instrument_value_usd":47000000,"approx_state_share_usd":11700000,"state_signature_date_reported":"2013-01-15","source":"signature","pdf_pages":[5,6]},
+    "ny_dfa_values":{"assignments":34,"source_signature_value_usd":305600000,"source_aggregate_value_usd":306000000,"source_signature_pdf_page":5,"source_aggregate_pdf_page":7},
+    "ny_ma_snapshot":{"as_of":"2013-04-02","approx_obligated_usd":459000000,"agencies":39,"source":"aggregate","pdf_pages":[3,7],"signed_task_rows":null},
+    "multistate_issued":{"geography":["NY","NJ"],"approx_issued_value_usd":657700000,"min_exclusive_count":200,"source":"signature","pdf_pages":[5]}
+  }
+}

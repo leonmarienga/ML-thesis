@@ -1,0 +1,12 @@
+{
+  "replacement_action_days_after_original_issue": 22,
+  "replacement_action_days_after_performance_start": 21,
+  "replacement_action_days_after_performance_end": 9,
+  "replacement_performance_dates_inclusive": 13,
+  "misdated_replacement_if_performance_used_as_action_days": 21,
+  "nominal_scope_difference_usd_not_ledger_transaction": -10000000,
+  "questioned_cost_sum_usd_not_ledger_transaction": 6370809,
+  "dfa_rounding_compatible_not_roster_proof": true,
+  "state_signature_subset_linked_to_dla_ids": false,
+  "eligible_signed_declaration_labels": 0
+}
