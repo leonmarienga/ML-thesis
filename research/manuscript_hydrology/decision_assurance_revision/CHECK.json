@@ -1,0 +1,15 @@
+{
+  "changed_prior_types": [
+    "Para",
+    "BulletList"
+  ],
+  "images": 11,
+  "math_nodes": 26,
+  "new_blocks": 559,
+  "new_headings": 3,
+  "old_blocks": 548,
+  "prior_blocks_exact": 546,
+  "six_chapters": true,
+  "tables_after": 36,
+  "tables_before": 35
+}

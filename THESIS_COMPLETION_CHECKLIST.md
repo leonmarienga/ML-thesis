@@ -1067,3 +1067,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — SCF workforce closeout evidence (2017 hurricane season)
 - **Source verified; arithmetic replayed:** [DHS OIG closeout audit](research/funding_rl/scf_closeout/REPORT.md) preserves nine public claims. Approximately $14M in inactive open obligations was not a signed reduction. A later 85% count of closed assignments has a different clock and described scope; it does not identify released dollars.
 - **Zero new labels or qualifying episodes:** no signed declaration-linked ledger or complete coverage in the public report. Frozen Track A, FY2025 reservation and review package unchanged.
+
+### 2026-12-09 — Decision Assurance integrated six-chapter source
+- **Integrated and independently rebuilt:** [new six-chapter source revision](research/manuscript_hydrology/decision_assurance_revision/REPORT.md) adds three subsections, an eight-row results table and conclusions backed by nine pinned reports. Exact sealed parent rebuilt across nine checked patches. Source replays matched byte-for-byte; 546 prior blocks remain exact and all 11 images / 26 Markdown math nodes remain.
+- **Not a new handoff:** Word/PDF and reader verification remain open for this successor. The delivered 69-page review artifact, frozen benchmark and all 143 FY2025 reservations are unchanged.

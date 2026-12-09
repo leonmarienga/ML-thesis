@@ -1,0 +1,10 @@
+commit	path	title
+049f596c9b20b31f5b1b31b5338e3338c564946d	research/physical/harvey_lsr_clock/REPORT.md	# Hurricane Harvey: the event clock is not the report clock
+d1c542ac56812f387a20eb21459b4544dfd35c63	research/physical/harvey_hwm_footprint/REPORT.md	# Hurricane Harvey: survey coverage is not a decision-time predictor
+5c0106edaa1c5b46b324fd4fc9715b2a5f68329e	research/funding_rl/maria_uscg_vintage/REPORT.md	# Hurricane Maria: a Mission Assignment estimate is not a signed obligation
+ee918f6dd5106d6ca4def97308dad70af53e9dee	research/funding_rl/scf_closeout/REPORT.md	# Hurricane-season workforce assignments: a count of closeouts is not a signed dollar change
+feaef084e416d1a8e99da15304bfbc3afc00723a	research/synthetic/runoff_identified_bounds/REPORT.md	# Partial identification of cumulative future runoff
+9185ccdb1426bb3042492d3cb74ed42b5ce9ee54	research/synthetic/episode_coverage_assurance/REPORT.md	# Episode-level interval coverage assurance
+6552471b22a5649384e0bce178ba67c11bec399e	research/synthetic/cold_chain_recourse/REPORT.md	# Cold-chain reserve and information timing
+109715fb4e4e4905472b1546d405ed131df0088c	research/followup_20261128/rq5_advice_quality/REPORT.md	# RQ5 secondary diagnostic: uptake is not decision quality
+2662c40d854f3e9dfbf4646459e9833978c3719e	research/prototype/bound_export/REPORT.md	# Fixture-only export reviewer
