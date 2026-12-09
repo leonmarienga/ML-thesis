@@ -1,0 +1,7 @@
+### 5.18 What the comparator must keep fixed
+
+The wildfire example shows why a validation report should pair footprint overlap with area error and change-specific diagnostics. High intersection-over-union need not translate into useful prediction of newly mapped areas. Conversely, the bulletin date error does not become a geometry error merely because both sources describe one fire. A credible follow-up needs disjoint episodes, acquisition windows defined before scoring, and a separate receipt check before making decision-time claims.
+
+In allocation, optimizing the expected service level leaves a genuine choice when several assignments tie. The expiry-margin tie-break provides one controlled example of why to preserve both the objective and the selected plan. Displaying only aggregate receipts hides which zones are vulnerable; field assessment must identify geographic outcomes, realistic handling and delay costs.
+
+For the human comparison, an unaided final submitted after earlier advice exposure belongs to an exposed trajectory even if advice was unavailable on that particular screen. An equal second-look interval, blocked parallel randomization and common scoring are the preferred comparison conditions. A crossover's first period can address an unexposed first-task contrast, while later periods need a separate stated interpretation. Real participants, recruitment, data retention and any deployment remain subject to institutional approval.

@@ -1128,3 +1128,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — RQ5 fictional advice carryover design check
 - **Prelocked, executed and independently verified:** [carryover design rehearsal](research/followup_20261128/rq5_carryover_design/REPORT.md) scores 32 fictional potential-outcome rows over all 1,296 balanced assignments in five carryover worlds. The direct contrast is +10.16 percentage points by construction; the balanced crossover averages +2.28 under adopter carryover and +15.76 under deliberately adverse carryover.
 - **Study boundary:** retain an unexposed, randomized parallel human-only second-look arm or restrict clean crossover evidence to period one. The versioned AI-only policy is a descriptive comparator. No participants, ethics approval, causal human result, field deployment, Track A change, or FY2025 access.
+
+
+### 2026-12-09 — Joint Baseline manuscript source and preview
+- **Integrated and structurally verified:** [Joint Baseline source revision](research/manuscript_hydrology/joint_baseline_revision/REPORT.md) connects four pinned checks across wildfire evidence, lot-routing, and RQ5 study design in subsections 3.25, 4.25/Table T27, 5.18 and the Chapter 6 conclusion. All six chapters, eleven figures and 569 unchanged parent blocks were verified. A reproducible offline HTML preview embeds all figure assets.
+- **Readiness:** separately versioned source and preview only, no new Word/PDF or ZIP. The current sealed 70-page supervisor-review candidate, Track A, the 143 reserved FY2025 outcomes, and institutional approvals remain unchanged.
