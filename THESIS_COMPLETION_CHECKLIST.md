@@ -1098,3 +1098,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Sandy retroactive DLA instrument replacement
 - **Three DHS OIG reports triangulated; chronology and costs replayed:** [DR-4085 DLA vintage audit](research/funding_rl/sandy_dla_vintage/REPORT.md) identifies two exact instrument IDs and a retrospective replacement. Using the start of performance as the replacement date falsely admits it at 21 calendar cutoffs. The $20M/$10M scopes, $6.37M cost issue, state-signature subset and $459M statewide obligation snapshot are separate.
 - **No signed declaration label admitted:** amounts and posting dates for the actual reductions, full roster, and public/recipient clocks remain unresolved. Fixed 20× candidate, frozen Track A, the review package and the FY2025 embargo remain unchanged.
+
+
+### 2026-12-09 — Usable shelf life and lot-routing tie sensitivity
+- **Implemented and independently enumerated, fictional:** [shelf-life routing study](research/synthetic/shelf_life_routing/REPORT.md) checks 64 cases and 3,424 candidate assignments. Near-first assignment of shorter-dated units tied both risk optimizers in the planning conditions and accepted 152 vs 138 units under longer delays; both shipped 240. Optimizer tie-breaking lost in 10/64 stress cells.
+- **Mechanism and limit:** all lots can serve the near zone, so nested route eligibility gives the simple rule structural dominance here. The modeled minimum still fell under unexpected delays. This does not establish field effectiveness or promote a policy; frozen Track A, FY2025 and the sealed review edition are unchanged.

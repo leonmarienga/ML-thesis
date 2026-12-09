@@ -1,0 +1,55 @@
+{
+  "cells": 64,
+  "plans": 3424,
+  "checks": 320,
+  "near_first_dominance_checks": 10272,
+  "expected_vs_robust_tradeoff": 0,
+  "expected_strict_stress_losses": 10,
+  "sums": {
+    "expiry_far_first": {
+      "ship": 240,
+      "nominal": 180,
+      "expected4": 612,
+      "worst_zone": 14,
+      "stress": 112,
+      "stress_worst_zone": 0,
+      "worst_lt_planned": 12
+    },
+    "expiry_near_first": {
+      "ship": 240,
+      "nominal": 240,
+      "expected4": 928,
+      "worst_zone": 96,
+      "stress": 152,
+      "stress_worst_zone": 24,
+      "worst_lt_planned": 54
+    },
+    "nominal": {
+      "ship": 240,
+      "nominal": 240,
+      "expected4": 820,
+      "worst_zone": 54,
+      "stress": 116,
+      "stress_worst_zone": 0,
+      "worst_lt_planned": 42
+    },
+    "expected": {
+      "ship": 240,
+      "nominal": 240,
+      "expected4": 928,
+      "worst_zone": 96,
+      "stress": 138,
+      "stress_worst_zone": 12,
+      "worst_lt_planned": 56
+    },
+    "worst_zone": {
+      "ship": 240,
+      "nominal": 240,
+      "expected4": 928,
+      "worst_zone": 96,
+      "stress": 138,
+      "stress_worst_zone": 12,
+      "worst_lt_planned": 56
+    }
+  }
+}
