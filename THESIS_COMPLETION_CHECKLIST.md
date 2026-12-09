@@ -1169,3 +1169,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Evidence Admissibility editable manuscript and 75-page proof
 - **Rendered, independently checked, and visually reviewed:** [Evidence Admissibility Word/PDF proof](research/manuscript_hydrology/evidence_admissibility_revision/formatted/REPORT.md) verifies all 75 pages from two clean profiles, native T28 on page 40, 39 editable tables, 11 unchanged figures, 144 native formulas and 32 internal navigation targets.
 - **Not a new sealed release or formal submission:** retain the earlier sealed 73-page review package while the new edition is prepared with supporting evidence and an updated reproduction route. No FY2025 access or Track A change.
+
+### 2026-12-09 — Executed Table T28 reproducibility notebook
+- **Implemented and clean-executed:** [T28 notebook and replay](research/manuscript_hydrology/evidence_admissibility_revision/notebook/REPORT.md) pin six inputs, independently recompute 216 fictional errors and nine scores, and verify Dadia and Irma archive scope. Two fresh kernel runs and an independent standard-library invocation matched; altered inputs were refused.
+- **Scope and next gate:** archived extracts and fictional checks only; no live acquisition, retraining, field-valid model, or FY2025 outcome access. Integrate the verified 75-page proof and notebook into a separately tested release.
