@@ -1,0 +1,11 @@
+### 4.26 Evidence-admissibility comparisons for wildfire and hurricane records
+
+Table T28 juxtaposes one authentic wildfire provenance audit, one synthetic comparison and one authentic fiscal audit. They answer different questions and are not combined into a model performance score.
+
+| Evidence | Result | Boundary |
+|---|---|---|
+| Dadia 2022 satellite delineation ([exact audit](https://github.com/leonmarienga/ML-thesis/blob/46155adcecc685b0e56b5c8c96b0bc1ce182df69/research/physical/dadia_archive_clocks/REPORT.md); Copernicus EMS, 2022) | The PDF and vectors agree at printed precision: 1,178.2, 1,959.9 and 3,859.2 hectares. The first monitoring vector references missing source ID 5 despite matching area. Two apparent 24/48-hour matches cannot be used; the two linked editions are 71 h 10 min apart. | One incident. Coverage, pre-event image year and exact original availability remain unresolved. No fixed-horizon forecast was scored. |
+| Fictional wildfire observation schedule ([exact audit](https://github.com/leonmarienga/ML-thesis/blob/a6d1f011ece18d73a49de931227dc22a6b2a1b55/research/synthetic/fire_observation_selection/REPORT.md)) | On the complete 24-hour target, persistence scores 35.83 versus 63.17 for the full-rate rule. In selectively observed 24-hour cases, the full-rate rule scores 59.11 versus 68.22 for persistence. The damped rule wins at 63.89 when reflight horizons mix 24 and 48 hours. | Lower absolute area error is better; all values are invented-unit expectations, not acres. The 36 factorial cells are not independent fires. |
+| Irma 2017 procurement and roof activity ([exact audit](https://github.com/leonmarienga/ML-thesis/blob/bbb9cf0aa4227a3021900a678b1e0569c69ae358/research/funding_rl/irma_contract_scope/REPORT.md); U.S. GAO, 2018; USACE, 2017) | The audit distinguished five procurement amounts and five declaration candidates. Substituting the amounts for signed Mission Assignment targets would yield four different six-band labels. The earliest dated Florida roof count precedes the Jacksonville article date by 12 days. | No new signed targets, original receipt clocks or unit costs were established. Reporting categories and scopes differ. |
+
+Table: T28. Admissibility results before model fitting, in three separately typed evaluations.

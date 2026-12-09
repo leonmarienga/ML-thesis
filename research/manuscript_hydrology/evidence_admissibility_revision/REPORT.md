@@ -1,0 +1,15 @@
+# Evidence Admissibility thesis source revision
+
+This is a deterministic successor to the [Joint Baseline source](https://github.com/leonmarienga/ML-thesis/blob/7868e1a7c07288625fd6f3c75b8f648873d13fbf/research/manuscript_hydrology/joint_baseline_revision/REPORT.md). It adds Research Methods §3.26, Results §4.26 and T28, Discussion §5.19, a conclusion paragraph, and four primary-source bibliography entries. It is a **verified source revision and offline HTML preview**, not a newly rendered Word/PDF or formally submitted thesis. The existing sealed 73-page review package is unchanged. Both versions keep the full six chapters.
+
+The new sections separate source-linked wildfire acquisition from map delivery, simulated observation selection from authentic transfer, and procurement scope from signed FEMA obligations. T28 preserves the Dadia broken source link and non-matching outer interval, the fixed versus selectively observed model rankings, and Irma's four invalid band assignments. None is represented as a new real-time forecasting result, an additional training label or a candidate promotion. The abstract and frozen benchmark interpretation are unchanged, including the retrospective 91.01% and the 143 reserved FY2025 declarations.
+
+## Rebuild and verification
+
+Restore the exact Joint Baseline parent from its pinned patch chain (SHA-256 `ad12139cc133b0144602e94232cf995be41ad9f31ab465c331037d9e18a01dc3`). Use `python -I build.py PARENT.md EDITION.md`; the result's SHA-256 is `620488c272bbe25f9cf310612290e9e274d544fa4fa8d9d1e0160d48627b2e52`. A changed parent is refused. The builder inverts its edits and checks parent bytes exactly. Two independent processes returned identical output.
+
+With Pandoc 3.1.11.1, parse both editions with `pandoc -f markdown -t json` and run `python -I verify.py PARENT.json EDITION.json`. This confirmed 581 unchanged inherited blocks plus the edition line, 16 new blocks, all six chapters, 11 unchanged figure nodes, 39 tables, 38 math nodes, and seven new exact links. The three audit links refer to pinned commits; the four bibliography links name primary organizations or the dataset authors.
+
+Use `bash preview.sh EDITION.md INTEGRATED_ARRIVAL_ASSETS_DIR PREVIEW.html`; this requires the exact inherited visual assets (the integrated-arrival edition directory containing `figures/`). Two HTML builds matched exactly at SHA-256 `dd49e9ad7b01c51c2d632b5abf017184e6f567287422266a087223b47f080971`, with nine embedded SVGs, two embedded PNGs and 41 MathML nodes. No external subresources, PDF styling, pagination or new live browser behavior were asserted. The Markdown is reconstructed from the pinned source and these small patches rather than adding a large nearly duplicate manuscript to Git.
+
+Next presentation gate: build separate editable and PDF successors from the verified Word parent if this version is selected for the next review package; check page reflow, references and bookmarks, then update the clean-environment reproduction archive. Do not mark institutional submission as complete.

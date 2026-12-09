@@ -1,0 +1,7 @@
+### 5.19 When an archive changes the question
+
+The published NIROPS dataset describes an on-request, prioritized acquisition process (Magstadt et al., 2026). The fictional wildfire fixture demonstrates why that fact matters for evaluation: a rank reversal can occur from selecting which outcomes are present even at a common horizon. A second reversal can occur when the target shifts to the next observed perimeter, without removing a starting case. Recovering the complete synthetic 24-hour scores with known probabilities is an algebraic check; the real observation probabilities are not supplied by either archive. Accordingly, an authentic analysis should publish the match rate along with paired errors, stratified by lead time and incident.
+
+Dadia exposes a distinct gate: an independently read source table can fail even though a PDF and vector match numerically. Borrowing a source ID from a later edition would attach a different date to that polygon. Treat the unmatched transition as unscored rather than interpolating a source date. A retrospective grouping of archive observations must not become a claim about which forecasts a responder could make at the time.
+
+The Irma audit has a parallel implication for the funding track. The presence of a verifiable dollar value does not establish the signed target or comparable declaration scope. The research software can display documentary evidence and abstain from target assignment. The frozen historical benchmark remains an auditable reconstruction; these new records do not confirm a better funding predictor.

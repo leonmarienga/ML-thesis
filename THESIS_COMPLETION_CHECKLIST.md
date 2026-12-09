@@ -1161,3 +1161,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Dadia wildfire source clocks and monitoring-vector editions
 - **Authentic acquisition and independent replay:** [EMSR605 edition/clock audit](research/physical/dadia_archive_clocks/REPORT.md) pinned eight official files from two matched downloads. All three map areas agree with vector attributes, but Monitoring 1 lacks the post-event source ID in the separately linked vector edition; adjacent 24/48-hour calendar matches cannot supply source-linked pairs. The two source-linked endpoints are about 71 hours apart.
 - **Not a forecast result:** one on-demand activation, unresolved pre-event year and original availability, no comparable fixed-horizon score or calibrated model. Keep original receipt, coverage and observation/source-verification gates open; no FY2025 access or frozen benchmark changes.
+
+### 2026-12-09 — Integrated evidence admissibility manuscript revision
+- **Drafted, rebuilt twice and independently structure-checked:** [Evidence Admissibility source and HTML](research/manuscript_hydrology/evidence_admissibility_revision/REPORT.md) adds §§3.26/4.26/5.19, T28, four primary references and a synchronized conclusion, retaining all six chapters, 11 figures and the prior review package.
+- **Outstanding:** separately render and verify any new editable/PDF and review release; no formal submission, new forecasting result, newly admitted FEMA label or candidate promotion. FY2025 remains sealed.
