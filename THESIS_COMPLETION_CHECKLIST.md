@@ -1079,3 +1079,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Decision Assurance editable Word and A4 proof
 - **Built and independently verified:** [editable Word and 70-page A4 proof](research/manuscript_hydrology/decision_assurance_revision/formatted/REPORT.md) preserves all 35 inherited tables, 11 figure payloads, 132 native equations and 32 internal links. T25 is editable, with eight data rows and nine checked links, all on page 36. Clean rebuild agrees on all 70 rasters, text, bookmarks and links; export metadata changes binary hashes.
 - **Remaining for the successor:** assemble and replay the portable review archive before private distribution. Existing 69-page review delivery stays unchanged. Formal university requirements, independent field/outcome validation and human ethics gates remain separate.
+
+### 2026-12-09 — Decision Assurance portable review archive
+- **Assembled and clean-replayed:** the separate Decision Assurance archive includes matching Word/PDF, offline reader, source, all six prior offline demos and four archived notebook streams. It preserves all 182 protected files. Its SHA-256 and clean replay receipts are in the release record.
+- **Review scope only:** not a fresh model retraining, participant study, field validation or institutional submission. Frozen Track A and the 143 FY2025 reservations remain unchanged.

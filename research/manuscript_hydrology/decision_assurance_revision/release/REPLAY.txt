@@ -1,0 +1,16 @@
+Appendix S source rebuild and independent patch match.
+PASS: 7 standard-library cells match Jupyter counts and stdout.
+PASS: 14 preserved numeric anchors across all 5 manuscript rows.
+Appendix T source rebuild and independent patch match.
+PASS: 7 standard-library cells match Jupyter counts and stdout.
+PASS: nine result anchors across four exact Table T1 rows, plus funding and browser scope.
+Appendix U source rebuild and independent patch match.
+PASS: 7 standard-library cells match Jupyter counts and stdout.
+Appendix V source rebuild and independent patch match.
+PASS: 7 standard-library cells match Jupyter counts and stdout.
+Chapter 6 synthesis rebuild and independent patch match.
+Warning-clock source rebuild, independent patch and structure match.
+Gauge sampling and allocation source rebuild, patch and structure match.
+Reference sensitivity and durable review source, patch and six receipts match.
+Evidence thresholds source, reversible zero-fuzz patch and seven receipts match.
+Decision Assurance source, independent patch, structure and nine exact reports match.

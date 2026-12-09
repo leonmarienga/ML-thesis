@@ -1,0 +1,21 @@
+{
+  "demos": [
+    "prototype-rq5.html",
+    "viewer-i40.html",
+    "viewer-joint-reserve.html",
+    "viewer-joplin-evidence.html",
+    "viewer-route-dependence.html",
+    "viewer-service-thresholds.html"
+  ],
+  "exact_report_receipts": 9,
+  "inherited_unchanged": 456,
+  "notebooks": [
+    "appendix-s/notebook/Appendix_S.executed.ipynb",
+    "appendix-t/notebook/Appendix_T.executed.ipynb",
+    "appendix-u/notebook/Appendix_U.executed.ipynb",
+    "appendix-v/notebook/Appendix_V.executed.ipynb"
+  ],
+  "payloads": 508,
+  "protected": 182,
+  "sha256": "e21f6b1573a20a8ee2602c6d03935ee81f858c593891bfce927c0d084afa66a3"
+}

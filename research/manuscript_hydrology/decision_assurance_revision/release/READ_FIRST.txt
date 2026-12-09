@@ -1,0 +1,22 @@
+DECISION ASSURANCE REVISION
+Technical supervisor-review candidate, 9 December 2026. Not a formal submission.
+
+Start with Thesis_Decision_Assurance_Revision.pdf (70 A4 pages). The matching
+DOCX is editable. Open reading-copy.html for offline review. Its source links
+only open the Internet if clicked.
+
+This revision adds a documentary accounting check, common-cutoff runoff
+bounds and their failures, episode coverage design sensitivity, and narrower
+interpretation of prototype and scripted human-comparison evidence. It adds
+no signed historical funding labels or field validation.
+
+Extract into an empty directory. With Python, Pandoc and GNU patch, run:
+  sha256sum -c SHA256SUMS
+  python -B -I -S replay-portable.py
+The replay checks ten source versions and four archived notebook streams.
+It does not retrain models or enroll participants. Six inherited offline
+demos and two static fictional screenshots remain separate from field use.
+
+The delivered 69-page archive remains a distinct prior version. Frozen
+Track A is unchanged and all 143 reserved FY2025 outcomes remain unopened.
+See the completion checklist for the remaining academic and validation gates.

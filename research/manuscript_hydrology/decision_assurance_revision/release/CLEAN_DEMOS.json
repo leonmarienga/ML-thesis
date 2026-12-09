@@ -1,0 +1,86 @@
+[
+  {
+    "file": "viewer-i40.html",
+    "width": 1180,
+    "h1": "Disaster relief decision support",
+    "remote_requests": 0,
+    "errors": 0
+  },
+  {
+    "file": "viewer-i40.html",
+    "width": 390,
+    "h1": "Disaster relief decision support",
+    "remote_requests": 0,
+    "errors": 0
+  },
+  {
+    "file": "viewer-joint-reserve.html",
+    "width": 1180,
+    "h1": "Reserve Placement Lab",
+    "remote_requests": 0,
+    "errors": 0
+  },
+  {
+    "file": "viewer-joint-reserve.html",
+    "width": 390,
+    "h1": "Reserve Placement Lab",
+    "remote_requests": 0,
+    "errors": 0
+  },
+  {
+    "file": "viewer-joplin-evidence.html",
+    "width": 1180,
+    "h1": "Which warning was for this storm?",
+    "remote_requests": 0,
+    "errors": 0
+  },
+  {
+    "file": "viewer-joplin-evidence.html",
+    "width": 390,
+    "h1": "Which warning was for this storm?",
+    "remote_requests": 0,
+    "errors": 0
+  },
+  {
+    "file": "viewer-route-dependence.html",
+    "width": 1180,
+    "h1": "When both relief routes need to open",
+    "remote_requests": 0,
+    "errors": 0
+  },
+  {
+    "file": "viewer-route-dependence.html",
+    "width": 390,
+    "h1": "When both relief routes need to open",
+    "remote_requests": 0,
+    "errors": 0
+  },
+  {
+    "file": "viewer-service-thresholds.html",
+    "width": 1180,
+    "h1": "Minimum delivery is not full delivery",
+    "remote_requests": 0,
+    "errors": 0
+  },
+  {
+    "file": "viewer-service-thresholds.html",
+    "width": 390,
+    "h1": "Minimum delivery is not full delivery",
+    "remote_requests": 0,
+    "errors": 0
+  },
+  {
+    "file": "prototype-rq5.html",
+    "width": 1180,
+    "h1": "Fictional dispatch trace",
+    "remote_requests": 0,
+    "errors": 0
+  },
+  {
+    "file": "prototype-rq5.html",
+    "width": 390,
+    "h1": "Fictional dispatch trace",
+    "remote_requests": 0,
+    "errors": 0
+  }
+]
