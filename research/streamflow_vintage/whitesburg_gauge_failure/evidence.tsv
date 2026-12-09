@@ -1,0 +1,7 @@
+id	kind	local_clock	clock_role	stage_ft	precision	release_clock	receipt_clock	source	note
+U1	telemetry_status	2022-07-28T10:29:24-04:00	document_timestamp					https://water.usgs.gov/alerts/item_2022-07-28_10:29:24.html	USGS describes intermittent transmissions and earlier record exceedance; no exact numeric reading.
+U2	telemetry_status	2022-07-29T09:35:12-04:00	document_timestamp					https://water.usgs.gov/alerts/item_2022-07-29_09:35:12.html	USGS describes destroyed gauge; stage exceeded historic crest by at least 6 ft before destruction. Planned temporary installation is not a receipt.
+N1	pre_failure_narrative		event_day_only	21	approximate			https://www.weather.gov/jkl/July2022Flooding	Retrospective NWS narrative says close to 21 ft before gauge failure; previous record 14.7 ft.
+K1	retrospective_stage	2022-07-28T11:00:00-04:00	reported_local_observation	22.0	rounded_tenth			https://kgs.uky.edu/kgsweb/olops/pub/kgs/s_13/KGS13AR82023.pdf#page=2	KGS reports 22.0 ft at 11 AM; report gives local clock, normalized using EDT. Exact individual measurement version and acquisition method not shown.
+N2	impact_report	2022-07-28T06:20:00-04:00	gauge_assigned_impact_onset					https://www.weather.gov/jkl/July2022Flooding	Appalshop photo report; onset imputed from the gauge reaching moderate flood stage.
+N3	impact_report	2022-07-28T06:30:00-04:00	gauge_assigned_impact_onset					https://www.weather.gov/jkl/July2022Flooding	East Main Street photo report; onset imputed from the gauge reaching major flood stage.

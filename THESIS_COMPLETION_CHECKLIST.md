@@ -1083,3 +1083,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Decision Assurance portable review archive
 - **Assembled and clean-replayed:** the separate Decision Assurance archive includes matching Word/PDF, offline reader, source, all six prior offline demos and four archived notebook streams. It preserves all 182 protected files. Its SHA-256 and clean replay receipts are in the release record.
 - **Review scope only:** not a fresh model retraining, participant study, field validation or institutional submission. Frozen Track A and the 143 FY2025 reservations remain unchanged.
+
+
+### 2026-12-09 — Whitesburg gauge failure and flood label censoring
+- **Authentic documentary check, independently replayed:** [Whitesburg evidence](research/streamflow_vintage/whitesburg_gauge_failure/REPORT.md) distinguishes intermittent and destroyed gauge reports, approximate and rounded retrospective stage, and two gauge-derived impact clocks. Three illustrative cutoffs select 2/3/5 under indiscriminate event-clock filtering, 0/1/2 by documented alert timestamp and 0/0/0 by verified receipt.
+- **Not admitted as as-of input or validated peak:** the conditional 20.7-ft lower bound does not resolve the illustrative 21.5-ft threshold. No exact receipt, peak-acquisition method, independent performance cohort or funding outcome was established. Frozen Track A and all 143 FY2025 reservations remain unchanged.
