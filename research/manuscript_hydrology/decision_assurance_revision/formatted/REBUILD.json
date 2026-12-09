@@ -1,0 +1,15 @@
+{
+  "outlines_equal": true,
+  "pdf_hashes": [
+    "f5034b0314d4e95594d7817a14b5b8048397c05b2ad0fb2c28a6ff47e2a5e324",
+    "0cc634cabf4e93d6a71c6fab15954b141bda8f3b8e72435c68a03dc12ff5b2f2"
+  ],
+  "pdf_pages_equal_raster_text_links": 70,
+  "word_hashes": [
+    "83938806e1fb6db6690adec9e8187c22bb994f58cc0089a20d18cc96af9e58b6",
+    "45ad5bc8e74c18f4ea3faa4e0c84dffb8dba664ac539147eb203449a082fc943"
+  ],
+  "word_members_different": [
+    "docProps/core.xml"
+  ]
+}

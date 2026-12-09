@@ -1075,3 +1075,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Decision Assurance offline manuscript reader
 - **Built and verified:** [offline reader gate](research/manuscript_hydrology/decision_assurance_revision/reader/REPORT.md) compares the exact prior offline edition against the new source. Identical repeat builds; retained 35 old tables, 11 figures, 132 MathML nodes and all prior links. T25 has eight rows and nine evidence links; phone-width keyboard scrolling and Appendix V navigation worked, with five input or output mutations refused.
 - **Scope:** Word/PDF and clean package assembly for this successor remain open. The sealed review package and the historical and FY2025 controls are unchanged.
+
+### 2026-12-09 — Decision Assurance editable Word and A4 proof
+- **Built and independently verified:** [editable Word and 70-page A4 proof](research/manuscript_hydrology/decision_assurance_revision/formatted/REPORT.md) preserves all 35 inherited tables, 11 figure payloads, 132 native equations and 32 internal links. T25 is editable, with eight data rows and nine checked links, all on page 36. Clean rebuild agrees on all 70 rasters, text, bookmarks and links; export metadata changes binary hashes.
+- **Remaining for the successor:** assemble and replay the portable review archive before private distribution. Existing 69-page review delivery stays unchanged. Formal university requirements, independent field/outcome validation and human ethics gates remain separate.
