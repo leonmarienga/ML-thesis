@@ -1,0 +1,31 @@
+{
+  "episode": "2017 Hurricane Irma",
+  "data_cutoff": "2017-12-31",
+  "gao_report_date": "2018-02-28",
+  "gao_html_sha256": "d088df67be9b7f318d24ac9941977129e2769dc7406167a458ebb3e6a0ba9565",
+  "gao_url": "https://files.gao.gov/reports/GAO-18-335/index.html",
+  "jacksonville_url": "https://www.saj.usace.army.mil/Media/News-Releases/Article/1342984/a-september-to-remember/",
+  "jacksonville_article_date": "2017-10-14",
+  "jacksonville_counts": [
+    {"id": "roofs-oct2", "as_of": "2017-10-02", "threshold": 1300, "unit": "installed roof covers", "comparison": "more_than"},
+    {"id": "right-of-entry-oct13", "as_of": "2017-10-13", "threshold": 16900, "unit": "signed right-of-entry forms", "comparison": "more_than"},
+    {"id": "assessed-oct13", "as_of": "2017-10-13", "threshold": 14000, "unit": "assessed right-of-entry forms", "comparison": "more_than"},
+    {"id": "roofs-oct13", "as_of": "2017-10-13", "threshold": 6000, "unit": "installed roof covers", "comparison": "more_than"}
+  ],
+  "decl_links": [
+    {"ref":"EM-3385-FL","date":"2017-09-05","url":"https://www.govinfo.gov/content/pkg/FR-2017-09-21/pdf/FR-2017-09-21.pdf#page=151"},
+    {"ref":"DR-4337-FL","date":"2017-09-10","url":"https://www.floridadisaster.org/info/info2/irma-recovery/"},
+    {"ref":"DR-4335-VI","date":"2017-09-07","url":"https://www.oig.dhs.gov/sites/default/files/assets/2017-11/OIG-18-12-Nov17.pdf#page=13"},
+    {"ref":"DR-4336-PR","date":"2017-09-10","url":"https://www.oig.dhs.gov/sites/default/files/assets/2017-11/OIG-18-12-Nov17.pdf#page=13"},
+    {"ref":"DR-4338-GA","date":"2017-09-15","url":"https://www.govinfo.gov/content/pkg/FR-2017-09-25/pdf/2017-20467.pdf#page=2"}
+  ],
+  "reported_contract_obligations": [
+    {"id":"all-agencies","actor":"all reviewed federal agencies","scope":"reported Irma contracts","usd_approx":964000000},
+    {"id":"fema-advance","actor":"FEMA as procuring agency","scope":"FEMA advance contracts for Irma","usd_approx":459000000},
+    {"id":"corps-power","actor":"Corps as procuring agency","scope":"Irma advance contracts: temporary power","usd_approx":12000000},
+    {"id":"corps-roofing","actor":"Corps as procuring agency","scope":"Irma advance contracts: temporary roofing","usd_approx":18000000},
+    {"id":"corps-debris","actor":"Corps as procuring agency","scope":"Irma advance contracts: debris removal","usd_approx":468000}
+  ],
+  "signed_net_declaration_obligations": [],
+  "recipient_time": null
+}

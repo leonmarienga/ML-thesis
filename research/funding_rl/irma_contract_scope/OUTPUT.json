@@ -1,0 +1,59 @@
+{
+  "counterfactual_contract_bands_if_mistyped": [
+    [
+      "all-agencies",
+      964000000,
+      6
+    ],
+    [
+      "fema-advance",
+      459000000,
+      5
+    ],
+    [
+      "corps-power",
+      12000000,
+      3
+    ],
+    [
+      "corps-roofing",
+      18000000,
+      3
+    ],
+    [
+      "corps-debris",
+      468000,
+      2
+    ]
+  ],
+  "declaration_candidates_not_funding_joins": [
+    "EM-3385-FL",
+    "DR-4337-FL",
+    "DR-4335-VI",
+    "DR-4336-PR",
+    "DR-4338-GA"
+  ],
+  "documentary_only_allowance": [
+    [
+      "2017-10-03",
+      1,
+      0,
+      0
+    ],
+    [
+      "2017-10-13",
+      4,
+      0,
+      0
+    ],
+    [
+      "2017-10-14",
+      4,
+      4,
+      0
+    ]
+  ],
+  "first_asof_to_article_calendar_days": 12,
+  "matched_signed_net_obligation_rows": 0,
+  "report_cutoff_to_publication_calendar_days": 59
+}

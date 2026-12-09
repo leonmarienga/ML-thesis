@@ -1148,3 +1148,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Sealed Joint Baseline supervisor-review package
 - **Packaged, checked, and saved separately:** [73-page Joint Baseline archive](research/manuscript_hydrology/joint_baseline_revision/release/REPORT.md) includes editable Word, PDF, offline reader, six preserved demos and the executed T27 notebook. Clean extraction verified 552 payloads and 507 predecessor files remain unchanged. The current release is not yet delivered to the author or submitted.
 - **Standing scope:** archived reproduction includes the newer sources and notebook, not full model retraining, participant evaluation, field validation, or FY2025 access. Formal filing and external validation gates remain open.
+
+
+### 2026-12-09 — Irma procurement scope and Blue Roof evidence clock
+- **Authentic documentary audit and independent replay:** [Irma scope check](research/funding_rl/irma_contract_scope/REPORT.md) distinguishes five GAO contract amounts, five declaration candidates, and four separately typed Florida roofing counts. Invalid substitution gives four different six-band labels; no comparable signed obligation was recovered.
+- **Use boundary:** the published article postdates the earliest count by 12 calendar days, and no original receipt is established. No per-roof cost, new training label, exact timing, model result, or FY2025 access.
