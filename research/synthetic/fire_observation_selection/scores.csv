@@ -1,0 +1,10 @@
+estimand,mass,persist_mae,damped_mae,radial_mae
+population24,144,215/6,146/3,379/6
+independent24,72,215/6,146/3,379/6
+informative24,54,614/9,1151/18,532/9
+no_halt24,30,614/5,843/10,204/5
+next_observation,144,1709/18,575/9,1297/18
+halt24,96,0,77/2,82
+halt48,96,266/3,184/3,286/3
+population48,144,797/6,1571/18,1673/18
+ipw24,144,215/6,146/3,379/6
