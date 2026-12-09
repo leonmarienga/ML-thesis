@@ -1,0 +1,864 @@
+{
+  "analysis": {
+    "ai_descriptive_mean": "41/96",
+    "assignments": 1296,
+    "direct": "13/128",
+    "rows": 32,
+    "summary": {
+      "adopters": {
+        "crossover": [
+          "-17/256",
+          "35/1536",
+          "43/384"
+        ],
+        "first_period": [
+          "-43/384",
+          "13/128",
+          "121/384"
+        ],
+        "parallel": [
+          "-43/384",
+          "13/128",
+          "121/384"
+        ],
+        "second_carry": "121/768"
+      },
+      "adverse": {
+        "crossover": [
+          "13/128",
+          "121/768",
+          "41/192"
+        ],
+        "first_period": [
+          "-43/384",
+          "13/128",
+          "121/384"
+        ],
+        "parallel": [
+          "-43/384",
+          "13/128",
+          "121/384"
+        ],
+        "second_carry": "-43/384"
+      },
+      "all": {
+        "crossover": [
+          "-11/192",
+          "13/256",
+          "61/384"
+        ],
+        "first_period": [
+          "-43/384",
+          "13/128",
+          "121/384"
+        ],
+        "parallel": [
+          "-43/384",
+          "13/128",
+          "121/384"
+        ],
+        "second_carry": "13/128"
+      },
+      "none": {
+        "crossover": [
+          "25/384",
+          "13/128",
+          "53/384"
+        ],
+        "first_period": [
+          "-43/384",
+          "13/128",
+          "121/384"
+        ],
+        "parallel": [
+          "-43/384",
+          "13/128",
+          "121/384"
+        ],
+        "second_carry": "0"
+      },
+      "unchanged_only": {
+        "crossover": [
+          "25/384",
+          "13/128",
+          "53/384"
+        ],
+        "first_period": [
+          "-43/384",
+          "13/128",
+          "121/384"
+        ],
+        "parallel": [
+          "-43/384",
+          "13/128",
+          "121/384"
+        ],
+        "second_carry": "0"
+      }
+    }
+  },
+  "ledger": {
+    "cards": {
+      "A": [
+        [
+          4,
+          4
+        ],
+        5,
+        [
+          4,
+          4
+        ],
+        5,
+        [
+          10000,
+          5000
+        ]
+      ],
+      "B": [
+        [
+          2,
+          4
+        ],
+        4,
+        [
+          3,
+          4
+        ],
+        4,
+        [
+          10000,
+          10000
+        ]
+      ],
+      "C": [
+        [
+          4,
+          2
+        ],
+        5,
+        [
+          4,
+          3
+        ],
+        4,
+        [
+          7500,
+          10000
+        ]
+      ],
+      "D": [
+        [
+          3,
+          3
+        ],
+        3,
+        [
+          3,
+          3
+        ],
+        3,
+        [
+          10000,
+          10000
+        ]
+      ]
+    },
+    "carry_masks": {
+      "adopters": [
+        "adopt0",
+        "adopt1"
+      ],
+      "adverse": [
+        "adopt0",
+        "adopt1",
+        "unchanged",
+        "alternative"
+      ],
+      "all": [
+        "adopt0",
+        "adopt1",
+        "unchanged",
+        "alternative"
+      ],
+      "none": [],
+      "unchanged_only": [
+        "unchanged"
+      ]
+    },
+    "rows": [
+      {
+        "ai": [
+          2,
+          3
+        ],
+        "ai_score": "3/8",
+        "block": 0,
+        "case": "A",
+        "h": [
+          2,
+          3
+        ],
+        "h_score": "3/8",
+        "position": 0,
+        "type": "adopt0",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "1/8"
+      },
+      {
+        "ai": [
+          1,
+          3
+        ],
+        "ai_score": "1/2",
+        "block": 0,
+        "case": "B",
+        "h": [
+          1,
+          3
+        ],
+        "h_score": "1/2",
+        "position": 1,
+        "type": "adopt0",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "1/4"
+      },
+      {
+        "ai": [
+          2,
+          3
+        ],
+        "ai_score": "3/8",
+        "block": 0,
+        "case": "A",
+        "h": [
+          2,
+          3
+        ],
+        "h_score": "3/8",
+        "position": 0,
+        "type": "adopt1",
+        "u": [
+          0,
+          2
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          1,
+          3
+        ],
+        "ai_score": "1/2",
+        "block": 0,
+        "case": "B",
+        "h": [
+          1,
+          3
+        ],
+        "h_score": "1/2",
+        "position": 1,
+        "type": "adopt1",
+        "u": [
+          0,
+          2
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          2,
+          3
+        ],
+        "ai_score": "3/8",
+        "block": 0,
+        "case": "A",
+        "h": [
+          2,
+          0
+        ],
+        "h_score": "0",
+        "position": 0,
+        "type": "unchanged",
+        "u": [
+          2,
+          0
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          1,
+          3
+        ],
+        "ai_score": "1/2",
+        "block": 0,
+        "case": "B",
+        "h": [
+          2,
+          0
+        ],
+        "h_score": "0",
+        "position": 1,
+        "type": "unchanged",
+        "u": [
+          2,
+          0
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          2,
+          3
+        ],
+        "ai_score": "3/8",
+        "block": 0,
+        "case": "A",
+        "h": [
+          0,
+          2
+        ],
+        "h_score": "0",
+        "position": 0,
+        "type": "alternative",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "1/8"
+      },
+      {
+        "ai": [
+          1,
+          3
+        ],
+        "ai_score": "1/2",
+        "block": 0,
+        "case": "B",
+        "h": [
+          0,
+          2
+        ],
+        "h_score": "0",
+        "position": 1,
+        "type": "alternative",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "1/4"
+      },
+      {
+        "ai": [
+          1,
+          3
+        ],
+        "ai_score": "1/2",
+        "block": 1,
+        "case": "B",
+        "h": [
+          1,
+          3
+        ],
+        "h_score": "1/2",
+        "position": 0,
+        "type": "adopt0",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "1/4"
+      },
+      {
+        "ai": [
+          2,
+          3
+        ],
+        "ai_score": "3/8",
+        "block": 1,
+        "case": "A",
+        "h": [
+          2,
+          3
+        ],
+        "h_score": "3/8",
+        "position": 1,
+        "type": "adopt0",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "1/8"
+      },
+      {
+        "ai": [
+          1,
+          3
+        ],
+        "ai_score": "1/2",
+        "block": 1,
+        "case": "B",
+        "h": [
+          1,
+          3
+        ],
+        "h_score": "1/2",
+        "position": 0,
+        "type": "adopt1",
+        "u": [
+          0,
+          2
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          2,
+          3
+        ],
+        "ai_score": "3/8",
+        "block": 1,
+        "case": "A",
+        "h": [
+          2,
+          3
+        ],
+        "h_score": "3/8",
+        "position": 1,
+        "type": "adopt1",
+        "u": [
+          0,
+          2
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          1,
+          3
+        ],
+        "ai_score": "1/2",
+        "block": 1,
+        "case": "B",
+        "h": [
+          2,
+          0
+        ],
+        "h_score": "0",
+        "position": 0,
+        "type": "unchanged",
+        "u": [
+          2,
+          0
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          2,
+          3
+        ],
+        "ai_score": "3/8",
+        "block": 1,
+        "case": "A",
+        "h": [
+          2,
+          0
+        ],
+        "h_score": "0",
+        "position": 1,
+        "type": "unchanged",
+        "u": [
+          2,
+          0
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          1,
+          3
+        ],
+        "ai_score": "1/2",
+        "block": 1,
+        "case": "B",
+        "h": [
+          0,
+          2
+        ],
+        "h_score": "0",
+        "position": 0,
+        "type": "alternative",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "1/4"
+      },
+      {
+        "ai": [
+          2,
+          3
+        ],
+        "ai_score": "3/8",
+        "block": 1,
+        "case": "A",
+        "h": [
+          0,
+          2
+        ],
+        "h_score": "0",
+        "position": 1,
+        "type": "alternative",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "1/8"
+      },
+      {
+        "ai": [
+          3,
+          1
+        ],
+        "ai_score": "1/2",
+        "block": 2,
+        "case": "C",
+        "h": [
+          3,
+          1
+        ],
+        "h_score": "1/2",
+        "position": 0,
+        "type": "adopt0",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "3/16"
+      },
+      {
+        "ai": [
+          1,
+          2
+        ],
+        "ai_score": "1/3",
+        "block": 2,
+        "case": "D",
+        "h": [
+          1,
+          2
+        ],
+        "h_score": "1/3",
+        "position": 1,
+        "type": "adopt0",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "1/3"
+      },
+      {
+        "ai": [
+          3,
+          1
+        ],
+        "ai_score": "1/2",
+        "block": 2,
+        "case": "C",
+        "h": [
+          3,
+          1
+        ],
+        "h_score": "1/2",
+        "position": 0,
+        "type": "adopt1",
+        "u": [
+          0,
+          2
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          1,
+          2
+        ],
+        "ai_score": "1/3",
+        "block": 2,
+        "case": "D",
+        "h": [
+          1,
+          2
+        ],
+        "h_score": "1/3",
+        "position": 1,
+        "type": "adopt1",
+        "u": [
+          0,
+          2
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          3,
+          1
+        ],
+        "ai_score": "1/2",
+        "block": 2,
+        "case": "C",
+        "h": [
+          2,
+          0
+        ],
+        "h_score": "0",
+        "position": 0,
+        "type": "unchanged",
+        "u": [
+          2,
+          0
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          1,
+          2
+        ],
+        "ai_score": "1/3",
+        "block": 2,
+        "case": "D",
+        "h": [
+          2,
+          0
+        ],
+        "h_score": "0",
+        "position": 1,
+        "type": "unchanged",
+        "u": [
+          2,
+          0
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          3,
+          1
+        ],
+        "ai_score": "1/2",
+        "block": 2,
+        "case": "C",
+        "h": [
+          0,
+          2
+        ],
+        "h_score": "0",
+        "position": 0,
+        "type": "alternative",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "3/16"
+      },
+      {
+        "ai": [
+          1,
+          2
+        ],
+        "ai_score": "1/3",
+        "block": 2,
+        "case": "D",
+        "h": [
+          0,
+          2
+        ],
+        "h_score": "0",
+        "position": 1,
+        "type": "alternative",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "1/3"
+      },
+      {
+        "ai": [
+          1,
+          2
+        ],
+        "ai_score": "1/3",
+        "block": 3,
+        "case": "D",
+        "h": [
+          1,
+          2
+        ],
+        "h_score": "1/3",
+        "position": 0,
+        "type": "adopt0",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "1/3"
+      },
+      {
+        "ai": [
+          3,
+          1
+        ],
+        "ai_score": "1/2",
+        "block": 3,
+        "case": "C",
+        "h": [
+          3,
+          1
+        ],
+        "h_score": "1/2",
+        "position": 1,
+        "type": "adopt0",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "3/16"
+      },
+      {
+        "ai": [
+          1,
+          2
+        ],
+        "ai_score": "1/3",
+        "block": 3,
+        "case": "D",
+        "h": [
+          1,
+          2
+        ],
+        "h_score": "1/3",
+        "position": 0,
+        "type": "adopt1",
+        "u": [
+          0,
+          2
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          3,
+          1
+        ],
+        "ai_score": "1/2",
+        "block": 3,
+        "case": "C",
+        "h": [
+          3,
+          1
+        ],
+        "h_score": "1/2",
+        "position": 1,
+        "type": "adopt1",
+        "u": [
+          0,
+          2
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          1,
+          2
+        ],
+        "ai_score": "1/3",
+        "block": 3,
+        "case": "D",
+        "h": [
+          2,
+          0
+        ],
+        "h_score": "0",
+        "position": 0,
+        "type": "unchanged",
+        "u": [
+          2,
+          0
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          3,
+          1
+        ],
+        "ai_score": "1/2",
+        "block": 3,
+        "case": "C",
+        "h": [
+          2,
+          0
+        ],
+        "h_score": "0",
+        "position": 1,
+        "type": "unchanged",
+        "u": [
+          2,
+          0
+        ],
+        "u_score": "0"
+      },
+      {
+        "ai": [
+          1,
+          2
+        ],
+        "ai_score": "1/3",
+        "block": 3,
+        "case": "D",
+        "h": [
+          0,
+          2
+        ],
+        "h_score": "0",
+        "position": 0,
+        "type": "alternative",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "1/3"
+      },
+      {
+        "ai": [
+          3,
+          1
+        ],
+        "ai_score": "1/2",
+        "block": 3,
+        "case": "C",
+        "h": [
+          0,
+          2
+        ],
+        "h_score": "0",
+        "position": 1,
+        "type": "alternative",
+        "u": [
+          1,
+          1
+        ],
+        "u_score": "3/16"
+      }
+    ]
+  }
+}

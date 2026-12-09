@@ -1123,3 +1123,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Caldor infrared geometry persistence baseline
 - **Executed and reproduced; one authentic incident:** [Caldor NIROPS geometry replay](research/physical/caldor_nirops_geometry/REPORT.md) verified 21 versioned KML members and scored 20 adjacent variable-horizon transitions. Persistence averaged Jaccard 0.93258 and area MAE 8,312.84 acres; additions and removals coexisted in all 20 transitions.
 - **Clock gate and readiness:** two published W3 endpoints corroborate literal filename offsets, not original receipt; forcing PDT changes two gaps and one illustrative 26-hour admission. No held-out-episode gain, data reclassification, Track A change, or FY2025 outcome access. Multi-event validation and original availability clocks remain open.
+
+
+### 2026-12-09 — RQ5 fictional advice carryover design check
+- **Prelocked, executed and independently verified:** [carryover design rehearsal](research/followup_20261128/rq5_carryover_design/REPORT.md) scores 32 fictional potential-outcome rows over all 1,296 balanced assignments in five carryover worlds. The direct contrast is +10.16 percentage points by construction; the balanced crossover averages +2.28 under adopter carryover and +15.76 under deliberately adverse carryover.
+- **Study boundary:** retain an unexposed, randomized parallel human-only second-look arm or restrict clean crossover evidence to period one. The versioned AI-only policy is a descriptive comparator. No participants, ethics approval, causal human result, field deployment, Track A change, or FY2025 access.
