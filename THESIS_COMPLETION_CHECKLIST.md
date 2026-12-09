@@ -1133,3 +1133,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Joint Baseline manuscript source and preview
 - **Integrated and structurally verified:** [Joint Baseline source revision](research/manuscript_hydrology/joint_baseline_revision/REPORT.md) connects four pinned checks across wildfire evidence, lot-routing, and RQ5 study design in subsections 3.25, 4.25/Table T27, 5.18 and the Chapter 6 conclusion. All six chapters, eleven figures and 569 unchanged parent blocks were verified. A reproducible offline HTML preview embeds all figure assets.
 - **Readiness:** separately versioned source and preview only, no new Word/PDF or ZIP. The current sealed 70-page supervisor-review candidate, Track A, the 143 reserved FY2025 outcomes, and institutional approvals remain unchanged.
+
+
+### 2026-12-09 — Joint Baseline T27 reproduction notebook
+- **Implemented, executed and checksum-verified:** [T27 Jupyter notebook](research/manuscript_hydrology/joint_baseline_revision/notebook/REPORT.md) ran all six code cells twice in fresh Jupyter in-process kernels, using only six pinned evidence inputs. The outputs matched exactly, and an altered geometry ledger was rejected before calculation.
+- **Scope:** archived headline results reproduce with no model training, geometry reacquisition, participant evidence, deployment, or FY2025 access. Current sealed supervisor-review ZIP unchanged; this companion is ready for separate packaging.
