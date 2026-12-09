@@ -1088,3 +1088,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Whitesburg gauge failure and flood label censoring
 - **Authentic documentary check, independently replayed:** [Whitesburg evidence](research/streamflow_vintage/whitesburg_gauge_failure/REPORT.md) distinguishes intermittent and destroyed gauge reports, approximate and rounded retrospective stage, and two gauge-derived impact clocks. Three illustrative cutoffs select 2/3/5 under indiscriminate event-clock filtering, 0/1/2 by documented alert timestamp and 0/0/0 by verified receipt.
 - **Not admitted as as-of input or validated peak:** the conditional 20.7-ft lower bound does not resolve the illustrative 21.5-ft threshold. No exact receipt, peak-acquisition method, independent performance cohort or funding outcome was established. Frozen Track A and all 143 FY2025 reservations remain unchanged.
+
+
+### 2026-12-09 — Paired synthetic peak error under severity-linked gauge failure
+- **Executed and independently replayed:** [paired censored-peak study](research/synthetic/paired_censored_peaks/REPORT.md) checks 1,008 rows across 84 scenario variants from 12 synthetic cohorts. Complete-case rankings reversed for 4/12 severity-linked variants at each matched reading condition. Shared-target bounds stayed finite without upper peak caps; valid late lower readings resolved 4/12 comparisons, versus 0/12 without readings.
+- **Synthetic sensitivity, no model promotion:** the bounds are finite-cohort identification, not confidence intervals, population outage rates or authentic peak validation. Historical Track A, sealed review edition and all 143 FY2025 reservations remain unchanged.

@@ -1,0 +1,77 @@
+{
+  "worlds": 84,
+  "locations": 1008,
+  "scans": 7768,
+  "summary": {
+    "complete/exact": {
+      "worlds": 12,
+      "certified": 12,
+      "wrong_certification": 0,
+      "opposite_complete_case": 0,
+      "complete_case_ties": 0,
+      "oracle_ties": 0,
+      "span_sum": 0,
+      "mean_width": 0
+    },
+    "random/none": {
+      "worlds": 12,
+      "certified": 6,
+      "wrong_certification": 0,
+      "opposite_complete_case": 2,
+      "complete_case_ties": 0,
+      "oracle_ties": 0,
+      "span_sum": 492,
+      "mean_width": 3.4166666666666665
+    },
+    "random/early": {
+      "worlds": 12,
+      "certified": 7,
+      "wrong_certification": 0,
+      "opposite_complete_case": 2,
+      "complete_case_ties": 0,
+      "oracle_ties": 0,
+      "span_sum": 444,
+      "mean_width": 3.0833333333333335
+    },
+    "random/late": {
+      "worlds": 12,
+      "certified": 7,
+      "wrong_certification": 0,
+      "opposite_complete_case": 2,
+      "complete_case_ties": 0,
+      "oracle_ties": 0,
+      "span_sum": 330,
+      "mean_width": 2.2916666666666665
+    },
+    "severity/none": {
+      "worlds": 12,
+      "certified": 0,
+      "wrong_certification": 0,
+      "opposite_complete_case": 4,
+      "complete_case_ties": 1,
+      "oracle_ties": 0,
+      "span_sum": 1184,
+      "mean_width": 8.222222222222221
+    },
+    "severity/early": {
+      "worlds": 12,
+      "certified": 0,
+      "wrong_certification": 0,
+      "opposite_complete_case": 4,
+      "complete_case_ties": 1,
+      "oracle_ties": 0,
+      "span_sum": 1102,
+      "mean_width": 7.652777777777778
+    },
+    "severity/late": {
+      "worlds": 12,
+      "certified": 4,
+      "wrong_certification": 0,
+      "opposite_complete_case": 4,
+      "complete_case_ties": 1,
+      "oracle_ties": 0,
+      "span_sum": 798,
+      "mean_width": 5.541666666666667
+    }
+  }
+}
