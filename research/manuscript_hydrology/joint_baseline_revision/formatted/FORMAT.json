@@ -1,0 +1,81 @@
+{
+  "appendix_v": 73,
+  "bibliography": 47,
+  "compare": "All page raster, text, bookmarks and links identical; Word members differ only by core date metadata if at all",
+  "images": 11,
+  "inherited_paragraphs": 1642,
+  "internal": 32,
+  "marks": {
+    "143 reserved FY2025": [
+      45
+    ],
+    "3.24 Incident clocks": [
+      20
+    ],
+    "3.25 Baselines for changing": [
+      21
+    ],
+    "4.24 Real record": [
+      38
+    ],
+    "4.25 Baseline sensitivity": [
+      38
+    ],
+    "5.17 When retrospective": [
+      44
+    ],
+    "5.18 What the comparator": [
+      45
+    ],
+    "91.01%": [
+      1,
+      10,
+      21,
+      39,
+      45
+    ],
+    "Table T27. Verified baseline diagnostics": [
+      38
+    ],
+    "The later source checks sharpen": [
+      47
+    ],
+    "lot routing (T26)": [
+      38
+    ]
+  },
+  "native_math": 138,
+  "new_links": {
+    "https://doi.org/10.5281/zenodo.23383592": [
+      21
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/19a72a8e5f2b222964119158ac72ea12a48d86f3/research/synthetic/non_nested_lot_routing/REPORT.md": [
+      38
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/319782932de1896bdcf194bf1be1e72dc1702424/research/streamflow_vintage/whitesburg_gauge_failure/REPORT.md": [
+      38
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/5bcf5ebb95de5213dddd8b7dc6e5554fbc181d96/research/funding_rl/sandy_dla_vintage/REPORT.md": [
+      38
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/76280ef8f4c93ecc186145f973d3d751a1a27705/research/synthetic/shelf_life_routing/REPORT.md": [
+      38
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/7f971d91059d836c22baa7c681f96755c48cd03d/research/synthetic/paired_censored_peaks/REPORT.md": [
+      38
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/d71c51806b5d58a1e9059b8ec2f39f9eece64174/research/physical/caldor_nirops_geometry/REPORT.md": [
+      38
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/ed925adf75940a0051a657972b25c6e0f6bb6a43/research/physical/caldor_archive_clocks/REPORT.md": [
+      38
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/f046611236e87f3cad35d47435806a5c960ea2e1/research/followup_20261128/rq5_carryover_design/REPORT.md": [
+      38
+    ]
+  },
+  "pages": 73,
+  "pdf_sha": "29a0584cb84aaa6d6ba492b0133018a92f5d9ce33249b121d94bae7d23cd3ee2",
+  "tables": 38,
+  "word_sha": "bcf5ba057299827520c52eafc9d98a32957e240b0d953586cbac8977ac177692"
+}

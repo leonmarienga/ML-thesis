@@ -1138,3 +1138,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Joint Baseline T27 reproduction notebook
 - **Implemented, executed and checksum-verified:** [T27 Jupyter notebook](research/manuscript_hydrology/joint_baseline_revision/notebook/REPORT.md) ran all six code cells twice in fresh Jupyter in-process kernels, using only six pinned evidence inputs. The outputs matched exactly, and an altered geometry ledger was rejected before calculation.
 - **Scope:** archived headline results reproduce with no model training, geometry reacquisition, participant evidence, deployment, or FY2025 access. Current sealed supervisor-review ZIP unchanged; this companion is ready for separate packaging.
+
+
+### 2026-12-09 — Joint Baseline formatted Word and A4 proof
+- **Rendered and verified:** [editable Word and 73-page A4 proof](research/manuscript_hydrology/joint_baseline_revision/formatted/REPORT.md) preserves the 36 inherited tables and adds editable T26 and T27 on page 38. Two independently generated proofs match all 73 page pixels, text, bookmarks, and links. Six new native equations bring the total to 138.
+- **Readiness:** formatted proof only, not yet sealed or sent. The delivered 70-page review package, prototype, frozen Track A, and all 143 FY2025 reserved outcomes are unchanged.
