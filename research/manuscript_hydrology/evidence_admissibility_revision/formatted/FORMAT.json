@@ -1,0 +1,63 @@
+{
+  "appendix_v": 75,
+  "bibliography": 49,
+  "compare": "All page raster, text, bookmarks and links identical; Word members differ only by core date metadata if at all",
+  "images": 11,
+  "inherited_paragraphs": 1697,
+  "internal": 32,
+  "marks": {
+    "143 reserved FY2025": [
+      47
+    ],
+    "3.26 Eligibility before measurement": [
+      21
+    ],
+    "4.26 Evidence-admissibility comparisons": [
+      40
+    ],
+    "5.19 When an archive changes": [
+      46
+    ],
+    "91.01%": [
+      1,
+      10,
+      22,
+      40,
+      47
+    ],
+    "Admissibility results before model fitting, in three": [
+      40
+    ],
+    "The revised evidence rules give three": [
+      49
+    ]
+  },
+  "native_math": 144,
+  "new_links": {
+    "https://doi.org/10.1038/s41597-026-07695-1": [
+      50
+    ],
+    "https://files.gao.gov/reports/GAO-18-335/index.html": [
+      50
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/46155adcecc685b0e56b5c8c96b0bc1ce182df69/research/physical/dadia_archive_clocks/REPORT.md": [
+      40
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/a6d1f011ece18d73a49de931227dc22a6b2a1b55/research/synthetic/fire_observation_selection/REPORT.md": [
+      40
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/bbb9cf0aa4227a3021900a678b1e0569c69ae358/research/funding_rl/irma_contract_scope/REPORT.md": [
+      40
+    ],
+    "https://mapping.emergency.copernicus.eu/activations/EMSR605/": [
+      50
+    ],
+    "https://www.saj.usace.army.mil/Media/News-Releases/Article/1342984/a-september-to-remember/": [
+      50
+    ]
+  },
+  "pages": 75,
+  "pdf_sha": "f06366191d7307ca5579c17f8a8fa1fb1a20bbce370a430873f991955136aadf",
+  "tables": 39,
+  "word_sha": "d67f51d64f11616bf0f8920b4b28349baa95170ad859807b835b5cf4fdb0a442"
+}

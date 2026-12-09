@@ -1165,3 +1165,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Integrated evidence admissibility manuscript revision
 - **Drafted, rebuilt twice and independently structure-checked:** [Evidence Admissibility source and HTML](research/manuscript_hydrology/evidence_admissibility_revision/REPORT.md) adds §§3.26/4.26/5.19, T28, four primary references and a synchronized conclusion, retaining all six chapters, 11 figures and the prior review package.
 - **Outstanding:** separately render and verify any new editable/PDF and review release; no formal submission, new forecasting result, newly admitted FEMA label or candidate promotion. FY2025 remains sealed.
+
+### 2026-12-09 — Evidence Admissibility editable manuscript and 75-page proof
+- **Rendered, independently checked, and visually reviewed:** [Evidence Admissibility Word/PDF proof](research/manuscript_hydrology/evidence_admissibility_revision/formatted/REPORT.md) verifies all 75 pages from two clean profiles, native T28 on page 40, 39 editable tables, 11 unchanged figures, 144 native formulas and 32 internal navigation targets.
+- **Not a new sealed release or formal submission:** retain the earlier sealed 73-page review package while the new edition is prepared with supporting evidence and an updated reproduction route. No FY2025 access or Track A change.
