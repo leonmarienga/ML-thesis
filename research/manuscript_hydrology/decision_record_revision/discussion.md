@@ -1,0 +1,6 @@
+### 5.17 When retrospective corrections and planning ties change the verdict
+
+The Sandy replacement was issued after its stated performance interval. The later record can clarify which work was ultimately authorized, but the model must not use that clarification to reconstruct earlier knowledge. At Whitesburg, the reported pre-destruction increase implies a conditional lower bound of 20.7 ft and no upper bound. As a result, the illustrative 21.5-ft threshold remains unresolved from that evidence alone. Its unresolved status is material: turning it into a negative would silently change what the evaluation measures.
+
+A common hidden peak can support a bounded model comparison without becoming an observed training target. Report the missingness mechanism, the bound assumptions and the proportion of unresolved comparisons. The constructed shelf-life example shows a related risk: equally optimal plans can respond differently to a delay outside the planning states. Check simple controls and record the tie rule before stress testing. In the present design, the near-first rule still fell below its modeled minimum in 54 of 64 longer-delay cells. Its relative advantage does not justify dispatch guidance.
+

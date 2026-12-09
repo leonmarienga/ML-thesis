@@ -1,0 +1,2 @@
+The additional financial and physical case audits support preserving the action, measurement and receipt clocks separately. They contribute no new signed funding outcome, and the observed limits of gauge records do not justify replacing uncertain peaks with labels. The fictional evaluations make a different contribution: paired bounds show when ranking is unresolved, and usable-receipt scoring can reveal differences hidden by equal dispatch totals. The next validation should preserve these distinctions when stronger independent records become available.
+

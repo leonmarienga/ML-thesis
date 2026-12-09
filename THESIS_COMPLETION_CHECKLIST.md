@@ -1103,3 +1103,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Usable shelf life and lot-routing tie sensitivity
 - **Implemented and independently enumerated, fictional:** [shelf-life routing study](research/synthetic/shelf_life_routing/REPORT.md) checks 64 cases and 3,424 candidate assignments. Near-first assignment of shorter-dated units tied both risk optimizers in the planning conditions and accepted 152 vs 138 units under longer delays; both shipped 240. Optimizer tie-breaking lost in 10/64 stress cells.
 - **Mechanism and limit:** all lots can serve the near zone, so nested route eligibility gives the simple rule structural dominance here. The modeled minimum still fell under unexpected delays. This does not establish field effectiveness or promote a policy; frozen Track A, FY2025 and the sealed review edition are unchanged.
+
+
+### 2026-12-09 — Decision record integrated manuscript source
+- **Drafted, integrated and independently verified at source level:** [Decision Record source successor](research/manuscript_hydrology/decision_record_revision/REPORT.md) adds methods, results T26, discussion and conclusion using four pinned post-release documentary and fictional results. Exact parent recovery verified; all six chapters, 558 inherited blocks and 11 figure nodes retained.
+- **Readiness:** this successor is a source draft, not formatted, sealed or delivered for review. The separate verified 70-page review package and all academic, field-validation and ethics gates remain unchanged. No freeze or embargo changes.
