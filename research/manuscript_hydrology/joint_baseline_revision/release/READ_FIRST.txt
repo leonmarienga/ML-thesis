@@ -1,0 +1,22 @@
+JOINT BASELINE REVISION
+Six-chapter research thesis. Prepared for supervisor review, not formal submission.
+
+Start with joint-baseline/Thesis_Joint_Baseline_Revision.pdf (73 A4 pages).
+The matching DOCX is editable. Open joint-baseline/reading-copy.html to read
+offline. Links to external evidence only open the Internet if followed.
+Read joint-baseline/THESIS_COMPLETION_CHECKLIST.md for current completion and
+approval gates. The previous 70-page edition and its evidence remain in the
+main archive directory unchanged for independent replay.
+
+To check this archive after extracting into a new directory:
+  sha256sum -c SHA256SUMS
+  bash joint-baseline/replay.sh "$PWD" /path/to/new-replay-directory
+
+The new replay reconstructs two manuscript source revisions and checks the
+Table T27 notebook from six pinned inputs. The prior replay still verifies
+archived results. Neither retrains the funding models or reruns real people,
+obtains raw imagery, or verifies field performance.
+
+The six separately labeled demos at the archive root are offline research
+fixtures, not dispatch tools. The 91.01% Track A figure is a retrospective
+reconstruction. All 143 reserved FY2025 outcomes remain untouched.

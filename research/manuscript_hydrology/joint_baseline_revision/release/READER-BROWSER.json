@@ -1,0 +1,41 @@
+[
+  {
+    "width": 1180,
+    "png": 2,
+    "svg": 9,
+    "math": 35,
+    "table_width": 576,
+    "table_in_viewport": true,
+    "viewport": 1180,
+    "total_page_width": 1180,
+    "keyboard_focus": true,
+    "remote_requests": 0,
+    "errors": 0
+  },
+  {
+    "width": 390,
+    "png": 2,
+    "svg": 9,
+    "math": 35,
+    "table_width": 366,
+    "table_in_viewport": true,
+    "viewport": 390,
+    "total_page_width": 390,
+    "keyboard_focus": true,
+    "remote_requests": 0,
+    "errors": 0
+  },
+  {
+    "width": 320,
+    "png": 2,
+    "svg": 9,
+    "math": 35,
+    "table_width": 296,
+    "table_in_viewport": true,
+    "viewport": 320,
+    "total_page_width": 320,
+    "keyboard_focus": true,
+    "remote_requests": 0,
+    "errors": 0
+  }
+]

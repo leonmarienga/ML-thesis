@@ -1,6 +1,6 @@
 # Thesis completion checklist
 
-**Current verified review candidate (9 December 2026):** [Decision Assurance Revision](research/manuscript_hydrology/decision_assurance_revision/release/REPORT.md), a sealed 70-page supervisor-review package. The Decision Record successor is source-only. Older package and gate entries below remain historical. Formal submission, independent funding validation and human-participant approvals remain separate.
+**Current verified review candidate (9 December 2026):** [Joint Baseline Revision](research/manuscript_hydrology/joint_baseline_revision/release/REPORT.md), a sealed 73-page supervisor-review package saved separately from the delivered 70-page Decision Assurance edition. Formal submission, independent funding validation and human-participant approvals remain separate.
 
 
 **Study:** AI-Assisted Decision-Support Framework for Disaster Relief Resource Allocation Under Uncertainty  
@@ -1143,3 +1143,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Joint Baseline formatted Word and A4 proof
 - **Rendered and verified:** [editable Word and 73-page A4 proof](research/manuscript_hydrology/joint_baseline_revision/formatted/REPORT.md) preserves the 36 inherited tables and adds editable T26 and T27 on page 38. Two independently generated proofs match all 73 page pixels, text, bookmarks, and links. Six new native equations bring the total to 138.
 - **Readiness:** formatted proof only, not yet sealed or sent. The delivered 70-page review package, prototype, frozen Track A, and all 143 FY2025 reserved outcomes are unchanged.
+
+
+### 2026-12-09 — Sealed Joint Baseline supervisor-review package
+- **Packaged, checked, and saved separately:** [73-page Joint Baseline archive](research/manuscript_hydrology/joint_baseline_revision/release/REPORT.md) includes editable Word, PDF, offline reader, six preserved demos and the executed T27 notebook. Clean extraction verified 552 payloads and 507 predecessor files remain unchanged. The current release is not yet delivered to the author or submitted.
+- **Standing scope:** archived reproduction includes the newer sources and notebook, not full model retraining, participant evaluation, field validation, or FY2025 access. Formal filing and external validation gates remain open.
