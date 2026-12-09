@@ -1,0 +1,118 @@
+{
+  "cover_lag_over_key_days": [
+    31,
+    31,
+    31,
+    31,
+    31,
+    31
+  ],
+  "cutoffs": {
+    "2021-08-20": {
+      "key_ids": [
+        "A21",
+        "A28",
+        "S15"
+      ],
+      "cover_ids": [],
+      "false_key_ids": [
+        "A21",
+        "A28",
+        "S15"
+      ],
+      "key_latest_acres": 219267,
+      "cover_latest_acres": null,
+      "verified_receipt_ids": []
+    },
+    "2021-08-27": {
+      "key_ids": [
+        "A21",
+        "A28",
+        "S15",
+        "S26"
+      ],
+      "cover_ids": [
+        "A21"
+      ],
+      "false_key_ids": [
+        "A28",
+        "S15",
+        "S26"
+      ],
+      "key_latest_acres": 221774,
+      "cover_latest_acres": 82444,
+      "verified_receipt_ids": []
+    },
+    "2021-08-31": {
+      "key_ids": [
+        "A21",
+        "A28",
+        "S15",
+        "S26",
+        "S28",
+        "S30"
+      ],
+      "cover_ids": [
+        "A21",
+        "A28"
+      ],
+      "false_key_ids": [
+        "S15",
+        "S26",
+        "S28",
+        "S30"
+      ],
+      "key_latest_acres": 221775,
+      "cover_latest_acres": 149684,
+      "verified_receipt_ids": []
+    },
+    "2021-09-27": {
+      "key_ids": [
+        "A21",
+        "A28",
+        "S15",
+        "S26",
+        "S28",
+        "S30"
+      ],
+      "cover_ids": [
+        "A21",
+        "A28",
+        "S15",
+        "S26"
+      ],
+      "false_key_ids": [
+        "S28",
+        "S30"
+      ],
+      "key_latest_acres": 221775,
+      "cover_latest_acres": 221774,
+      "verified_receipt_ids": []
+    },
+    "2021-09-30": {
+      "key_ids": [
+        "A21",
+        "A28",
+        "S15",
+        "S26",
+        "S28",
+        "S30"
+      ],
+      "cover_ids": [
+        "A21",
+        "A28",
+        "S15",
+        "S26",
+        "S28",
+        "S30"
+      ],
+      "false_key_ids": [],
+      "key_latest_acres": 221775,
+      "cover_latest_acres": 221775,
+      "verified_receipt_ids": []
+    }
+  },
+  "incident_minus_gis_acres": "51.1",
+  "incident_minus_geodesic_acres": "49.454160622",
+  "containment_date_display_gap_days": 10
+}

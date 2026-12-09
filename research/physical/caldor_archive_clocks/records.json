@@ -1,0 +1,29 @@
+{
+  "publisher_archive_prefix": "https://inci-web-media-bucket.s3.us-gov-west-1.amazonaws.com/s3fs-public/2022-10/",
+  "edition_page": 1,
+  "incident": "Caldor / InciWeb 7801",
+  "start_local": "2021-08-14T18:54",
+  "bulletins": [
+    {"id":"A21","key":"pict20210721-085720-0.pdf","cover":"2021-08-21","cover_time":"07:00","cover_zone_explicit":false,"size":82444,"containment":0},
+    {"id":"A28","key":"pict20210728-091519-0.pdf","cover":"2021-08-28","cover_time":"07:00","cover_zone_explicit":false,"size":149684,"containment":19},
+    {"id":"S15","key":"pict20210815-101645-0.pdf","cover":"2021-09-15","cover_time":"07:00","cover_zone_explicit":false,"size":219267,"containment":70},
+    {"id":"S26","key":"pict20210826-102636-0.pdf","cover":"2021-09-26","cover_time":null,"cover_zone_explicit":false,"size":221774,"containment":76},
+    {"id":"S28","key":"pict20210828-100745-0.pdf","cover":"2021-09-28","cover_time":"08:00","cover_zone_explicit":true,"size":221774,"containment":76},
+    {"id":"S30","key":"pict20210830-114114-0.pdf","cover":"2021-09-30","cover_time":"08:00","cover_zone_explicit":true,"size":221775,"containment":83}
+  ],
+  "availability": {"original_publication": null, "recipient": null},
+  "calfire": {
+    "url":"https://www.fire.ca.gov/incidents/2021/8/14/caldor-fire",
+    "displayed_acres":221835,
+    "displayed_containment_date":"2021-10-21"
+  },
+  "wfigs": {
+    "url":"https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Interagency_Perimeters/FeatureServer/0/58464",
+    "category":"Wildfire Final Fire Perimeter",
+    "incident_size":221835,"gis_acres":"221783.9","geodesic_acres":"221785.545839378",
+    "polygon_clock_display":"2026-08-24 16:10:59",
+    "source_polygon_created":null,"source_polygon_edited":null,
+    "displayed_containment_date":"2021-10-11"
+  },
+  "firebench_doc": "https://firebench.readthedocs.io/en/develop/benchmarks/California/01_Caldor.html#infrared-fire-perimeters"
+}

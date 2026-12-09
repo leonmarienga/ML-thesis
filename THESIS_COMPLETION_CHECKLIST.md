@@ -1113,3 +1113,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Three-zone, non-nested lot-routing experiment
 - **Executed and independently verified, fictional:** [non-nested lot routing](research/synthetic/non_nested_lot_routing/REPORT.md) compares 96 cells with 2,292 feasible assignments. In 44/72 non-nested cells both greedy controls fall below exact expected service. A slack tie keeps the same modeled expected objective and adds 18 usable receipts over both held delays across all cells.
 - **Interpretation:** a separate complete-compatibility control also exposes greedy failures; non-nestedness is not the sole cause. The maximin-total objective is not geographical equity. No field evidence or algorithm promotion, and Track A, FY2025, and the review archive remain unchanged.
+
+
+### 2026-12-09 — Caldor wildfire archive-filename leakage
+- **Authentic documentary check and independent replay:** [Caldor archive dates](research/physical/caldor_archive_clocks/REPORT.md) identifies six publisher files whose covers are all 31 days later than filename dates. The date-by-name filter admits four later bulletins at the August 31 example cutoff and changes the selected reported size by 72,091 acres.
+- **Withheld:** cover dates support ordering of cited documents, not original receipt or observed fire spread. WFIGS final geometry acreage differs from reported incident size. FireBench infrared sources are a retrospective lead only; no adjusted forecast, independent model validation or FY2025 access.

@@ -1,0 +1,12 @@
+const a=require('node:assert/strict'), x=require('./output.json');
+a.deepEqual(x.cover_lag_over_key_days, Array(6).fill(31));
+const rows=Object.values(x.cutoffs);
+a.deepEqual(rows.map(y=>y.key_ids.length),[3,4,6,6,6]);
+a.deepEqual(rows.map(y=>y.cover_ids.length),[0,1,2,4,6]);
+a.deepEqual(rows.map(y=>y.false_key_ids.length),[3,3,4,2,0]);
+a.ok(rows.every(y=>y.verified_receipt_ids.length===0));
+a.equal(rows[2].key_latest_acres-rows[2].cover_latest_acres,72091);
+a.equal(x.incident_minus_gis_acres,'51.1');
+a.equal(x.incident_minus_geodesic_acres,'49.454160622');
+a.equal(x.containment_date_display_gap_days,10);
+console.log('Independent cutoff roster and acreage differences checked.');
