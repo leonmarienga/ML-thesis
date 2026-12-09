@@ -1108,3 +1108,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Decision record integrated manuscript source
 - **Drafted, integrated and independently verified at source level:** [Decision Record source successor](research/manuscript_hydrology/decision_record_revision/REPORT.md) adds methods, results T26, discussion and conclusion using four pinned post-release documentary and fictional results. Exact parent recovery verified; all six chapters, 558 inherited blocks and 11 figure nodes retained.
 - **Readiness:** this successor is a source draft, not formatted, sealed or delivered for review. The separate verified 70-page review package and all academic, field-validation and ethics gates remain unchanged. No freeze or embargo changes.
+
+
+### 2026-12-09 — Three-zone, non-nested lot-routing experiment
+- **Executed and independently verified, fictional:** [non-nested lot routing](research/synthetic/non_nested_lot_routing/REPORT.md) compares 96 cells with 2,292 feasible assignments. In 44/72 non-nested cells both greedy controls fall below exact expected service. A slack tie keeps the same modeled expected objective and adds 18 usable receipts over both held delays across all cells.
+- **Interpretation:** a separate complete-compatibility control also exposes greedy failures; non-nestedness is not the sole cause. The maximin-total objective is not geographical equity. No field evidence or algorithm promotion, and Track A, FY2025, and the review archive remain unchanged.

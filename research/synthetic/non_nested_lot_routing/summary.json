@@ -1,0 +1,86 @@
+{
+  "cells": 96,
+  "n": 2292,
+  "checked": 480,
+  "nearFails": 65,
+  "scarcityFails": 65,
+  "tradeoff": 0,
+  "stressSlackWins": 14,
+  "stressSlackLosses": 0,
+  "stats": {
+    "complete_compatibility": {
+      "cells": 24,
+      "nearFails": 21,
+      "scarcityFails": 21,
+      "rows": {
+        "near": {
+          "ev4": 210,
+          "worst": 34,
+          "stress": 46,
+          "ship": 72
+        },
+        "scarcity": {
+          "ev4": 205,
+          "worst": 32,
+          "stress": 50,
+          "ship": 72
+        },
+        "mean": {
+          "ev4": 262,
+          "worst": 60,
+          "stress": 78,
+          "ship": 70
+        },
+        "min": {
+          "ev4": 262,
+          "worst": 60,
+          "stress": 78,
+          "ship": 70
+        },
+        "slack": {
+          "ev4": 262,
+          "worst": 60,
+          "stress": 82,
+          "ship": 70
+        }
+      }
+    },
+    "nonnested": {
+      "cells": 72,
+      "nearFails": 44,
+      "scarcityFails": 44,
+      "rows": {
+        "near": {
+          "ev4": 681,
+          "worst": 120,
+          "stress": 166,
+          "ship": 214
+        },
+        "scarcity": {
+          "ev4": 681,
+          "worst": 120,
+          "stress": 166,
+          "ship": 214
+        },
+        "mean": {
+          "ev4": 760,
+          "worst": 161,
+          "stress": 226,
+          "ship": 214
+        },
+        "min": {
+          "ev4": 760,
+          "worst": 162,
+          "stress": 227,
+          "ship": 214
+        },
+        "slack": {
+          "ev4": 760,
+          "worst": 161,
+          "stress": 240,
+          "ship": 214
+        }
+      }
+    }
+  }
+}
