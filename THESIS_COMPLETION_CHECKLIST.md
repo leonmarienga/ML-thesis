@@ -1071,3 +1071,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Decision Assurance integrated six-chapter source
 - **Integrated and independently rebuilt:** [new six-chapter source revision](research/manuscript_hydrology/decision_assurance_revision/REPORT.md) adds three subsections, an eight-row results table and conclusions backed by nine pinned reports. Exact sealed parent rebuilt across nine checked patches. Source replays matched byte-for-byte; 546 prior blocks remain exact and all 11 images / 26 Markdown math nodes remain.
 - **Not a new handoff:** Word/PDF and reader verification remain open for this successor. The delivered 69-page review artifact, frozen benchmark and all 143 FY2025 reservations are unchanged.
+
+### 2026-12-09 — Decision Assurance offline manuscript reader
+- **Built and verified:** [offline reader gate](research/manuscript_hydrology/decision_assurance_revision/reader/REPORT.md) compares the exact prior offline edition against the new source. Identical repeat builds; retained 35 old tables, 11 figures, 132 MathML nodes and all prior links. T25 has eight rows and nine evidence links; phone-width keyboard scrolling and Appendix V navigation worked, with five input or output mutations refused.
+- **Scope:** Word/PDF and clean package assembly for this successor remain open. The sealed review package and the historical and FY2025 controls are unchanged.

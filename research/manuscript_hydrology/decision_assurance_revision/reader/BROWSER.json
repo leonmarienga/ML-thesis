@@ -1,0 +1,38 @@
+{
+  "chromium": "158.0.8127.0",
+  "checks": [
+    {
+      "width": 1180,
+      "images": 11,
+      "tables": 36,
+      "math": 132,
+      "pageFits": true,
+      "table_keyboard_scroll": false,
+      "appendix_keyboard": true,
+      "remote_requests": 0,
+      "page_errors": 0
+    },
+    {
+      "width": 390,
+      "images": 11,
+      "tables": 36,
+      "math": 132,
+      "pageFits": true,
+      "table_keyboard_scroll": true,
+      "appendix_keyboard": true,
+      "remote_requests": 0,
+      "page_errors": 0
+    },
+    {
+      "width": 320,
+      "images": 11,
+      "tables": 36,
+      "math": 132,
+      "pageFits": true,
+      "table_keyboard_scroll": true,
+      "appendix_keyboard": true,
+      "remote_requests": 0,
+      "page_errors": 0
+    }
+  ]
+}
