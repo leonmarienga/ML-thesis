@@ -1173,3 +1173,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Executed Table T28 reproducibility notebook
 - **Implemented and clean-executed:** [T28 notebook and replay](research/manuscript_hydrology/evidence_admissibility_revision/notebook/REPORT.md) pin six inputs, independently recompute 216 fictional errors and nine scores, and verify Dadia and Irma archive scope. Two fresh kernel runs and an independent standard-library invocation matched; altered inputs were refused.
 - **Scope and next gate:** archived extracts and fictional checks only; no live acquisition, retraining, field-valid model, or FY2025 outcome access. Integrate the verified 75-page proof and notebook into a separately tested release.
+
+### 2026-12-09 — Sealed 75-page Evidence Admissibility review package
+- **Sealed, clean-replayed, and independently checked:** [Evidence Admissibility release](research/manuscript_hydrology/evidence_admissibility_revision/release/REPORT.md) contains editable Word, PDF, T28 notebook and exact evidence, retaining T27, prior drafts and offline demos. Verified 607 payload checksums, 47 new Git pins, clean replay and the saved copy.
+- **Supervisor-review candidate, not formal submission:** no new human, field, live forecast or full model-retraining claim. The frozen benchmark and FY2025 embargo are unchanged; institutional and ethics gates remain.

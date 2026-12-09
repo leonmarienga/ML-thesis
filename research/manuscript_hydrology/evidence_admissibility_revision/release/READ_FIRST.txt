@@ -1,0 +1,9 @@
+AI-Assisted Decision-Support Framework for Disaster Relief Resource Allocation Under Uncertainty
+Evidence Admissibility revision for supervisor review, 9 December 2026
+
+1. Open evidence-admissibility/Thesis_Evidence_Admissibility_Revision.pdf (75 A4 pages), or edit the companion DOCX. The offline reading-copy.html and exact Markdown source are in the same folder.
+2. Table T28 notebook: evidence/research/manuscript_hydrology/evidence_admissibility_revision/notebook/. Both the notebook source and verified executed copy are included. Run against the evidence/ directory. Run the scoped replay with bash evidence-admissibility/replay.sh "$PWD" /path/to/new-empty-work-directory.
+3. Prototype: open prototype-rq5.html locally; the viewer-*.html files are the related offline decision demos. Keep them offline. They use fictional cases for research and teaching, not operational advice.
+4. The earlier 73-page manuscript and T27 material remain under joint-baseline/. The 70-page Decision Assurance release and inherited replays are preserved. Use the checklist in evidence-admissibility/ for this edition.
+
+Scope: authentic documentary extracts, synthetic checks and archived model replay. No full model retraining, original operational receipt verification, new signed FEMA target, human-participant result or university submission. Frozen Track A and the reserved FY2025 outcomes remain unchanged.
