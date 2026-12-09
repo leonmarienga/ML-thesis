@@ -1,0 +1,166 @@
+[
+  {
+    "aoi": {
+      "area_id": "01",
+      "emsr_id": "EMSR605",
+      "glide_no": "Not Applicable",
+      "locality": "Dadia",
+      "map_type": "Delineation-Monit01"
+    },
+    "coverage_categories": [
+      {
+        "obj_type": "Image Footprint",
+        "or_src_id": 2
+      },
+      {
+        "obj_type": "Image Footprint",
+        "or_src_id": 5
+      }
+    ],
+    "delivery_catalog": "2022-07-25 10:14:11",
+    "event_source_id": "5",
+    "gsd_m": 0.5,
+    "image_utc": "24/07/2022 at 08:44 UTC",
+    "map_activation_utc": "22/07/2022 12:00",
+    "map_area_ha": 1959.9,
+    "map_event_utc": "21/07/2022 12:30",
+    "map_production_date": "25/07/2022",
+    "map_situation_utc": "24/07/2022 08:44",
+    "pdf": "EMSR605_AOI01_DEL_MONIT01_r1_RTP01_v2.pdf",
+    "source_post_match": null,
+    "source_pre_2": {
+      "eventphase": "Pre-event",
+      "sensor_gsd": "1.5 m",
+      "source_nam": "SPOT-6-7",
+      "source_tm": "T08:44:27Z",
+      "src_date": "12/07/2021",
+      "src_id": "2"
+    },
+    "source_rows": 5,
+    "vector": "EMSR605_AOI01_DEL_MONIT01_r1_VECTORS_v1_vector.zip",
+    "vector_attribute_area_ha": 1959.90077891
+  },
+  {
+    "aoi": {
+      "area_id": "01",
+      "emsr_id": "EMSR605",
+      "glide_no": "Not Applicable",
+      "locality": "Dadia",
+      "map_type": "Delineation-Monit02"
+    },
+    "coverage_categories": [
+      {
+        "obj_type": "Image Footprint",
+        "or_src_id": 2
+      },
+      {
+        "obj_type": "Image Footprint",
+        "or_src_id": 5
+      },
+      {
+        "obj_type": "Not Analysed",
+        "or_src_id": 5
+      },
+      {
+        "obj_type": "Not Analysed",
+        "or_src_id": 5
+      }
+    ],
+    "delivery_catalog": "2022-07-26 17:14:11",
+    "event_source_id": "5",
+    "gsd_m": 1.5,
+    "image_utc": "26/07/2022 at 08:29 UTC",
+    "map_activation_utc": "22/07/2022 12:00",
+    "map_area_ha": 3859.2,
+    "map_event_utc": "21/07/2022 12:30",
+    "map_production_date": "26/07/2022",
+    "map_situation_utc": "26/07/2022 08:29",
+    "pdf": "EMSR605_AOI01_DEL_MONIT02_r1_RTP01_v1.pdf",
+    "source_post_match": {
+      "eventphase": "Post-event",
+      "sensor_gsd": "1.5 m",
+      "source_nam": "SPOT-6-7",
+      "source_tm": "T08:29:48Z",
+      "src_date": "26/07/2022",
+      "src_id": "5"
+    },
+    "source_pre_2": {
+      "eventphase": "Pre-event",
+      "sensor_gsd": "1.5 m",
+      "source_nam": "SPOT-6-7",
+      "source_tm": "T08:44:27Z",
+      "src_date": "12/07/2021",
+      "src_id": "2"
+    },
+    "source_rows": 6,
+    "vector": "EMSR605_AOI01_DEL_MONIT02_r1_RTP01_v1_vector.zip",
+    "vector_attribute_area_ha": 3859.20621938
+  },
+  {
+    "aoi": {
+      "area_id": "01",
+      "emsr_id": "EMSR605",
+      "glide_no": "Not Applicable",
+      "locality": "Dadia",
+      "map_type": "Delineation"
+    },
+    "coverage_categories": [
+      {
+        "obj_type": "Not Analysed",
+        "or_src_id": 4
+      },
+      {
+        "obj_type": "Not Analysed",
+        "or_src_id": 4
+      },
+      {
+        "obj_type": "Image Footprint",
+        "or_src_id": 2
+      },
+      {
+        "obj_type": "Image Footprint",
+        "or_src_id": 4
+      }
+    ],
+    "delivery_catalog": "2022-07-23 23:32:59",
+    "event_source_id": "4",
+    "gsd_m": 0.5,
+    "image_utc": "23/07/2022 at 09:19 UTC",
+    "map_activation_utc": "22/07/2022 12:00",
+    "map_area_ha": 1178.2,
+    "map_event_utc": "22/07/2022 12:30",
+    "map_production_date": "24/07/2022",
+    "map_situation_utc": "23/07/2022 09:19",
+    "pdf": "EMSR605_AOI01_DEL_PRODUCT_r1_RTP01_v1.pdf",
+    "source_post_match": {
+      "eventphase": "Post-event",
+      "sensor_gsd": "0.5 m",
+      "source_nam": "Pleiades-1A-1B",
+      "source_tm": "T09:19:11Z",
+      "src_date": "23/07/2022",
+      "src_id": "4"
+    },
+    "source_pre_2": {
+      "eventphase": "Pre-event",
+      "sensor_gsd": "1.5 m",
+      "source_nam": "SPOT-6-7",
+      "source_tm": "T08:44:27Z",
+      "src_date": "12/07/2021",
+      "src_id": "2"
+    },
+    "source_rows": 6,
+    "vector": "EMSR605_AOI01_DEL_PRODUCT_r1_RTP01_v1_vector.zip",
+    "vector_attribute_area_ha": 1178.15422253
+  },
+  {
+    "delivery_catalog": "2022-07-27 17:44:02",
+    "gsd_m": 1.5,
+    "image_utc": "27/07/2022 at 08:20 UTC",
+    "map_activation_utc": "22/07/2022 12:00",
+    "map_event_utc": "21/07/2022 12:30",
+    "map_production_date": "27/07/2022",
+    "map_situation_utc": "27/07/2022 08:20",
+    "pdf": "EMSR605_AOI01_GRA_PRODUCT_r1_RTP01_v1.pdf",
+    "vector": "EMSR605_AOI01_GRA_PRODUCT_r1_RTP01_v1_vector.zip"
+  }
+]

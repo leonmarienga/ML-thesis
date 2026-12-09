@@ -1,0 +1,8 @@
+https://cems-mapping-website.s3.eu-west-1.amazonaws.com/static/activations/EMSR605/EMSR605_AOI01_GRA_PRODUCT_r1_RTP01_v1.pdf
+https://cems-mapping-website.s3.eu-west-1.amazonaws.com/static/activations/EMSR605/EMSR605_AOI01_GRA_PRODUCT_r1_RTP01_v1_vector.zip
+https://cems-mapping-website.s3.eu-west-1.amazonaws.com/static/activations/EMSR605/EMSR605_AOI01_DEL_MONIT02_r1_RTP01_v1.pdf
+https://cems-mapping-website.s3.eu-west-1.amazonaws.com/static/activations/EMSR605/EMSR605_AOI01_DEL_MONIT02_r1_RTP01_v1_vector.zip
+https://cems-mapping-website.s3.eu-west-1.amazonaws.com/static/activations/EMSR605/EMSR605_AOI01_DEL_MONIT01_r1_RTP01_v2.pdf
+https://cems-mapping-website.s3.eu-west-1.amazonaws.com/static/activations/EMSR605/EMSR605_AOI01_DEL_MONIT01_r1_VECTORS_v1_vector.zip
+https://cems-mapping-website.s3.eu-west-1.amazonaws.com/static/activations/EMSR605/EMSR605_AOI01_DEL_PRODUCT_r1_RTP01_v1.pdf
+https://cems-mapping-website.s3.eu-west-1.amazonaws.com/static/activations/EMSR605/EMSR605_AOI01_DEL_PRODUCT_r1_RTP01_v1_vector.zip
