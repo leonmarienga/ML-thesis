@@ -1,6 +1,6 @@
 # Thesis completion checklist
 
-**Current verified review candidate (8 December 2026):** [Evidence Thresholds Revision](research/manuscript_hydrology/decision_thresholds_revision/release/REPORT.md), a sealed 69-page supervisor-review package. Older package and gate entries below remain historical. Formal submission, independent funding validation and human-participant approvals remain separate.
+**Current verified review candidate (9 December 2026):** [Decision Assurance Revision](research/manuscript_hydrology/decision_assurance_revision/release/REPORT.md), a sealed 70-page supervisor-review package. The Decision Record successor is source-only. Older package and gate entries below remain historical. Formal submission, independent funding validation and human-participant approvals remain separate.
 
 
 **Study:** AI-Assisted Decision-Support Framework for Disaster Relief Resource Allocation Under Uncertainty  
@@ -1118,3 +1118,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Caldor wildfire archive-filename leakage
 - **Authentic documentary check and independent replay:** [Caldor archive dates](research/physical/caldor_archive_clocks/REPORT.md) identifies six publisher files whose covers are all 31 days later than filename dates. The date-by-name filter admits four later bulletins at the August 31 example cutoff and changes the selected reported size by 72,091 acres.
 - **Withheld:** cover dates support ordering of cited documents, not original receipt or observed fire spread. WFIGS final geometry acreage differs from reported incident size. FireBench infrared sources are a retrospective lead only; no adjusted forecast, independent model validation or FY2025 access.
+
+
+### 2026-12-09 — Caldor infrared geometry persistence baseline
+- **Executed and reproduced; one authentic incident:** [Caldor NIROPS geometry replay](research/physical/caldor_nirops_geometry/REPORT.md) verified 21 versioned KML members and scored 20 adjacent variable-horizon transitions. Persistence averaged Jaccard 0.93258 and area MAE 8,312.84 acres; additions and removals coexisted in all 20 transitions.
+- **Clock gate and readiness:** two published W3 endpoints corroborate literal filename offsets, not original receipt; forcing PDT changes two gaps and one illustrative 26-hour admission. No held-out-episode gain, data reclassification, Track A change, or FY2025 outcome access. Multi-event validation and original availability clocks remain open.

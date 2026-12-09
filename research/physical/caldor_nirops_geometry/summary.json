@@ -1,0 +1,13 @@
+{
+  "observations": 21,
+  "transitions": 20,
+  "clockChanges": 2,
+  "w3EndpointMatches": 2,
+  "repairs": 6,
+  "minGapMinutes": 127,
+  "maxGapMinutes": 4372,
+  "addedAcres": 168381.609281,
+  "removedAcres": 2124.839116,
+  "persistenceMAE": 8312.83850835,
+  "persistenceMeanJaccard": 0.9325807825
+}
