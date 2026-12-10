@@ -1237,3 +1237,9 @@ This section belongs to the separate funding research branch. The fixed supervis
 - [x] **Implemented, tested and independently verified:** 141 plans, 55 laws, 7,755 exact decision cells. Same delivery volume conceals a 50-point span in the chance of serving every zone with a complete kit; no advantage over the balanced policy in this fixture.
 - [ ] **Operational transport and receipt validation remains open:** verify actual local supply, component matching and per-route eligibility before external use.
 - Evidence: [complete-kit routing](research/synthetic/complete_kit_routing/REPORT.md).
+
+### Evidence Units and Validation offline reader navigation
+
+- [x] **Diagnosed and repaired in a separate companion:** 22 distinct source files already in the sealed package had incorrect relative links. A checked generator writes a sibling reader with all 23 affected anchor instances corrected. All destinations opened in Chromium offline.
+- [x] **Seal preserved:** The original ZIP, manuscript, data, and all older versions remain unchanged. Use the original for named source replay or the companion for offline reading; external citations still require internet access.
+- Evidence: [offline reader navigation](research/manuscript_hydrology/evidence_units_revision/offline_evidence_navigation/REPORT.md).
