@@ -1212,3 +1212,10 @@ This section belongs to the separate funding research branch. The fixed supervis
 - [x] **Implemented, tested and independently compared:** Editable six-chapter Word and 77-page A4 proof. T29 is native, all six evidence hyperlinks resolve on page 41, 40 tables and 11 figures are preserved, and both fresh renders match visually and structurally.
 - [ ] **Outstanding for this revision:** Portable clean-extraction seal with the native proof, scoped T29 notebook, offline demos and inherited evidence. Continue to use the sealed 75-page archive until this check succeeds.
 - Evidence: [native build and verification](research/manuscript_hydrology/evidence_units_revision/formatted/REPORT.md).
+
+### Evidence Units and Validation supervisor-review package
+
+- [x] **Implemented, tested and independently verified:** 77-page editable review manuscript, offline manuscript and six demos, 656 verified payload checksums, complete T29 staged inputs and executed notebook, and independent Library byte verification.
+- [x] **Supervisor-review ready within documented scope:** The sealed ZIP preserves prior releases and validation boundaries. Replaying the archived results is not a full model retrain.
+- [ ] **Formal submission remains separate:** EUL template and registration details, author declarations, supervisor sign-off, and required institutional checks. Prospective human comparison and new signed funding labels remain unvalidated; current results must not imply otherwise.
+- Evidence: [release seal](research/manuscript_hydrology/evidence_units_revision/release/REPORT.md).

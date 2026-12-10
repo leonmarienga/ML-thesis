@@ -1,0 +1,9 @@
+AI-Assisted Decision-Support Framework for Disaster Relief Resource Allocation Under Uncertainty
+Evidence Units and Validation revision for supervisor review, 10 December 2026
+
+1. Open evidence-units/Thesis_Evidence_Units_and_Validation.pdf (77 A4 pages) or edit the companion DOCX. The offline HTML and Markdown source are in the same folder.
+2. For the six Table T29 evidence checks, open evidence-units/notebook/T29.executed.ipynb. To reproduce the outputs and rebuild the source locally, run bash evidence-units/replay.sh "$PWD" /path/to/new-empty-work-directory (Python 3.12, Pandoc 3.1.11.1). For notebook execution in Jupyter, see evidence-units/notebook/REPORT.md. Extract the entire archive first.
+3. Open prototype-rq5.html or any viewer-*.html for the six offline demos. They use fictional cases for research and teaching, not operational advice.
+4. The 75-page, 73-page and 70-page predecessors remain included. Current review progress is in THESIS_COMPLETION_CHECKLIST.md. This is a supervisor-review package, not a university submission.
+
+Place each claim in its evidence category: historical reconstruction, documentary source comparison, synthetic stress test, or proposed future validation. No full model retraining, operational receipt verification, new signed FEMA funding label, or human-participant result is claimed. Frozen Track A and all 143 reserved FY2025 outcomes remain unchanged.
