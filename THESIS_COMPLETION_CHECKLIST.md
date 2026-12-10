@@ -1249,3 +1249,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 10 December: selectively mature funding ledgers (RQ1/RQ3)
 
 - **Implemented, tested and independently checked, fictional only:** [identification audit](research/synthetic/selective_label_audit/REPORT.md). The same 16 mature observations support 83.33% complete-case recall but 50–90% full-roster recall, even when the number of unresolved positives is exactly four. The 80% criterion remains unresolved without linked outcomes. The screening roster, authentic ledgers and maturity gates remain necessary; no new real dataset, fitted model, or feature promotion.
+
+## 10 December: USACE Helene mission-count vintages (RQ1/RQ3, RL-11 evidence gate)
+
+- **Authentic status editions transcribed and date screen tested; as-known feature blocked:** [Helene count and eligibility audit](research/funding_rl/helene_mission_visibility/REPORT.md). Three USACE snapshots report 28, 34 and 34 open-plus-closed assignments, but no confirmed historical public availability, matching declaration scope, or root assignment lineage. No synthetic replacement of labels, no monetary predictors extracted, no fit, and no change to Track A or the FY2025 embargo.
