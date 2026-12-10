@@ -1184,3 +1184,6 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 ### 2026-12-10 — Coupled demand and access at fixed marginals (RQ4)
 - **Implemented, exact replay tested, independently score-checked (fictional):** [Demand and access coupling](research/synthetic/demand_route_coupling/REPORT.md). Across 21 laws with identical demand and access marginals, the independence-selected plan's expected minimum fill spans 50–75%. It remains optimal on the two expected objectives; the 25 robust ties can conceal state-level outcomes, as illustrated by symmetric local stock. All 945 plan/law scores verified. No field calibration, protected data, model promotion or sealed-package change.
+
+### 2026-12-10 — Precoverage DOD and Corps costs in 1992 (RQ1/RQ3)
+- **Documentary and arithmetic verification complete; prediction admission blocked:** [GAO Appendix V](research/funding_rl/gao_1992_cost_scope/REPORT.md) reconciles 39 category rows, 21 unavailable category cells and two official total rows to $558.894M across three storm episodes/four locations. Florida estimate scope alone could produce band 4, 5 or 6 if misused. Neither agency estimate nor their sum is a declaration-level comparable signed net obligation. No model change, embargoed reads, formal submission or sealed-package change.

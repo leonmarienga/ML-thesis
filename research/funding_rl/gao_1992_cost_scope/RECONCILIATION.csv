@@ -1,0 +1,6 @@
+location,dod_kusd,usace_kusd,mixed_scope_sum_kusd,dod_band_if_mistyped,usace_band_if_mistyped,mixed_band_if_mistyped
+FL,99894,412290,512184,4,5,6
+LA,669,6116,6785,2,3,3
+HI,11313,22731,34044,3,3,3
+GU,5755,126,5881,3,2,3
+printed_total,117631,441263,558894,4,5,6
