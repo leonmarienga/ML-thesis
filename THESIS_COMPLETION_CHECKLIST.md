@@ -1261,3 +1261,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 10 December: Hurricane Ian staging and task-order clocks (RQ1/RQ3)
 
 - **Authentic primary sources checked, timing screen tested:** [Ian documentation audit](research/funding_rl/ian_staging_clocks/REPORT.md). Pre-declaration public staging records describe one fact group; reported task-order receipt precedes the related source dates by 9 or 16 days. Four different evidence types cannot form a declaration-scoped count without verified lineage and availability. No fit, promotion, or embargo access.
+
+## 10 December: matching subscriber-feed timing for Ian briefings (RQ1/RQ3)
+
+- **31 historical briefing metadata rows independently crosschecked:** [subscriber-clock audit](research/funding_rl/ian_briefing_receipts/REPORT.md). October 6 briefing link recorded at 13:13 UTC on the subscription-feed proxy; calendar inclusion differs from an earlier same-day cutoff. Bootstrap publication is later; exact historic PDF bytes, public first availability, mission identity and funding labels remain unverified.
