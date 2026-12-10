@@ -1265,3 +1265,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 10 December: matching subscriber-feed timing for Ian briefings (RQ1/RQ3)
 
 - **31 historical briefing metadata rows independently crosschecked:** [subscriber-clock audit](research/funding_rl/ian_briefing_receipts/REPORT.md). October 6 briefing link recorded at 13:13 UTC on the subscription-feed proxy; calendar inclusion differs from an earlier same-day cutoff. Bootstrap publication is later; exact historic PDF bytes, public first availability, mission identity and funding labels remain unverified.
+
+## 10 December: Ian adjacent briefing status changes (RQ1/RQ3)
+
+- **Three authentic editions transcribed and timing selections reproduced:** [operational status evidence](research/funding_rl/ian_ops_vintages/REPORT.md). On October 6 the same morning cutoff can report Miami or Kissimmee, and on October 7 it can disagree on reported SAR coordination status, depending on the assumed clock. Subscriber proxy is not first release; no mission count or post-treatment funding evidence was admitted.

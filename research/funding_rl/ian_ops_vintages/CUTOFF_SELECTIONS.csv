@@ -1,0 +1,13 @@
+cutoff_utc,selection_clock,edition_date,region_viii_imat_city,fed_sar_coordination_status,dr4673_new_amendment_listed
+2022-10-05T13:00:00+00:00,nominal_title,2022-10-05,Miami,operational_in_Orlando,0
+2022-10-05T13:00:00+00:00,subscriber_proxy,unknown,unknown,unknown,unknown
+2022-10-05T14:00:00+00:00,nominal_title,2022-10-05,Miami,operational_in_Orlando,0
+2022-10-05T14:00:00+00:00,subscriber_proxy,2022-10-05,Miami,operational_in_Orlando,0
+2022-10-06T13:00:00+00:00,nominal_title,2022-10-06,Kissimmee,operational_in_Orlando,1
+2022-10-06T13:00:00+00:00,subscriber_proxy,2022-10-05,Miami,operational_in_Orlando,0
+2022-10-06T14:00:00+00:00,nominal_title,2022-10-06,Kissimmee,operational_in_Orlando,1
+2022-10-06T14:00:00+00:00,subscriber_proxy,2022-10-06,Kissimmee,operational_in_Orlando,1
+2022-10-07T12:45:00+00:00,nominal_title,2022-10-07,Kissimmee,reported_demobilized,0
+2022-10-07T12:45:00+00:00,subscriber_proxy,2022-10-06,Kissimmee,operational_in_Orlando,1
+2022-10-07T13:00:00+00:00,nominal_title,2022-10-07,Kissimmee,reported_demobilized,0
+2022-10-07T13:00:00+00:00,subscriber_proxy,2022-10-07,Kissimmee,reported_demobilized,0
