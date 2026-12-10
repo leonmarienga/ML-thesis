@@ -1,0 +1,7 @@
+local_name	git_blob	path
+RHODES.json	507b1973bc4fc19efb9f69c51cc53875714ed0c8	research/physical/rhodes_delivery_clocks/AUDIT.json
+ALLOC.csv	113f36971ffd0516d27050d4143bc76c86bd604e	research/synthetic/demand_route_coupling/SUMMARY.csv
+GAO.csv	c5dcdf305ad308949f89905c245dd2d1e92a18b8	research/funding_rl/gao_1992_cost_scope/RECONCILIATION.csv
+RUNOFF.csv	02330cc714360ab78d3a8638baca6b386d9cf555	research/synthetic/runoff_shared_offset/SUMMARY.csv
+PAGER.tsv	f862577934efe5aba43a4b79eca3ac5a4f32ca66	research/physical/pager_exposure_vintages/LEDGER.tsv
+RQ5.csv	27db26a40158b74febe39a91728559ea74254f93	research/followup_20261128/rq5_scenario_generalization/RESULTS.csv

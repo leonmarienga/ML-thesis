@@ -1199,3 +1199,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 ### 2026-12-10 — Scenario scope versus participant replication (RQ5)
 - **Exact fictional study design, independently replayed:** [scenario generalization sensitivity](research/followup_20261128/rq5_scenario_generalization/REPORT.md) evaluates 38 sample designs. In the heterogeneous example, at one scenario the chance of a nonpositive estimate stays 50% when pairs rise from 8 to 64; independently sampling one scenario per 64 pairs lowers it to 0.76% under that exact law. Different estimand from fixed-scenario scoring; no sample-size recommendation, approval, participant result or AI-only causal contrast. No sealed-package or protected data change.
+
+### 2026-12-10 — Evidence Units and Validation source successor
+- **Drafted, integrated and checked:** [six-chapter successor](research/manuscript_hydrology/evidence_units_revision/REPORT.md) adds §§3.27/4.27/5.20, Table T29 and a Chapter 6 update using six post-seal evidence objects. Two exact builds, 597 unchanged inherited blocks plus edition line, 11 figures and six evidence rows, T29 fit offline desktop and mobile. Both evidence and parent mutation refused.
+- **Open:** separately render and verify a new Word/PDF and executed scoped notebook only if selected for a later release. The sealed 75-page review ZIP, prior sources, frozen Track A and the FY2025 embargo are unchanged. No promotion, third-party handoff or submission.
