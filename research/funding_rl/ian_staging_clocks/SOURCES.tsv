@@ -1,0 +1,9 @@
+id	fact_group	event_date	document_date	surface_clock	clock_kind	root_assignment_id	url
+photo_26	maxwell_staging	2022-09-26	2022-09-27	15:44	displayed_post	unknown	https://www.dvidshub.net/image/7438453/fema-staging
+video_27	maxwell_staging	2022-09-27	2022-09-27	15:41	displayed_post	unknown	https://www.dvidshub.net/video/858806/fema-staging-maxwell
+photo_27	maxwell_staging	2022-09-27	2022-09-28	16:06	displayed_post	unknown	https://www.dvidshub.net/image/7440465/fema-staging
+DLA_own	NRCC_liaison_order	2022-09-27	2022-10-06		publisher_article_date	unknown	https://www.dla.mil/About-DLA/News/News-Article-View/Article/3181769/dla-energy-task-force-americas-supports-hurricane-ian-relief-efforts/
+DLA_mirror	NRCC_liaison_order	2022-09-27	2022-10-13	13:01	displayed_post	unknown	https://www.dvidshub.net/news/printable/431225
+DLA_staging	maxwell_staging	2022-09-25	2022-10-17		publisher_article_date	unknown	https://www.dla.mil/About-DLA/News/News-Article-View/Article/3188859/ddxx-supports-fema-northcoms-hurricane-ian-relief-efforts/
+FEMA_map	Ian_response_map		2022-10-06		dated_briefing	unknown	https://content.govdelivery.com/attachments/USDHSFEMA/2022/10/06/file_attachments/2290587/FEMA%20Daily%20Ops%20Briefing%2010-06-2022.pdf#page=5
+FR_initial	Florida_DR4673_declaration	2022-09-29	2022-10-25		journal_publication_date	unknown	https://www.govinfo.gov/content/pkg/FR-2022-10-25/html/2022-23146.htm

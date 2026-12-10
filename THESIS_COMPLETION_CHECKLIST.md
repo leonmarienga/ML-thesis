@@ -1257,3 +1257,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 10 December: mission visibility shift (RQ1/RQ3)
 
 - **Fictional experiment tested and independently checked:** [count-only forecast stress test](research/synthetic/mission_visibility_shift/REPORT.md). At fixed latent count and prevalence, stable selective visibility gives a Brier advantage that reverses under all three tested shifts, including uniform thinning. Result isolates the observation mechanism, not actual FEMA performance or causal need. No promotion or embargo read.
+
+## 10 December: Hurricane Ian staging and task-order clocks (RQ1/RQ3)
+
+- **Authentic primary sources checked, timing screen tested:** [Ian documentation audit](research/funding_rl/ian_staging_clocks/REPORT.md). Pre-declaration public staging records describe one fact group; reported task-order receipt precedes the related source dates by 9 or 16 days. Four different evidence types cannot form a declaration-scoped count without verified lineage and availability. No fit, promotion, or embargo access.
