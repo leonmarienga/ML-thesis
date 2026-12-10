@@ -1,0 +1,10 @@
+regime,arm,brier,wet_misses_per_map,false_wets_per_map
+opposed,elevation_only,1/4,1/6,4/3
+opposed,closed_connectivity,1/4,3/2,0
+opposed,independent_union,77/576,3/2,0
+independent,elevation_only,5/18,1/6,3/2
+independent,closed_connectivity,2/9,4/3,0
+independent,independent_union,25/192,4/3,0
+coincident,elevation_only,13/36,1/6,2
+coincident,closed_connectivity,5/36,5/6,0
+coincident,independent_union,23/192,5/6,0
