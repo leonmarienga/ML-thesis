@@ -1,0 +1,178 @@
+{
+  "admitted_event_labels": 0,
+  "cross_table_equalities": {
+    "10_to_25": 24,
+    "2_to_10": 19,
+    "5_to_10": 22
+  },
+  "declaration_ids": 0,
+  "included_pdf_pages": {
+    "10": [
+      [
+        39,
+        40
+      ],
+      [
+        39,
+        40
+      ]
+    ],
+    "2": [
+      25,
+      25
+    ],
+    "25": [
+      79,
+      81
+    ],
+    "5": [
+      32,
+      32
+    ]
+  },
+  "matching_printed_cells": 617,
+  "non_declaration_kusd": [
+    117409,
+    117372
+  ],
+  "reported_obligation_minus_expenditure_kusd": {
+    "2005": 0,
+    "2006": 0,
+    "2007": 0,
+    "2008": 0,
+    "2009": 0,
+    "2010": 0,
+    "2011": 803,
+    "2012": 0,
+    "2013": 15788,
+    "2014": 69,
+    "non_declaration": 37,
+    "printed_total": 16697
+  },
+  "reported_totals_kusd": [
+    7296960,
+    7280263
+  ],
+  "signed_postings": 0,
+  "t10_expenditure": {
+    "entity_sum_minus_printed_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "period_sum_minus_printed_entity_total": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "t10_obligation": {
+    "entity_sum_minus_printed_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "period_sum_minus_printed_entity_total": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "t25_expenditure": {
+    "entity_sum_minus_printed_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "period_sum_minus_printed_entity_total": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "t25_obligation": {
+    "entity_sum_minus_printed_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "period_sum_minus_printed_entity_total": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "unequal_cells_excluding_total": 4
+}

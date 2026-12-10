@@ -1219,3 +1219,9 @@ This section belongs to the separate funding research branch. The fixed supervis
 - [x] **Supervisor-review ready within documented scope:** The sealed ZIP preserves prior releases and validation boundaries. Replaying the archived results is not a full model retrain.
 - [ ] **Formal submission remains separate:** EUL template and registration details, author declarations, supervisor sign-off, and required institutional checks. Prospective human comparison and new signed funding labels remain unvalidated; current results must not imply otherwise.
 - Evidence: [release seal](research/manuscript_hydrology/evidence_units_revision/release/REPORT.md).
+
+### GAO 2016 funding aggregate admission
+
+- [x] **Tested and independently reconciled:** Two official PDF editions, 617 printed numeric cells, 65 cross-table repeats and both published margin sets.
+- [ ] **Not admitted as funding labels:** No declaration IDs, signed changes or matched maturity. Retain as an aggregate scope check; no scoring or model promotion.
+- Evidence: [GAO 2005–14 aggregate audit](research/funding_rl/gao_2016_aggregate_admission/REPORT.md).
