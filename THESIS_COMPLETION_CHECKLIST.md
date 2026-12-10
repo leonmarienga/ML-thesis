@@ -1243,3 +1243,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 - [x] **Diagnosed and repaired in a separate companion:** 22 distinct source files already in the sealed package had incorrect relative links. A checked generator writes a sibling reader with all 23 affected anchor instances corrected. All destinations opened in Chromium offline.
 - [x] **Seal preserved:** The original ZIP, manuscript, data, and all older versions remain unchanged. Use the original for named source replay or the companion for offline reading; external citations still require internet access.
 - Evidence: [offline reader navigation](research/manuscript_hydrology/evidence_units_revision/offline_evidence_navigation/REPORT.md).
+
+## 10 December: selectively mature funding ledgers (RQ1/RQ3)
+
+- **Implemented, tested and independently checked, fictional only:** [identification audit](research/synthetic/selective_label_audit/REPORT.md). The same 16 mature observations support 83.33% complete-case recall but 50–90% full-roster recall, even when the number of unresolved positives is exactly four. The 80% criterion remains unresolved without linked outcomes. The screening roster, authentic ledgers and maturity gates remain necessary; no new real dataset, fitted model, or feature promotion.
