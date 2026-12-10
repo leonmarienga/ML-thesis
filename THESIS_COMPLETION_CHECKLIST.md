@@ -8,6 +8,8 @@
 **Study:** AI-Assisted Decision-Support Framework for Disaster Relief Resource Allocation Under Uncertainty  
 **Evidence baseline:** [b0b6edb2](https://github.com/leonmarienga/ML-thesis/commit/b0b6edb229d112dd6d11896a512bf1112414e4f6) · **Inventory date:** 2026-11-28 · **Release reconciliation:** 2026-12-10 (Istanbul)
 
+**Post-release source update (11 December, Istanbul):** [Decision-time mission visibility](research/manuscript_hydrology/mission_visibility_revision/REPORT.md) adds tested source for Sections 3.28, 4.28, 5.21 and Chapter 6, with Table T30. It compares dated Ian and Helene records with fictional feature-visibility and outcome-maturity checks, and specifies separate metadata, coverage-only and count/type comparisons. Native release unchanged; independently comparable, decision-time funding validation remains outstanding.
+
 ## Archived release decisions
 
 **Review edition delivered 7 Dec (Istanbul):** [Gauge Sampling and Allocation Objectives](research/manuscript_hydrology/sampling_objectives_revision/release/REPORT.md), sealed at `0d9deca`: six integrated chapters, editable Word, 65-page A4 PDF, offline reader, six demos and four executed S/T/U/V notebooks. Clean replay checked the selected archived results, not a full model retrain. Delivered to the author for supervisor review, not evidence of supervisor receipt, approval or university submission.
