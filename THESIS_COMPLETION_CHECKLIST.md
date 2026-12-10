@@ -1225,3 +1225,9 @@ This section belongs to the separate funding research branch. The fixed supervis
 - [x] **Tested and independently reconciled:** Two official PDF editions, 617 printed numeric cells, 65 cross-table repeats and both published margin sets.
 - [ ] **Not admitted as funding labels:** No declaration IDs, signed changes or matched maturity. Retain as an aggregate scope check; no scoring or model promotion.
 - Evidence: [GAO 2005–14 aggregate audit](research/funding_rl/gao_2016_aggregate_admission/REPORT.md).
+
+### Two-tributary synthetic routing transfer
+
+- [x] **Implemented, executed and independently verified:** constrained source, local and shrinkage fits; 640 aggregate rows and 81,920 paired policy-event evaluations replayed. No robust gain or promotion.
+- [ ] **External validation open:** measured inputs and stable timing are needed; mass conservation cannot fill missing tributary inputs.
+- Evidence: [confluence transfer](research/synthetic/confluence_transfer/REPORT.md).

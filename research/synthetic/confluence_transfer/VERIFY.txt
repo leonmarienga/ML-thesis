@@ -1,0 +1,22 @@
+Verified 640 aggregate rows by direct convolution and brute-force fitting.
+Shrink versus local: 14 better, 5 equal, 1 worse.
+coincident 4 distinct_nominal -0.248474
+coincident 4 coincident_nominal -0.100006
+coincident 4 distinct_shifted -0.041260
+coincident 4 coincident_shifted -0.100006
+coincident 4 distinct_omitted_local -0.061981
+coincident 16 distinct_nominal -0.146179
+coincident 16 coincident_nominal -0.058167
+coincident 16 distinct_shifted -0.053162
+coincident 16 coincident_shifted -0.058167
+coincident 16 distinct_omitted_local -0.008636
+diverse 4 distinct_nominal -0.091705
+diverse 4 coincident_nominal -0.040802
+diverse 4 distinct_shifted -0.041840
+diverse 4 coincident_shifted -0.040802
+diverse 4 distinct_omitted_local +0.000916
+diverse 16 distinct_nominal +0.000000
+diverse 16 coincident_nominal +0.000000
+diverse 16 distinct_shifted +0.000000
+diverse 16 coincident_shifted +0.000000
+diverse 16 distinct_omitted_local +0.000000
