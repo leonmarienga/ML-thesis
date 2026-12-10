@@ -1190,3 +1190,6 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 ### 2026-12-10 — Early-flow intervals under shared sensor offsets (RQ2)
 - **Implemented, tested, independently optimization-checked (fictional):** [shared-offset runoff bounds](research/synthetic/runoff_shared_offset/REPORT.md). Common-offset differencing retained 30/30 truths even beyond the assumed bias bound, but scored 24/30 under varying bias and 18/30 under release-rate shift. Independent error padding at the fixed wide setting retained 24/30 under the latter shift. Two identical runs and 1,200 checks; use structure-specific coverage and explicit abstention, not automatic promotion. No authentic training, field claim, FY2025 access or sealed-package change.
+
+### 2026-12-10 — Supervisor navigation and verification for the 75-page release
+- **Prepared and exact-edition tested:** [supervisor review map](research/manuscript_hydrology/evidence_admissibility_revision/review_map/REVIEW_MAP.md) locates all six chapters, research questions, exact funding/uncertainty boundaries, T28, and the prototype and replay entry points. Verified 28 anchors on 20 PDF pages and 17 archive paths; wrong archive and deliberately displaced page anchor refused. The sealed ZIP is unchanged. No external delivery, participation, field deployment or university submission.

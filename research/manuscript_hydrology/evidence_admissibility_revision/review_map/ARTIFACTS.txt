@@ -1,0 +1,17 @@
+READ_FIRST.txt
+evidence-admissibility/Thesis_Evidence_Admissibility_Revision.pdf
+evidence-admissibility/Thesis_Evidence_Admissibility_Revision.docx
+evidence-admissibility/Manuscript_Source.md
+evidence-admissibility/reading-copy.html
+evidence-admissibility/THESIS_COMPLETION_CHECKLIST.md
+evidence-admissibility/replay.sh
+evidence/research/manuscript_hydrology/evidence_admissibility_revision/notebook/T28.ipynb
+evidence/research/manuscript_hydrology/evidence_admissibility_revision/notebook/T28.executed.ipynb
+evidence/research/manuscript_hydrology/evidence_admissibility_revision/notebook/REPORT.md
+evidence/research/manuscript_hydrology/evidence_admissibility_revision/notebook/requirements-execution.txt
+prototype-rq5.html
+viewer-i40.html
+viewer-joplin-evidence.html
+viewer-joint-reserve.html
+viewer-route-dependence.html
+viewer-service-thresholds.html
