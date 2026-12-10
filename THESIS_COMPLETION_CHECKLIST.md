@@ -1,14 +1,16 @@
 # Thesis completion checklist
 
-**Current verified review candidate (9 December 2026):** [Joint Baseline Revision](research/manuscript_hydrology/joint_baseline_revision/release/REPORT.md), a sealed 73-page supervisor-review package saved separately from the delivered 70-page Decision Assurance edition. Formal submission, independent funding validation and human-participant approvals remain separate.
+**Current author handoff (10 December 2026, Istanbul):** [Evidence Units and Validation](research/manuscript_hydrology/evidence_units_revision/release/REPORT.md), a sealed 77-page six-chapter edition. The daily report delivered the full archive by an owner-only Library link; its size exceeded the chat attachment limit. The [smaller manuscripts-only copy](research/manuscript_hydrology/evidence_units_revision/compact_review/REPORT.md) contains the exact same PDF and Word files for review. No supervisor receipt or approval, university submission, independent funding validation, or participant evaluation is implied.
+
+**Archived review candidate (9 December 2026):** [Joint Baseline Revision](research/manuscript_hydrology/joint_baseline_revision/release/REPORT.md), a sealed 73-page supervisor-review package saved separately from the delivered 70-page Decision Assurance edition. Formal submission, independent funding validation and human-participant approvals remain separate.
 
 
 **Study:** AI-Assisted Decision-Support Framework for Disaster Relief Resource Allocation Under Uncertainty  
-**Evidence baseline:** [b0b6edb2](https://github.com/leonmarienga/ML-thesis/commit/b0b6edb229d112dd6d11896a512bf1112414e4f6) · **Inventory date:** 2026-11-28 · **Live reconciliation:** 2026-12-07 (Istanbul)
+**Evidence baseline:** [b0b6edb2](https://github.com/leonmarienga/ML-thesis/commit/b0b6edb229d112dd6d11896a512bf1112414e4f6) · **Inventory date:** 2026-11-28 · **Release reconciliation:** 2026-12-10 (Istanbul)
 
-## Current release decision
+## Archived release decisions
 
-**Latest verified and delivered review edition, 7 Dec (Istanbul):** [Gauge Sampling and Allocation Objectives](research/manuscript_hydrology/sampling_objectives_revision/release/REPORT.md), sealed at `0d9deca`: six integrated chapters, editable Word, 65-page A4 PDF, offline reader, six demos and four executed S/T/U/V notebooks. Clean replay checked the selected archived results, not a full model retrain. Delivered to the author for supervisor review, not evidence of supervisor receipt, approval or university submission.
+**Review edition delivered 7 Dec (Istanbul):** [Gauge Sampling and Allocation Objectives](research/manuscript_hydrology/sampling_objectives_revision/release/REPORT.md), sealed at `0d9deca`: six integrated chapters, editable Word, 65-page A4 PDF, offline reader, six demos and four executed S/T/U/V notebooks. Clean replay checked the selected archived results, not a full model retrain. Delivered to the author for supervisor review, not evidence of supervisor receipt, approval or university submission.
 
 **Previous editions:** [Warning Timing and Relief Conclusions](research/manuscript_hydrology/timing_reserve_revision/synthesis/release/REPORT.md), sealed at `8f82240`, was delivered on 6 Dec (Istanbul). The separate 64-page [Warning Clock and Gauge Evidence](research/manuscript_hydrology/clock_control_revision/release/REPORT.md) at `7374fb9` remains preserved; it is not the package delivered on 7 Dec.
 
