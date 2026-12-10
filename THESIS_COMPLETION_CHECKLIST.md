@@ -1231,3 +1231,9 @@ This section belongs to the separate funding research branch. The fixed supervis
 - [x] **Implemented, executed and independently verified:** constrained source, local and shrinkage fits; 640 aggregate rows and 81,920 paired policy-event evaluations replayed. No robust gain or promotion.
 - [ ] **External validation open:** measured inputs and stable timing are needed; mass conservation cannot fill missing tributary inputs.
 - Evidence: [confluence transfer](research/synthetic/confluence_transfer/REPORT.md).
+
+### Complete-kit delivery under joint local stock and route uncertainty
+
+- [x] **Implemented, tested and independently verified:** 141 plans, 55 laws, 7,755 exact decision cells. Same delivery volume conceals a 50-point span in the chance of serving every zone with a complete kit; no advantage over the balanced policy in this fixture.
+- [ ] **Operational transport and receipt validation remains open:** verify actual local supply, component matching and per-route eligibility before external use.
+- Evidence: [complete-kit routing](research/synthetic/complete_kit_routing/REPORT.md).
