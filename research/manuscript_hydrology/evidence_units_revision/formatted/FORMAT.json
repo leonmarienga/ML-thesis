@@ -1,0 +1,62 @@
+{
+  "appendix_v": 77,
+  "bibliography": 50,
+  "compare": "All page raster, text, bookmarks and links identical; Word members differ only by core date metadata if at all",
+  "images": 11,
+  "inherited_paragraphs": 1726,
+  "internal": 32,
+  "marks": {
+    "143 reserved FY2025": [
+      48,
+      50
+    ],
+    "3.27 Units that must be preserved": [
+      22
+    ],
+    "4.27 What changes across clocks": [
+      41
+    ],
+    "5.20 Independent evidence and stable claims": [
+      48
+    ],
+    "91.01%": [
+      1,
+      10,
+      22,
+      41,
+      48,
+      50
+    ],
+    "Edition, endpoint and dependence checks after the sealed": [
+      41
+    ],
+    "The added checks sharpen the next validation sequence": [
+      50
+    ]
+  },
+  "native_math": 147,
+  "new_links": {
+    "https://github.com/leonmarienga/ML-thesis/blob/23b3d8f5033c5dfbf6caa78352e8cb29ff1377fb/research/synthetic/demand_route_coupling/REPORT.md": [
+      41
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/428a041f165d4d1b6ead7c9db9d33b01b293c2c8/research/physical/rhodes_delivery_clocks/REPORT.md": [
+      41
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/600709d4746403ac153ed6e89ea253b6ae64bfa4/research/physical/pager_exposure_vintages/REPORT.md": [
+      41
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/6c29f045a19acaea22d52fedee1593dd168dd4a4/research/followup_20261128/rq5_scenario_generalization/REPORT.md": [
+      41
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/aaf121305ed2b83428f3b6de7cd5660c81525958/research/synthetic/runoff_shared_offset/REPORT.md": [
+      41
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/d2cfaacb183ee43564b0b2e997f5dd1d84b144a4/research/funding_rl/gao_1992_cost_scope/REPORT.md": [
+      41
+    ]
+  },
+  "pages": 77,
+  "pdf_sha": "e8f7a7458ad254d0ef4215ffa3a507d389446a71c6760f103904c455f2a20e32",
+  "tables": 40,
+  "word_sha": "cc174de223de79711a3271506bc6478e2e8b27f969b7dbb14c259f20e43d992e"
+}

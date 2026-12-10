@@ -1206,3 +1206,9 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 ### 2026-12-10 — Executed T29 reproduction companion
 - **Clean Jupyter execution verified:** [T29 notebook and replay](research/manuscript_hydrology/evidence_units_revision/notebook/REPORT.md), nine exact input objects, seven cells, equivalent package-free replay. Two executed copies byte-identical; altered, missing and extra inputs refused. Rescores the six scoped evidence streams, including 945 allocation scores, 600 runoff endpoints and 38 fictional advice-study designs. No full retraining, field effects, sign-off, sealed-package or FY2025 changes.
+
+### Evidence Units and Validation review-format proof
+
+- [x] **Implemented, tested and independently compared:** Editable six-chapter Word and 77-page A4 proof. T29 is native, all six evidence hyperlinks resolve on page 41, 40 tables and 11 figures are preserved, and both fresh renders match visually and structurally.
+- [ ] **Outstanding for this revision:** Portable clean-extraction seal with the native proof, scoped T29 notebook, offline demos and inherited evidence. Continue to use the sealed 75-page archive until this check succeeds.
+- Evidence: [native build and verification](research/manuscript_hydrology/evidence_units_revision/formatted/REPORT.md).
