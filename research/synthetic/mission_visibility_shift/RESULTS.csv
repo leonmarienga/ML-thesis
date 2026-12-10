@@ -1,0 +1,5 @@
+policy,visibility_class0,visibility_class1,brier_count,brier_constant,count_minus_constant,max_calibration_gap
+unchanged,1/4,3/4,27/224,1/4,-29/224,0
+neutral,1/2,1/2,275/784,1/4,79/784,13/28
+reversed,3/4,1/4,143/224,1/4,87/224,13/14
+thinned,1/8,3/8,419/1568,1/4,27/1568,11/31
