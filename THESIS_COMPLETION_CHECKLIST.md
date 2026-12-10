@@ -1177,3 +1177,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-09 — Sealed 75-page Evidence Admissibility review package
 - **Sealed, clean-replayed, and independently checked:** [Evidence Admissibility release](research/manuscript_hydrology/evidence_admissibility_revision/release/REPORT.md) contains editable Word, PDF, T28 notebook and exact evidence, retaining T27, prior drafts and offline demos. Verified 607 payload checksums, 47 new Git pins, clean replay and the saved copy.
 - **Supervisor-review candidate, not formal submission:** no new human, field, live forecast or full model-retraining claim. The frozen benchmark and FY2025 embargo are unchanged; institutional and ethics gates remain.
+
+### 2026-12-10 — Rhodes wildfire map version delivery gate
+- **Authentic acquisition and independent replay:** [EMSR675 clock and edition audit](research/physical/rhodes_delivery_clocks/REPORT.md) linked 27 mapped features in nine exact editions to their acquisition source rows. All eight adjoining imagery gaps pass a 24 h ±1 h gate, but the first two archived editions were delivered after the next image. No 24-hour imagery key matches from any current-edition delivery.
+- **Not prospective verification:** earlier edition contents, recipient receipt, common image support and model inputs remain unverified. No wildfire model scored or promoted, no FEMA/FY2025 target access and no change to frozen Track A.

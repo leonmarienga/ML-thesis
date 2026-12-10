@@ -1,0 +1,355 @@
+{
+  "activation": "EMSR675",
+  "episode_count": 1,
+  "pairs": [
+    {
+      "acq_minutes": 1487,
+      "anchor": 0,
+      "from_delivery_minutes": -2908,
+      "from_expected_minutes": 715,
+      "target": 1
+    },
+    {
+      "acq_minutes": 1428,
+      "anchor": 1,
+      "from_delivery_minutes": -1477,
+      "from_expected_minutes": 981,
+      "target": 2
+    },
+    {
+      "acq_minutes": 1431,
+      "anchor": 2,
+      "from_delivery_minutes": 906,
+      "from_expected_minutes": 719,
+      "target": 3
+    },
+    {
+      "acq_minutes": 1422,
+      "anchor": 3,
+      "from_delivery_minutes": 908,
+      "from_expected_minutes": 929,
+      "target": 4
+    },
+    {
+      "acq_minutes": 1434,
+      "anchor": 4,
+      "from_delivery_minutes": 875,
+      "from_expected_minutes": 943,
+      "target": 5
+    },
+    {
+      "acq_minutes": 1416,
+      "anchor": 5,
+      "from_delivery_minutes": 887,
+      "from_expected_minutes": 862,
+      "target": 6
+    },
+    {
+      "acq_minutes": 1487,
+      "anchor": 6,
+      "from_delivery_minutes": 980,
+      "from_expected_minutes": 886,
+      "target": 7
+    },
+    {
+      "acq_minutes": 1425,
+      "anchor": 7,
+      "from_delivery_minutes": 1051,
+      "from_expected_minutes": 931,
+      "target": 8
+    }
+  ],
+  "records": [
+    {
+      "aoi_count": 1,
+      "delivery": "2023-07-23T10:01:00",
+      "expected": "2023-07-20T21:38:00",
+      "features": 1,
+      "image_filename": "EMSR675_AOI01_DEL_PRODUCT_PLEIADES1_20230720_0846.tif",
+      "image_time": "2023-07-20T08:46:00",
+      "linked_sources": [
+        {
+          "eventphase": "Post-event",
+          "sensor_res": "2.0 m",
+          "source_nam": "Pleiades-1A-1B",
+          "source_tm": "T08:46:00Z",
+          "src_date": "20/07/2023",
+          "src_id": "3"
+        }
+      ],
+      "n": 0,
+      "reported_ha": 1631.0,
+      "revision_note": "The Total in AOI Land Use values and the Affected Land Use values were corrected in the Consequences table.",
+      "sensor": "Pleiades",
+      "source_clock_match": true,
+      "source_ids": [
+        3
+      ],
+      "vector_ha": 1631.03427621,
+      "vector_url": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR675/AOI01/DEL_PRODUCT/EMSR675_AOI01_DEL_PRODUCT_observedEventA_v3.json",
+      "version": 3,
+      "zip_url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR675/AOI01/DEL_PRODUCT/EMSR675_AOI01_DEL_PRODUCT_v3.zip"
+    },
+    {
+      "aoi_count": 1,
+      "delivery": "2023-07-23T09:58:00",
+      "expected": "2023-07-21T17:00:00",
+      "features": 1,
+      "image_filename": "EMSR675_AOI01_DEL_MONIT01_WORLDVIEW2_20230721_0933_ORTHO.tif",
+      "image_time": "2023-07-21T09:33:00",
+      "linked_sources": [
+        {
+          "eventphase": "Post-event",
+          "sensor_res": "2.0 m",
+          "source_nam": "WorldView-2",
+          "source_tm": "T09:33:00Z",
+          "src_date": "21/07/2023",
+          "src_id": "4"
+        }
+      ],
+      "n": 1,
+      "reported_ha": 1905.6,
+      "revision_note": "The Total in AOI Land Use values and the Affected Land Use values were corrected in the Consequences table.",
+      "sensor": "WorldView-2",
+      "source_clock_match": true,
+      "source_ids": [
+        4
+      ],
+      "vector_ha": 1905.579,
+      "vector_url": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR675/AOI01/DEL_MONIT01/EMSR675_AOI01_DEL_MONIT01_observedEventA_v2.json",
+      "version": 2,
+      "zip_url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR675/AOI01/DEL_MONIT01/EMSR675_AOI01_DEL_MONIT01_v2.zip"
+    },
+    {
+      "aoi_count": 1,
+      "delivery": "2023-07-22T18:06:00",
+      "expected": "2023-07-22T21:13:00",
+      "features": 1,
+      "image_filename": "",
+      "image_time": "2023-07-22T09:21:00",
+      "linked_sources": [
+        {
+          "eventphase": "Post-event",
+          "sensor_res": "2.0 m",
+          "source_nam": "Pleiades-1A-1B",
+          "source_tm": "T09:21:00Z",
+          "src_date": "22/07/2023",
+          "src_id": "5"
+        }
+      ],
+      "n": 2,
+      "reported_ha": 2712.3,
+      "revision_note": "",
+      "sensor": "Pleiades",
+      "source_clock_match": true,
+      "source_ids": [
+        5
+      ],
+      "vector_ha": 2712.27736486,
+      "vector_url": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR675/AOI01/DEL_MONIT02/EMSR675_AOI01_DEL_MONIT02_observedEventA_v1.json",
+      "version": 1,
+      "zip_url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR675/AOI01/DEL_MONIT02/EMSR675_AOI01_DEL_MONIT02_v1.zip"
+    },
+    {
+      "aoi_count": 1,
+      "delivery": "2023-07-23T17:46:00",
+      "expected": "2023-07-23T17:25:00",
+      "features": 1,
+      "image_filename": "EMSR675_AOI01_DEL_MONIT03_GEOEYE_20230723_0912_ORTHO.tif",
+      "image_time": "2023-07-23T09:12:00",
+      "linked_sources": [
+        {
+          "eventphase": "Post-event",
+          "sensor_res": "2.0 m",
+          "source_nam": "GeoEye-1",
+          "source_tm": "T09:12:00Z",
+          "src_date": "23/07/2023",
+          "src_id": "6"
+        }
+      ],
+      "n": 3,
+      "reported_ha": 9182.5,
+      "revision_note": "",
+      "sensor": "GeoEye-1",
+      "source_clock_match": true,
+      "source_ids": [
+        6
+      ],
+      "vector_ha": 9182.47466476,
+      "vector_url": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR675/AOI01/DEL_MONIT03/EMSR675_AOI01_DEL_MONIT03_observedEventA_v1.json",
+      "version": 1,
+      "zip_url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR675/AOI01/DEL_MONIT03/EMSR675_AOI01_DEL_MONIT03_v1.zip"
+    },
+    {
+      "aoi_count": 1,
+      "delivery": "2023-07-24T18:13:00",
+      "expected": "2023-07-24T17:05:00",
+      "features": 4,
+      "image_filename": "EMSR675_AOI01_DEL_MONIT04_WORLDVIEW3_20230724_0854_ORTHO.tif",
+      "image_time": "2023-07-24T08:54:00",
+      "linked_sources": [
+        {
+          "eventphase": "Post-event",
+          "sensor_res": "2.0 m",
+          "source_nam": "WorldView-3",
+          "source_tm": "T08:54:00Z",
+          "src_date": "24/07/2023",
+          "src_id": "7"
+        }
+      ],
+      "n": 4,
+      "reported_ha": 13312.4,
+      "revision_note": "",
+      "sensor": "WorldView-3",
+      "source_clock_match": true,
+      "source_ids": [
+        7
+      ],
+      "vector_ha": 13312.399573068147,
+      "vector_url": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR675/AOI01/DEL_MONIT04/EMSR675_AOI01_DEL_MONIT04_observedEventA_v1.json",
+      "version": 1,
+      "zip_url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR675/AOI01/DEL_MONIT04/EMSR675_AOI01_DEL_MONIT04_v1.zip"
+    },
+    {
+      "aoi_count": 1,
+      "delivery": "2023-07-25T17:37:00",
+      "expected": "2023-07-25T18:02:00",
+      "features": 1,
+      "image_filename": "EMSR675_AOI01_DEL_MONIT05_GEOEYE_20230725_0848_ORTHO.tif",
+      "image_time": "2023-07-25T08:48:00",
+      "linked_sources": [
+        {
+          "eventphase": "Post-event",
+          "sensor_res": "2.0 m",
+          "source_nam": "GeoEye-1",
+          "source_tm": "T08:48:00Z",
+          "src_date": "25/07/2023",
+          "src_id": "9"
+        }
+      ],
+      "n": 5,
+      "reported_ha": 15118.9,
+      "revision_note": "",
+      "sensor": "GeoEye-1",
+      "source_clock_match": true,
+      "source_ids": [
+        9
+      ],
+      "vector_ha": 15118.9490396,
+      "vector_url": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR675/AOI01/DEL_MONIT05/EMSR675_AOI01_DEL_MONIT05_observedEventA_v1.json",
+      "version": 1,
+      "zip_url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR675/AOI01/DEL_MONIT05/EMSR675_AOI01_DEL_MONIT05_v1.zip"
+    },
+    {
+      "aoi_count": 1,
+      "delivery": "2023-07-26T16:51:00",
+      "expected": "2023-07-26T18:25:00",
+      "features": 3,
+      "image_filename": "EMSR675_AOI01_DEL_MONIT06_SPOT6_20230726_0824_ORTHO.tif",
+      "image_time": "2023-07-26T08:24:00",
+      "linked_sources": [
+        {
+          "eventphase": "Post-event",
+          "sensor_res": "6.0 m",
+          "source_nam": "SPOT-6-7",
+          "source_tm": "T08:24:00Z",
+          "src_date": "26/07/2023",
+          "src_id": "10"
+        }
+      ],
+      "n": 6,
+      "reported_ha": 16582.7,
+      "revision_note": "",
+      "sensor": "SPOT-6-7",
+      "source_clock_match": true,
+      "source_ids": [
+        10
+      ],
+      "vector_ha": 16582.7098465782,
+      "vector_url": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR675/AOI01/DEL_MONIT06/EMSR675_AOI01_DEL_MONIT06_observedEventA_v1.json",
+      "version": 1,
+      "zip_url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR675/AOI01/DEL_MONIT06/EMSR675_AOI01_DEL_MONIT06_v1.zip"
+    },
+    {
+      "aoi_count": 1,
+      "delivery": "2023-07-27T15:25:00",
+      "expected": "2023-07-27T17:25:00",
+      "features": 2,
+      "image_filename": "EMSR675_AOI01_DEL_MONIT07_WORLDVIEW1_20230727_0911_ORTHO.tif",
+      "image_time": "2023-07-27T09:11:00",
+      "linked_sources": [
+        {
+          "eventphase": "Post-event",
+          "sensor_res": "2.0 m",
+          "source_nam": "WorldView-2",
+          "source_tm": "T09:11:00Z",
+          "src_date": "27/07/2023",
+          "src_id": "11"
+        }
+      ],
+      "n": 7,
+      "reported_ha": 17505.6,
+      "revision_note": "",
+      "sensor": "WorldView-2",
+      "source_clock_match": true,
+      "source_ids": [
+        11
+      ],
+      "vector_ha": 17505.55100412,
+      "vector_url": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR675/AOI01/DEL_MONIT07/EMSR675_AOI01_DEL_MONIT07_observedEventA_v1.json",
+      "version": 1,
+      "zip_url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR675/AOI01/DEL_MONIT07/EMSR675_AOI01_DEL_MONIT07_v1.zip"
+    },
+    {
+      "aoi_count": 1,
+      "delivery": "2023-07-28T16:07:00",
+      "expected": "2023-07-28T18:00:00",
+      "features": 13,
+      "image_filename": "EMSR675_AOI01_DEL_MONIT08_GEOEYE_20230728_0856_ORTHO.tif",
+      "image_time": "2023-07-28T08:56:00",
+      "linked_sources": [
+        {
+          "eventphase": "Post-event",
+          "sensor_res": "2.0 m",
+          "source_nam": "GeoEye-1",
+          "source_tm": "T08:56:00Z",
+          "src_date": "28/07/2023",
+          "src_id": "12"
+        }
+      ],
+      "n": 8,
+      "reported_ha": 17653.2,
+      "revision_note": "",
+      "sensor": "GeoEye-1",
+      "source_clock_match": true,
+      "source_ids": [
+        12
+      ],
+      "vector_ha": 17653.24907298102,
+      "vector_url": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR675/AOI01/DEL_MONIT08/EMSR675_AOI01_DEL_MONIT08_observedEventA_v1.json",
+      "version": 1,
+      "zip_url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR675/AOI01/DEL_MONIT08/EMSR675_AOI01_DEL_MONIT08_v1.zip"
+    }
+  ],
+  "summary": {
+    "apparent_24h_imagery_pairs": 8,
+    "expected_clock_would_admit_all": 8,
+    "geometry_linked_post_clocks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "matching_any_24h_image_from_current_delivery": [],
+    "redelivered": [
+      0,
+      1
+    ],
+    "veto_if_exact_current_edition_required": 2
+  }
+}
