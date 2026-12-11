@@ -1,0 +1,7 @@
+scope,declaration,episode,as_of,ma_including_usd_m,ma_excluding_usd_m,drf_including_usd_m,drf_excluding_usd_m,publisher,table_print_page,pdf_page
+Alabama,DR-1605,Katrina_2005,2012-01-31,383,320,2456,1433,GAO-12-838,12_p59,65
+Florida,DR-1602,Katrina_2005,2012-01-31,847,847,9578,9331,GAO-12-838,12_p59,65
+Louisiana,DR-1603,Katrina_2005,2012-01-31,2742,328,32337,3848,GAO-12-838,12_p59,65
+Mississippi,DR-1604,Katrina_2005,2012-01-31,1207,13,10246,236,GAO-12-838,12_pp59_60,65_66
+National_FY2005,,Katrina_2005,2012-01-31,4143,472,44867,5097,GAO-12-838,2_p19,25
+National_FY2004_2011,,Katrina_2005,2012-01-31,5761,2090,80349,40579,GAO-12-838,2_p19,25

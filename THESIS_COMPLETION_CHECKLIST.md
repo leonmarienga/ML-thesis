@@ -1293,3 +1293,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 11 December: catastrophic monetary scores with unresolved tail membership (RQ1/RQ3)
 
 - **Implemented, tested and independently verified, fictional only:** [paired MAE identification audit](research/synthetic/catastrophic_membership_bounds/REPORT.md). The mature tail favors the candidate by 20 fictional million units, but compatible eventual tails allow −50 to +70/3. Certified final-net constraints can resolve the tail comparison without resolving the whole-roster comparison. The verifier checked 44,921 case/completion pairs and the locked protocol fixes score, units and cohort. Not new funding data or independent model validation. Keep fixed 20× exploratory, Track A frozen and FY2025 sealed.
+
+## 11 December: declaration-grain Katrina obligation snapshot (RQ1/RQ3)
+
+- **Authentic source verified and calculation independently checked:** [GAO January 2012 reconstruction](research/funding_rl/gao_katrina_dr_snapshot/REPORT.md). Matched inclusion/exclusion rows isolate four major declarations, one episode; Mission Assignment differences total $3.671B and reconcile to both national table contrasts. Three declaration snapshots exceed the $50M threshold versus four for all DRF. Rounded same-cell Florida difference is not a certified zero. No signed history for the target window, no independent validation case admitted, no embargo read.
