@@ -1333,3 +1333,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 11 December: synthetic physical versus instrument saturation (RQ2)
 
 - **Locked, executed and independently verified:** [instrument-range probe experiment](research/synthetic/physical_observation_cap/REPORT.md). 135 paired fictional rows; a high-input measurement resolves four included curves, while an equally wide-range low-input probe does not. With an omitted physical law, the range covers 2/9 peaks before the probe and explicitly abstains after it. No claim of authentic transfer, forecasting, or calibrated uncertainty.
+
+## 11 December: Record Identity and Measurement Range source revision
+
+- **Integrated, clean-built and structurally verified:** [T33 six-chapter successor](research/manuscript_hydrology/record_range_revision/REPORT.md) carries the five post-T32 studies through methodology, results, discussion and conclusion. Preserved all chapters and figures; pinned evidence and two corruption refusals verified. HTML proof complete; native Word/PDF, new replay notebook and separate release still open. The delivered 80-page version is unchanged.

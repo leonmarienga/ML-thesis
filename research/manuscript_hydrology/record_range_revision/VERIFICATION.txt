@@ -1,0 +1,4 @@
+644 unchanged blocks and one appended table-index item
+645 to 657 total blocks; 6 chapters and 11 exact figure objects
+43 to 44 tables; 52 to 56 math nodes
+Five pinned table links, four new unique headings, unchanged metadata
