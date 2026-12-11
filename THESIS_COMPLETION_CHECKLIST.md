@@ -1313,3 +1313,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 11 December: Warning, Obligation and Comparator Evidence source revision
 
 - **Integrated, clean-built and structurally verified:** [source-only six-chapter successor](research/manuscript_hydrology/warning_comparator_revision/REPORT.md) adds the five exact post-seal checks through new sections 3.30, 4.30 (T32), 5.23 and 6.4. Preserved all six chapters, 11 figures, and all previous evidence tables and formulas. Not a new rendered package or formal submission. The sealed 80-page release remains separate and unchanged.
+
+## 11 December: primary DR-1604 Mission Assignment action forms (RQ1/RQ3)
+
+- **Original exhibit images verified, distinct action fields reconciled:** [House hearing form audit](research/funding_rl/dr1604_action_forms/REPORT.md). Nine printed FEMA forms represent three initial actions, $18.294M once deduplicated versus $54.882M if all copies are counted. Scans resolve a misread date and mission ID. Posting/availability and complete final-net declaration history remain uncertified; no new admitted labels or embargo access.

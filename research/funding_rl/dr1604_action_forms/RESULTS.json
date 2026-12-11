@@ -1,0 +1,67 @@
+{
+  "admitted_final_net_declaration_labels": 0,
+  "all_copy_naive_sum_usd": "54882000.00",
+  "approval_to_obligation_calendar_days": [
+    10
+  ],
+  "crosses_50m": {
+    "all_copy_naive": true,
+    "deduplicated_actions": false
+  },
+  "deduplicated_action_sum_usd": "18294000.00",
+  "distinct_documented_actions": 3,
+  "pages": 9,
+  "unique_action_rows": [
+    {
+      "action_usd": "144000.00",
+      "amendment": "00",
+      "approval_date": "2005-09-03",
+      "approval_evidence": "named_on_reproduced_form",
+      "cumulative_usd": "144000.00",
+      "declaration": "DR-1604",
+      "mission": "1604DR-MS-AID-01",
+      "obligation_date": "2005-09-13",
+      "pdf_copies": [
+        120,
+        123,
+        124
+      ],
+      "request": "1509-32737",
+      "request_received_local": "2005-09-03T04:20"
+    },
+    {
+      "action_usd": "1100000.00",
+      "amendment": "00",
+      "approval_date": "2005-09-03",
+      "approval_evidence": "named_on_reproduced_form",
+      "cumulative_usd": "1100000.00",
+      "declaration": "DR-1604",
+      "mission": "1604DR-MS-AID-02",
+      "obligation_date": "2005-09-13",
+      "pdf_copies": [
+        119,
+        122,
+        125
+      ],
+      "request": "1509-32739",
+      "request_received_local": "2005-09-03T04:38"
+    },
+    {
+      "action_usd": "17050000.00",
+      "amendment": "00",
+      "approval_date": "2005-09-03",
+      "approval_evidence": "named_on_reproduced_form",
+      "cumulative_usd": "17050000.00",
+      "declaration": "DR-1604",
+      "mission": "1604DR-MS-AID-03",
+      "obligation_date": "2005-09-13",
+      "pdf_copies": [
+        118,
+        121,
+        126
+      ],
+      "request": "1509-32740",
+      "request_received_local": "2005-09-03T04:47"
+    }
+  ]
+}
