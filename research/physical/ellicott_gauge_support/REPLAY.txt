@@ -1,0 +1,5 @@
+01589017: 9.091%
+01589019: 28.571%
+01589021: 85.542%
+point_rain_change=-0.606%
+point_scaled_discharge_mae=1246.505cfs; unscaled_reach_anchor_mae=1230.000cfs

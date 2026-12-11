@@ -12,6 +12,8 @@
 
 **Post-release RQ2/RQ3 experiment (11 December, Istanbul):** [Synthetic flood connectivity and ponding](research/synthetic/flood_connectivity_ponding/REPORT.md) tested an elevation-only rule, closed-gate connectivity and a fixed two-process probability forecast under three joint laws. Exact checker verified all 27 metrics. Improved Brier loss did not change threshold alerts. No actual forecast skill or promotion.
 
+**Post-release RQ2 archival test (11 December, Istanbul):** [Ellicott City point gauge versus tributaries](research/physical/ellicott_gauge_support/REPORT.md) checks six USGS estimates across two storms and three matched reaches. Nearly unchanged point rainfall and a lower mainstem stage coexist with higher tributary peaks. Point-rain scaling worsens this retrospective contrast. No timed forecast, independent pluvial label, or funding outcome admitted.
+
 ## Archived release decisions
 
 **Review edition delivered 7 Dec (Istanbul):** [Gauge Sampling and Allocation Objectives](research/manuscript_hydrology/sampling_objectives_revision/release/REPORT.md), sealed at `0d9deca`: six integrated chapters, editable Word, 65-page A4 PDF, offline reader, six demos and four executed S/T/U/V notebooks. Clean replay checked the selected archived results, not a full model retrain. Delivered to the author for supervisor review, not evidence of supervisor receipt, approval or university submission.
