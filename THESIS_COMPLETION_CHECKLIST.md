@@ -24,6 +24,8 @@
 
 **New native review proof (11 December, Istanbul):** [Evidence Support and Oversight](research/manuscript_hydrology/assessment_support_revision/formatted/REPORT.md) is a verified 80-page A4 PDF and editable Word, with T30/T31, 42 tables, 11 figures and 152 native math objects. The compact manuscript pair is saved in the author's Library and independently read back; it contains no notebooks or demos. The 77-page edition remains the full delivered reproducibility package. No supervisor receipt, formal submission or approval.
 
+**Executed notebook (11 December, Istanbul):** [T30/T31 reproducibility companion](research/manuscript_hydrology/assessment_support_revision/notebook/REPORT.md) uses eight exact evidence snapshots and matches across two clean Jupyter runs. The scoped replay checks selected source, simulation, export and missing-final claims, not full model retraining. The existing 80-page compact proof and 77-page full package are unchanged.
+
 ## Archived release decisions
 
 **Review edition delivered 7 Dec (Istanbul):** [Gauge Sampling and Allocation Objectives](research/manuscript_hydrology/sampling_objectives_revision/release/REPORT.md), sealed at `0d9deca`: six integrated chapters, editable Word, 65-page A4 PDF, offline reader, six demos and four executed S/T/U/V notebooks. Clean replay checked the selected archived results, not a full model retrain. Delivered to the author for supervisor review, not evidence of supervisor receipt, approval or university submission.

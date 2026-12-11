@@ -1,0 +1,4 @@
+id,status_date,printed_time,banner_response_day,filename_day,open,closed,scope,timezone,matched_pre_cutoff_public_receipt,stable_mission_ids,url
+H10,2024-10-10,1200,19,11,27,1,USACE_Helene,unknown,unknown,absent,https://www.usace.army.mil/Portals/2/Images/EmergencyOps/Helene/11OCT2024-Hurricane_Helene%20FINAL.pdf?ver=nIr1G8itBRa2CXfGQ1xSOA%3D%3D
+H17,2024-10-17,1200,25,17,33,1,USACE_Helene,unknown,unknown,absent,https://www.usace.army.mil/Portals/2/Images/EmergencyOps/Helene/17OCT2024-Hurricane_Helene%20FINAL.pdf?ver=mdv4V0g0Qo6epkKbNx03aA%3D%3D
+H25,2024-10-25,1200,33,25,33,1,USACE_Helene,unknown,unknown,absent,https://www.usace.army.mil/Portals/2/Images/EmergencyOps/Helene/25OCT2024-Hurricane_Helene%20FINAL%201.pdf?ver=zkW0cbaMmRtZ3-qnHRv5lg%3D%3D

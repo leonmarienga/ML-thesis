@@ -1,0 +1,7 @@
+scenario,human_only,ai_only,hybrid,accepted
+A,30,42,45,yes
+B,35,40,30,no
+C,35,45,,yes
+D,75,78,80,yes
+E,85,80,85,no
+F,80,82,,no

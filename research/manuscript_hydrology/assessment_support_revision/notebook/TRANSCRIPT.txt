@@ -1,0 +1,7 @@
+Eight pinned inputs verified; no training datasets or reserved outcomes loaded.
+T30: two Ian status contrasts; Helene calendar 0/0/3 versus strict 0/0/0 editions. No signed outcomes.
+T31: Ellicott scaling 1246.505 vs 1230.000 cfs; lower fictional Brier in all three laws but unchanged 0.5 alerts.
+T31: 11 of 20 tied optima leave a site unserved for each partition; 40% site floor keeps all three optima.
+T31: two exact export service scores replayed (22.0%, 24.4%) with a separate demand manifest.
+T31: completed contrasts +3.75 and 0; all-assigned bounds [-50/3,50/3] and [-127/6,73/6].
+Selected evidence replay only. Not live data acquisition, original forecast skill, field effects, human evaluation, or model retraining.

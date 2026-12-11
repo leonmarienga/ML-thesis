@@ -1,0 +1,17 @@
+{
+  "version": "fictional-route-fixture-v1",
+  "viewer_sha256": "1516cbebdd6040838bc417b407849196b97b6beb5656f4e54fe54dc753710d01",
+  "study_commit": "96db84bff3f642eee52efbfea56a720f00f4e6ef",
+  "synthetic": true,
+  "units": "fictional relief units",
+  "zones": [{"id": "A", "demand": 10}, {"id": "B", "demand": 10}],
+  "shared_stock": 10,
+  "stock_cost": {"protected": 2, "contingent": 1},
+  "protected_cap_per_zone": 2,
+  "half_need_threshold": {"numerator": 1, "denominator": 2},
+  "protected_arrives_in_all_states": true,
+  "contingent_requires_local_route": true,
+  "total_coverage": "demand-weighted fill across both zones",
+  "guarantee_support": "all four modeled route states, including zero probability states",
+  "example": {"file": "EXAMPLE_NATIVE.json", "sha256": "96ec90a9b5d494dacd40ff393d69eba5f8df921863a2b069f02c99533ae72b97"}
+}
