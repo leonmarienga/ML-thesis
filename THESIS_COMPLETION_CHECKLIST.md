@@ -26,6 +26,8 @@
 
 **Executed notebook (11 December, Istanbul):** [T30/T31 reproducibility companion](research/manuscript_hydrology/assessment_support_revision/notebook/REPORT.md) uses eight exact evidence snapshots and matches across two clean Jupyter runs. The scoped replay checks selected source, simulation, export and missing-final claims, not full model retraining. The existing 80-page compact proof and 77-page full package are unchanged.
 
+**Newest sealed review edition (11 December, Istanbul; saved, not yet delivered):** [Evidence Support and Oversight](research/manuscript_hydrology/assessment_support_revision/release/REPORT.md) combines the 80-page six-chapter Word and PDF, executed T30/T31 notebook, offline reader and six inherited demos. All 695 payload checks passed after clean extraction and exact Library readback. The previous 77-page handoff remains preserved. No supervisor receipt, university submission or independent outcome validation.
+
 ## Archived release decisions
 
 **Review edition delivered 7 Dec (Istanbul):** [Gauge Sampling and Allocation Objectives](research/manuscript_hydrology/sampling_objectives_revision/release/REPORT.md), sealed at `0d9deca`: six integrated chapters, editable Word, 65-page A4 PDF, offline reader, six demos and four executed S/T/U/V notebooks. Clean replay checked the selected archived results, not a full model retrain. Delivered to the author for supervisor review, not evidence of supervisor receipt, approval or university submission.

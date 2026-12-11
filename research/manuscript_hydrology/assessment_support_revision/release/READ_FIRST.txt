@@ -1,0 +1,12 @@
+AI-Assisted Decision-Support Framework for Disaster Relief Resource Allocation Under Uncertainty
+Evidence Support and Oversight revision for supervisor review, 11 December 2026
+
+1. Extract the entire archive. Open assessment-support/Thesis_Evidence_Support_and_Oversight.pdf (80 A4 pages) or edit the companion Word document. assessment-support/reading-copy.html is the offline reader. Some external sources still need a network connection; the relative bundled evidence does not.
+2. Open assessment-support/notebook/T30_T31.executed.ipynb. To rebuild the current reading copy and replay the seven selected checks, run:
+     sha256sum -c SHA256SUMS
+     bash assessment-support/replay.sh "$PWD" /path/to/new-empty-directory
+   Replaying from a fresh Jupyter kernel is described in assessment-support/notebook/REPORT.md.
+3. Open prototype-rq5.html or one of the five viewer-*.html files for the six inherited offline demos. These are research and teaching demonstrations, not field advice.
+4. The 77-page Evidence Units and Validation release, its earlier editions, and their scoped replay instructions remain in the archive. The archived previous READ_FIRST file is assessment-support/parent/READ_FIRST.txt. THESIS_COMPLETION_CHECKLIST.md is the inherited checklist snapshot; the current research branch has the latest checklist.
+
+This is a supervisor-review package, not a university submission. No new authentic funding target, prospective forecast validation, human-participant result, operational benefit, or full training replay is claimed. Frozen Track A and all 143 reserved FY2025 outcomes remain unchanged.
