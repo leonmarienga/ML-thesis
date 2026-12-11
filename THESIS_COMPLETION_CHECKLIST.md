@@ -1317,3 +1317,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 11 December: primary DR-1604 Mission Assignment action forms (RQ1/RQ3)
 
 - **Original exhibit images verified, distinct action fields reconciled:** [House hearing form audit](research/funding_rl/dr1604_action_forms/REPORT.md). Nine printed FEMA forms represent three initial actions, $18.294M once deduplicated versus $54.882M if all copies are counted. Scans resolve a misread date and mission ID. Posting/availability and complete final-net declaration history remain uncertified; no new admitted labels or embargo access.
+
+## 11 December: Katrina shipment receipt and cargo eligibility (RQ4/RQ5)
+
+- **Primary-source readback and typed replay tested:** [Katrina receipt-grain audit](research/followup_20261128/katrina_receipt_grain/REPORT.md) separates dispatch, recall, regulatory exclusion, foreign disposition plans and warehouse costs. Nine typed statements; eight invalid substitutions refused. No verified domestic site receipt, calibrated route yield or final-net funding label was found.

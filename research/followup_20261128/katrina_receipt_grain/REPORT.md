@@ -1,0 +1,16 @@
+# Katrina: why dispatch, eligibility and receipt are different observations (RQ4, RQ5)
+
+## Purpose and sources
+
+Follow-up to the [DR-1604 action-form audit](../../funding_rl/dr1604_action_forms/REPORT.md). Can authentic USAID/OFDA documentation supply a historical dispatch-to-receipt outcome, or the final-net ledger needed on the funding side? Screened the April 2006 primary [GAO-06-460 audit](https://www.gao.gov/assets/a249619.html) (especially HTML lines 826–887, 912–958, 1293–1324), cross-read with the [GovInfo edition](https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-06-460/html/GAOREPORTS-GAO-06-460.htm), especially text lines 741–825. The two publications are the same report, not two independent observations. The audit used agency summaries, interviews, process documentation and a warehouse visit; this checkpoint does not possess individual waybills, destination receipts or an action ledger.
+
+## Result
+
+- GAO reports approximately 220,000 meals dispatched toward domestic distribution points before a recall. It reports the recall but not a separately reconciled amount recalled or received by those destinations. The numbers are not service to households. The agencies could not provide GAO evidence verifying receipt of assistance at the FEMA sites; this is missing confirmation, not zero receipt or a known loss.
+- GAO separately reports 359,600 restricted rations, a roughly 40% onward foreign dispatch as of February 3, 2006, a further 21% **plan**, and mentions an approximately 40% remaining share without confirmed disposition. The three printed percentages total 101; the rounded descriptions and planned stage are not a reconciled mass balance. The denominator denotes restricted stock, not the earlier domestic dispatch cohort. Neither dividing the two quantities nor subtracting one from the other estimates a delivery rate.
+- The $62,000 storage payment and additional $17,600 pending contract are distinct statuses, not amounts to attach to DR-1604 AID-01/02/03 or to sum as paid. Neither identifies a full action/version key, signed adjustment history, or final net obligations at the thesis horizon. Topic and agency overlap do not authenticate that crosswalk. This audit **adds zero model labels and zero route yields**.
+- The September 14 tracking agreement is evidence of policy, not evidence that receipt tracking was implemented or of its decision-time availability. The report is retrospective and one Katrina episode; it supplies no independent model test or empirical parameter for simulated transit losses.
+
+## Replay and implications
+
+`python verify.py` checks the nine manually typed entries, rejects all eight proposed substitutions for domestic receipt, and checks four fictional controls for observed zero, quantities above dispatch, mismatched cohort and mismatched unit. The verifier checks semantics and arithmetic, not independent field measurement. Procurement/payments, cargo dispatch, return/recall, release for distribution, verified site receipt and household service belong in separate fields. For RQ4/RQ5, allow explicitly unknown outcomes and keep fictional arrival/yield sensitivity separate; for RQ1/RQ3, require a signed ledger before treating any amount as a final net label. No FY2025 outcomes or Track A files accessed.
