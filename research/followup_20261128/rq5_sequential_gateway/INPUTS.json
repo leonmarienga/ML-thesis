@@ -1,0 +1,26 @@
+{
+  "PLANS.json": {
+    "path": "research/followup_20261128/rq5_restart_experiment/PLANS.json",
+    "ref": "6c748ce4e0265ff9e9c5e496b671c612bafce40b",
+    "sha": "a70ea8f381eb8ac0c738e64f504ea0a7f29fa879",
+    "sha256": "41e530cffb3de014be5951532576de55911c77c19ad0fd8c428c80b383633545"
+  },
+  "cards.json": {
+    "path": "research/followup_20261128/rq5_integrated_rehearsal/cards.json",
+    "ref": "3257bed7ff631b90476c5f5a548555187f685bdc",
+    "sha": "37be05d33b21871240f215d7b8e9f84325a3f722",
+    "sha256": "0e3f4ad7e2726c51f4e86a36f3fe1f2d7e4d0d9f802cd1aabba52cbe2f88a738"
+  },
+  "policy.py": {
+    "path": "research/followup_20261128/rq5_integrated_rehearsal/policy.py",
+    "ref": "3257bed7ff631b90476c5f5a548555187f685bdc",
+    "sha": "de3e636ec5437f657225e92341a4b0e20175bd00",
+    "sha256": "9a817deface1f3124ed55e2e9b3df2cc1a133dd0c60d8bb57fb2a0403e82a7bc"
+  },
+  "score_dispatch.py": {
+    "path": "research/followup_20261128/rq5_integrated_rehearsal/score_dispatch.py",
+    "ref": "3257bed7ff631b90476c5f5a548555187f685bdc",
+    "sha": "473dd01760a5d1dc8f5ea433461aa82081f9a2ea",
+    "sha256": "e9fd8c3ac52691944a07ff099f723675edda946f49a63c0e517cff341d5d913f"
+  }
+}
