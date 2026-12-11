@@ -1305,3 +1305,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 11 December: integrated independent AI-only tabletop rehearsal (RQ5)
 
 - **Implemented, clean-tested and independently checked:** [three-arm rehearsal](research/followup_20261128/rq5_integrated_rehearsal/REPORT.md) plugs the pinned target-blind policy and unchanged scoring into separate stock paths for scripted unaided/hybrid and computed AI-only. Verified 27 plan decisions and 729 fictional score cells, refusal of altered source and no hybrid influence on independent comparators. Shared scenarios are not independent replications. Not persistent trial software and no human-participant result or approval.
+
+## 11 December: tornado warning reference clocks (RQ2/RQ4)
+
+- **Authentic public product and assessment evidence; independently recalculated:** [Moore and Joplin warning audit](research/physical/tornado_warning_reference/REPORT.md) separates 12 warning, local activation, confirmation and impact clocks. Wrong-storm city-name matching inflates Joplin’s reported suburbs lead by eight minutes. Moore’s distinct original warning windows help separate first issue from later emergency issuance. Named impact references differ; no historical recipient receipt, physical model validation, aid outcome or embargo access.

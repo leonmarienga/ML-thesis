@@ -1,0 +1,35 @@
+{
+  "bulletin_after_stated_observation_minutes_Moore": 1,
+  "bulletin_after_touchdown_minutes_Joplin": 5,
+  "first_matched_issue_leads_minutes": {
+    "Joplin_2011": {
+      "reported_city_entry": 19,
+      "touchdown": 17
+    },
+    "Moore_2013": {
+      "reported_city_impact": 36,
+      "touchdown": 16
+    }
+  },
+  "joplin_invalid_other_cell_lead_to_city_entry_minutes": 27,
+  "joplin_siren_activation_to_suburbs_minutes_not_receipt": 25,
+  "moore_emergency_issue_relative_to_reported_city_impact_minutes": 15,
+  "moore_initial_nominal_validity_at_reported_city_impact": false,
+  "moore_nominal_window_overlap_minutes": 14,
+  "moore_successor_nominal_validity_at_reported_city_impact": true,
+  "receipt_verified": false,
+  "utc": {
+    "J30": "2011-05-22T22:09+00:00",
+    "J31": "2011-05-22T22:17+00:00",
+    "J_city": "2011-05-22T22:36+00:00",
+    "J_confirm": "2011-05-22T22:39+00:00",
+    "J_siren": "2011-05-22T22:11+00:00",
+    "J_start": "2011-05-22T22:34+00:00",
+    "M24": "2013-05-20T19:40+00:00",
+    "M24_report": "2013-05-20T19:55+00:00",
+    "M24_update": "2013-05-20T19:56+00:00",
+    "M26": "2013-05-20T20:01+00:00",
+    "M_city": "2013-05-20T20:16+00:00",
+    "M_start": "2013-05-20T19:56+00:00"
+  }
+}
