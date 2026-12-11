@@ -1,0 +1,5 @@
+function,candidate_form,status,basis
+technical_logistics,a01,purpose_only,Operational planning and international offers overlap; report lacks keys
+commodity_handling,a03,purpose_only,Handling international commodities overlaps; report lacks keys
+call_center_volunteers,a02,purpose_only,Phone-based volunteers overlap; the precise venue or task linkage is not certified
+alabama_translators,,no_scoped_candidate,Alabama field role differs from a DR1604 multilingual phone-bank purpose

@@ -1325,3 +1325,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 11 December: fictional three-arm restart and transaction boundary (RQ5)
 
 - **Implemented as a local experiment, tested and independently checked:** [atomic-save experiment](research/followup_20261128/rq5_restart_experiment/REPORT.md) preserved nine frozen ledgers at every split (36 checks), passed 81 child-process exits, and recognized all 27 committed retries without double counting. Volatile restart lost position at all 18 in-progress splits. No browser/app integration, human data, approval, or effect estimate.
+
+## 11 December: USAID-to-FEMA Katrina purpose and dispatch crosswalk (RQ1/RQ4)
+
+- **Primary evidence and reproducible keyed screen:** [counterparty crosswalk](research/followup_20261128/usaid_katrina_crosswalk/REPORT.md) compares four narrative roles with three image-checked initial forms. Three purpose associations, zero exact joins. Two reports mention 143 trucks but provide no paired receipts; no route yield or final obligations admitted.
