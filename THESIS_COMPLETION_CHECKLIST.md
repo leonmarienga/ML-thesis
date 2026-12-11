@@ -14,6 +14,8 @@
 
 **Post-release RQ2 archival test (11 December, Istanbul):** [Ellicott City point gauge versus tributaries](research/physical/ellicott_gauge_support/REPORT.md) checks six USGS estimates across two storms and three matched reaches. Nearly unchanged point rainfall and a lower mainstem stage coexist with higher tributary peaks. Point-rain scaling worsens this retrospective contrast. No timed forecast, independent pluvial label, or funding outcome admitted.
 
+**Post-release RQ4 geographic fairness test (11 December, Istanbul):** [District versus site support](research/synthetic/geographic_fairness_support/REPORT.md), exact verification over 80 feasible receipt vectors. Each district boundary admits optimum vectors with unserved sites; a 40% site floor preserves every district optimum in this fictional network. No actual service, field benefit, or universal guarantee.
+
 ## Archived release decisions
 
 **Review edition delivered 7 Dec (Istanbul):** [Gauge Sampling and Allocation Objectives](research/manuscript_hydrology/sampling_objectives_revision/release/REPORT.md), sealed at `0d9deca`: six integrated chapters, editable Word, 65-page A4 PDF, offline reader, six demos and four executed S/T/U/V notebooks. Clean replay checked the selected archived results, not a full model retrain. Delivered to the author for supervisor review, not evidence of supervisor receipt, approval or university submission.
