@@ -1,0 +1,23 @@
+RECORD IDENTITY AND MEASUREMENT RANGE
+84-page, six-chapter supervisor-review package.
+
+1. Extract the whole ZIP. Open START_HERE.html for the local links.
+2. The current Word, PDF, and HTML are under record-range/. Older Word/PDF
+   and reading-copy.html files elsewhere are archived, not the current edition.
+3. Record_Range_Verification.ipynb is an executed, scoped notebook for
+   selected T32 and T33 entries. Ten pinned manuscript evidence reports
+   and nine exact notebook inputs are included. See record-range/notebook/REPORT.md.
+4. For integrity, run sha256sum -c SHA256SUMS from the extracted root.
+   For source and reader replay, use:
+     bash record-range/replay.sh "$PWD" /path/to/new-empty-directory
+   For notebook replay with a Python 3 Jupyter environment:
+     cd record-range/notebook
+     python -I -Xfrozen_modules=off build.py --check > replay.actual
+     cmp REPLAY.txt replay.actual
+5. The six linked demos run offline. They demonstrate policies and
+   evidence distinctions, not deployed systems or measured human impact.
+
+The previous 80-page edition is retained under assessment-support/.
+Original prior indexes are saved under record-range/archived-index/.
+No FY2025 outcomes, new validated funding model, full retraining,
+participant results, university submission, or supervisor approval.
