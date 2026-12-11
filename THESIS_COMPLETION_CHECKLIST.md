@@ -1301,3 +1301,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 11 December: allocation comparison export v1 (RQ4 prototype)
 
 - **Implemented, browser-tested and independently verified:** [self-contained offline route comparison JSON](research/prototype/route_export_v1/REPORT.md) carries the site demands, stock, scenario weights and score semantics missing from the sealed format. Forty actual downloads and 1,358 grid payloads per run across desktop and mobile sizes, including non-preset keyboard selections; 12 inconsistent payloads refused. The sample replays from only Python and JSON. Existing sealed release unchanged; inclusion in a future package and field validation remain separate.
+
+## 11 December: integrated independent AI-only tabletop rehearsal (RQ5)
+
+- **Implemented, clean-tested and independently checked:** [three-arm rehearsal](research/followup_20261128/rq5_integrated_rehearsal/REPORT.md) plugs the pinned target-blind policy and unchanged scoring into separate stock paths for scripted unaided/hybrid and computed AI-only. Verified 27 plan decisions and 729 fictional score cells, refusal of altered source and no hybrid influence on independent comparators. Shared scenarios are not independent replications. Not persistent trial software and no human-participant result or approval.

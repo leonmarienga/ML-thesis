@@ -1,0 +1,4 @@
+accept_all terminal stock [0, 0, 0] all-point primary [[[9, 32], [0, 1], [3, 8]], [[27, 64], [0, 1], [0, 1]], [[27, 64], [0, 1], [0, 1]]]
+override_and_missing terminal stock [0, 0, 4] all-point primary [[[9, 32], [0, 1], [3, 8]], [[27, 64], [0, 1], [0, 1]], [[7, 32], [0, 1], None]]
+infeasible_first terminal stock [0, 0, 2] all-point primary [[[9, 32], [0, 1], [3, 8]], [[27, 64], [0, 1], [0, 1]], [[0, 1], [0, 1], [3, 8]]]
+Verified 27 frozen plan decisions and 729 realized score cells; isolated comparators.
