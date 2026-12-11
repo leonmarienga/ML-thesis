@@ -1,0 +1,62 @@
+{
+  "fictional": true,
+  "denominator": 625,
+  "routeA": 450,
+  "routeB": 450,
+  "both": 275,
+  "scenarioWeights": [
+    0,
+    175,
+    175,
+    275
+  ],
+  "scenarioOrder": [
+    "Neither route opens",
+    "Only A opens",
+    "Only B opens",
+    "Both routes open"
+  ],
+  "policies": [
+    {
+      "name": "Selected under independence",
+      "plan": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "metricsPercent": {
+        "min": 22,
+        "total": 36,
+        "half": 44,
+        "zero": 56,
+        "guarantee": 0,
+        "worst": 22
+      }
+    },
+    {
+      "name": "Selected for worst expected minimum",
+      "plan": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "metricsPercent": {
+        "min": 24.4,
+        "total": 27.2,
+        "half": 0,
+        "zero": 0,
+        "guarantee": 20,
+        "worst": 24.4
+      }
+    }
+  ],
+  "planOrder": [
+    "protectedA",
+    "protectedB",
+    "contingentA",
+    "contingentB"
+  ],
+  "studyCommit": "96db84bff3f642eee52efbfea56a720f00f4e6ef"
+}
