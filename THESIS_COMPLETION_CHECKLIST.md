@@ -18,6 +18,8 @@
 
 **Post-release RQ4 software verification (11 December, Istanbul):** [Route export replay](research/prototype/route_export_replay/REPORT.md) independently re-scored all 24 tested native downloads using the sealed fixture assumptions. Bare JSON omits the site demand and stock semantics; a digest-bound example and sidecar now replay offline without HTML. No change to the sealed viewer; self-contained export for arbitrary slider states remains outstanding.
 
+**Post-release RQ5 evaluation check (11 December, Istanbul):** [Advice offer, uptake, and missing finals](research/followup_20261128/rq5_offer_completion/REPORT.md), exact fictional verification over 10,201 score completions. Complete-case contrasts do not identify the all-assigned three-arm ordering; a known pooled total can fix arm means without identifying the uptake-group contrast. No participants or causal uptake claim.
+
 ## Archived release decisions
 
 **Review edition delivered 7 Dec (Istanbul):** [Gauge Sampling and Allocation Objectives](research/manuscript_hydrology/sampling_objectives_revision/release/REPORT.md), sealed at `0d9deca`: six integrated chapters, editable Word, 65-page A4 PDF, offline reader, six demos and four executed S/T/U/V notebooks. Clean replay checked the selected archived results, not a full model retrain. Delivered to the author for supervisor review, not evidence of supervisor receipt, approval or university submission.

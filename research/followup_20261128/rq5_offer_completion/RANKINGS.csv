@@ -1,0 +1,7 @@
+scope,ranking,attaining_completions
+unrestricted,ai = hybrid > human,74
+unrestricted,ai > human = hybrid,101
+unrestricted,ai > human > hybrid,5050
+unrestricted,ai > hybrid > human,2275
+unrestricted,hybrid > ai > human,2701
+pooled total 100,ai > human = hybrid,101

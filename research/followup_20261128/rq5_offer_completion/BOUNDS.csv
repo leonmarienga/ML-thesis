@@ -1,0 +1,10 @@
+scope,metric,low,high,completions
+observed only,complete_y_minus_h,15/4,15/4,
+observed only,complete_y_minus_a,0,0,
+observed only,observed_accept_minus_decline,5,5,
+unrestricted,all_y_minus_h,-50/3,50/3,10201
+unrestricted,all_y_minus_a,-127/6,73/6,10201
+unrestricted,accept_minus_decline,-30,110/3,10201
+pooled total 100,all_y_minus_h,0,0,101
+pooled total 100,all_y_minus_a,-9/2,-9/2,101
+pooled total 100,accept_minus_decline,-30,110/3,101
