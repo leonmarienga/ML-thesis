@@ -1341,3 +1341,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 11 December: native Record Identity and Measurement Range proof
 
 - **Rendered and verified in Word and PDF:** [84-page T33 manuscript proof](research/manuscript_hydrology/record_range_revision/formatted/REPORT.md) includes T32 and T33, has 44 editable tables, 162 native math objects, and preserves 11 figures and 32 internal navigation links. Two clean profiles agree; all pages and new tables checked. Compact proof only. The delivered 80-page full package and institutional submission requirements are unchanged.
+
+## 12 December Istanbul: T32/T33 scoped verification notebook
+
+- **Implemented and tested in two clean offline Jupyter kernel runs:** [Record Identity and Measurement Range verification notebook](research/manuscript_hydrology/record_range_revision/notebook/REPORT.md). Six code cells and nine exact bundled inputs independently reconstruct selected catastrophic membership bounds, two warning-clock contrasts, duplicate action totals and evidence joins, synthetic probe outcomes and fictional stock transitions. Modified input rejected before computation. This checks the archived restart matrix size, not the crash harness; it is neither full model retraining nor a human study. Successor full ZIP assembly and verification remain outstanding. Track A frozen and FY2025 sealed.

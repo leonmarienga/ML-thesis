@@ -1,0 +1,10 @@
+key,stage,cohort,unit,value,precision,as_of,gao_html_lines
+domestic_forward,dispatch,domestic_forwarded_mre,mre,220000,approximate,2005-09-approx,912-926
+domestic_recall,recall,domestic_forwarded_mre,mre,,not_quantified,2005-09-approx,917-926
+destination_receipt,distribution_site_receipt,domestic_in_kind,shipment,,not_confirmed,,870-887
+domestic_ineligible,regulatory_ineligible,restricted_rations,ration,359600,reported,,942-946
+foreign_forward,foreign_dispatch,restricted_rations,percent_of_rations,40,approximate,2006-02-03,951-955
+foreign_plan,foreign_dispatch_plan,restricted_rations,percent_of_rations,21,planned,2006-02-28,953-957
+remaining_description,reported_remaining,restricted_rations,percent_of_rations,40,approximate,,953-958
+warehouse_paid,warehouse_payment,warehouse_cost,usd,62000,reported,2006-02-01,942-948
+warehouse_pending,warehouse_contract_pending,warehouse_cost,usd,17600,pending,2006-02,942-948

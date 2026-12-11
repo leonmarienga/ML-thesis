@@ -1,0 +1,13 @@
+claim,source,scope,stage,quantity,unit,evidence_key,exact_transaction_key
+technical_logistics,USAID_OFDA_p85,katrina_rita_narrative,function,,,,
+commodity_handling,USAID_OFDA_p85,katrina_rita_narrative,function,,,,
+call_center_volunteers,USAID_OFDA_p85,katrina_rita_narrative,function,,,,
+alabama_translators,USAID_OFDA_p85,katrina_rita_narrative,function,,,,
+dispatch_count,USAID_OFDA_p85,2005-09-03_to_2005-10-02,outbound_dispatch,143,truckload,,
+staging_weight,USAID_OFDA_p85,2005-09-03_to_2005-10-02,inbound_staging_approx,5300000,lb,,
+staging_flights,USAID_OFDA_p85,2005-09-03_to_2005-10-02,inbound_flights_strict_lower,50,flight,,
+fema_truckload_testimony,House_109-151_lines_947-953,five_state_destinations,unmatched_reported_distribution,143,truckload,,
+fema_site_receipt_audit,GAO-06-460_lines_870-887,fema_distribution_sites,receipt_not_confirmed,,shipment,,
+a01,FEMA_form_pdf_p120,DR1604_MS,recorded_initial_action,144000,USD,1509-32737,1604DR-MS-AID-01:00
+a02,FEMA_form_pdf_p119,DR1604_MS,recorded_initial_action,1100000,USD,1509-32739,1604DR-MS-AID-02:00
+a03,FEMA_form_pdf_p118,DR1604_MS,recorded_initial_action,17050000,USD,1509-32740,1604DR-MS-AID-03:00

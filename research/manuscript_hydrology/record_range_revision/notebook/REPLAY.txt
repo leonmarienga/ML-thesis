@@ -1,0 +1,18 @@
+Verified 9 bundled public-transcription or fictional inputs; no network or embargo access.
+1_unresolved: tail n=3..6, tail difference=-50..70/3, all=-305/7..25
+2_exclude_U1: tail n=3..5, tail difference=-45..15, all=-155/7..25
+3_floor_U2: tail n=4..5, tail difference=-45..-11, all=-155/7..15/7
+4_certified_floors: tail n=5..5, tail difference=-45..-29, all=-155/7..-75/7
+5_withdraw_gross_floor: tail n=4..5, tail difference=-45..-11, all=-155/7..15/7
+44921 scenario/completion pairs; fictional million units, not a confidence interval.
+Matched issue to retrospective touchdown: [16, 17] min; authored city references: [36, 19] min.
+Wrong-cell Joplin warning would give 27 min, not 19; receipt not verified.
+Nine printed copies: $54,882,000 naive vs $18,294,000 for three unique actions.
+Three purpose-only matches, zero keyed narrative joins. Similar dispatch counts do not establish receipt.
+The reproduced forms do not establish the declaration's final signed net amount.
+base: in-family ambiguous 24/36
+low: in-family ambiguous 24/36
+high: in-family ambiguous 0/36
+Omitted law: 2/9 covered before probing, 9/9 abstained after high probe. No field validation.
+Checked 27 fictional stock transitions; archived test matrix counts are 36 restarts and 81 process exits.
+This cell checks balances and archived matrix size; it does not rerun the crash harness or involve participants.

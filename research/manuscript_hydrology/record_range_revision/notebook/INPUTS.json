@@ -1,0 +1,65 @@
+{
+  "bounds.json": {
+    "bytes": 524,
+    "path": "research/synthetic/catastrophic_membership_bounds/fixture.json",
+    "ref": "97ed8b6ea3365d9a5452d00f3823e2ac44e2c2e7",
+    "sha": "0a1c55169f53c3ced141051e2332d6a1630537a0",
+    "sha256": "5c40e63904395cc1c345a3752e23638223e2219e4d80fb56effa8d06b2a20f20"
+  },
+  "candidates.csv": {
+    "bytes": 483,
+    "path": "research/followup_20261128/usaid_katrina_crosswalk/CANDIDATES.csv",
+    "ref": "aaafeba8bc37e4e33b02e873feddba1d648405b0",
+    "sha": "ec8689d324d3d1620a52d984f496ee48fd8673a2",
+    "sha256": "e4f1bc4783a68c9a1888c5e15c898adb3cc4f93c25ec2c4990c161e929e0b746"
+  },
+  "claims.csv": {
+    "bytes": 1169,
+    "path": "research/followup_20261128/usaid_katrina_crosswalk/CLAIMS.csv",
+    "ref": "aaafeba8bc37e4e33b02e873feddba1d648405b0",
+    "sha": "088570cd28e73caed57266665c2dbbba792fa505",
+    "sha256": "be3a05cf391a510d838ad6660dac43d5fe0c8ec8f69d3c32452280f7764c2b3a"
+  },
+  "clocks.csv": {
+    "bytes": 2385,
+    "path": "research/physical/tornado_warning_reference/CLOCKS.csv",
+    "ref": "1d1bde10c591fc135fb773b2393cf3936cc16c6e",
+    "sha": "af24da69c5c03f6e2c5bb0874142584772c48640",
+    "sha256": "dad33e11cf2cfe0ea48471ae2e250b3fa86c289a4e06059a70f878cb3264d290"
+  },
+  "forms.csv": {
+    "bytes": 1354,
+    "path": "research/funding_rl/dr1604_action_forms/FORMS.csv",
+    "ref": "a17e36556ee5753bab105ab72777dc71cfca1b1f",
+    "sha": "98c94376bb870304312e013437b87c107dfef095",
+    "sha256": "34c8e7764fc95f346e15f1e61091e5dfb30bedd942c92c3309704f1d30c4a15c"
+  },
+  "plans.json": {
+    "bytes": 6086,
+    "path": "research/followup_20261128/rq5_restart_experiment/PLANS.json",
+    "ref": "6c748ce4e0265ff9e9c5e496b671c612bafce40b",
+    "sha": "a70ea8f381eb8ac0c738e64f504ea0a7f29fa879",
+    "sha256": "41e530cffb3de014be5951532576de55911c77c19ad0fd8c428c80b383633545"
+  },
+  "probe.csv": {
+    "bytes": 7107,
+    "path": "research/synthetic/physical_observation_cap/LEDGER.csv",
+    "ref": "98cefa6c945c032b9e9a99ee55936cdb0d8135b1",
+    "sha": "9b761ffc786b409ae80ea8dd47776d523884f3e6",
+    "sha256": "ad7d0004bb1918e0425457ac503fc58a3dac33344a6333d49aec75a553dc2d58"
+  },
+  "receipt.csv": {
+    "bytes": 923,
+    "path": "research/followup_20261128/katrina_receipt_grain/observations.csv",
+    "ref": "10368540f1b59ce4c88e008973b39cafaa52ea2c",
+    "sha": "909fd80a5d471893e9eede248d1db0607f64d40f",
+    "sha256": "f8642e04f084b58c4a3da9555e4c62e91df8944fd463eed27b66ce6d1eba3664"
+  },
+  "restart.json": {
+    "bytes": 279,
+    "path": "research/followup_20261128/rq5_restart_experiment/RESULTS.json",
+    "ref": "6c748ce4e0265ff9e9c5e496b671c612bafce40b",
+    "sha": "1d0fa7335e6e0d5f526912cc872b849c1c32d8da",
+    "sha256": "d37c32e450adc8521ba71c34158c3ce442197d4b7b062b04d19ac3c38a12639b"
+  }
+}

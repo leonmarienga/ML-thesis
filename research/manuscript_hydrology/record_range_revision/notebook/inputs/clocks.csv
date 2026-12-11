@@ -1,0 +1,13 @@
+episode,id,role,local,zone,source,nominal_end_utc,qualification
+Moore_2013,M24,matched_warning_issue,2013-05-20T14:40,CDT,https://mesonet.agron.iastate.edu/wx/afos/p.php?e=201305201940&pil=TOROUN,2013-05-20T20:15Z,Same storm; names Moore and Newcastle
+Moore_2013,M24_report,reported_confirmation_reference,2013-05-20T14:55,CDT,https://mesonet.agron.iastate.edu/wx/afos/p.php?e=201305201956&pil=SVSOUN,,Time stated in subsequent confirmation; not publication
+Moore_2013,M24_update,confirmation_bulletin_issue,2013-05-20T14:56,CDT,https://mesonet.agron.iastate.edu/wx/afos/p.php?e=201305201956&pil=SVSOUN,2013-05-20T20:15Z,Continued warning 0024 at this issuance
+Moore_2013,M26,emergency_warning_issue,2013-05-20T15:01,CDT,https://mesonet.agron.iastate.edu/wx/afos/p.php?e=201305202001&pil=TOROUN,2013-05-20T20:45Z,New warning 0026 names Moore and South Oklahoma City
+Moore_2013,M_start,retrospective_touchdown,2013-05-20T13:56,CST,https://www.weather.gov/oun/events-20130520,,Survey table uses standard time
+Moore_2013,M_city,reported_city_impact,2013-05-20T15:16,CDT,https://www.weather.gov/news/130528-potus,,Derived from published 36 minute lag after the warning; not a timestamped observation
+Joplin_2011,J30,other_cell_warning_issue,2011-05-22T17:09,CDT,https://mesonet.agron.iastate.edu/wx/afos/p.php?e=201105222209&pil=TORSGF,2011-05-22T23:00Z,Includes northeastern Joplin; NWS assessment identifies different storm cell
+Joplin_2011,J_siren,local_siren_activation,2011-05-22T17:11,CDT,https://www.weather.gov/media/publications/assessments/Joplin_tornado.pdf#page=9,,County and city activation; not individual receipt
+Joplin_2011,J31,matched_warning_issue,2011-05-22T17:17,CDT,https://mesonet.agron.iastate.edu/wx/afos/p.php?e=201105222217&pil=TORSGF,2011-05-22T23:00Z,Same storm; names Joplin
+Joplin_2011,J_start,retrospective_touchdown,2011-05-22T17:34,CDT,https://www.weather.gov/media/publications/assessments/Joplin_tornado.pdf#page=23,,Approximate from survey and radar
+Joplin_2011,J_city,reported_city_entry,2011-05-22T17:36,CDT,https://www.weather.gov/media/publications/assessments/Joplin_tornado.pdf#page=23,,Approximate arrival in western suburbs
+Joplin_2011,J_confirm,confirmation_bulletin_issue,2011-05-22T17:39,CDT,https://www.weather.gov/media/publications/assessments/Joplin_tornado.pdf#page=23,,NWS assessment describes confirmation via severe weather statement

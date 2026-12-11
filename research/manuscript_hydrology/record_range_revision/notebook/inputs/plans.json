@@ -1,0 +1,347 @@
+{
+  "accept_all": {
+    "ai_only": [
+      {
+        "after": 3,
+        "before": 8,
+        "packet": "RED",
+        "requested": [
+          2,
+          3
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      },
+      {
+        "after": 0,
+        "before": 3,
+        "packet": "BLUE",
+        "requested": [
+          3,
+          0
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      },
+      {
+        "after": 0,
+        "before": 0,
+        "packet": "GREEN",
+        "requested": [
+          0,
+          0
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      }
+    ],
+    "human_only": [
+      {
+        "after": 4,
+        "before": 8,
+        "packet": "RED",
+        "requested": [
+          2,
+          2
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      },
+      {
+        "after": 2,
+        "before": 4,
+        "packet": "BLUE",
+        "requested": [
+          2,
+          0
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      },
+      {
+        "after": 0,
+        "before": 2,
+        "packet": "GREEN",
+        "requested": [
+          1,
+          1
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      }
+    ],
+    "hybrid": [
+      {
+        "after": 3,
+        "before": 8,
+        "packet": "RED",
+        "requested": [
+          2,
+          3
+        ],
+        "review_advice": [
+          2,
+          3
+        ],
+        "status": "dispatched"
+      },
+      {
+        "after": 0,
+        "before": 3,
+        "packet": "BLUE",
+        "requested": [
+          3,
+          0
+        ],
+        "review_advice": [
+          3,
+          0
+        ],
+        "status": "dispatched"
+      },
+      {
+        "after": 0,
+        "before": 0,
+        "packet": "GREEN",
+        "requested": [
+          0,
+          0
+        ],
+        "review_advice": [
+          0,
+          0
+        ],
+        "status": "dispatched"
+      }
+    ]
+  },
+  "infeasible_first": {
+    "ai_only": [
+      {
+        "after": 3,
+        "before": 8,
+        "packet": "RED",
+        "requested": [
+          2,
+          3
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      },
+      {
+        "after": 0,
+        "before": 3,
+        "packet": "BLUE",
+        "requested": [
+          3,
+          0
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      },
+      {
+        "after": 0,
+        "before": 0,
+        "packet": "GREEN",
+        "requested": [
+          0,
+          0
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      }
+    ],
+    "human_only": [
+      {
+        "after": 4,
+        "before": 8,
+        "packet": "RED",
+        "requested": [
+          2,
+          2
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      },
+      {
+        "after": 2,
+        "before": 4,
+        "packet": "BLUE",
+        "requested": [
+          2,
+          0
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      },
+      {
+        "after": 0,
+        "before": 2,
+        "packet": "GREEN",
+        "requested": [
+          1,
+          1
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      }
+    ],
+    "hybrid": [
+      {
+        "after": 8,
+        "before": 8,
+        "packet": "RED",
+        "requested": [
+          6,
+          0
+        ],
+        "review_advice": [
+          2,
+          3
+        ],
+        "status": "infeasible"
+      },
+      {
+        "after": 4,
+        "before": 8,
+        "packet": "BLUE",
+        "requested": [
+          4,
+          0
+        ],
+        "review_advice": [
+          4,
+          0
+        ],
+        "status": "dispatched"
+      },
+      {
+        "after": 2,
+        "before": 4,
+        "packet": "GREEN",
+        "requested": [
+          1,
+          1
+        ],
+        "review_advice": [
+          1,
+          1
+        ],
+        "status": "dispatched"
+      }
+    ]
+  },
+  "override_and_missing": {
+    "ai_only": [
+      {
+        "after": 3,
+        "before": 8,
+        "packet": "RED",
+        "requested": [
+          2,
+          3
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      },
+      {
+        "after": 0,
+        "before": 3,
+        "packet": "BLUE",
+        "requested": [
+          3,
+          0
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      },
+      {
+        "after": 0,
+        "before": 0,
+        "packet": "GREEN",
+        "requested": [
+          0,
+          0
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      }
+    ],
+    "human_only": [
+      {
+        "after": 4,
+        "before": 8,
+        "packet": "RED",
+        "requested": [
+          2,
+          2
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      },
+      {
+        "after": 2,
+        "before": 4,
+        "packet": "BLUE",
+        "requested": [
+          2,
+          0
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      },
+      {
+        "after": 0,
+        "before": 2,
+        "packet": "GREEN",
+        "requested": [
+          1,
+          1
+        ],
+        "review_advice": null,
+        "status": "dispatched"
+      }
+    ],
+    "hybrid": [
+      {
+        "after": 5,
+        "before": 8,
+        "packet": "RED",
+        "requested": [
+          1,
+          2
+        ],
+        "review_advice": [
+          2,
+          3
+        ],
+        "status": "dispatched"
+      },
+      {
+        "after": 4,
+        "before": 5,
+        "packet": "BLUE",
+        "requested": [
+          1,
+          0
+        ],
+        "review_advice": [
+          4,
+          0
+        ],
+        "status": "dispatched"
+      },
+      {
+        "after": 4,
+        "before": 4,
+        "packet": "GREEN",
+        "requested": null,
+        "review_advice": [
+          1,
+          1
+        ],
+        "status": "missing"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "unit": "fictional million units",
+  "step": 5,
+  "tail_inclusive": 50,
+  "rows": [
+    ["E1",45,55,60], ["E2",65,90,100], ["E3",95,120,140],
+    ["E4",20,35,30], ["U1",45,120,null], ["U2",35,135,null], ["U3",75,140,null]
+  ],
+  "unknown_supports": {
+    "1_unresolved": [[0,null],[0,null],[0,null]],
+    "2_exclude_U1": [[0,45],[0,null],[0,null]],
+    "3_floor_U2": [[0,45],[115,null],[0,null]],
+    "4_certified_floors": [[0,45],[115,null],[120,null]],
+    "5_withdraw_gross_floor": [[0,45],[115,null],[0,null]]
+  }
+}

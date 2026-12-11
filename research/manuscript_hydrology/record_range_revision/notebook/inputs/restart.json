@@ -1,0 +1,1 @@
+{"committed_retries_without_duplication": 27, "dispositions": ["dispatched", "infeasible", "missing"], "fixture_sha256": "41e530cffb3de014be5951532576de55911c77c19ad0fd8c428c80b383633545", "process_exit_checks": 81, "resumed_split_checks": 36, "volatile_outstanding_resets": 18}
