@@ -1,0 +1,64 @@
+{
+  "editable_tables": 42,
+  "images": 11,
+  "inherited_paragraphs": 1758,
+  "internal_links": 32,
+  "native_math": 152,
+  "pages": 80,
+  "proof_sha256": {
+    "docx": "2b8b72e7a475277bfa9977061e8a2c93eeb3f43758b5b78034959d07d2e0ab24",
+    "pdf": "b09bd9298a0a94de7d4c5569ff4aeef84587f173fcb8b3f8ef0e49fc14953319"
+  },
+  "sections": {
+    "conclusion31": [
+      54
+    ],
+    "discussion30": [
+      51
+    ],
+    "discussion31": [
+      51
+    ],
+    "method30": [
+      22
+    ],
+    "method31": [
+      22
+    ],
+    "table30": [
+      43
+    ],
+    "table31": [
+      44
+    ]
+  },
+  "sources": {
+    "https://github.com/leonmarienga/ML-thesis/blob/0aca809440ad785de94b1de94006f6d82dd0618a/research/followup_20261128/rq5_offer_completion/REPORT.md": [
+      44
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/0fbff8fcb4ec6112e29f806ea66030a5a1a2f129/research/synthetic/flood_connectivity_ponding/REPORT.md": [
+      44
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/5d7e8846bbb0dafefd6ac077382bb7b90ae2baed/research/funding_rl/helene_mission_visibility/REPORT.md": [
+      43
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/754aa258d3a290d96d7aaff2e2a06b5fa94c0883/research/synthetic/mission_visibility_shift/REPORT.md": [
+      43
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/78fad012cbfda020209c6814a80183744f163820/research/synthetic/selective_label_audit/REPORT.md": [
+      43
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/ad0c77ef3e855880e068d023683656ed4ac4f40d/research/synthetic/geographic_fairness_support/REPORT.md": [
+      44
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/bc9074693ee4f104056e405e4620e3fcaf524981/research/prototype/route_export_replay/REPORT.md": [
+      44
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/c80d94d037d1d409dee70f2d167604a624df977c/research/physical/ellicott_gauge_support/REPORT.md": [
+      44
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/fd9a84fba67b24dcc35a419ea56273cd3843c6e5/research/funding_rl/ian_ops_vintages/REPORT.md": [
+      43
+    ]
+  }
+}

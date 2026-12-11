@@ -22,6 +22,8 @@
 
 **Integrated manuscript update (11 December, Istanbul):** [Evidence Support and Oversight](research/manuscript_hydrology/assessment_support_revision/REPORT.md) carries five further checks into Chapters 3–6 and Table T31. Exact source rebuild and Pandoc block verification passed, preserving all six chapters and 618 inherited blocks. New Word/PDF formatting, notebook or release seal not yet made. Existing supervisor handoff remains the 77-page package.
 
+**New native review proof (11 December, Istanbul):** [Evidence Support and Oversight](research/manuscript_hydrology/assessment_support_revision/formatted/REPORT.md) is a verified 80-page A4 PDF and editable Word, with T30/T31, 42 tables, 11 figures and 152 native math objects. The compact manuscript pair is saved in the author's Library and independently read back; it contains no notebooks or demos. The 77-page edition remains the full delivered reproducibility package. No supervisor receipt, formal submission or approval.
+
 ## Archived release decisions
 
 **Review edition delivered 7 Dec (Istanbul):** [Gauge Sampling and Allocation Objectives](research/manuscript_hydrology/sampling_objectives_revision/release/REPORT.md), sealed at `0d9deca`: six integrated chapters, editable Word, 65-page A4 PDF, offline reader, six demos and four executed S/T/U/V notebooks. Clean replay checked the selected archived results, not a full model retrain. Delivered to the author for supervisor review, not evidence of supervisor receipt, approval or university submission.
