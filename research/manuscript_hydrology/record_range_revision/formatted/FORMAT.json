@@ -1,0 +1,83 @@
+{
+  "a4": true,
+  "docx_sha256": "69c0cfdcbf8916b19f1808f7ee34417d944600581dd5c78204d38091c509f893",
+  "inherited_xml_blocks": 1024,
+  "locations": {
+    "c32": [
+      58
+    ],
+    "c33": [
+      58
+    ],
+    "d32": [
+      55
+    ],
+    "d33": [
+      55
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/10368540f1b59ce4c88e008973b39cafaa52ea2c/research/followup_20261128/katrina_receipt_grain/REPORT.md": [
+      47
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/1d1bde10c591fc135fb773b2393cf3936cc16c6e/research/physical/tornado_warning_reference/REPORT.md": [
+      46
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/3257bed7ff631b90476c5f5a548555187f685bdc/research/followup_20261128/rq5_integrated_rehearsal/REPORT.md": [
+      46
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/59063df50cc3381ccc055953514a2f9fbd56a876/research/funding_rl/gao_katrina_dr_snapshot/REPORT.md": [
+      46
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/6c748ce4e0265ff9e9c5e496b671c612bafce40b/research/followup_20261128/rq5_restart_experiment/REPORT.md": [
+      47
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/97ed8b6ea3365d9a5452d00f3823e2ac44e2c2e7/research/synthetic/catastrophic_membership_bounds/REPORT.md": [
+      46
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/98cefa6c945c032b9e9a99ee55936cdb0d8135b1/research/synthetic/physical_observation_cap/REPORT.md": [
+      47
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/a17e36556ee5753bab105ab72777dc71cfca1b1f/research/funding_rl/dr1604_action_forms/REPORT.md": [
+      47
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/aaafeba8bc37e4e33b02e873feddba1d648405b0/research/followup_20261128/usaid_katrina_crosswalk/REPORT.md": [
+      47
+    ],
+    "https://github.com/leonmarienga/ML-thesis/blob/d3104d60a83bdae01df818f420b2b9e494f84a72/research/prototype/route_export_v1/REPORT.md": [
+      46
+    ],
+    "m32": [
+      23
+    ],
+    "m33": [
+      23
+    ],
+    "t32": [
+      46
+    ],
+    "t33": [
+      47
+    ]
+  },
+  "native_counts": {
+    ".//m:oMath": [
+      152,
+      162
+    ],
+    ".//w:drawing": [
+      11,
+      11
+    ],
+    ".//w:hyperlink[@w:anchor]": [
+      32,
+      32
+    ],
+    "./w:body/w:tbl": [
+      42,
+      44
+    ]
+  },
+  "pages": 84,
+  "pdf_sha256": "a6feafef06c0a6cbeb87b914df21f06437ef78ff0a4200a01e70ca62ef8bed00",
+  "rendering_agrees_per_page": true,
+  "source_word_sha256": "2b8b72e7a475277bfa9977061e8a2c93eeb3f43758b5b78034959d07d2e0ab24"
+}

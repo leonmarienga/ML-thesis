@@ -1337,3 +1337,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 11 December: Record Identity and Measurement Range source revision
 
 - **Integrated, clean-built and structurally verified:** [T33 six-chapter successor](research/manuscript_hydrology/record_range_revision/REPORT.md) carries the five post-T32 studies through methodology, results, discussion and conclusion. Preserved all chapters and figures; pinned evidence and two corruption refusals verified. HTML proof complete; native Word/PDF, new replay notebook and separate release still open. The delivered 80-page version is unchanged.
+
+## 11 December: native Record Identity and Measurement Range proof
+
+- **Rendered and verified in Word and PDF:** [84-page T33 manuscript proof](research/manuscript_hydrology/record_range_revision/formatted/REPORT.md) includes T32 and T33, has 44 editable tables, 162 native math objects, and preserves 11 figures and 32 internal navigation links. Two clean profiles agree; all pages and new tables checked. Compact proof only. The delivered 80-page full package and institutional submission requirements are unchanged.
