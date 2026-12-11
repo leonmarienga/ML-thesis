@@ -1,0 +1,5 @@
+# Method: fictional restart and commit-boundary experiment
+
+Use only frozen `plans` from the three-arm rehearsal pinned at commit 3257bed7ff631b90476c5f5a548555187f685bdc. The input deliberately omits all evaluation scores and realization paths. Three scripts by three arms produce nine ledgers, each with three ordered decision slots, including an infeasible final and a missing final. These are fixtures, not people or independent observations.
+
+Compare a volatile restart with an atomic persisted session cursor plus a decision ledger. Test every split point (0, 1, 2 or 3 committed packets) for all nine ledgers; resume must match the original requested decisions, dispositions, and balances. Also force child-process exits before commit and immediately after durable commit but before a reply; an exact retry must neither lose a committed row nor charge twice. A conflicting retry under the same slot must not change the original. Use isolated SQLite files and real child process exit; no network, simulator refit, participant records, or production server. Test missing and infeasible as separate states, and do not treat neither as a successful delivery.

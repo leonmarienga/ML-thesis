@@ -1321,3 +1321,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 11 December: Katrina shipment receipt and cargo eligibility (RQ4/RQ5)
 
 - **Primary-source readback and typed replay tested:** [Katrina receipt-grain audit](research/followup_20261128/katrina_receipt_grain/REPORT.md) separates dispatch, recall, regulatory exclusion, foreign disposition plans and warehouse costs. Nine typed statements; eight invalid substitutions refused. No verified domestic site receipt, calibrated route yield or final-net funding label was found.
+
+## 11 December: fictional three-arm restart and transaction boundary (RQ5)
+
+- **Implemented as a local experiment, tested and independently checked:** [atomic-save experiment](research/followup_20261128/rq5_restart_experiment/REPORT.md) preserved nine frozen ledgers at every split (36 checks), passed 81 child-process exits, and recognized all 27 committed retries without double counting. Volatile restart lost position at all 18 in-progress splits. No browser/app integration, human data, approval, or effect estimate.
