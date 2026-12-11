@@ -1309,3 +1309,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 11 December: tornado warning reference clocks (RQ2/RQ4)
 
 - **Authentic public product and assessment evidence; independently recalculated:** [Moore and Joplin warning audit](research/physical/tornado_warning_reference/REPORT.md) separates 12 warning, local activation, confirmation and impact clocks. Wrong-storm city-name matching inflates Joplin’s reported suburbs lead by eight minutes. Moore’s distinct original warning windows help separate first issue from later emergency issuance. Named impact references differ; no historical recipient receipt, physical model validation, aid outcome or embargo access.
+
+## 11 December: Warning, Obligation and Comparator Evidence source revision
+
+- **Integrated, clean-built and structurally verified:** [source-only six-chapter successor](research/manuscript_hydrology/warning_comparator_revision/REPORT.md) adds the five exact post-seal checks through new sections 3.30, 4.30 (T32), 5.23 and 6.4. Preserved all six chapters, 11 figures, and all previous evidence tables and formulas. Not a new rendered package or formal submission. The sealed 80-page release remains separate and unchanged.
