@@ -1329,3 +1329,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 11 December: USAID-to-FEMA Katrina purpose and dispatch crosswalk (RQ1/RQ4)
 
 - **Primary evidence and reproducible keyed screen:** [counterparty crosswalk](research/followup_20261128/usaid_katrina_crosswalk/REPORT.md) compares four narrative roles with three image-checked initial forms. Three purpose associations, zero exact joins. Two reports mention 143 trucks but provide no paired receipts; no route yield or final obligations admitted.
+
+## 11 December: synthetic physical versus instrument saturation (RQ2)
+
+- **Locked, executed and independently verified:** [instrument-range probe experiment](research/synthetic/physical_observation_cap/REPORT.md). 135 paired fictional rows; a high-input measurement resolves four included curves, while an equally wide-range low-input probe does not. With an omitted physical law, the range covers 2/9 peaks before the probe and explicitly abstains after it. No claim of authentic transfer, forecasting, or calibrated uncertainty.
