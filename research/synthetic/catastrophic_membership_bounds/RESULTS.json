@@ -1,0 +1,119 @@
+{
+  "mature_tail_MAE_difference": "-20",
+  "mature_tail_count": 3,
+  "cases": {
+    "1_unresolved": {
+      "tail_min_max": [
+        "-50",
+        "70/3"
+      ],
+      "tail_by_count": {
+        "3": [
+          "-20",
+          "-20"
+        ],
+        "4": [
+          "-40",
+          "5/2"
+        ],
+        "5": [
+          "-47",
+          "15"
+        ],
+        "6": [
+          "-50",
+          "70/3"
+        ]
+      },
+      "empty_tail_possible": false,
+      "overall_min_max": [
+        "-305/7",
+        "25"
+      ]
+    },
+    "2_exclude_U1": {
+      "tail_min_max": [
+        "-45",
+        "15"
+      ],
+      "tail_by_count": {
+        "3": [
+          "-20",
+          "-20"
+        ],
+        "4": [
+          "-40",
+          "5/2"
+        ],
+        "5": [
+          "-45",
+          "15"
+        ]
+      },
+      "empty_tail_possible": false,
+      "overall_min_max": [
+        "-155/7",
+        "25"
+      ]
+    },
+    "3_floor_U2": {
+      "tail_min_max": [
+        "-45",
+        "-11"
+      ],
+      "tail_by_count": {
+        "4": [
+          "-40",
+          "-30"
+        ],
+        "5": [
+          "-45",
+          "-11"
+        ]
+      },
+      "empty_tail_possible": false,
+      "overall_min_max": [
+        "-155/7",
+        "15/7"
+      ]
+    },
+    "4_certified_floors": {
+      "tail_min_max": [
+        "-45",
+        "-29"
+      ],
+      "tail_by_count": {
+        "5": [
+          "-45",
+          "-29"
+        ]
+      },
+      "empty_tail_possible": false,
+      "overall_min_max": [
+        "-155/7",
+        "-75/7"
+      ]
+    },
+    "5_withdraw_gross_floor": {
+      "tail_min_max": [
+        "-45",
+        "-11"
+      ],
+      "tail_by_count": {
+        "4": [
+          "-40",
+          "-30"
+        ],
+        "5": [
+          "-45",
+          "-11"
+        ]
+      },
+      "empty_tail_possible": false,
+      "overall_min_max": [
+        "-155/7",
+        "15/7"
+      ]
+    }
+  }
+}

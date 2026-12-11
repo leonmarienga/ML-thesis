@@ -1289,3 +1289,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 10 December: Ian adjacent briefing status changes (RQ1/RQ3)
 
 - **Three authentic editions transcribed and timing selections reproduced:** [operational status evidence](research/funding_rl/ian_ops_vintages/REPORT.md). On October 6 the same morning cutoff can report Miami or Kissimmee, and on October 7 it can disagree on reported SAR coordination status, depending on the assumed clock. Subscriber proxy is not first release; no mission count or post-treatment funding evidence was admitted.
+
+## 11 December: catastrophic monetary scores with unresolved tail membership (RQ1/RQ3)
+
+- **Implemented, tested and independently verified, fictional only:** [paired MAE identification audit](research/synthetic/catastrophic_membership_bounds/REPORT.md). The mature tail favors the candidate by 20 fictional million units, but compatible eventual tails allow −50 to +70/3. Certified final-net constraints can resolve the tail comparison without resolving the whole-roster comparison. The verifier checked 44,921 case/completion pairs and the locked protocol fixes score, units and cohort. Not new funding data or independent model validation. Keep fixed 20× exploratory, Track A frozen and FY2025 sealed.

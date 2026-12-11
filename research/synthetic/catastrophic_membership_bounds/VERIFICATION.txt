@@ -1,0 +1,6 @@
+1_unresolved: 29791 completions; matched counts [3, 4, 5, 6]
+2_exclude_U1: 9610 completions; matched counts [3, 4, 5]
+3_floor_U2: 2480 completions; matched counts [4, 5]
+4_certified_floors: 560 completions; matched counts [5]
+5_withdraw_gross_floor: 2480 completions; matched counts [4, 5]
+Independent exhaustive verification passed.
