@@ -1297,3 +1297,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 11 December: declaration-grain Katrina obligation snapshot (RQ1/RQ3)
 
 - **Authentic source verified and calculation independently checked:** [GAO January 2012 reconstruction](research/funding_rl/gao_katrina_dr_snapshot/REPORT.md). Matched inclusion/exclusion rows isolate four major declarations, one episode; Mission Assignment differences total $3.671B and reconcile to both national table contrasts. Three declaration snapshots exceed the $50M threshold versus four for all DRF. Rounded same-cell Florida difference is not a certified zero. No signed history for the target window, no independent validation case admitted, no embargo read.
+
+## 11 December: allocation comparison export v1 (RQ4 prototype)
+
+- **Implemented, browser-tested and independently verified:** [self-contained offline route comparison JSON](research/prototype/route_export_v1/REPORT.md) carries the site demands, stock, scenario weights and score semantics missing from the sealed format. Forty actual downloads and 1,358 grid payloads per run across desktop and mobile sizes, including non-preset keyboard selections; 12 inconsistent payloads refused. The sample replays from only Python and JSON. Existing sealed release unchanged; inclusion in a future package and field validation remain separate.

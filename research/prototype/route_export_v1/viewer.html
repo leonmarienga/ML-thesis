@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Route access and equitable relief | Thesis research demo</title>
+<style>
+:root{color-scheme:light;--ink:#122737;--muted:#405868;--line:#c9dadf;--paper:#f5f8fa;--white:#fff;--a:#165a74;--b:#156147}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+main,footer{max-width:70rem;margin:auto;padding:0 clamp(1rem,4vw,2.5rem)}
+header{background:#092c3b;color:white;padding:2rem 0;border-bottom:.4rem solid #329076}
+header>div{max-width:70rem;margin:auto;padding:0 clamp(1rem,4vw,2.5rem)}
+h1,h2,h3,p{margin-top:0}h1{font-size:clamp(1.8rem,6vw,3rem);line-height:1.14;max-width:20ch;margin-bottom:.8rem}
+h2{font-size:1.25rem;margin-bottom:.65rem}h3{font-size:1.1rem;margin-bottom:.45rem}
+.tag{font-weight:750;color:#aee3d3;letter-spacing:.10em;text-transform:uppercase;font-size:.78rem}
+header p:last-child{margin:0;max-width:65ch;color:#dcecf1}
+.control,.card,details{padding:clamp(.85rem,3vw,1.35rem);border:1px solid var(--line);border-radius:.85rem;background:white}
+.control{margin:1.35rem 0}.cols{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:42rem){.cols{grid-template-columns:minmax(0,1fr)}}
+label{font-weight:700;display:block}select,input[type=range]{width:100%;max-width:100%;margin:.4rem 0 .6rem}
+select,button{font:inherit;color:var(--ink);border:1px solid #718d9a;background:#fff;padding:.38rem .55rem;border-radius:.4rem}
+button{min-height:2.5rem;cursor:pointer}#export{display:inline-block;min-height:2.5rem;border:1px solid #718d9a;background:#fff;border-radius:.4rem;padding:.38rem .55rem}button[aria-pressed=true]{background:#156147;color:white;border-color:#156147}
+:focus-visible{outline:3px solid #915900;outline-offset:3px}
+.btns{display:flex;gap:.5rem;flex-wrap:wrap}
+.small,.plan,.scope{color:var(--muted);font-size:.91rem}.small{margin:.35rem 0 .7rem}
+.result{margin:1.2rem 0}.card{border-top:.28rem solid var(--a);min-width:0}.card:last-child{border-top-color:var(--b)}
+.metric{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;border-top:1px solid #e1e9ed;padding:.36rem 0}
+.metric strong,.prob span{font-variant-numeric:tabular-nums;white-space:nowrap}
+.plan{min-height:2.8rem}
+.prob{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.08rem .55rem;margin-bottom:.4rem}
+.prob meter{width:100%;height:.9rem;grid-column:1/-1}
+#reading{background:#e8f5ef;border-left:.26rem solid #197452;padding:.65rem .85rem;margin:.6rem 0 1.3rem;font-weight:650}
+details{margin:.7rem 0 1rem}summary{font-weight:700;cursor:pointer}details p{margin:.65rem 0 0;max-width:72ch}
+footer{padding-bottom:1.5rem;margin-top:1.4rem;overflow-wrap:anywhere}
+a{color:#154e77}
+</style></head>
+<body><header><div><p class="tag">RQ4 / Fictional dispatch</p>
+<h1>When both relief routes need to open</h1>
+<p>Hold the chance that each route opens fixed. Change how often they open together and see what it does to service in the least-served zone.</p></div></header>
+<main>
+<section class="control" aria-labelledby="controls"><h2 id="controls">Set the access assumptions</h2><div class="cols">
+<div><label for="margins">Opening chance for each route</label><select id="margins">
+<option value="0">Route A 60%, route B 60%</option><option selected value="1">Route A 72%, route B 72%</option><option value="2">Route A 80%, route B 80%</option><option value="3">Route A 80%, route B 60%</option></select>
+<label for="joint">Chance both routes open: <output id="how-much" for="joint"></output></label>
+<input id="joint" type="range" aria-describedby="bounds" step="1">
+<div id="bounds" class="small"></div>
+<div class="btns" aria-label="Joint chance presets"><button type="button" data-set="low">Lowest</button><button type="button" data-set="nom">Independence</button><button type="button" data-set="high">Highest</button></div>
+</div>
+<div><h3>Four possible route states</h3><div id="states"></div></div></div></section>
+<section aria-labelledby="comparison"><h2 id="comparison">Compare the same two dispatch plans</h2>
+<p id="reading" role="status"></p>
+<div class="cols result" id="cards"></div>
+<a id="export" download="fictional-route-comparison-v1.json" aria-describedby="export-help">Download this comparison (JSON)</a>
+<p id="export-help" class="small">Version 1 includes the assumptions and scores needed to replay this fictional scenario offline.</p>
+</section>
+<details><summary>Assumptions and what the measures mean</summary>
+<p>Each fictional zone needs 10 units and both share 10 stock units. A contingent shipment counts only if its route opens. A protected unit costs two stock units, is capped at two per zone, and is assumed to arrive. Plans cannot change after dispatch. Both plans use the same stock limit and fixed marginal opening chances.</p>
+<p>Expected least-zone coverage is the average of the smaller zone share in each route state. The worst expected minimum varies the joint opening probability over its entire allowed range. The guaranteed minimum in these modeled states is the smallest realized share, a different quantity. “Both reach half” means each zone gets at least five units. No reported impact, route probability, FEMA outcome, actual delivery or human-participant behavior was used.</p>
+</details>
+</main>
+<footer><small>Research demonstration. No network connection or participant data collection. The <a href="https://github.com/leonmarienga/ML-thesis/blob/96db84bff3f642eee52efbfea56a720f00f4e6ef/research/synthetic/route_dependence/REPORT.md">pinned simulation report</a> is optional and requires a connection.</small></footer>
+<script id="study" type="application/json">[{"n":375,"m":375,"plans":[[2,2,1,1],[2,2,1,1]]},{"n":450,"m":450,"plans":[[0,0,5,5],[2,2,1,1]]},{"n":500,"m":500,"plans":[[0,0,5,5],[0,0,5,5]]},{"n":500,"m":375,"plans":[[0,2,4,2],[0,2,4,2]]}]</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("study").textContent);
+const field=id=>document.getElementById(id);
+const D=625;
+const titles=["Selected under independence","Selected for worst expected minimum"];
+const metricNames=[["min","Expected least-zone coverage"],["total","Expected total coverage"],["half","Chance both reach half their need"],["zero","Chance either zone receives zero"],["worst","Worst expected least-zone coverage"],["guarantee","Smallest realized minimum in the fixture"]];
+const stateNames=["Neither route opens","Only A opens","Only B opens","Both routes open"];
+const pct=x=>new Intl.NumberFormat("en",{maximumFractionDigits:3}).format(x)+"%";
+const point=x=>new Intl.NumberFormat("en",{maximumFractionDigits:3}).format(x);
+const add=(parent,tag,txt)=>{const el=document.createElement(tag);el.textContent=txt;parent.append(el);return el};
+function metrics(x,n,m,k){
+  const w=[D-n-m+k,n-k,m-k,k];
+  const [a,b,c,d]=x;
+  const pairs=[[a,b],[a+c,b],[a,b+d],[a+c,b+d]];
+  const sum=fn=>pairs.reduce((tot,[u,v],i)=>tot+w[i]*fn(u,v),0);
+  return {min:sum((u,v)=>Math.min(u,v))*10/D,total:sum((u,v)=>u+v)*5/D,
+    half:sum((u,v)=>+(u>=5&&v>=5))*100/D,zero:sum((u,v)=>+(u===0||v===0))*100/D,
+    guarantee:Math.min(a,b)*10};
+}
+const model = {
+  assessmentUnit:"single dispatch to two fictional zones",
+  quantityUnit:"fictional relief units",
+  zones:[{id:"A",demand:10},{id:"B",demand:10}],
+  sharedStock:10, stockCost:{protected:2,contingent:1}, protectedCapPerZone:2,
+  dispatchRecourse:false, protectedArrivesInAllStates:true, contingentRequiresLocalRoute:true,
+  halfNeedThreshold:{numerator:1,denominator:2},
+  totalCoverage:"total delivered divided by total demand",
+  leastZoneCoverage:"minimum delivered share of the two zone demands",
+  probabilityDenominatorMeaning:"common denominator for all route-state weights",
+  worstSupport:"all allowed joint opening probabilities at fixed route marginals",
+  guaranteeSupport:"all four modeled route states, including zero-weight states"
+};
+let downloadUrl;
+function render(){
+  const {n,m,plans}=data[+field("margins").value];
+  const lo=Math.max(0,n+m-D), hi=Math.min(n,m),nom=n*m/D, k=+field("joint").value;
+  field("how-much").textContent=pct(100*k/D);
+  field("joint").setAttribute("aria-valuetext",pct(100*k/D));
+  field("bounds").textContent="Allowed range "+pct(100*lo/D)+" to "+pct(100*hi/D)+". Independent routes: "+pct(100*nom/D)+".";
+  for(const el of document.querySelectorAll("[data-set]")){
+    const targets={low:lo,nom,high:hi}; el.setAttribute("aria-pressed",String(targets[el.dataset.set]===k));
+  }
+  const weights=[D-n-m+k,n-k,m-k,k];
+  const states=field("states");states.replaceChildren();
+  stateNames.forEach((title,i)=>{
+    const r=add(states,"div","");r.className="prob";
+    add(r,"span",title);add(r,"span",pct(100*weights[i]/D));
+    const meter=add(r,"meter","");meter.max=D;meter.value=weights[i];meter.setAttribute("aria-label",title);
+  });
+  const cards=field("cards");cards.replaceChildren();
+  const values=plans.map((x,i)=>{
+    const sc=metrics(x,n,m,k);
+    sc.worst=Math.min(metrics(x,n,m,lo).min,metrics(x,n,m,hi).min);
+    const card=add(cards,"article","");card.className="card";
+    add(card,"h3",titles[i]);
+    const p=add(card,"p","Zone A: "+x[0]+" protected + "+x[2]+" contingent. Zone B: "+x[1]+" protected + "+x[3]+" contingent.");p.className="plan";
+    metricNames.forEach(([key,lab])=>{
+      const r=add(card,"div","");r.className="metric";add(r,"span",lab);add(r,"strong",pct(sc[key]));
+    });
+    return sc;
+  });
+  const d=values[1].min-values[0].min;
+  field("reading").textContent=plans[0].join()===plans[1].join() ? "Both rules choose the same plan for these marginal probabilities." :
+    "At this joint opening chance, the protected plan's expected least-zone coverage is "+(Math.abs(d)<1e-9?"the same as the independence plan.":point(Math.abs(d))+" percentage points "+(d>0?"higher.":"lower."));
+  const snapshot={fictional:true,denominator:D,routeA:n,routeB:m,both:k,scenarioWeights:weights,
+    scenarioOrder:stateNames,policies:titles.map((name,i)=>({name,plan:plans[i],metricsPercent:values[i]})),
+    planOrder:["protectedA","protectedB","contingentA","contingentB"],studyCommit:"96db84bff3f642eee52efbfea56a720f00f4e6ef",
+    schema:"thesis.fictional-route-comparison.v1", baseViewerSha256:"1516cbebdd6040838bc417b407849196b97b6beb5656f4e54fe54dc753710d01",
+    model, scenarioOpen:[[false,false],[true,false],[false,true],[true,true]]};
+  const prior=downloadUrl;
+  downloadUrl=URL.createObjectURL(new Blob([JSON.stringify(snapshot,null,2)+String.fromCharCode(10)],{type:"application/json"}));
+  field("export").href=downloadUrl;
+  if(prior) URL.revokeObjectURL(prior);
+}
+function reset(){
+  const {n,m}=data[+field("margins").value];const s=field("joint");
+  s.min=Math.max(0,n+m-D);s.max=Math.min(n,m);s.value=n*m/D;render();
+}
+field("margins").addEventListener("change",reset);
+field("joint").addEventListener("input",render);
+for(const el of document.querySelectorAll("[data-set]"))el.addEventListener("click",()=>{
+  const {n,m}=data[+field("margins").value];const s=field("joint");
+  s.value=({low:s.min,nom:n*m/D,high:s.max})[el.dataset.set];render();
+});
+reset();
+</script></body></html>
