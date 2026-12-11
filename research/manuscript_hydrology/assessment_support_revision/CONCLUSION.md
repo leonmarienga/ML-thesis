@@ -1,0 +1,3 @@
+### 6.3 Baselines and evidence requirements for the next evaluation
+
+The findings support three safeguards for subsequent validation. Match localized physical targets to the spatial footprint and time of their evidence. Report both district and least-site service, and preserve the scoring assumptions in exported comparisons. Assess advice using the initially assigned arms, independently run AI-only policies, and an explicit plan for missing finals. The new comparisons neither promote a funding model nor establish effective warnings, geographic fairness in practice, or a participant effect. The verified historical benchmark, the 143-outcome embargo and the separate supervisor-review release remain unchanged.

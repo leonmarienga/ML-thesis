@@ -20,6 +20,8 @@
 
 **Post-release RQ5 evaluation check (11 December, Istanbul):** [Advice offer, uptake, and missing finals](research/followup_20261128/rq5_offer_completion/REPORT.md), exact fictional verification over 10,201 score completions. Complete-case contrasts do not identify the all-assigned three-arm ordering; a known pooled total can fix arm means without identifying the uptake-group contrast. No participants or causal uptake claim.
 
+**Integrated manuscript update (11 December, Istanbul):** [Evidence Support and Oversight](research/manuscript_hydrology/assessment_support_revision/REPORT.md) carries five further checks into Chapters 3–6 and Table T31. Exact source rebuild and Pandoc block verification passed, preserving all six chapters and 618 inherited blocks. New Word/PDF formatting, notebook or release seal not yet made. Existing supervisor handoff remains the 77-page package.
+
 ## Archived release decisions
 
 **Review edition delivered 7 Dec (Istanbul):** [Gauge Sampling and Allocation Objectives](research/manuscript_hydrology/sampling_objectives_revision/release/REPORT.md), sealed at `0d9deca`: six integrated chapters, editable Word, 65-page A4 PDF, offline reader, six demos and four executed S/T/U/V notebooks. Clean replay checked the selected archived results, not a full model retrain. Delivered to the author for supervisor review, not evidence of supervisor receipt, approval or university submission.
