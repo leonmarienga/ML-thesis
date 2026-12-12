@@ -1,0 +1,26 @@
+{
+  "affected_calendar_dates_inclusive": 14,
+  "eligible_operational_peak_rows": 0,
+  "independent_episodes": 1,
+  "rating_header_precedes_installation_calendar_days": 13,
+  "reconstruction_spread_cfs": 4200,
+  "retrospective_variants": 4,
+  "threshold_illustration": {
+    "20000": {
+      "nominal_at_or_above": 3,
+      "usgs_assigned_range": "entirely_at_or_above"
+    },
+    "23500": {
+      "nominal_at_or_above": 1,
+      "usgs_assigned_range": "straddles"
+    },
+    "26000": {
+      "nominal_at_or_above": 0,
+      "usgs_assigned_range": "straddles"
+    }
+  },
+  "usgs_assigned_range_cfs": [
+    21420,
+    26180
+  ]
+}

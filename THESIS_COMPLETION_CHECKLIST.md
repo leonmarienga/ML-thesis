@@ -1365,3 +1365,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 12 December: fictional three-packet browser integration (RQ5)
 
 - **Implemented and tested at two viewports:** [browser and gateway replay](research/followup_20261128/rq5_sequential_browser/REPORT.md). Four complete scripted flows, 156 WSGI replies, 36 reloads, exact stock and receipt persistence, no early or unaided advice. Independent enumeration checks the hybrid recommendation, not effectiveness. Fictional only; the separately sealed review archive is unchanged, and a participant study or production deployment remains out of scope.
+
+## 12 December: Lyons flood gauge epochs and reconstruction (RQ2)
+
+- **Operator history and independent agency reconstruction source checked:** [Lyons station-epoch audit](research/manuscript_hydrology/lyons_gauge_epoch/REPORT.md). Station 06724000 retained its key across a destroyed installation and new site, datum and rating. The nominal rating header predates installation by 13 days. Four retrospective numbers are one event, not observed crests; original receipt times are unverified and no decision-time peak admitted. Keep the case as a documented example of severity-dependent missingness and record-version uncertainty.

@@ -1,0 +1,26 @@
+{
+  "episode": "Colorado Front Range flood, September 2013",
+  "station": "06724000",
+  "state_station": "SVCLYOCO",
+  "operational_receipt_times_verified": false,
+  "dated_installation": "2013-09-26",
+  "rating_header_start": "2013-09-13",
+  "gap_calendar_days_first": "2013-09-12",
+  "gap_calendar_days_last": "2013-09-25",
+  "relocation_feet": 350,
+  "surveyed_common_datum_verified": false,
+  "original_peak_observed": false,
+  "source_records": [
+    {"id":"DWR","role":"operator annual record and relocation","url":"https://hermes.cde.state.co.us/islandora/object/co%3A35738/datastream/OBJ/download/Stream_flow_data_for_Colorado__2013.pdf#page=64","locator":"Station 06724000, Water Year 2013, Location; Gage Height Record; Datum Corrections; Rating; following mean-values table heading"},
+    {"id":"USGS","role":"indirect peak reconstruction","url":"https://pubs.usgs.gov/sir/2015/5119/sir20155119.pdf","locator":"SIR 2015-5119 printed pp. 16–17, figure 13B, table 1–1 site 36 and note d"},
+    {"id":"CWCB","role":"assessment and same-event calibration","url":"https://coloradohazardmapping.com/File/44f33e5a-d5a3-4006-a3bd-b793d488de5e#page=19","locator":"August 2014 evaluation printed pp. 8–9 and 17–20, Appendix A"},
+    {"id":"NWIS","role":"federal cross-reference, not installation clock","url":"https://waterdata.usgs.gov/monitoring-location/USGS-06724000/","locator":"station identity and archived date-range display"}
+  ],
+  "indirect_cfs": [
+    {"record":"CDOT/CWCB January memo as summarized in August report","nominal_cfs":19600,"source":"CWCB"},
+    {"record":"CDOT/CWCB July revision as summarized in August report","nominal_cfs":23000,"source":"CWCB"},
+    {"record":"August frequency-analysis input","nominal_cfs":23300,"source":"CWCB"},
+    {"record":"2015 USGS FaSTMECH right-bank reconstruction","nominal_cfs":23800,"assigned_percent":10,"source":"USGS"}
+  ],
+  "threshold_demo_cfs": [20000,23500,26000]
+}
