@@ -1,0 +1,2 @@
+Three fixtures passed: future-neighbor fill, five filled slots inside a long gap, and ambiguous DST/base-code distinction.
+Provider file digests and exact split-archive audit replay matched.

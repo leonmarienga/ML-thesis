@@ -1,0 +1,15 @@
+output_name	source_url	range_or_note
+12509249.json	https://api.figshare.com/v2/articles/12509249/versions/2	sensor item version 2
+12509774.json	https://api.figshare.com/v2/articles/12509774/versions/2	rain item version 2; research/education only
+12513461.json	https://api.figshare.com/v2/articles/12513461/versions/2	scripts item version 2
+2_Sensordata_v2.pdf	https://ndownloader.figshare.com/files/30592500	full file
+2_Coordinates_of_sensors.csv	https://ndownloader.figshare.com/files/30592518	full file; not redistributed
+3_Raindata_v2.pdf	https://ndownloader.figshare.com/files/30592638	full file
+#3a_Raingauges.zip	https://ndownloader.figshare.com/files/30592644	full file; research/education only, not redistributed
+Copyright notice BSD-3-Clause.txt	https://ndownloader.figshare.com/files/26024687	full file
+9_Scripts_v2.pdf	https://ndownloader.figshare.com/files/30592782	full file
+#9_Scripts.zip	https://ndownloader.figshare.com/files/30592791	full file; not executed
+raw.tail	https://ndownloader.figshare.com/files/30592560	bytes=773078176-773143711
+raw.prefix	https://ndownloader.figshare.com/files/30592560	bytes=49801737-49932808
+cleaned.tail	https://ndownloader.figshare.com/files/30592524	bytes=390333963-390399498
+cleaned.prefix	https://ndownloader.figshare.com/files/30592524	bytes=115600606-115731677

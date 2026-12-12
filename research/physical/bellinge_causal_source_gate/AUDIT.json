@@ -1,0 +1,66 @@
+{
+  "raw_support": {
+    "file_id": 30592560,
+    "full_archive_bytes": 773143712,
+    "central_directory_members": 47,
+    "member": "2_raw_data/data-pG71F05R-D1-W1-BL2_M2-PV-SMO.txt",
+    "member_offset": 49801737,
+    "compressed_member_bytes": 28651278,
+    "member_crc": "8ede91c2",
+    "first_record_count": 30520,
+    "tail_sha256": "6d55507b79f4d2e1d95519bd9bde851db4a4238100f20d09e0d8f46d923a4a40",
+    "prefix_sha256": "35f3281074f6be3db4984be38534369576188b52919b30fcd8edc656ee432807",
+    "columns": [
+      "PNT_NAME",
+      "TIME",
+      "VALUE",
+      "BASE",
+      "STATE"
+    ],
+    "first_last_local": [
+      "2010.05.26 23:03:03",
+      "2010.07.19 01:48:03"
+    ]
+  },
+  "cleaned_support": {
+    "file_id": 30592524,
+    "full_archive_bytes": 390399499,
+    "central_directory_members": 29,
+    "member": "2_cleaned_data/G71F05R_LevelInlet_System2000p1_proc_v6.csv",
+    "member_offset": 115600606,
+    "compressed_member_bytes": 36376022,
+    "member_crc": "35f63bdc",
+    "first_record_count": 18838,
+    "tail_sha256": "292690cb9e63c1f44335d113fe0e93b5cd67905dde5f5f6a1d7764181b08e954",
+    "prefix_sha256": "ee944917642a7991792e8da89f04dbab05ee44e5d91aa41b37d7bd38615c76e3",
+    "first_last_utc": [
+      "2010-08-01 00:00:00",
+      "2010-08-14 01:57:00"
+    ],
+    "filled_unobserved": 18,
+    "neighbor_triplet": [
+      [
+        "2010-08-01 21:29:00",
+        "0.23",
+        "0.23",
+        "False"
+      ],
+      [
+        "2010-08-01 21:30:00",
+        "",
+        "0.2295",
+        "False"
+      ],
+      [
+        "2010-08-01 21:31:00",
+        "0.229",
+        "0.229",
+        "False"
+      ]
+    ]
+  },
+  "provider_files_md5_checked": 7,
+  "rain_members": 13,
+  "rain_format": "one-minute micrometres per second; outage and QA sidecars",
+  "scoring": "not performed"
+}
