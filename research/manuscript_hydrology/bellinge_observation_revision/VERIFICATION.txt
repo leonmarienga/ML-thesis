@@ -1,0 +1,2 @@
+All 670 original blocks retained; seven new paragraphs; six chapters, 11 embedded figures and five exact evidence links.
+Two source and standalone-preview builds matched byte for byte. A one-byte change to T35 was refused without producing output.

@@ -1,0 +1,34 @@
+[
+  {
+    "before": "## Abstract",
+    "paragraphs": [
+      "*12 December 2026 source supplement: Bellinge inlet-level evidence. Sections 3.31, 4.31, 5.1 and 6.5 distinguish an archived precipitation label from information available at a decision, and retain the negative short-horizon result. The sealed supervisor-review files are unchanged.*"
+    ]
+  },
+  {
+    "before": "## Chapter 4 Results",
+    "paragraphs": [
+      "For the Bellinge inlet study, audit the raw PLC-labelled water level, the cleaned levels and the two distinct rain products before constructing regressors. The [metadata audit](https://github.com/leonmarienga/ML-thesis/blob/f87946917a8248e95b2766f96fd9103d634c2b79/research/physical/bellinge_causal_source_gate/REPORT.md) found a cleaned 21:30 value interpolated from measured levels at 21:29 and 21:31. The [raw overlap audit](https://github.com/leonmarienga/ML-thesis/blob/828d9765552c11a634da4722076919374c62d40e/research/physical/bellinge_raw_overlap/REPORT.md) also found that historic KM2 documentation distributes a tip's rainfall back toward the preceding tip. A fixed one-minute shift cannot guarantee that the next tip was already observed; the exact archive transform and original receipt were not authenticated. Exclude the filled water levels and KM2 intensity from this forecasting comparison. For the separate [Årslev station archive](https://github.com/leonmarienga/ML-thesis/blob/48514bb10e21ffffb1ffdc3b0d4533301eecbcbc/research/physical/bellinge_aarslev_gate/REPORT.md), use measured totals over the previous ten minutes. UTC alignment matched 432 observations across three date probes in the provider's later archive, not 432 independent rain measurements or receipt records.",
+      "In the [Bellinge pilot protocol](https://github.com/leonmarienga/ML-thesis/blob/5fe93b2dec49e7a15721c36459bc80a87daeb0b9/research/physical/bellinge_aarslev_pilot/PROTOCOL.md), predict the recorded inlet-level change from the current minute to ten minutes later. Compare persistence with a fixed ridge regression using current level and two consecutive ten-minute level changes, then add the previous 30-minute rain total from Årslev, about 10 km east. The primary comparison assumes an additional ten-minute lag in rain availability; the zero- and twenty-minute variants are sensitivities, not verified delivery schedules. Require identical rows under all three assumptions, keep missing readings missing, and fit only on earlier seasons: train on 2016 for the 2017 test; train on 2016–2017 for the 2019 test. Report matched absolute error and a descriptive within-year calendar-block sensitivity, not independent event inference."
+    ]
+  },
+  {
+    "before": "## Chapter 5 Discussion and limitations",
+    "paragraphs": [
+      "The [Bellinge inlet pilot](https://github.com/leonmarienga/ML-thesis/blob/bb48c8bf5875430f978f24cf8df5e69a6d3ca037/research/physical/bellinge_aarslev_pilot/REPORT.md) retained 17,562 test anchors in 2017 and 16,477 in 2019 after requiring directly measured levels and complete rain windows. On those rows, persistence MAE was 0.34662 and 0.33492 cm; the level-history model gave 0.35404 and 0.35809 cm. Adding rain at the predeclared lag raised MAE to 0.35544 and 0.35926 cm. The equal-year paired change was +0.00129 cm, with descriptive block percentiles [+0.00072, +0.00197] cm. These differences are too small to imply a practical change, and the rain model was not promoted.",
+      "On the fixed wet subset, the level-history model beat persistence in both test years, but adding the primary rain feature still worsened it slightly. The longer assumed shift gave slightly lower whole-sample error than level history alone but still lost to persistence. Neither result justifies changing the predeclared lag. An independent numerical solver agreed with the regression predictions, validating calculation rather than the physical representativeness of the remote station."
+    ]
+  },
+  {
+    "before": "### 5.2 What the archived forecast comparison reproduces",
+    "paragraphs": [
+      "Bellinge illustrates two separate ways in which an apparently suitable source can fail. Cleaning can move future information into a past label; replacing that source with a correctly trailing accumulation can repair the measurement-window problem without proving contemporaneous availability or improving forecasts. The archived test concerned one inlet, one remote station and mostly dry, overlapping anchors. Its negative result is not a rejection of local rainfall, longer lead times or hydraulic models, and 2019 is not a fresh external confirmation for the thesis. Sewer level is also not a measured surface inundation, unmet need or service outcome."
+    ]
+  },
+  {
+    "before": "## References",
+    "paragraphs": [
+      "For new physical forecasting tests, retain raw, time-stamped measurements, document the transformations that create the predictors, and verify both source issue and recipient receipt. Test the shortest useful horizon against persistence on separately selected episodes; report a negative result even when the source provides extensive overlap. Keep inlet-level changes separate from independently observed surface impacts before linking a physical prediction to an allocation decision."
+    ]
+  }
+]
