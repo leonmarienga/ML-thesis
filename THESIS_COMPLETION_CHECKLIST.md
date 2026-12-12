@@ -1357,3 +1357,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 12 December: synthetic high-input probes under calibration uncertainty (RQ2)
 
 - **Implemented, two clean replays and independent exact verification:** [bounded probe calibration experiment](research/synthetic/physical_probe_calibration/REPORT.md). Across 21,504 calibration settings, grouping separate instrument offsets preserves fitted-family coverage; falsely pooling produces 14,168 abstentions and 1,012 wrong decisive high-threshold calls among 40,320 held slots. Even the correctly grouped high probe is wrong on the omitted late-bend law. These are exhaustive fictional settings with repeated truths, not field rates or an improved deployed model. Sealed review package, frozen Track A and FY2025 outcomes unchanged.
+
+## 12 December: Hurricane Ike action identity and fiscal scope (RQ1/RQ3)
+
+- **Official-hosted action reproduction and agency snapshots checked; no target admitted:** [Ike replacement and accounting audit](research/funding_rl/ike_replacement_grain/REPORT.md). The $4M new-ID replacement, $441,280,673 event-level agency snapshot and $4.422B Texas all-program DRF subtotal would fall into Bands 3, 5 and 6 if misused. The predecessor delta, full signed ledger, and later closeout are unresolved. The dated subtask reference does not authenticate a parent action or a decision-time feature. One episode, no external request, no model promotion, no frozen or embargo access.
