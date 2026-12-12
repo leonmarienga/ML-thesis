@@ -1,0 +1,25 @@
+[
+  {
+    "before": "## Abstract",
+    "paragraphs": ["*12 December 2026 source supplement: Obligation and route-receipt clocks. Sections 4.31, 5.12 and 6.5 incorporate the next verified evidence. The sealed supervisor-review files are not replaced.*"]
+  },
+  {
+    "before": "## Chapter 5 Discussion and limitations",
+    "paragraphs": [
+      "Two new case audits extend the transaction evidence without adding independent validation labels. [Hurricane Maria DR-4339-PR](https://github.com/leonmarienga/ML-thesis/blob/539c69f9b649d86956bc27adac2bd9be2a2e8840/research/funding_rl/maria_usfs_initial_actions/REPORT.md) yielded eight initial Forest Service actions totaling $8,615,244. Through September 27, sorting their eventual action amounts by request intake would show $5,561,572, but the obligation dates give only $2,061,572. The $3.5 million difference was obligated on September 28. Using print dates gives $2,053,672 instead: one $7,900 action was already dated September 22 but printed September 28. None of these clocks identifies first public availability. A staging location in Georgia did not alter the Puerto Rico declaration key.",
+      "For the [Maui DR-4724-HI subset](https://github.com/leonmarienga/ML-thesis/blob/9de66ee52c63a2bd6dc445a6d8f43d49f082021d/research/funding_rl/maui_usfs_action_versions/REPORT.md), 15 forms represented six Forest Service assignment chains. The six bases and nine subsequent adjustments reconcile to $353,266 in documented actions; summing each repeated cumulative field would instead give $742,476. Four actions had zero change and can still contain relevant administrative revisions. The recorded balance is not final reimbursement. A replacement link alone does not establish the predecessor's net balance, and neither set is a declaration-wide, fixed-maturity target or an independent catastrophic validation population."
+    ]
+  },
+  {
+    "before": "A funding episode graph is an admission control",
+    "paragraphs": [
+      "In the [single-turn recourse extension](https://github.com/leonmarienga/ML-thesis/blob/54abb5d3a8719512cff90ee6303a0a01426ad670/research/logistics/route_report_recourse/REPORT.md), the same trucks retain their eight-crate manifests. Truck 1 chooses the direct road or a detour at the end of unloading at A, using only a closure report received by that moment; truck 2 is unchanged. Paired comparison against the direct road across 60 deliberately crossed scenarios restores timely service to B in two cases, ties in 45 and loses it in 13. The nominal detour unloads at B exactly by its deadline, so a single tick of delay makes it too late. Substituting report issue for receipt changes six route choices and alters on-time service in three scenarios, in both directions. These counts are conditional on the constructed scenarios, not probabilities, field observations or support for dispatching on that rule."
+    ]
+  },
+  {
+    "before": "## References",
+    "paragraphs": [
+      "The two documentary audits and the fictional recourse extension point to different information gates. A financial disposition must be tied to a specific action and verified as of the fixed maturity date. A road-status report must be received before the dispatch choice while enough travel and handling time remains. For either application, an apparent early timestamp can refer to an earlier process step rather than evidence usable at the decision. A direct observation or a matched document still does not, on its own, establish final obligations, timely arrival or humanitarian effect."
+    ]
+  }
+]
