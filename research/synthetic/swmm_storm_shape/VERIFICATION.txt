@@ -1,0 +1,2 @@
+14 INP/RPT pairs verified independently; six 24-mm forcings, dry null, both step grids, and rounded summary checks passed. Wet peak range 66.66–258.03 L/s.
+Two separately compiled EPA SWMM binaries produced byte-identical summaries; a +1 L/s mutation failed the independent report comparison.

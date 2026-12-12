@@ -1,0 +1,222 @@
+{
+  "solver": "EPA SWMM 5.2.4 (7952ca837988b1c32f791812eccc9fd64547e093)",
+  "cases": {
+    "uniform": {
+      "input_mm": 24.0,
+      "gross_m3": 240.0,
+      "mean_rain_proxy_lps": 66.66666666666667,
+      "reference": {
+        "printed_precip_mm": 24.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 23.92,
+        "peak_lps": 66.66,
+        "runoff_coefficient": 0.997,
+        "runoff_continuity_percent": 0.0,
+        "routing_continuity_percent": 0.0,
+        "warnings": []
+      },
+      "fine": {
+        "printed_precip_mm": 24.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 23.92,
+        "peak_lps": 66.66,
+        "runoff_coefficient": 0.997,
+        "runoff_continuity_percent": 0.0,
+        "routing_continuity_percent": 0.0,
+        "warnings": []
+      },
+      "peak_relative_difference": 0.0,
+      "solver_equivalence_gate": true
+    },
+    "rising": {
+      "input_mm": 24.0,
+      "gross_m3": 240.0,
+      "mean_rain_proxy_lps": 66.66666666666667,
+      "reference": {
+        "printed_precip_mm": 24.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 23.92,
+        "peak_lps": 121.5,
+        "runoff_coefficient": 0.996,
+        "runoff_continuity_percent": 0.0,
+        "routing_continuity_percent": 0.0,
+        "warnings": []
+      },
+      "fine": {
+        "printed_precip_mm": 24.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 23.91,
+        "peak_lps": 121.5,
+        "runoff_coefficient": 0.996,
+        "runoff_continuity_percent": 0.0,
+        "routing_continuity_percent": 0.0,
+        "warnings": []
+      },
+      "peak_relative_difference": 0.0,
+      "solver_equivalence_gate": true
+    },
+    "falling": {
+      "input_mm": 24.0,
+      "gross_m3": 240.0,
+      "mean_rain_proxy_lps": 66.66666666666667,
+      "reference": {
+        "printed_precip_mm": 24.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 23.92,
+        "peak_lps": 98.46,
+        "runoff_coefficient": 0.997,
+        "runoff_continuity_percent": 0.0,
+        "routing_continuity_percent": 0.0,
+        "warnings": []
+      },
+      "fine": {
+        "printed_precip_mm": 24.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 23.92,
+        "peak_lps": 98.46,
+        "runoff_coefficient": 0.997,
+        "runoff_continuity_percent": 0.0,
+        "routing_continuity_percent": -0.012,
+        "warnings": []
+      },
+      "peak_relative_difference": 0.0,
+      "solver_equivalence_gate": true
+    },
+    "early_pulse": {
+      "input_mm": 24.0,
+      "gross_m3": 240.0,
+      "mean_rain_proxy_lps": 66.66666666666667,
+      "reference": {
+        "printed_precip_mm": 24.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 23.95,
+        "peak_lps": 258.03,
+        "runoff_coefficient": 0.998,
+        "runoff_continuity_percent": -0.04,
+        "routing_continuity_percent": 0.027,
+        "warnings": []
+      },
+      "fine": {
+        "printed_precip_mm": 24.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 23.94,
+        "peak_lps": 258.03,
+        "runoff_coefficient": 0.997,
+        "runoff_continuity_percent": 0.0,
+        "routing_continuity_percent": 0.0,
+        "warnings": []
+      },
+      "peak_relative_difference": 0.0,
+      "solver_equivalence_gate": true
+    },
+    "late_pulse": {
+      "input_mm": 24.0,
+      "gross_m3": 240.0,
+      "mean_rain_proxy_lps": 66.66666666666667,
+      "reference": {
+        "printed_precip_mm": 24.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 23.92,
+        "peak_lps": 258.03,
+        "runoff_coefficient": 0.997,
+        "runoff_continuity_percent": -0.04,
+        "routing_continuity_percent": 0.023,
+        "warnings": []
+      },
+      "fine": {
+        "printed_precip_mm": 24.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 23.91,
+        "peak_lps": 258.03,
+        "runoff_coefficient": 0.996,
+        "runoff_continuity_percent": 0.0,
+        "routing_continuity_percent": 0.0,
+        "warnings": []
+      },
+      "peak_relative_difference": 0.0,
+      "solver_equivalence_gate": true
+    },
+    "split_pulse_held": {
+      "input_mm": 24.0,
+      "gross_m3": 240.0,
+      "mean_rain_proxy_lps": 66.66666666666667,
+      "reference": {
+        "printed_precip_mm": 24.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 23.93,
+        "peak_lps": 231.05,
+        "runoff_coefficient": 0.997,
+        "runoff_continuity_percent": -0.064,
+        "routing_continuity_percent": 0.034,
+        "warnings": []
+      },
+      "fine": {
+        "printed_precip_mm": 24.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 23.92,
+        "peak_lps": 231.05,
+        "runoff_coefficient": 0.997,
+        "runoff_continuity_percent": -0.016,
+        "routing_continuity_percent": 0.0,
+        "warnings": []
+      },
+      "peak_relative_difference": 0.0,
+      "solver_equivalence_gate": true
+    },
+    "dry": {
+      "input_mm": 0.0,
+      "gross_m3": 0.0,
+      "mean_rain_proxy_lps": 0.0,
+      "reference": {
+        "printed_precip_mm": 0.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 0.0,
+        "peak_lps": 0.0,
+        "runoff_coefficient": 0.0,
+        "runoff_continuity_percent": 0.0,
+        "routing_continuity_percent": 0.0,
+        "warnings": []
+      },
+      "fine": {
+        "printed_precip_mm": 0.0,
+        "runon_mm": 0.0,
+        "evap_mm": 0.0,
+        "infil_mm": 0.0,
+        "runoff_mm": 0.0,
+        "peak_lps": 0.0,
+        "runoff_coefficient": 0.0,
+        "runoff_continuity_percent": 0.0,
+        "routing_continuity_percent": 0.0,
+        "warnings": []
+      },
+      "peak_relative_difference": 0,
+      "solver_equivalence_gate": true
+    }
+  }
+}
