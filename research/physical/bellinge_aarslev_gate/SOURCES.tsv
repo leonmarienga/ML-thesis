@@ -1,0 +1,9 @@
+role	location
+Figshare-v2-metadata	https://api.figshare.com/v2/articles/12513236/versions/2
+Station-archive	https://ndownloader.figshare.com/files/25944221
+Release-v2	https://doi.org/10.11583/DTU.12513236.v2
+Data-paper	https://doi.org/10.5194/essd-13-4779-2021
+DMI-station	https://opendataapi.dmi.dk/v2/metObs/collections/station/items?stationId=06126&limit=30
+DMI-July1-2016	https://opendataapi.dmi.dk/v2/metObs/collections/observation/items?stationId=06126&parameterId=precip_past10min&limit=150&datetime=2016-07-01T00%3A00%3A00Z%2F2016-07-01T23%3A59%3A59Z
+DMI-July1-2017	https://opendataapi.dmi.dk/v2/metObs/collections/observation/items?stationId=06126&parameterId=precip_past10min&limit=150&datetime=2017-07-01T00%3A00%3A00Z%2F2017-07-01T23%3A59%3A59Z
+DMI-July1-2019	https://opendataapi.dmi.dk/v2/metObs/collections/observation/items?stationId=06126&parameterId=precip_past10min&limit=150&datetime=2019-07-01T00%3A00%3A00Z%2F2019-07-01T23%3A59%3A59Z

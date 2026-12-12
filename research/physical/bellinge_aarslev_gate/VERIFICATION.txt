@@ -1,0 +1,3 @@
+Independent JavaScript window arithmetic: 30 aggregate counts matched.
+Repeated Python extraction and Boolean masks were byte exact.
+A one-byte archive mutation was refused at the checksum gate before source decoding.

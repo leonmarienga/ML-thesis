@@ -1,0 +1,144 @@
+{
+  "source": {
+    "member": "DMI_meterologicalstation/dmi_precip_past10min_2016-01-01-2021-01-01.p",
+    "crc32": "1e45c71c",
+    "rows": 260214,
+    "stored_time_zone": null,
+    "station_metadata_epochs": [
+      [
+        "2001-06-14T00:00:00Z",
+        "2019-01-15T13:34:47Z",
+        null,
+        null
+      ],
+      [
+        "2019-01-15T13:34:47Z",
+        "2019-02-01T14:49:58Z",
+        null,
+        50.93
+      ],
+      [
+        "2019-02-01T14:49:58Z",
+        null,
+        10.0,
+        50.93
+      ]
+    ],
+    "utc_probes": {
+      "2016": {
+        "exact_matches_by_added_hours": {
+          "-2": 114,
+          "0": 144,
+          "2": 115
+        },
+        "api_positive_count": 16,
+        "api_created_year": [
+          2025
+        ]
+      },
+      "2017": {
+        "exact_matches_by_added_hours": {
+          "-2": 140,
+          "0": 144,
+          "2": 140
+        },
+        "api_positive_count": 2,
+        "api_created_year": [
+          2025
+        ]
+      },
+      "2019": {
+        "exact_matches_by_added_hours": {
+          "-2": 136,
+          "0": 144,
+          "2": 136
+        },
+        "api_positive_count": 4,
+        "api_created_year": [
+          2025
+        ]
+      }
+    }
+  },
+  "limitations": "Archived support only. No operational release/receipt, forecast score, or flood outcome.",
+  "years": {
+    "2016": {
+      "grid_10min": 17712,
+      "counts": {
+        "absent_grid_rows": 177,
+        "duplicate": 0,
+        "positive": 484,
+        "zero": 17051
+      },
+      "eligible_grid_before_level": 17706,
+      "level_anchors": 17423,
+      "lags": {
+        "0": {
+          "complete": 17176,
+          "wet": 802
+        },
+        "10": {
+          "complete": 17176,
+          "wet": 802
+        },
+        "20": {
+          "complete": 17176,
+          "wet": 803
+        }
+      },
+      "complete_all_lags": 17108
+    },
+    "2017": {
+      "grid_10min": 17712,
+      "counts": {
+        "absent_grid_rows": 50,
+        "duplicate": 0,
+        "positive": 635,
+        "zero": 17027
+      },
+      "eligible_grid_before_level": 17706,
+      "level_anchors": 17630,
+      "lags": {
+        "0": {
+          "complete": 17578,
+          "wet": 1052
+        },
+        "10": {
+          "complete": 17578,
+          "wet": 1051
+        },
+        "20": {
+          "complete": 17578,
+          "wet": 1050
+        }
+      },
+      "complete_all_lags": 17576
+    },
+    "2019": {
+      "grid_10min": 17712,
+      "counts": {
+        "absent_grid_rows": 14,
+        "duplicate": 0,
+        "positive": 619,
+        "zero": 17079
+      },
+      "eligible_grid_before_level": 17706,
+      "level_anchors": 16515,
+      "lags": {
+        "0": {
+          "complete": 16493,
+          "wet": 935
+        },
+        "10": {
+          "complete": 16493,
+          "wet": 935
+        },
+        "20": {
+          "complete": 16493,
+          "wet": 935
+        }
+      },
+      "complete_all_lags": 16485
+    }
+  }
+}
