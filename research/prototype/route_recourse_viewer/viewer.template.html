@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>When the road notice arrives | RQ4 replay</title>
+<style>
+:root{color-scheme:light;--ink:#17252c;--muted:#4e6066;--paper:#f2f7f5;--line:#c8d8d3;--teal:#135d51;--warning:#8a421e}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+main{max-width:68rem;margin:auto;padding:2rem clamp(.9rem,4vw,3rem) 4rem}h1,h2,h3,p{margin-block:0 .65em}h1{max-width:22ch;font-size:clamp(2.1rem,6vw,3.9rem);line-height:1.03;letter-spacing:-.045em}h2{font-size:1.35rem}h3{line-height:1.2}
+.eyebrow{color:var(--teal);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.intro{max-width:68ch;color:var(--muted)}
+.box,.card{border:1px solid var(--line);border-radius:.8rem;background:#fff;padding:1rem;min-width:0}.box{margin:1rem 0}.decision{border-left:.35rem solid var(--teal)}.warning{border-left:.35rem solid var(--warning)}.warning strong{color:var(--warning)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}label{display:grid;gap:.3rem;font-weight:700}
+select,button{font:inherit;color:inherit;min-height:44px;border:1px solid #758c85;border-radius:.4rem;background:#fff;padding:.35rem .7rem;max-width:100%}select{width:100%}button{font-weight:700;cursor:pointer}button:disabled{opacity:.55;cursor:default}button.primary{background:var(--teal);color:#fff}select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ad602a;outline-offset:3px}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin-top:.85rem}.counter{flex:1;min-width:6rem}.count{font-size:1.65rem;line-height:1.15;font-weight:800;color:var(--teal)}
+.card[data-rule="issue_diagnostic"] .count{color:var(--warning)}small,.fine{color:var(--muted)}.fine{font-size:.875rem}dl{display:grid;grid-template-columns:1fr auto;gap:.2rem .65rem;margin:.8rem 0}dd{margin:0;text-align:right;overflow-wrap:anywhere}summary{cursor:pointer}ul{padding-inline-start:1.2rem}li{margin:.3rem 0}
+@media(max-width:42rem){.grid{grid-template-columns:minmax(0,1fr)}main{padding-top:1.25rem}}
+</style></head>
+<body><main>
+<p class="eyebrow">RQ4 · Fictional transport replay</p>
+<h1>When the road notice arrives</h1>
+<p class="intro">Truck 1 has unloaded at A. It must pick its next leg now. Compare fixed routes with a rule that turns back only if it has already received a CLOSED report. Truck 2 follows the same route in every case.</p>
+<section class="box" aria-labelledby="cases"><h2 id="cases">Choose a frozen scenario</h2>
+<div class="grid">
+<label>Actual state of link AB <small>Shown for retrospective evaluation only</small><select id="ab"><option value="false">Passable</option><option value="true">Closed</option></select></label>
+<label>Detour condition <small>Shown for retrospective evaluation only</small><select id="detour"><option value="nominal">Nominal detour</option><option value="DB_plus1">One extra tick on depot to B</option><option value="AD_blocked">A to depot blocked</option></select></label>
+<label>Delay getting to A <select id="da"><option value="0">None</option><option value="1">One tick</option></select></label>
+<label>Report timeline <select id="report"><option value="0">No report</option><option value="1">CLOSED: issued t3, received t3</option><option value="2">CLOSED: issued t4, received t4</option><option value="3">CLOSED: issued t3, received t5</option><option value="4">OPEN: issued t4, received t4</option></select></label>
+</div>
+<div class="controls"><button id="previous">Previous</button><span class="counter" id="scenario"></span><button id="next">Next</button><button class="primary" id="example">Try a late report</button></div></section>
+<section class="box decision" aria-labelledby="info"><h2 id="info">What Truck 1 knows at the turn</h2><p id="visibility" role="status"></p><p id="timing" class="fine"></p></section>
+<section aria-labelledby="outcomes"><h2 id="outcomes">Compare the four replays</h2>
+<p class="fine">These outcomes use the simulation's actual road conditions after the decision. Three crates for B count only if unloading ends by t14. Service counts are not humanitarian field evidence.</p>
+<div id="cards" class="grid"></div></section>
+<section class="box warning" aria-labelledby="overall"><h2 id="overall">Across the 60 constructed scenarios</h2>
+<p id="aggregate"></p><p id="paired"></p><p class="fine">The issue-clock rule is displayed only to demonstrate what changes if a report is used before delivery. Counts are not probabilities, a deployment recommendation, or an estimate of aid delivered in a real disaster.</p>
+<button id="save">Export this scenario (JSON)</button><p class="fine" id="export-status" role="status"></p></section>
+</main>
+<script type="application/json" id="data">__PINNED_ROWS__</script>
+<script>
+'use strict';
+const source = '__SOURCE__';
+const rows = JSON.parse(document.getElementById('data').textContent);
+const byId = id => document.getElementById(id);
+const fields = ['ab','detour','da','report'].map(byId);
+const ruleNames = {
+ direct:'Always take AB',detour:'Always go via the depot',receipt:'Turn only after receiving CLOSED',
+ issue_diagnostic:'Issue-clock diagnostic (not deployable)'
+};
+const phases = ['A','B','C'];
+const keys = Object.keys(ruleNames);
+const toTick = tick => tick === null ? 'not present' : 't'+tick;
+const groups = [];
+for (let i=0;i<rows.length;i+=4) groups.push(rows.slice(i,i+4));
+function node(tag,txt) {const el=document.createElement(tag);el.textContent=txt;return el;}
+function select(i){
+ const r=groups[i][0];
+ [r.ab_blocked,r.detour,r.da_plus,i%5].forEach((v,n)=>{fields[n].value=String(v)});
+ render();
+}
+function selected(){
+ const options = fields.map(f=>f.selectedIndex);
+ return ((options[0]*3+options[1])*2+options[2])*5+options[3];
+}
+function render(){
+ const i=selected(), group=groups[i], r=group[0], [message,issued,received]=r.report;
+ byId('scenario').textContent='Case '+(i+1)+' of '+groups.length;
+ byId('previous').disabled=i===0;byId('next').disabled=i===groups.length-1;
+ const at='Decision at '+toTick(r.cutoff)+'. ';
+ byId('visibility').textContent=at+(r.visible?'Report available: '+message.toUpperCase()+'.':'No report available. The receipt rule takes AB.');
+ byId('timing').textContent=(issued===null?'There is no report in this replay.':'Retrospective timeline: issued '+toTick(issued)+', received '+toTick(received)+'. Receipt at the cutoff counts as available.');
+ const cards=group.map(x=>{
+  const card=node('article','');card.className='card';card.dataset.rule=x.rule;
+  card.append(node('h3',ruleNames[x.rule]));
+  const main=node('p',x.delivered[1]+' of 3 crates for B on time');main.className='count';card.append(main);
+  const facts=document.createElement('dl');
+  const target=(s,q)=>{facts.append(node('dt',s),node('dd',q))};
+  target('Truck 1 next leg',x.route==='direct'?'A → B':'A → depot');
+  target('On time, all sites',x.total+' of 8 crates');
+  target('Late crates at B',String(x.late[1]));
+  target('Least-served site',String(x.min4*25)+'% of demand');
+  target('Truck 1 status',x.status[0].replace('_',' '));
+  target('Drive ticks, both trucks',String(x.drive));card.append(facts);
+  const details=document.createElement('details'), list=document.createElement('ul');
+  details.append(node('summary','Inspect all attempted legs'));
+  x.legs.forEach((path,t)=>path.forEach(([edge,start,arrive,done,on,late])=>{
+   list.append(node('li','Truck '+(t+1)+', '+[...edge].map(v=>v==='D'?'Depot':v).join(' → ')+' from '+toTick(start)+
+     (arrive===null?': blocked':', arrives '+toTick(arrive)+', completes '+toTick(done)+'; '+on+' on time, '+late+' late.')));
+  }));
+  details.append(list);card.append(details);return card;
+ });
+ byId('cards').replaceChildren(...cards); byId('export-status').textContent='';
+}
+for(const f of fields)f.addEventListener('change',render);
+byId('previous').onclick=()=>select(selected()-1);
+byId('next').onclick=()=>select(selected()+1);
+byId('example').onclick=()=>select(33);
+byId('save').onclick=()=>{
+ const i=selected(), g=groups[i];
+ const result={schema:'rq4-receipt-clock-replay-v1',scope:'Fictional finite scenario; not operational guidance or field evidence.',
+  source_commit:source,case_number:i+1,admissible_report_at_decision:g[0].visible?g[0].report[0]:null,
+  diagnostic_rule_not_admissible:'issue_diagnostic',site_order:phases,rows:g};
+ const object=URL.createObjectURL(new Blob([JSON.stringify(result,null,2)+'\n'],{type:'application/json'}));
+ const link=document.createElement('a');link.href=object;link.download='rq4-receipt-clock-case-'+(i+1)+'.json';document.body.append(link);link.click();link.remove();
+ setTimeout(()=>URL.revokeObjectURL(object),1000);
+ byId('export-status').textContent='Export created for case '+(i+1)+'.';
+};
+const success=keys.map((_,n)=>groups.filter(g=>g[n].delivered[1]===3).length);
+byId('aggregate').textContent='On-time B service: always AB '+success[0]+'/60; always via depot '+success[1]+'/60; receipt rule '+success[2]+'/60; issue-clock diagnostic '+success[3]+'/60.';
+const wins=[0,0,0];
+for(const g of groups)wins[Math.sign(g[2].delivered[1]-g[0].delivered[1])+1]++;
+byId('paired').textContent='Compared with always taking AB, the receipt rule wins in '+wins[2]+', ties in '+wins[1]+', and loses in '+wins[0]+' cases.';
+select(33);
+</script></body></html>

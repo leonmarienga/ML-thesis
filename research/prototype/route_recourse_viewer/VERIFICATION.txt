@@ -1,0 +1,4 @@
+Chromium 158.0.8127.0
+1180px: 60 cases, 240 policy panels, 60 exact JSON payloads and one actual download; keyboard, no overflow, no external requests or page errors.
+360px: 60 cases, 240 policy panels, 60 exact JSON payloads and one actual download; keyboard, no overflow, no external requests or page errors.
+Two generated VIEWER.html files matched byte for byte. A one-byte change to the locked input was rejected before output.
