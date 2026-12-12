@@ -1389,3 +1389,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 12 December: offline two-truck route comparison (RQ4 prototype)
 
 - **Implemented and tested, not deployed:** [reviewer walkthrough and replay](research/logistics/route_sequence_viewer/REPORT.md). Both comparison selectors display exact fixed-plan outcomes across nine design or held contexts, including departure/finish, deadline, interruption and retained useful delivery. Rebuild was byte-identical; a mutated source was denied. Offline Chromium verified 72 panels per viewport at 1180px and 390px without errors, overflow or external requests. Viewer-only; no model promotion, field performance, human evidence, or change to the sealed submission-review edition.
+
+## 12 December: Maui Forest Service action and version reconciliation (RQ1/RQ3)
+
+- **Authentic administrative actions, independently reconciled; no declaration label:** [Maui action/version audit](research/funding_rl/maui_usfs_action_versions/REPORT.md). Fifteen pinned USDA-hosted FEMA form copies span six stable assignments and nine amendments (four zero-dollar). Latest published cumulatives and incremental actions reconcile to $353,266 for the recovered subset; summing cumulative versions overstates it by $389,210. An explicit replacement lacks the predecessor ledger. Three print dates lag their Section VII obligation dates; receipt and financial closeout remain unverified. This adds a provenance fixture, not an independent episode, model result or review release change.
