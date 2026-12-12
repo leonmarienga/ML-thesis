@@ -1373,3 +1373,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 12 December: exact-version supervisor review map
 
 - **Written and tested against the sealed 84-page ZIP:** [current reviewer map](research/manuscript_hydrology/record_range_review_map/REVIEW_MAP.md) routes RQ1–RQ5 to precise pages and scoped replays, cites corrected Batch 5/11 diagnostics, and separates later work from the reviewed edition. Its offline locator check verified 13 page markers and nine archive exhibits in two clean runs. No modification to the release, model, or formal academic status.
+
+## 12 December: later synthetic probe with a shape-bound envelope (RQ2)
+
+- **Locked factorial extension, independently replayed:** [later probe and shape bound](research/synthetic/late_probe_shape_envelope/REPORT.md). Equal measurement counts; 25,344 settings. Later shape-constrained inference retains all 63,360 represented-but-unfitted hinge slots and raises correct decisive count at 38 from 18,432 to 47,232. The finite roster often abstains, and the earlier shape envelope fails when the true slope violates its bound. These are fictional design results, not operational thresholds, model promotion or a review release change.

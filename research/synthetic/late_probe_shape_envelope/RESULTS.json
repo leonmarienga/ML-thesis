@@ -1,0 +1,841 @@
+{
+  "rows": {
+    "15/bend13/F": {
+      "abstain": 12672,
+      "calibrations": 1152,
+      "coverage": 0,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 0,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "15/bend13/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 8064,
+          "correct": 4608,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 4608,
+          "correct": 8064,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 815808
+    },
+    "15/bend17/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 7488,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 4608,
+          "correct": 5760,
+          "wrong": 2304
+        },
+        "184": {
+          "ambiguous": 2880,
+          "correct": 6912,
+          "wrong": 2880
+        }
+      },
+      "width_sum_quarters": 382464
+    },
+    "15/bend17/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 9216,
+          "correct": 3456,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 5760,
+          "correct": 6912,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 756864
+    },
+    "15/bend20/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 8640,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 4608,
+          "correct": 8064,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 2880,
+          "correct": 6912,
+          "wrong": 2880
+        }
+      },
+      "width_sum_quarters": 382464
+    },
+    "15/bend20/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 9216,
+          "correct": 3456,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 5760,
+          "correct": 6912,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 756864
+    },
+    "15/bend23/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 10368,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 4608,
+          "correct": 8064,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 2880,
+          "correct": 9792,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 382464
+    },
+    "15/bend23/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 9216,
+          "correct": 3456,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 5760,
+          "correct": 6912,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 756864
+    },
+    "15/bend27/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 11520,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 4608,
+          "correct": 8064,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 2880,
+          "correct": 9792,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 382464
+    },
+    "15/bend27/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 9216,
+          "correct": 3456,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 5760,
+          "correct": 6912,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 756864
+    },
+    "15/cap116/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 4608,
+          "correct": 8064,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 2880,
+          "correct": 9792,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 382464
+    },
+    "15/cap116/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 8640,
+          "correct": 4032,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 5184,
+          "correct": 7488,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 797952
+    },
+    "15/cap64/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "15/cap64/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 3456,
+          "correct": 9216,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 1152,
+          "correct": 11520,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 816768
+    },
+    "15/cap80/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "15/cap80/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 4608,
+          "correct": 8064,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 2304,
+          "correct": 10368,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 816768
+    },
+    "15/cap96/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "15/cap96/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 6912,
+          "correct": 5760,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 3456,
+          "correct": 9216,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 816768
+    },
+    "15/linear/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 4608,
+          "correct": 8064,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 2880,
+          "correct": 9792,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 382464
+    },
+    "15/linear/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 9216,
+          "correct": 3456,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 5760,
+          "correct": 6912,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 756864
+    },
+    "15/outside/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 2304,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 4608,
+          "correct": 8064,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 2880,
+          "correct": 7488,
+          "wrong": 2304
+        }
+      },
+      "width_sum_quarters": 382464
+    },
+    "15/outside/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 2304,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 9216,
+          "correct": 3456,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 5760,
+          "correct": 4608,
+          "wrong": 2304
+        }
+      },
+      "width_sum_quarters": 756864
+    },
+    "24/bend13/F": {
+      "abstain": 12672,
+      "calibrations": 1152,
+      "coverage": 0,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 0,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "24/bend13/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 2304,
+          "correct": 10368,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 504368
+    },
+    "24/bend17/F": {
+      "abstain": 12672,
+      "calibrations": 1152,
+      "coverage": 0,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 0,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "24/bend17/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 8448,
+          "correct": 4224,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 2112,
+          "correct": 10560,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 438720
+    },
+    "24/bend20/F": {
+      "abstain": 12672,
+      "calibrations": 1152,
+      "coverage": 0,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 0,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "24/bend20/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 3264,
+          "correct": 9408,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 3456,
+          "correct": 9216,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 351360
+    },
+    "24/bend23/F": {
+      "abstain": 10560,
+      "calibrations": 1152,
+      "coverage": 1344,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 2112,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 2112,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "24/bend23/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 1152,
+          "correct": 11520,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 3456,
+          "correct": 9216,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 223872
+    },
+    "24/bend27/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 10368,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "24/bend27/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 960,
+          "correct": 11712,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 960,
+          "correct": 11712,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 157824
+    },
+    "24/cap116/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "24/cap116/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 1728,
+          "correct": 10944,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 506904
+    },
+    "24/cap64/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "24/cap64/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 321560
+    },
+    "24/cap80/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "24/cap80/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 407232
+    },
+    "24/cap96/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "24/cap96/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 472040
+    },
+    "24/linear/F": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 12672,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "24/linear/S": {
+      "abstain": 0,
+      "calibrations": 1152,
+      "coverage": 12672,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 960,
+          "correct": 11712,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 960,
+          "correct": 11712,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 157824
+    },
+    "24/outside/F": {
+      "abstain": 12672,
+      "calibrations": 1152,
+      "coverage": 0,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 0,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    },
+    "24/outside/S": {
+      "abstain": 12672,
+      "calibrations": 1152,
+      "coverage": 0,
+      "slots": 12672,
+      "thresholds": {
+        "152": {
+          "ambiguous": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "184": {
+          "ambiguous": 0,
+          "correct": 0,
+          "wrong": 0
+        }
+      },
+      "width_sum_quarters": 0
+    }
+  },
+  "settings": 25344
+}
