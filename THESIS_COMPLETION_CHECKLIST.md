@@ -1385,3 +1385,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 12 December: Alabama 2011 named Mission Assignment and accounting scope (RQ1/RQ3)
 
 - **Official documents checked, no funding label admitted:** [Alabama record-scope audit](research/funding_rl/alabama_1971_record_scope/REPORT.md). The HUD assessment identifies DHUD-02 and estimates $108.9M in unmet housing need, which is not a signed obligation. Jefferson County PA, statewide DRF and the broader fiscal portfolio are different grains. At the same FY2018 horizon, Alabama rounded prior DRF magnitude changes 705→704 across report vintages without an attributable action. No verified original receipt or finance closeout, no FY2025 access or release change.
+
+## 12 December: offline two-truck route comparison (RQ4 prototype)
+
+- **Implemented and tested, not deployed:** [reviewer walkthrough and replay](research/logistics/route_sequence_viewer/REPORT.md). Both comparison selectors display exact fixed-plan outcomes across nine design or held contexts, including departure/finish, deadline, interruption and retained useful delivery. Rebuild was byte-identical; a mutated source was denied. Offline Chromium verified 72 panels per viewport at 1180px and 390px without errors, overflow or external requests. Viewer-only; no model promotion, field performance, human evidence, or change to the sealed submission-review edition.

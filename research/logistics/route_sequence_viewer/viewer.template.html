@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Delivery routes under interruption | RQ4 research replay</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#142635;background:#f0f5f4;line-height:1.45}
+*{box-sizing:border-box}body{margin:0}main{max-width:1100px;margin:auto;padding:clamp(12px,3vw,36px)}
+header{background:#163943;color:white;padding:clamp(18px,4vw,40px);border-radius:14px}
+h1{font-size:clamp(1.8rem,4vw,3rem);margin:.3rem 0 .5rem;line-height:1.12}h2{margin:.1rem 0 .65rem}h3{margin:1rem 0 .25rem;font-size:1rem}
+p{margin:.45rem 0 .8rem}.tag{font-size:.85rem;font-weight:750;letter-spacing:.06em;text-transform:uppercase}
+.controls{margin:1rem 0;background:#fff;border:1px solid #ccd9d7;border-radius:12px;padding:1rem}
+.pickers{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:.75rem}
+label{display:grid;gap:.25rem;font-weight:720;min-width:0}select{width:100%;padding:.55rem .35rem;font:inherit;border:1px solid #62787e;border-radius:7px;background:white;color:#142635}
+select:focus-visible{outline:3px solid #216d90;outline-offset:2px}
+#comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+article{min-width:0;background:white;padding:1rem;border:1px solid #ccd9d7;border-radius:12px}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem;margin:.75rem 0}
+.metric{border-radius:8px;background:#e7f5ef;padding:.4rem .45rem;font-size:.8rem}.metric strong{display:block;font-size:1.2rem}
+ul.zones{padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.3rem}
+.zones li{border:1px solid #d5dfdd;padding:.35rem;font-size:.83rem;border-radius:7px}
+.zones strong{display:block}.zones span{display:block}.warn{color:#873310;font-weight:700}
+ol{padding-left:1.4rem;margin-top:.4rem}li+li{margin-top:.25rem}.zones li+li{margin-top:0}
+footer{font-size:.85rem;margin-top:1.2rem;overflow-wrap:anywhere}
+@media(max-width:720px){.pickers,#comparison{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<header><div class="tag">RQ4 · Offline research demonstration</div>
+<h1>Delivery routes under interruption</h1>
+<p>Compare fixed two-truck plans. See which crates reached each zone before its deadline, even when a truck could not return.</p>
+</header>
+<section class="controls" aria-label="Comparison controls">
+<p><strong>Synthetic simulation only.</strong> Fictional roads and deadlines. Not a dispatch recommendation or measured aid impact.</p>
+<div class="pickers">
+<label>Road scenario<select id="scenario"></select></label>
+<label>First plan<select id="left"></select></label>
+<label>Second plan<select id="right"></select></label>
+</div>
+<p id="context" aria-live="polite"></p>
+<p>Eight crates total, four per truck. The depot is D. A/B/C need 2/4/4 crates. Zone C is designated high vulnerability. Truck return deadline: tick 20.</p>
+</section>
+<section id="comparison" aria-label="Selected plan results"><article id="plan-left"></article><article id="plan-right"></article></section>
+<footer><p>Design-robust plans were selected using three design conditions, without hard closures. Held stresses were not used to select plans and do not estimate real frequencies. No redispatch after an interruption. Drive ticks sum travel on completed legs, excluding handling; they are not shift durations.</p>
+<p>Source: route_sequence_deadlines/RESULTS.json at 394a7cdd6f55d4014061fd5e09263f508ebf63c2. This viewer replays the source; it does not optimize or rescore.</p></footer>
+<noscript>This offline replay needs JavaScript to display the pinned experiment.</noscript>
+</main>
+<script type="application/json" id="ledger">@@LEDGER@@</script>
+<script>
+"use strict";
+const ledger=JSON.parse(document.getElementById("ledger").textContent);
+const scenarios=[
+ ["design","nominal","Nominal roads","No changes to nominal travel times."],
+ ["design","AB_delay","AB travel +3 ticks","Three extra ticks on AB, both directions."],
+ ["design","depot_AC_delay","D→A and D→C +1 tick","One extra tick on each affected outbound depot leg."],
+ ["held","AB_closed","AB closed from tick 4","Both directions; a departure at tick 4 is blocked."],
+ ["held","BC_closed","BC closed from tick 4","Both directions; a departure at tick 4 is blocked."],
+ ["held","AB_BC_closed","AB and BC closed from tick 4","Both directions on both links, at departures from tick 4."],
+ ["held","CA_delay","C→A +5 ticks","Five extra ticks from C to A only."],
+ ["held","BD_closed","B→D closed from tick 6","A return to the depot departing B at or after tick 6 is blocked."],
+ ["held","DB_delay","D→B +5 ticks","Five extra ticks from the depot to B only."]
+];
+const names={
+ "direct/nominal":"Direct · nominal-service",
+ "direct/robust":"Direct · robust on design set",
+ "flex/nominal":"Flexible · nominal-service",
+ "flex/robust":"Flexible · robust on design set"
+};
+const nodes=["D","A","B","C"],needs=[2,4,4],deadlines=[9,14,16];
+const dispositions={returned:"Returned by tick 20",late_return:"Returned after shift",interrupted:"Route interrupted",unused:"Truck unused"};
+const $=id=>document.getElementById(id);
+function element(parent,tag,content,cls){
+ const el=document.createElement(tag);
+ if(content!==undefined)el.textContent=content;
+ if(cls)el.className=cls;
+ parent.append(el);return el;
+}
+function metric(parent,value,label){
+ const box=element(parent,"div",undefined,"metric");
+ element(box,"strong",value);element(box,"span",label);
+}
+for(const [group,key,label] of scenarios){
+ const opt=element($("scenario"),"option",(group==="held"?"Held: ":"Design: ")+label);opt.value=key;
+}
+for(const side of ["left","right"]){
+ for(const [key,label] of Object.entries(names)){const opt=element($(side),"option",label);opt.value=key;}
+}
+$("right").value="flex/nominal";
+function panel(side,group,key){
+ const selection=$(side).value,plan=ledger.choice[selection],result=plan[group][key],root=$("plan-"+side);
+ root.replaceChildren();root.dataset.choice=selection;root.dataset.scenario=key;
+ element(root,"h2",names[selection]);
+ const metrics=element(root,"div",undefined,"metrics");
+ metric(metrics,result.total+"/8","Useful crates");
+ metric(metrics,result.min4*25+"%","Minimum zone coverage");
+ metric(metrics,String(result.driving_ticks),"Drive ticks");
+ const zones=element(root,"ul",undefined,"zones");
+ for(const [i,count] of result.delivered.entries()){
+   const zone=element(zones,"li");
+   element(zone,"strong","Zone "+nodes[i+1]+(i===2?" · high vulnerability":""));
+   element(zone,"span",count+" / "+needs[i]+" crates");
+   element(zone,"span","Deadline "+deadlines[i]);
+ }
+ for(const [i,manifest] of plan.pair.entries()){
+   const [a,x,b,y,via]=manifest,status=result.truck_status[i];
+   const card=element(root,"section",undefined,"truck");
+   element(card,"h3","Truck "+(i+1));
+   element(card,"p",a ? "Planned: D → "+nodes[a]+" ("+x+")"+(b?(via?" → D (reload)":"")+" → "+nodes[b]+" ("+y+")":"")+" → D" : "Not dispatched", "manifest");
+   element(card,"p",dispositions[status],status==="interrupted"||status==="late_return"?"status warn":"status");
+   if(!result.legs[i].length)continue;
+   const entries=element(card,"ol");
+   for(const [j,[from,to,start,finish,count]] of result.legs[i].entries()){
+     let outcome;
+     if(finish===null)outcome=to===0?"Blocked departure; depot not reached":"Blocked departure; no unloading";
+     else if(to===0)outcome=j+1<result.legs[i].length?"Reload completed":"Return completed";
+     else outcome=count>0?"Unloaded on time":"Unloaded after deadline";
+     const row=element(entries,"li",nodes[from]+" → "+nodes[to]+": depart "+start+" · "+(finish===null?"no finish":"finish "+finish)+" · "+outcome+" · "+count+" useful "+(count===1?"crate":"crates"),finish===null||(to!==0&&count===0)?"warn":"");
+     row.dataset.leg=JSON.stringify([from,to,start,finish,count]);
+   }
+ }
+}
+function render(){
+ const [group,key,label,details]=scenarios.find(([,k])=>k===$("scenario").value);
+ $("context").textContent=(group==="held"?"Held stress, not used to choose either plan: ":"Design condition: ")+label+". "+details;
+ panel("left",group,key);panel("right",group,key);
+}
+for(const id of ["scenario","left","right"])$(id).addEventListener("change",render);
+render();
+</script>
+</body>
+</html>

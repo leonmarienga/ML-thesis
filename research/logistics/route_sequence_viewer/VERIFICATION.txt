@@ -1,0 +1,2 @@
+1180px: 72 panels; no overflow, page errors or external requests; three explicit boundary examples passed.
+390px: 72 panels; no overflow, page errors or external requests; three explicit boundary examples passed.
