@@ -1,0 +1,9 @@
+Verified exact source hashes, stable keys, distinct clocks and initial balance fields: 8
+Scope: retrieved initial records only; no closing balance inferred.
+2017-09-24 [[4, 206157200], [4, 206157200], [3, 106157200], [2, 105367200]]
+2017-09-27 [[5, 556157200], [5, 556157200], [4, 206157200], [3, 205367200]]
+2017-09-28 [[5, 556157200], [5, 556157200], [5, 556157200], [5, 556157200]]
+2017-10-02 [[7, 811524400], [7, 811524400], [7, 811524400], [7, 811524400]]
+2017-10-25 [[8, 861524400], [8, 861524400], [7, 811524400], [7, 811524400]]
+2017-10-27 [[8, 861524400], [8, 861524400], [8, 861524400], [7, 811524400]]
+Date mutation rejected; duplicate 07/08/11 fetches exact. Block VII visually reconciled for all eight forms.

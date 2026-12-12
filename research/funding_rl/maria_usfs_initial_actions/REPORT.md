@@ -1,0 +1,24 @@
+# Hurricane Maria DR-4339-PR: verifiable initial actions, incomplete chains
+
+**Result.** Eight public FEMA Form 010-0-8 copies hosted by the Forest Service record **$8,615,244 in initial actions** for eight distinct USFS assignments. This is a document subset, not a final balance, catastrophe target, measure of damage, or proof of delivered assistance. None of the recovered forms show a later amendment, cancellation or financial closeout. Missing documents were not assigned zero.
+
+| MA suffix | Section VII obligation date | Initial action, USD | Source (PDF p. 1) |
+|---|---|---:|---|
+| 01 | Sep 22, 2017 | 7,900 | [USFS 01](https://www.fs.usda.gov/sites/default/files/media_wysiwyg/4339dr-pr-usfs-01.pdf#page=1) |
+| 02 | Sep 22 | 500,000 | [USFS 02](https://www.fs.usda.gov/sites/default/files/media_wysiwyg/4339dr-pr-usfs-02.pdf#page=1) |
+| 04 | Sep 23 | 553,672 | [USFS 04](https://www.fs.usda.gov/sites/default/files/media_wysiwyg/4339dr-pr-usfs-04.pdf#page=1) |
+| 06 | Sep 25 | 1,000,000 | [USFS 06](https://www.fs.usda.gov/sites/default/files/media_wysiwyg/4339dr-pr-usfs-06.pdf#page=1) |
+| 07 | Sep 28 | 3,500,000 | [USFS 07](https://www.fs.usda.gov/sites/default/files/media_wysiwyg/4339dr-pr-usfs-07.pdf#page=1) |
+| 08 | Oct 2 | 500,000 | [USFS 08](https://www.fs.usda.gov/sites/default/files/media_wysiwyg/4339dr-pr-usfs-08.pdf#page=1) |
+| 09 | Oct 2 | 2,053,672 | [USFS 09](https://www.fs.usda.gov/sites/default/files/media_wysiwyg/4339dr-pr-usfs-09.pdf#page=1) |
+| 11 | Oct 27 | 500,000 | [USFS 11](https://www.fs.usda.gov/sites/default/files/media_wysiwyg/4339dr-pr-usfs-11.pdf#page=1) |
+
+The [Federal Register declaration](https://www.govinfo.gov/content/pkg/FR-2017-09-28/pdf/FR-2017-09-28.pdf#page=184) distinguishes Maria's September 17 incident start from the September 20 major disaster declaration. The Georgia staging location on USFS-04 does not change its 4339DR-PR funding key to a Georgia declaration. USFS-07 and -09 concern closely related road-clearing scopes, yet display different stable mission and IFMIS request identifiers and both show initial amendment 00. This is not evidence that one replaces the other, nor that both scopes were executed and separately billed. A matching scope or repeated dollar amount is not an identity key. Do not use the pooled Irma/Maria, Puerto Rico/US Virgin Islands January 2018 WebEOC snapshot in [GAO-18-472](https://www.gao.gov/assets/gao-18-472.pdf#page=32) (1,093 assignments, more than $5.5B) as a Maria-only DR-4339 denominator or as a maturity outcome. The eight forms alone cannot establish an independent eligible event.
+
+### Dates change the apparent history
+
+For the retrieved subset, summing the later-recorded amounts of requests received by September 27 gives five forms and $5,561,572. Using the actual Section VII obligation dates gives four and $2,061,572; the $3.5M road-clearing amount was entered the next day. Using print dates instead gives three and $2,053,672: the $7,900 action was already dated September 22, but the copy was printed September 28. USFS-01's September 18 projected start falls before both its September 21 intake and the September 20 declaration; this is planned coverage, not a proof of contemporaneous appropriations, field deployment or later publication. None of the printed dates establishes when a decision-maker or the public could first access the documents. The `IFMIS Closed` footer applies to the displayed request action; absent de-obligation, cancellation and reconciliation records, it cannot certify final agency reimbursement. Form fields or named approvers may be verified as printed, not as authenticated signatures.
+
+### Reproduction and admission rule
+
+[ACTIONS.tsv](ACTIONS.tsv) gives verbatim identifiers, exact public URL and PDF SHA-256 along with independently transcribed data fields. Put the linked PDF bytes in `sources/` named by the two-digit suffix (for example, `sources/06.pdf`), then run `python verify.py` with Python 3 and Poppler. The verifier hashes the originals, compares the seven text forms via page-layout extraction to all four clocks and Section VII fields, and reproduces the day-level checks in integer cents. USFS-06 is one scanned page: its financial fields and clocks were visually compared and are bound to its exact PDF hash; no claim of automated scan transcription. All eight Block VII readings were visually reconciled separately. Duplicate retrievals for 07/08/11 matched exact bytes and a changed action date was rejected. The finite [URL probe](HTTP_STATUS.txt) is discovery only and shows failures/timeouts, not an authenticated complete roster or proof that unreturned names do not exist. Public source links and hashes are retained, not full form scans or contact details. No model target, predictor, training row or promotion; no FY2025 access, no alteration of frozen Track A.
