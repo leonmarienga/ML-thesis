@@ -1,0 +1,2 @@
+Independent closed-form ledger agrees on all 240 rows (60 cases × four rules).
+Late receipt relabeled as visible: rejected. Exact repeat: matched.
