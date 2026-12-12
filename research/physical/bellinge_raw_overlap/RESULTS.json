@@ -1,0 +1,103 @@
+{
+  "raw_member": {
+    "compressed_range_bytes": 28651356,
+    "uncompressed_bytes": 398213202,
+    "crc32": "8ede91c2",
+    "sha256": "e9289a24b6d13632938d0acadb8ad5622f99acf56edc2a67efba017ca9ae3923",
+    "records_in_full_member": 5381259
+  },
+  "rain_archive_sha256": "631e26b16c232fdb1dff5b9161c74c313f5f217d9e3cc3411fbd91e18bd9e0b3",
+  "rain_sidecar_intervals": [
+    28,
+    984
+  ],
+  "release_clock": "unknown; one-minute shift is sensitivity only",
+  "years": {
+    "2016": {
+      "grid_minutes": 177120,
+      "raw_counts": {
+        "non_minute_records": 174728,
+        "numeric_range_ok_records": 174731,
+        "out_of_range_or_empty_records": 5,
+        "raw_records": 174737
+      },
+      "base_counts": {
+        "4096": 174737
+      },
+      "state_counts": {
+        "0": 174737
+      },
+      "duplicate_source_utc_days": [],
+      "level_minutes": 174731,
+      "candidate_level_t_to_t10": 174178,
+      "rain_label_minutes": 5882,
+      "rain_extra_duplicate_rows": 0,
+      "rain_QA_excluded_grid_minutes": 0,
+      "rain_numeric_labels_removed_by_QA": 0,
+      "eligible_rain_label_minutes": 5882,
+      "joined_level_rain_0": 5783,
+      "joined_level_rain_1": 5784,
+      "candidate_both_level_endpoints_and_past30rain_0": 4082,
+      "candidate_both_level_endpoints_and_past30rain_1": 4082
+    },
+    "2017": {
+      "grid_minutes": 177120,
+      "raw_counts": {
+        "non_minute_records": 176373,
+        "numeric_range_ok_records": 176367,
+        "out_of_range_or_empty_records": 7,
+        "raw_records": 176375
+      },
+      "base_counts": {
+        "4096": 176375
+      },
+      "state_counts": {
+        "0": 176375
+      },
+      "duplicate_source_utc_days": [],
+      "level_minutes": 176367,
+      "candidate_level_t_to_t10": 176233,
+      "rain_label_minutes": 7307,
+      "rain_extra_duplicate_rows": 0,
+      "rain_QA_excluded_grid_minutes": 1561,
+      "rain_numeric_labels_removed_by_QA": 66,
+      "eligible_rain_label_minutes": 7241,
+      "joined_level_rain_0": 7236,
+      "joined_level_rain_1": 7236,
+      "candidate_both_level_endpoints_and_past30rain_0": 5359,
+      "candidate_both_level_endpoints_and_past30rain_1": 5359
+    },
+    "2019": {
+      "grid_minutes": 177120,
+      "raw_counts": {
+        "extra_exact_timestamp_value": 1440,
+        "extra_valid_within_same_minute": 1440,
+        "non_minute_records": 166686,
+        "numeric_range_ok_records": 166678,
+        "out_of_range_or_empty_records": 7,
+        "raw_records": 166686
+      },
+      "base_counts": {
+        "4096": 166686
+      },
+      "state_counts": {
+        "0": 166686
+      },
+      "duplicate_source_utc_days": [
+        "2019-08-18",
+        "2019-08-19"
+      ],
+      "level_minutes": 165238,
+      "candidate_level_t_to_t10": 165161,
+      "rain_label_minutes": 7083,
+      "rain_extra_duplicate_rows": 0,
+      "rain_QA_excluded_grid_minutes": 226,
+      "rain_numeric_labels_removed_by_QA": 226,
+      "eligible_rain_label_minutes": 6857,
+      "joined_level_rain_0": 6276,
+      "joined_level_rain_1": 6275,
+      "candidate_both_level_endpoints_and_past30rain_0": 4500,
+      "candidate_both_level_endpoints_and_past30rain_1": 4500
+    }
+  }
+}

@@ -1,0 +1,3 @@
+Independent prefix sums agree on all three seasons, both clocks and twelve support comparisons.
+Repeat deflate/CRC and full summary byte comparison matched.
+Altered compressed member byte rejected.
