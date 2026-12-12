@@ -1,0 +1,59 @@
+{
+  "declaration_context": {
+    "major": "1971-AL",
+    "major_effective": "2011-04-28",
+    "major_notice": "2011-06-07",
+    "major_incident_start": "2011-04-15",
+    "major_incident_end": "2011-05-31",
+    "emergency": "3319-AL",
+    "emergency_effective": "2011-04-27",
+    "emergency_incident_end": "2011-05-31",
+    "initial_ia_counties": 8,
+    "initial_pa_ab_counties": 67,
+    "initial_pa_hm_ona_federal_percent": 75,
+    "all_pa_90_percent_effective": "2012-11-28"
+  },
+  "hud": {
+    "artifact_date": "2011-10-18",
+    "referenced_mission": "1971-DR-AL-DHUD-02",
+    "assessed_counties": 43,
+    "owner_units": 575,
+    "rental_units": 1671,
+    "owner_unmet_tenths_usd_million": 206,
+    "rental_unmet_tenths_usd_million": 883,
+    "signed_initial_usd": null,
+    "closed_net_usd": null,
+    "original_receipt_timestamp": null
+  },
+  "jefferson_pa": {"gross_award_usd": 22223441, "insurance_reduction_usd": 4501136, "net_award_usd": 17722305},
+  "regional_testimony": {"hearing_date": "2011-06-08", "relation": "strictly_more_than", "mission_reference_count": 80, "states": ["AL", "AR", "GA", "MS", "TN"]},
+  "drf": {
+    "scope": "DRF prior cumulative obligations by major declaration, rounded millions with report expenditure sign. FY2019 note allows prior-year recoveries.",
+    "fiscal_horizon": "FY2018",
+    "report_activity_asof": ["2019-05-31", "2019-07-31"],
+    "alabama_print": ["(705)", "(704)"],
+    "alabama_current_year_display": ["-", "-"],
+    "portfolio_missouri_declaration": "1980-MO",
+    "joplin_component_date": "2011-05-22",
+    "portfolio_appendix_b_july": {
+      "1971-AL": "(704)", "1972-MS": "(67)", "1973-GA": "(44)", "1974-TN": "(92)",
+      "1975-AR": "(104)", "1976-KY": "(60)", "1980-MO": "(512)"
+    },
+    "portfolio_appendix_b_prior_group_july_print": "(1,584)",
+    "portfolio_appendix_d_july": {"allocations": 1584, "obligations": 1583, "expenditures": 1549}
+  },
+  "sources": {
+    "major": "https://www.govinfo.gov/content/pkg/FR-2011-06-07/html/2011-14007.htm",
+    "major_episode_end": "https://www.govinfo.gov/content/pkg/FR-2011-06-10/html/2011-14256.htm",
+    "emergency": "https://www.govinfo.gov/content/pkg/FR-2011-06-07/pdf/FR-2011-06-07.pdf#page=139",
+    "emergency_end": "https://www.govinfo.gov/content/pkg/FR-2011-06-13/pdf/2011-14487.pdf#page=1",
+    "cost_share": "https://www.govinfo.gov/content/pkg/FR-2012-12-10/pdf/2012-29654.pdf#page=1",
+    "hud": "https://adeca.alabama.gov/wp-content/uploads/2013-Disaster-Action-Plan-Addenda.pdf#page=14",
+    "oig_pa": "https://www.oig.dhs.gov/sites/default/files/assets/GrantReports/2014/OIG_14-114-D_Jul14.pdf#page=2",
+    "testimony": "https://www.govinfo.gov/content/pkg/CHRG-112shrg66754/html/CHRG-112shrg66754.htm",
+    "drf_june": "https://www.fema.gov/sites/default/files/2020-07/disaster-relief-fund-report_6-2019.pdf#page=12",
+    "drf_august": "https://www.fema.gov/sites/default/files/2020-07/disaster-relief-fund-report_8-2019.pdf#page=12",
+    "drf_august_d": "https://www.fema.gov/sites/default/files/2020-07/disaster-relief-fund-report_8-2019.pdf#page=19",
+    "joplin": "https://www.govinfo.gov/content/pkg/GOVPUB-HS-PURL-gpo50169/pdf/GOVPUB-HS-PURL-gpo50169.pdf#page=19"
+  }
+}

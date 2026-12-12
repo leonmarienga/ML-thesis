@@ -1,0 +1,20 @@
+{
+  "admitted_target_rows": 0,
+  "alabama_fy2019_numeric_cells": 0,
+  "alabama_rounded_prior_vintage_magnitude_change_usd_million": -1,
+  "emergency_to_major_effective_days": 1,
+  "hud_approx_unmet_usd": 108900000,
+  "hud_unmet_units_sum": 2246,
+  "illustrative_wrong_endpoint_bands": {
+    "alabama_drf_prior": 6,
+    "county_public_assistance": 3,
+    "hud_housing_need": 4
+  },
+  "jefferson_pa_net_award_usd": 17722305,
+  "major_effective_to_hud_artifact_days": 173,
+  "major_effective_to_notice_days": 40,
+  "portfolio_july_obligation_minus_expenditure_usd_million": 34,
+  "portfolio_reported_declaration_count": 7,
+  "portfolio_rounded_prior_print_usd_million": 1584,
+  "portfolio_rounded_prior_sum_usd_million": 1583
+}

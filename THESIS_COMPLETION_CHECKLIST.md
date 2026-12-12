@@ -1381,3 +1381,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 12 December: direct-return versus multi-stop vehicle routing (RQ4)
 
 - **Locked exact experiment and independent replay:** [two-truck sequence and deadline study](research/logistics/route_sequence_deadlines/REPORT.md). The nominal flexible route uses identical fleet/stock, raises modeled minimum service by 25 points and saves five drive ticks, but C receives one fewer crate. An unseen AB closure removes all B service on the flexible route; the direct design-robust plan instead never serves A. Independent search reproduced 95 direct and 617 flexible paired plans and all 36 route-outcome ledgers. Fictional stress results, no field effectiveness, no release change.
+
+## 12 December: Alabama 2011 named Mission Assignment and accounting scope (RQ1/RQ3)
+
+- **Official documents checked, no funding label admitted:** [Alabama record-scope audit](research/funding_rl/alabama_1971_record_scope/REPORT.md). The HUD assessment identifies DHUD-02 and estimates $108.9M in unmet housing need, which is not a signed obligation. Jefferson County PA, statewide DRF and the broader fiscal portfolio are different grains. At the same FY2018 horizon, Alabama rounded prior DRF magnitude changes 705→704 across report vintages without an attributable action. No verified original receipt or finance closeout, no FY2025 access or release change.
