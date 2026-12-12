@@ -1,0 +1,3 @@
+Python isolated replay with a changed hash seed and one BLAS thread reproduced RESULTS.json byte for byte.
+Two regression solvers, normal equations with centered target and augmented least squares with explicit intercept, agreed on all eight fitted test prediction vectors to at most 2.843e-14 cm.
+The first attempt stopped on an erroneous nonempty-block assertion. The predeclared fixed calendar blocks include the empty 2019 block; retaining it with zero size and zero error sum implements the original resampling rule. All sampled denominators were positive. No first-attempt score was emitted.

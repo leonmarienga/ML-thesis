@@ -1,0 +1,106 @@
+{
+  "coverage": {
+    "2016": {
+      "common_before_history": 17108,
+      "matched": 17035,
+      "wet": 797,
+      "exact_duplicate_rows": 0,
+      "conflict_minutes_removed": 0
+    },
+    "2017": {
+      "common_before_history": 17576,
+      "matched": 17562,
+      "wet": 1051,
+      "exact_duplicate_rows": 0,
+      "conflict_minutes_removed": 0
+    },
+    "2019": {
+      "common_before_history": 16485,
+      "matched": 16477,
+      "wet": 935,
+      "exact_duplicate_rows": 1440,
+      "conflict_minutes_removed": 0
+    }
+  },
+  "folds": {
+    "2017": {
+      "training_years": [
+        2016
+      ],
+      "train_rows": 17035,
+      "test_rows": 17562,
+      "wet_test_rows": 1051,
+      "mae_cm": {
+        "persistence": {
+          "all": 0.3466165584785332,
+          "wet": 1.3922930542340628
+        },
+        "level_only": {
+          "all": 0.3540367003718947,
+          "wet": 1.140927706984187
+        },
+        "rain_0min": {
+          "all": 0.35863536812734353,
+          "wet": 1.1545927319599647
+        },
+        "rain_10min": {
+          "all": 0.3554426747714238,
+          "wet": 1.1482631664546994
+        },
+        "rain_20min": {
+          "all": 0.3537120052028208,
+          "wet": 1.1390123994835348
+        }
+      },
+      "primary_rain_minus_level_cm": 0.0014059743995291042,
+      "primary_wet_rain_minus_level_cm": 0.0073354594705124536,
+      "calendar_blocks": 18,
+      "empty_calendar_blocks": 0,
+      "block_negative_delta_count": 7
+    },
+    "2019": {
+      "training_years": [
+        2016,
+        2017
+      ],
+      "train_rows": 34597,
+      "test_rows": 16477,
+      "wet_test_rows": 935,
+      "mae_cm": {
+        "persistence": {
+          "all": 0.33492079868908176,
+          "wet": 1.5956363636363635
+        },
+        "level_only": {
+          "all": 0.358085444853007,
+          "wet": 1.2971482742353744
+        },
+        "rain_0min": {
+          "all": 0.3665113309140849,
+          "wet": 1.3124165134245467
+        },
+        "rain_10min": {
+          "all": 0.3592564011725141,
+          "wet": 1.299080513773164
+        },
+        "rain_20min": {
+          "all": 0.3560539855506204,
+          "wet": 1.292895327547842
+        }
+      },
+      "primary_rain_minus_level_cm": 0.0011709563195070895,
+      "primary_wet_rain_minus_level_cm": 0.0019322395377895513,
+      "calendar_blocks": 18,
+      "empty_calendar_blocks": 1,
+      "block_negative_delta_count": 0
+    }
+  },
+  "equal_year_primary_delta_cm": 0.0012884653595180969,
+  "calendar_block_percentile_95_cm": [
+    0.0007227978120842265,
+    0.0019720307124785077
+  ],
+  "augmented_lstsq_max_prediction_delta_cm": 2.842170943040401e-14,
+  "numpy": "2.3.5",
+  "scope": "archived inlet-level comparison; not live or independent across catchments"
+}
