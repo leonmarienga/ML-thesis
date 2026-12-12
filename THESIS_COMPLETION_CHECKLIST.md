@@ -1361,3 +1361,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 12 December: Hurricane Ike action identity and fiscal scope (RQ1/RQ3)
 
 - **Official-hosted action reproduction and agency snapshots checked; no target admitted:** [Ike replacement and accounting audit](research/funding_rl/ike_replacement_grain/REPORT.md). The $4M new-ID replacement, $441,280,673 event-level agency snapshot and $4.422B Texas all-program DRF subtotal would fall into Bands 3, 5 and 6 if misused. The predecessor delta, full signed ledger, and later closeout are unresolved. The dated subtask reference does not authenticate a parent action or a decision-time feature. One episode, no external request, no model promotion, no frozen or embargo access.
+
+## 12 December: fictional three-packet browser integration (RQ5)
+
+- **Implemented and tested at two viewports:** [browser and gateway replay](research/followup_20261128/rq5_sequential_browser/REPORT.md). Four complete scripted flows, 156 WSGI replies, 36 reloads, exact stock and receipt persistence, no early or unaided advice. Independent enumeration checks the hybrid recommendation, not effectiveness. Fictional only; the separately sealed review archive is unchanged, and a participant study or production deployment remains out of scope.

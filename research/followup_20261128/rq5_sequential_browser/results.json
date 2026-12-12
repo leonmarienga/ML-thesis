@@ -1,0 +1,125 @@
+{
+  "chromium": "158.0.8127.0",
+  "viewports": [
+    {
+      "width": 1180,
+      "height": 850,
+      "contexts": [
+        {
+          "exercise": "unaided",
+          "packets": [
+            {
+              "packet": "RED",
+              "before": 8,
+              "after": 5,
+              "adviceVisible": false
+            },
+            {
+              "packet": "BLUE",
+              "before": 5,
+              "after": 3,
+              "adviceVisible": false
+            },
+            {
+              "packet": "GREEN",
+              "before": 3,
+              "after": 1,
+              "adviceVisible": false
+            }
+          ],
+          "repeatedFinals": 3,
+          "refusedChanges": 3,
+          "refusedFuture": 1
+        },
+        {
+          "exercise": "advised",
+          "packets": [
+            {
+              "packet": "RED",
+              "before": 8,
+              "after": 5,
+              "adviceVisible": true
+            },
+            {
+              "packet": "BLUE",
+              "before": 5,
+              "after": 3,
+              "adviceVisible": true
+            },
+            {
+              "packet": "GREEN",
+              "before": 3,
+              "after": 1,
+              "adviceVisible": true
+            }
+          ],
+          "repeatedFinals": 3,
+          "refusedChanges": 3,
+          "refusedFuture": 1
+        }
+      ],
+      "wsgiResponses": 78,
+      "reloads": 18
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "contexts": [
+        {
+          "exercise": "unaided",
+          "packets": [
+            {
+              "packet": "RED",
+              "before": 8,
+              "after": 5,
+              "adviceVisible": false
+            },
+            {
+              "packet": "BLUE",
+              "before": 5,
+              "after": 3,
+              "adviceVisible": false
+            },
+            {
+              "packet": "GREEN",
+              "before": 3,
+              "after": 1,
+              "adviceVisible": false
+            }
+          ],
+          "repeatedFinals": 3,
+          "refusedChanges": 3,
+          "refusedFuture": 1
+        },
+        {
+          "exercise": "advised",
+          "packets": [
+            {
+              "packet": "RED",
+              "before": 8,
+              "after": 5,
+              "adviceVisible": true
+            },
+            {
+              "packet": "BLUE",
+              "before": 5,
+              "after": 3,
+              "adviceVisible": true
+            },
+            {
+              "packet": "GREEN",
+              "before": 3,
+              "after": 1,
+              "adviceVisible": true
+            }
+          ],
+          "repeatedFinals": 3,
+          "refusedChanges": 3,
+          "refusedFuture": 1
+        }
+      ],
+      "wsgiResponses": 78,
+      "reloads": 18
+    }
+  ]
+}

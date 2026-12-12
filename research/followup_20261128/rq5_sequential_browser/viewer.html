@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three decisions • Relief allocation exercise</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#122638;background:#eef4f6}
+main{max-width:34rem;margin:2rem auto;padding:1.4rem;background:white;border:1px solid #c5d6da;border-radius:1rem}
+header p{font-size:.92rem;color:#374d5c}fieldset{margin:1rem 0;padding:1rem}
+label{display:block;margin:.55rem 0}input{width:5rem;padding:.45rem;font:inherit}
+button{padding:.65rem 1rem;font:inherit;background:#16576a;color:white;border:0;border-radius:.4rem;margin:.25rem}
+button:disabled{opacity:.55}button:focus-visible,input:focus-visible{outline:3px solid #b95200;outline-offset:3px}
+#advice{padding:.75rem;background:#e7f4ed}dl{display:grid;grid-template-columns:1fr 1fr;gap:.25rem 1rem}dd{margin:0}
+</style>
+<main>
+<header><h1>Relief allocation exercise</h1><p>Fictional rehearsal only. No real decisions or participant data.</p></header>
+<h2 id="packet">Loading packet</h2>
+<dl aria-label="Planning card"><dt>Remaining stock</dt><dd id="stock">Not available</dd><dt>Demand A / B</dt><dd id="need"></dd><dt>Route capacity A / B</dt><dd id="route"></dd><dt>Total handling capacity</dt><dd id="handling"></dd></dl>
+<form id="plan" hidden>
+<fieldset><legend id="phase"></legend>
+<label>Units for zone A <input id="qa" type="number" min="0" max="20" required></label>
+<label>Units for zone B <input id="qb" type="number" min="0" max="20" required></label>
+</fieldset>
+<button id="submit" type="submit">Save draft</button>
+</form>
+<button id="review" hidden>Open second look</button>
+<p id="advice" hidden></p><p id="notice" role="status"></p>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const cards={RED:[[4,4],[5,5],5],BLUE:[[4,4],[4,0],4],GREEN:[[2,2],[2,2],2]};
+let state, busy=false, open=false;
+function clearAdvice(){el('advice').hidden=true;el('advice').textContent=''}
+async function request(data){
+  const r=await fetch('/fixture',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),cache:'no-store'});
+  if(!r.ok) throw new Error('Fixture refused request');
+  return await r.json();
+}
+function render(){
+  const card=cards[state.packet];
+  el('packet').textContent=card?'Packet '+state.packet:'Exercise complete';
+  el('stock').textContent=state.stock;
+  el('need').textContent=card?card[0].join(' / '):'—';el('route').textContent=card?card[1].join(' / '):'—';el('handling').textContent=card?card[2]:'—';
+  el('plan').hidden=!(state.phase==='initial'||(state.phase==='final'&&open));
+  el('review').hidden=!(state.phase==='review'||(state.phase==='final'&&!open));
+  el('phase').textContent=state.phase==='initial'?'Initial allocation':'Final allocation';
+  el('submit').textContent=state.phase==='initial'?'Save draft':'Confirm final plan';
+}
+async function action(f){
+  if(busy)return;busy=true;el('review').disabled=true;el('submit').disabled=true;
+  try { await f() } catch {open=false;clearAdvice();if(state)render();el('notice').textContent='Request not confirmed. Reload to recover the saved state.'}
+  finally{busy=false;el('review').disabled=false;el('submit').disabled=false}
+}
+async function refresh(){open=false;clearAdvice();state=await request({op:'state'});render()}
+el('review').onclick=()=>action(async()=>{
+  const r=await request({op:'review',packet:state.packet});
+  state={...state,phase:'final'};open=true;render();
+  if(Array.isArray(r.advice)){el('advice').textContent='Suggested allocation: zone A '+r.advice[0]+', zone B '+r.advice[1]+'.';el('advice').hidden=false}
+  el('notice').textContent='Second look open. Review the card before confirming.';
+});
+el('plan').onsubmit=e=>{e.preventDefault();action(async()=>{
+  const op=state.phase==='initial'?'initial':'final';
+  const r=await request({op,packet:state.packet,q:[el('qa').valueAsNumber,el('qb').valueAsNumber]});
+  e.target.reset();await refresh();
+  el('notice').textContent=op==='initial'?'Draft saved.':r.packet+(r.status==='dispatched'?': plan dispatched.':': plan infeasible; stock unchanged.');
+})};
+action(refresh);
+</script>
+</html>
