@@ -1,0 +1,2 @@
+Independent CO-OPS reduction checks all six wind maxima, 71 pressure values and three bulletin headers.
+Exact full replay matched; one-byte changed source rejected before parsing.

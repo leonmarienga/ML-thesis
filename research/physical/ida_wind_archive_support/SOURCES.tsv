@@ -1,0 +1,12 @@
+file	url
+burl1.nc	https://dods.ndbc.noaa.gov/thredds/fileServer/data/stdmet/burl1/burl1h2021.nc
+pstl1.nc	https://dods.ndbc.noaa.gov/thredds/fileServer/data/stdmet/pstl1/pstl1h2021.nc
+gisl1.nc	https://dods.ndbc.noaa.gov/thredds/fileServer/data/stdmet/gisl1/gisl1h2021.nc
+8760721.coops.json	https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20210829%2012:00&end_date=20210829%2023:59&station=8760721&product=wind&units=metric&time_zone=gmt&application=research&format=json
+8760922.coops.json	https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20210829%2012:00&end_date=20210829%2023:59&station=8760922&product=wind&units=metric&time_zone=gmt&application=research&format=json
+8761724.coops.json	https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20210829%2012:00&end_date=20210829%2023:59&station=8761724&product=wind&units=metric&time_zone=gmt&application=research&format=json
+pilot_pressure.json	https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20210829%2012:00&end_date=20210829%2023:59&station=8760922&product=air_pressure&units=metric&time_zone=gmt&application=research&format=json
+pilot_later.json	https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20210830&end_date=20210831&station=8760922&product=wind&units=metric&time_zone=gmt&application=research&format=json
+tcu-1400.txt	https://mesonet.agron.iastate.edu/api/1/nwstext/202108291400-KNHC-WTNT64-TCUAT4
+tcu-1600.txt	https://mesonet.agron.iastate.edu/api/1/nwstext/202108291600-KNHC-WTNT64-TCUAT4
+tcu-1655.txt	https://mesonet.agron.iastate.edu/api/1/nwstext/202108291655-KNHC-WTNT64-TCUAT4

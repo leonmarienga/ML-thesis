@@ -1,0 +1,247 @@
+{
+  "window_utc": [
+    "2021-08-29 12:00",
+    "2021-08-30 00:00"
+  ],
+  "COOPS_wind": {
+    "8760721": {
+      "meta": {
+        "id": "8760721",
+        "name": "Pilottown",
+        "lat": "29.1793",
+        "lon": "-89.2588"
+      },
+      "rows": 120,
+      "flags": {
+        "0,0": 120
+      },
+      "missing_time_rows": 0,
+      "usable": {
+        "s": {
+          "n": 120,
+          "first": "2021-08-29 12:00",
+          "last": "2021-08-29 23:54",
+          "max": 28.4,
+          "max_utc": [
+            "2021-08-29 16:24"
+          ]
+        },
+        "g": {
+          "n": 120,
+          "first": "2021-08-29 12:00",
+          "last": "2021-08-29 23:54",
+          "max": 38.2,
+          "max_utc": [
+            "2021-08-29 16:06"
+          ]
+        }
+      }
+    },
+    "8760922": {
+      "meta": {
+        "id": "8760922",
+        "name": "Pilots Station East, S.W. Pass",
+        "lat": "28.9322",
+        "lon": "-89.4075"
+      },
+      "rows": 38,
+      "flags": {
+        "0,0": 38
+      },
+      "missing_time_rows": 82,
+      "usable": {
+        "s": {
+          "n": 38,
+          "first": "2021-08-29 12:00",
+          "last": "2021-08-29 15:42",
+          "max": 47.2,
+          "max_utc": [
+            "2021-08-29 12:48"
+          ]
+        },
+        "g": {
+          "n": 38,
+          "first": "2021-08-29 12:00",
+          "last": "2021-08-29 15:42",
+          "max": 57.1,
+          "max_utc": [
+            "2021-08-29 12:48"
+          ]
+        }
+      }
+    },
+    "8761724": {
+      "meta": {
+        "id": "8761724",
+        "name": "Grand Isle",
+        "lat": "29.2633",
+        "lon": "-89.9567"
+      },
+      "rows": 120,
+      "flags": {
+        "0,0": 105,
+        "1,1": 15
+      },
+      "missing_time_rows": 0,
+      "usable": {
+        "s": {
+          "n": 105,
+          "first": "2021-08-29 12:00",
+          "last": "2021-08-29 23:54",
+          "max": 32.4,
+          "max_utc": [
+            "2021-08-29 17:30"
+          ]
+        },
+        "g": {
+          "n": 105,
+          "first": "2021-08-29 12:00",
+          "last": "2021-08-29 23:54",
+          "max": 43.9,
+          "max_utc": [
+            "2021-08-29 16:00"
+          ]
+        }
+      }
+    }
+  },
+  "COOPS_PSTL1_pressure": {
+    "meta": {
+      "id": "8760922",
+      "name": "Pilots Station East, S.W. Pass",
+      "lat": "28.9322",
+      "lon": "-89.4075"
+    },
+    "rows": 120,
+    "flags": {
+      "0,0,0": 71,
+      "1,1,1": 49
+    },
+    "missing_time_rows": 0,
+    "usable": {
+      "v": {
+        "n": 71,
+        "first": "2021-08-29 12:00",
+        "last": "2021-08-29 23:54",
+        "max": 1003.5,
+        "max_utc": [
+          "2021-08-29 23:54"
+        ]
+      }
+    }
+  },
+  "COOPS_PSTL1_later_wind": "no data response for Aug 30–31",
+  "NDBC_stdmet": {
+    "burl1": {
+      "time_rows": 12,
+      "usable": {
+        "s": {
+          "n": 12,
+          "first": "2021-08-29 12:00",
+          "last": "2021-08-29 23:00",
+          "max": 46.6,
+          "max_utc": [
+            "2021-08-29 12:00"
+          ]
+        },
+        "g": {
+          "n": 12,
+          "first": "2021-08-29 12:00",
+          "last": "2021-08-29 23:00",
+          "max": 54.0,
+          "max_utc": [
+            "2021-08-29 12:00"
+          ]
+        }
+      }
+    },
+    "gisl1": {
+      "time_rows": 95,
+      "usable": {
+        "s": {
+          "n": 94,
+          "first": "2021-08-29 12:00",
+          "last": "2021-08-29 23:54",
+          "max": 32.4,
+          "max_utc": [
+            "2021-08-29 17:30"
+          ],
+          "COOPS_comparison": {
+            "exact": 81,
+            "overlap": 94,
+            "COOPS_only": 11,
+            "NDBC_only": 0,
+            "max_difference": 0.7
+          }
+        },
+        "g": {
+          "n": 94,
+          "first": "2021-08-29 12:00",
+          "last": "2021-08-29 23:54",
+          "max": 43.9,
+          "max_utc": [
+            "2021-08-29 16:00"
+          ],
+          "COOPS_comparison": {
+            "exact": 81,
+            "overlap": 94,
+            "COOPS_only": 11,
+            "NDBC_only": 0,
+            "max_difference": 1.6
+          }
+        }
+      }
+    },
+    "pstl1": {
+      "time_rows": 67,
+      "usable": {
+        "s": {
+          "n": 13,
+          "first": "2021-08-29 12:24",
+          "last": "2021-08-29 13:36",
+          "max": 47.2,
+          "max_utc": [
+            "2021-08-29 12:48"
+          ],
+          "COOPS_comparison": {
+            "exact": 13,
+            "overlap": 13,
+            "COOPS_only": 25,
+            "NDBC_only": 0,
+            "max_difference": 0.0
+          }
+        },
+        "g": {
+          "n": 13,
+          "first": "2021-08-29 12:24",
+          "last": "2021-08-29 13:36",
+          "max": 57.1,
+          "max_utc": [
+            "2021-08-29 12:48"
+          ],
+          "COOPS_comparison": {
+            "exact": 13,
+            "overlap": 13,
+            "COOPS_only": 25,
+            "NDBC_only": 0,
+            "max_difference": 0.0
+          }
+        }
+      }
+    }
+  },
+  "TCU": {
+    "1400": {
+      "header_utc": "1355",
+      "archive_key": "1400"
+    },
+    "1600": {
+      "header_utc": "1557",
+      "archive_key": "1600"
+    },
+    "1655": {
+      "header_utc": "1653",
+      "archive_key": "1655"
+    }
+  }
+}
