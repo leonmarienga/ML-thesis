@@ -1,0 +1,2 @@
+14 malformed name cases rejected; relative safe control passed.
+Archive altered by one appended byte: correctly rejected.

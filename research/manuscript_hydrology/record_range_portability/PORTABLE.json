@@ -1,0 +1,28 @@
+{
+  "payload_hashes": 739,
+  "zip_entries": 740,
+  "links": [
+    "record-range/Thesis_Record_Range.pdf",
+    "record-range/Thesis_Record_Range.docx",
+    "record-range/reading-copy.html",
+    "record-range/Manuscript_Source.md",
+    "record-range/THESIS_COMPLETION_CHECKLIST.md",
+    "record-range/notebook/Record_Range_Verification.ipynb",
+    "record-range/notebook/REPORT.md",
+    "assessment-support/reading-copy.html",
+    "assessment-support/notebook/REPORT.md",
+    "viewer-i40.html",
+    "viewer-joint-reserve.html",
+    "viewer-joplin-evidence.html",
+    "viewer-route-dependence.html",
+    "viewer-service-thresholds.html",
+    "prototype-rq5.html",
+    "READ_FIRST.txt"
+  ],
+  "longest_file": "evidence/research/followup_20261128/manuscript_integrated_arrival/edition/tables/physical_timing/T6_AUTHENTIC_PHYSICAL_TIMING.md",
+  "longest_file_utf16": 128,
+  "longest_dir": "evidence/research/followup_20261128/manuscript_integrated_arrival/edition/decision_support_v2/browser_qa",
+  "longest_dir_utf16": 104,
+  "unicode_and_case_paths": "no conservative collision",
+  "archive_sha256": "6cec84af3ccc33e4444db0881ffb0e1de7d6a465686134b880d9b1d84dae814f"
+}
