@@ -1,0 +1,2242 @@
+{
+  "choice": {
+    "direct/nominal": {
+      "design": {
+        "AB_delay": {
+          "delivered": [
+            1,
+            3,
+            4
+          ],
+          "driving_ticks": 28,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                0,
+                4,
+                8,
+                0
+              ],
+              [
+                0,
+                2,
+                8,
+                14,
+                3
+              ],
+              [
+                2,
+                0,
+                14,
+                19,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 2,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "depot_AC_delay": {
+          "delivered": [
+            1,
+            0,
+            4
+          ],
+          "driving_ticks": 30,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                5,
+                1
+              ],
+              [
+                1,
+                0,
+                5,
+                9,
+                0
+              ],
+              [
+                0,
+                2,
+                9,
+                15,
+                0
+              ],
+              [
+                2,
+                0,
+                15,
+                20,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                8,
+                4
+              ],
+              [
+                3,
+                0,
+                8,
+                14,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 5,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "nominal": {
+          "delivered": [
+            1,
+            3,
+            4
+          ],
+          "driving_ticks": 28,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                0,
+                4,
+                8,
+                0
+              ],
+              [
+                0,
+                2,
+                8,
+                14,
+                3
+              ],
+              [
+                2,
+                0,
+                14,
+                19,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 2,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        }
+      },
+      "held": {
+        "AB_BC_closed": {
+          "delivered": [
+            1,
+            3,
+            4
+          ],
+          "driving_ticks": 28,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                0,
+                4,
+                8,
+                0
+              ],
+              [
+                0,
+                2,
+                8,
+                14,
+                3
+              ],
+              [
+                2,
+                0,
+                14,
+                19,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 2,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "AB_closed": {
+          "delivered": [
+            1,
+            3,
+            4
+          ],
+          "driving_ticks": 28,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                0,
+                4,
+                8,
+                0
+              ],
+              [
+                0,
+                2,
+                8,
+                14,
+                3
+              ],
+              [
+                2,
+                0,
+                14,
+                19,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 2,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "BC_closed": {
+          "delivered": [
+            1,
+            3,
+            4
+          ],
+          "driving_ticks": 28,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                0,
+                4,
+                8,
+                0
+              ],
+              [
+                0,
+                2,
+                8,
+                14,
+                3
+              ],
+              [
+                2,
+                0,
+                14,
+                19,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 2,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "BD_closed": {
+          "delivered": [
+            1,
+            3,
+            4
+          ],
+          "driving_ticks": 23,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                0,
+                4,
+                8,
+                0
+              ],
+              [
+                0,
+                2,
+                8,
+                14,
+                3
+              ],
+              [
+                2,
+                0,
+                14,
+                null,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 2,
+          "total": 8,
+          "truck_status": [
+            "interrupted",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "CA_delay": {
+          "delivered": [
+            1,
+            3,
+            4
+          ],
+          "driving_ticks": 28,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                0,
+                4,
+                8,
+                0
+              ],
+              [
+                0,
+                2,
+                8,
+                14,
+                3
+              ],
+              [
+                2,
+                0,
+                14,
+                19,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 2,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "DB_delay": {
+          "delivered": [
+            1,
+            0,
+            4
+          ],
+          "driving_ticks": 33,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                0,
+                4,
+                8,
+                0
+              ],
+              [
+                0,
+                2,
+                8,
+                19,
+                0
+              ],
+              [
+                2,
+                0,
+                19,
+                24,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 5,
+          "truck_status": [
+            "late_return",
+            "returned"
+          ],
+          "vulnerable": 4
+        }
+      },
+      "pair": [
+        [
+          1,
+          1,
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": [
+        8,
+        2,
+        4,
+        -28
+      ]
+    },
+    "direct/robust": {
+      "design": {
+        "AB_delay": {
+          "delivered": [
+            0,
+            4,
+            4
+          ],
+          "driving_ticks": 22,
+          "legs": [
+            [
+              [
+                0,
+                2,
+                0,
+                6,
+                4
+              ],
+              [
+                2,
+                0,
+                6,
+                11,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "depot_AC_delay": {
+          "delivered": [
+            0,
+            4,
+            4
+          ],
+          "driving_ticks": 23,
+          "legs": [
+            [
+              [
+                0,
+                2,
+                0,
+                6,
+                4
+              ],
+              [
+                2,
+                0,
+                6,
+                11,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                8,
+                4
+              ],
+              [
+                3,
+                0,
+                8,
+                14,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "nominal": {
+          "delivered": [
+            0,
+            4,
+            4
+          ],
+          "driving_ticks": 22,
+          "legs": [
+            [
+              [
+                0,
+                2,
+                0,
+                6,
+                4
+              ],
+              [
+                2,
+                0,
+                6,
+                11,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        }
+      },
+      "held": {
+        "AB_BC_closed": {
+          "delivered": [
+            0,
+            4,
+            4
+          ],
+          "driving_ticks": 22,
+          "legs": [
+            [
+              [
+                0,
+                2,
+                0,
+                6,
+                4
+              ],
+              [
+                2,
+                0,
+                6,
+                11,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "AB_closed": {
+          "delivered": [
+            0,
+            4,
+            4
+          ],
+          "driving_ticks": 22,
+          "legs": [
+            [
+              [
+                0,
+                2,
+                0,
+                6,
+                4
+              ],
+              [
+                2,
+                0,
+                6,
+                11,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "BC_closed": {
+          "delivered": [
+            0,
+            4,
+            4
+          ],
+          "driving_ticks": 22,
+          "legs": [
+            [
+              [
+                0,
+                2,
+                0,
+                6,
+                4
+              ],
+              [
+                2,
+                0,
+                6,
+                11,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "BD_closed": {
+          "delivered": [
+            0,
+            4,
+            4
+          ],
+          "driving_ticks": 17,
+          "legs": [
+            [
+              [
+                0,
+                2,
+                0,
+                6,
+                4
+              ],
+              [
+                2,
+                0,
+                6,
+                null,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 8,
+          "truck_status": [
+            "interrupted",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "CA_delay": {
+          "delivered": [
+            0,
+            4,
+            4
+          ],
+          "driving_ticks": 22,
+          "legs": [
+            [
+              [
+                0,
+                2,
+                0,
+                6,
+                4
+              ],
+              [
+                2,
+                0,
+                6,
+                11,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        },
+        "DB_delay": {
+          "delivered": [
+            0,
+            4,
+            4
+          ],
+          "driving_ticks": 27,
+          "legs": [
+            [
+              [
+                0,
+                2,
+                0,
+                11,
+                4
+              ],
+              [
+                2,
+                0,
+                11,
+                16,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                3,
+                0,
+                7,
+                4
+              ],
+              [
+                3,
+                0,
+                7,
+                13,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 4
+        }
+      },
+      "pair": [
+        [
+          2,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          4,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": [
+        0,
+        8,
+        24,
+        12,
+        -22
+      ]
+    },
+    "flex/nominal": {
+      "design": {
+        "AB_delay": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 26,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                10,
+                3
+              ],
+              [
+                2,
+                0,
+                10,
+                15,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "depot_AC_delay": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 25,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                5,
+                1
+              ],
+              [
+                1,
+                2,
+                5,
+                8,
+                3
+              ],
+              [
+                2,
+                0,
+                8,
+                13,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                5,
+                1
+              ],
+              [
+                1,
+                3,
+                5,
+                10,
+                3
+              ],
+              [
+                3,
+                0,
+                10,
+                16,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "nominal": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 23,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                7,
+                3
+              ],
+              [
+                2,
+                0,
+                7,
+                12,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 3
+        }
+      },
+      "held": {
+        "AB_BC_closed": {
+          "delivered": [
+            2,
+            0,
+            3
+          ],
+          "driving_ticks": 16,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                null,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 5,
+          "truck_status": [
+            "interrupted",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "AB_closed": {
+          "delivered": [
+            2,
+            0,
+            3
+          ],
+          "driving_ticks": 16,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                null,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 5,
+          "truck_status": [
+            "interrupted",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "BC_closed": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 23,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                7,
+                3
+              ],
+              [
+                2,
+                0,
+                7,
+                12,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "BD_closed": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 18,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                7,
+                3
+              ],
+              [
+                2,
+                0,
+                7,
+                null,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "interrupted",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "CA_delay": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 23,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                7,
+                3
+              ],
+              [
+                2,
+                0,
+                7,
+                12,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "DB_delay": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 23,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                7,
+                3
+              ],
+              [
+                2,
+                0,
+                7,
+                12,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 3
+        }
+      },
+      "pair": [
+        [
+          1,
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          0
+        ]
+      ],
+      "rank": [
+        8,
+        3,
+        3,
+        -23
+      ]
+    },
+    "flex/robust": {
+      "design": {
+        "AB_delay": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 26,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                10,
+                3
+              ],
+              [
+                2,
+                0,
+                10,
+                15,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "depot_AC_delay": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 25,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                5,
+                1
+              ],
+              [
+                1,
+                2,
+                5,
+                8,
+                3
+              ],
+              [
+                2,
+                0,
+                8,
+                13,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                5,
+                1
+              ],
+              [
+                1,
+                3,
+                5,
+                10,
+                3
+              ],
+              [
+                3,
+                0,
+                10,
+                16,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "nominal": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 23,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                7,
+                3
+              ],
+              [
+                2,
+                0,
+                7,
+                12,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 3
+        }
+      },
+      "held": {
+        "AB_BC_closed": {
+          "delivered": [
+            2,
+            0,
+            3
+          ],
+          "driving_ticks": 16,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                null,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 5,
+          "truck_status": [
+            "interrupted",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "AB_closed": {
+          "delivered": [
+            2,
+            0,
+            3
+          ],
+          "driving_ticks": 16,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                null,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 0,
+          "total": 5,
+          "truck_status": [
+            "interrupted",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "BC_closed": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 23,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                7,
+                3
+              ],
+              [
+                2,
+                0,
+                7,
+                12,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "BD_closed": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 18,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                7,
+                3
+              ],
+              [
+                2,
+                0,
+                7,
+                null,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "interrupted",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "CA_delay": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 23,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                7,
+                3
+              ],
+              [
+                2,
+                0,
+                7,
+                12,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 3
+        },
+        "DB_delay": {
+          "delivered": [
+            2,
+            3,
+            3
+          ],
+          "driving_ticks": 23,
+          "legs": [
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                2,
+                4,
+                7,
+                3
+              ],
+              [
+                2,
+                0,
+                7,
+                12,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                4,
+                1
+              ],
+              [
+                1,
+                3,
+                4,
+                9,
+                3
+              ],
+              [
+                3,
+                0,
+                9,
+                15,
+                0
+              ]
+            ]
+          ],
+          "min4": 3,
+          "total": 8,
+          "truck_status": [
+            "returned",
+            "returned"
+          ],
+          "vulnerable": 3
+        }
+      },
+      "pair": [
+        [
+          1,
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          0
+        ]
+      ],
+      "rank": [
+        3,
+        8,
+        24,
+        9,
+        -23
+      ]
+    }
+  },
+  "counts": {
+    "direct": {
+      "paired_plans": 95,
+      "routes": 16
+    },
+    "flex": {
+      "paired_plans": 617,
+      "routes": 43
+    }
+  }
+}

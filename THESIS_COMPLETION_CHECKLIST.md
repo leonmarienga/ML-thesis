@@ -1377,3 +1377,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 12 December: later synthetic probe with a shape-bound envelope (RQ2)
 
 - **Locked factorial extension, independently replayed:** [later probe and shape bound](research/synthetic/late_probe_shape_envelope/REPORT.md). Equal measurement counts; 25,344 settings. Later shape-constrained inference retains all 63,360 represented-but-unfitted hinge slots and raises correct decisive count at 38 from 18,432 to 47,232. The finite roster often abstains, and the earlier shape envelope fails when the true slope violates its bound. These are fictional design results, not operational thresholds, model promotion or a review release change.
+
+## 12 December: direct-return versus multi-stop vehicle routing (RQ4)
+
+- **Locked exact experiment and independent replay:** [two-truck sequence and deadline study](research/logistics/route_sequence_deadlines/REPORT.md). The nominal flexible route uses identical fleet/stock, raises modeled minimum service by 25 points and saves five drive ticks, but C receives one fewer crate. An unseen AB closure removes all B service on the flexible route; the direct design-robust plan instead never serves A. Independent search reproduced 95 direct and 617 flexible paired plans and all 36 route-outcome ledgers. Fictional stress results, no field effectiveness, no release change.
