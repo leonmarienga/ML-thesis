@@ -1397,3 +1397,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 12 December: Maui fire-weather warning clocks and station eligibility (RQ2)
 
 - **Original archived warning editions parsed; no local measurement admitted:** [Maui weather-clock audit](research/physical/maui_fire_weather_clocks/REPORT.md). Historic HIZ218 and 12 issue editions recover the watch-to-warning upgrade, two distinct extensions and early cancellation; 20 cutoffs reproduced independently. September instruments cannot supply August wind observations. PHNL is a criteria reference, not a Lahaina sensor. Original delivery/receipt unknown, no field validation, model promotion or review release change.
+
+## 12 December: flood-routing and shipment-evidence manuscript update (RQ4)
+
+- **Integrated source drafted and structurally verified; no new submission export:** [T34 revision](research/manuscript_hydrology/flood_route_comparator_revision/REPORT.md) adds two publisher-verified flood routing and facility-siting references, differentiates them from finite-stock decision comparisons, and discusses the independently replayed two-truck stress result. The six-chapter source and local HTML were checked: 657 predecessor blocks unchanged, eight added paragraphs, 11 figures embedded. The sealed 84-page review package remains unchanged.
