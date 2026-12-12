@@ -1,0 +1,32 @@
+{
+  "archive_sha256": "6cec84af3ccc33e4444db0881ffb0e1de7d6a465686134b880d9b1d84dae814f",
+  "pdf": "record-range/Thesis_Record_Range.pdf",
+  "pdf_sha256": "a6feafef06c0a6cbeb87b914df21f06437ef78ff0a4200a01e70ca62ef8bed00",
+  "pdf_page_count": 84,
+  "checks": [
+    {"label":"RQ1 historical", "page":24, "contains":"Track A reproduced 91.01% classification accuracy"},
+    {"label":"RQ1 forward", "page":26, "contains":"Target-blind routing replacement trial"},
+    {"label":"RQ2 authentic methods and coverage", "page":28, "contains":"Table T6. Authentic timing and measurement checks"},
+    {"label":"RQ2 transfer", "page":28, "contains":"Table T7. Selected synthetic transfer and catastrophic-label research gates"},
+    {"label":"RQ3 intervals", "page":29, "contains":"Table T8. Inclusive coverage and median interval width"},
+    {"label":"RQ3 newer sensitivity", "page":46, "contains":"T32. Paired funding bounds"},
+    {"label":"RQ4 simulation", "page":30, "contains":"Table T9. Simulated preference choices"},
+    {"label":"RQ4 frontier", "page":31, "contains":"Figure F9. Policy settings"},
+    {"label":"RQ5 comparator", "page":31, "contains":"Matched scripted policy experiment"},
+    {"label":"RQ5 software checks", "page":47, "contains":"T33. Record identity, verified receipt, transactional state and instrument range."},
+    {"label":"RQ5 research design", "page":62, "contains":"Appendix C Prospective tabletop evaluation"},
+    {"label":"All claims and limits", "page":56, "contains":"The current package is appropriate for supervisor review"},
+    {"label":"Replay scope", "page":61, "contains":"Table T11. Scope of the portable reviewer verification handoff"}
+  ],
+  "file_exhibits": [
+    "START_HERE.html",
+    "record-range/reading-copy.html",
+    "record-range/notebook/REPORT.md",
+    "record-range/notebook/Record_Range_Verification.ipynb",
+    "notebook/Thesis_Archive_Reproduction.executed.ipynb",
+    "prototype-rq5.html",
+    "viewer-joint-reserve.html",
+    "viewer-service-thresholds.html",
+    "reviewer-exhibit/README.txt"
+  ]
+}

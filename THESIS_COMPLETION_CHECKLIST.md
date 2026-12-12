@@ -1369,3 +1369,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 12 December: Lyons flood gauge epochs and reconstruction (RQ2)
 
 - **Operator history and independent agency reconstruction source checked:** [Lyons station-epoch audit](research/manuscript_hydrology/lyons_gauge_epoch/REPORT.md). Station 06724000 retained its key across a destroyed installation and new site, datum and rating. The nominal rating header predates installation by 13 days. Four retrospective numbers are one event, not observed crests; original receipt times are unverified and no decision-time peak admitted. Keep the case as a documented example of severity-dependent missingness and record-version uncertainty.
+
+## 12 December: exact-version supervisor review map
+
+- **Written and tested against the sealed 84-page ZIP:** [current reviewer map](research/manuscript_hydrology/record_range_review_map/REVIEW_MAP.md) routes RQ1–RQ5 to precise pages and scoped replays, cites corrected Batch 5/11 diagnostics, and separates later work from the reviewed edition. Its offline locator check verified 13 page markers and nine archive exhibits in two clean runs. No modification to the release, model, or formal academic status.
