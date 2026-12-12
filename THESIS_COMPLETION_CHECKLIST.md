@@ -1393,3 +1393,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 12 December: Maui Forest Service action and version reconciliation (RQ1/RQ3)
 
 - **Authentic administrative actions, independently reconciled; no declaration label:** [Maui action/version audit](research/funding_rl/maui_usfs_action_versions/REPORT.md). Fifteen pinned USDA-hosted FEMA form copies span six stable assignments and nine amendments (four zero-dollar). Latest published cumulatives and incremental actions reconcile to $353,266 for the recovered subset; summing cumulative versions overstates it by $389,210. An explicit replacement lacks the predecessor ledger. Three print dates lag their Section VII obligation dates; receipt and financial closeout remain unverified. This adds a provenance fixture, not an independent episode, model result or review release change.
+
+## 12 December: Maui fire-weather warning clocks and station eligibility (RQ2)
+
+- **Original archived warning editions parsed; no local measurement admitted:** [Maui weather-clock audit](research/physical/maui_fire_weather_clocks/REPORT.md). Historic HIZ218 and 12 issue editions recover the watch-to-warning upgrade, two distinct extensions and early cancellation; 20 cutoffs reproduced independently. September instruments cannot supply August wind observations. PHNL is a criteria reference, not a Lahaina sensor. Original delivery/receipt unknown, no field validation, model promotion or review release change.

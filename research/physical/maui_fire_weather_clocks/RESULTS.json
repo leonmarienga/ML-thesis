@@ -1,0 +1,295 @@
+{
+  "fire_zone": "HIZ218",
+  "bulletins": [
+    {
+      "issued_utc": "2023-08-06T13:33Z",
+      "issued_hst": "2023-08-06T03:33-10:00",
+      "source_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202308061333-PHFO-WWHW80-RFWHFO",
+      "commands": [
+        {
+          "action": "NEW",
+          "kind": "watch",
+          "event": "0001",
+          "raw_start": "230807T1600Z",
+          "valid_start": "2023-08-07T16:00Z",
+          "valid_end": "2023-08-09T16:00Z"
+        }
+      ]
+    },
+    {
+      "issued_utc": "2023-08-06T14:01Z",
+      "issued_hst": "2023-08-06T04:01-10:00",
+      "source_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202308061401-PHFO-WWHW80-RFWHFO-AAA",
+      "commands": [
+        {
+          "action": "CON",
+          "kind": "watch",
+          "event": "0001",
+          "raw_start": "230807T1600Z",
+          "valid_start": "2023-08-07T16:00Z",
+          "valid_end": "2023-08-09T16:00Z"
+        }
+      ]
+    },
+    {
+      "issued_utc": "2023-08-07T01:33Z",
+      "issued_hst": "2023-08-06T15:33-10:00",
+      "source_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202308070133-PHFO-WWHW80-RFWHFO",
+      "commands": [
+        {
+          "action": "CON",
+          "kind": "watch",
+          "event": "0001",
+          "raw_start": "230807T1600Z",
+          "valid_start": "2023-08-07T16:00Z",
+          "valid_end": "2023-08-09T16:00Z"
+        }
+      ]
+    },
+    {
+      "issued_utc": "2023-08-07T13:15Z",
+      "issued_hst": "2023-08-07T03:15-10:00",
+      "source_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202308071315-PHFO-WWHW80-RFWHFO",
+      "commands": [
+        {
+          "action": "UPG",
+          "kind": "watch",
+          "event": "0001",
+          "raw_start": "230807T1600Z",
+          "valid_start": "2023-08-07T16:00Z",
+          "valid_end": "2023-08-09T16:00Z"
+        },
+        {
+          "action": "NEW",
+          "kind": "warning",
+          "event": "0001",
+          "raw_start": "230807T1600Z",
+          "valid_start": "2023-08-07T16:00Z",
+          "valid_end": "2023-08-09T16:00Z"
+        }
+      ]
+    },
+    {
+      "issued_utc": "2023-08-07T14:42Z",
+      "issued_hst": "2023-08-07T04:42-10:00",
+      "source_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202308071442-PHFO-WWHW80-RFWHFO",
+      "commands": [
+        {
+          "action": "CON",
+          "kind": "warning",
+          "event": "0001",
+          "raw_start": "230807T1600Z",
+          "valid_start": "2023-08-07T16:00Z",
+          "valid_end": "2023-08-09T16:00Z"
+        }
+      ]
+    },
+    {
+      "issued_utc": "2023-08-08T01:55Z",
+      "issued_hst": "2023-08-07T15:55-10:00",
+      "source_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202308080155-PHFO-WWHW80-RFWHFO",
+      "commands": [
+        {
+          "action": "CON",
+          "kind": "warning",
+          "event": "0001",
+          "raw_start": "000000T0000Z",
+          "valid_start": "2023-08-07T16:00Z",
+          "valid_end": "2023-08-09T16:00Z"
+        }
+      ]
+    },
+    {
+      "issued_utc": "2023-08-08T13:17Z",
+      "issued_hst": "2023-08-08T03:17-10:00",
+      "source_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202308081317-PHFO-WWHW80-RFWHFO",
+      "commands": [
+        {
+          "action": "CON",
+          "kind": "warning",
+          "event": "0001",
+          "raw_start": "000000T0000Z",
+          "valid_start": "2023-08-07T16:00Z",
+          "valid_end": "2023-08-09T16:00Z"
+        }
+      ]
+    },
+    {
+      "issued_utc": "2023-08-09T01:39Z",
+      "issued_hst": "2023-08-08T15:39-10:00",
+      "source_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202308090139-PHFO-WWHW80-RFWHFO",
+      "commands": [
+        {
+          "action": "EXT",
+          "kind": "warning",
+          "event": "0001",
+          "raw_start": "000000T0000Z",
+          "valid_start": "2023-08-07T16:00Z",
+          "valid_end": "2023-08-10T04:00Z"
+        }
+      ]
+    },
+    {
+      "issued_utc": "2023-08-09T13:15Z",
+      "issued_hst": "2023-08-09T03:15-10:00",
+      "source_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202308091315-PHFO-WWHW80-RFWHFO",
+      "commands": [
+        {
+          "action": "CON",
+          "kind": "warning",
+          "event": "0001",
+          "raw_start": "000000T0000Z",
+          "valid_start": "2023-08-07T16:00Z",
+          "valid_end": "2023-08-10T04:00Z"
+        }
+      ]
+    },
+    {
+      "issued_utc": "2023-08-09T13:18Z",
+      "issued_hst": "2023-08-09T03:18-10:00",
+      "source_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202308091318-PHFO-WWHW80-RFWHFO-CCA",
+      "commands": [
+        {
+          "action": "CON",
+          "kind": "warning",
+          "event": "0001",
+          "raw_start": "000000T0000Z",
+          "valid_start": "2023-08-07T16:00Z",
+          "valid_end": "2023-08-10T04:00Z"
+        }
+      ]
+    },
+    {
+      "issued_utc": "2023-08-10T01:04Z",
+      "issued_hst": "2023-08-09T15:04-10:00",
+      "source_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202308100104-PHFO-WWHW80-RFWHFO",
+      "commands": [
+        {
+          "action": "EXT",
+          "kind": "warning",
+          "event": "0001",
+          "raw_start": "000000T0000Z",
+          "valid_start": "2023-08-07T16:00Z",
+          "valid_end": "2023-08-10T16:00Z"
+        }
+      ]
+    },
+    {
+      "issued_utc": "2023-08-10T06:49Z",
+      "issued_hst": "2023-08-09T20:49-10:00",
+      "source_url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202308100649-PHFO-WWHW80-RFWHFO-AAA",
+      "commands": [
+        {
+          "action": "CAN",
+          "kind": "warning",
+          "event": "0001",
+          "raw_start": "000000T0000Z",
+          "valid_start": "2023-08-07T16:00Z",
+          "valid_end": "2023-08-10T16:00Z"
+        }
+      ]
+    }
+  ],
+  "replay": [
+    [
+      "2023-08-06T13:32Z",
+      null,
+      "no_prior_bulletin_in_subset"
+    ],
+    [
+      "2023-08-06T13:33Z",
+      "2023-08-06T13:33Z",
+      "watch_announced"
+    ],
+    [
+      "2023-08-07T13:14Z",
+      "2023-08-07T01:33Z",
+      "watch_announced"
+    ],
+    [
+      "2023-08-07T13:15Z",
+      "2023-08-07T13:15Z",
+      "warning_announced"
+    ],
+    [
+      "2023-08-07T15:59Z",
+      "2023-08-07T14:42Z",
+      "warning_announced"
+    ],
+    [
+      "2023-08-07T16:00Z",
+      "2023-08-07T14:42Z",
+      "warning_in_selected_window"
+    ],
+    [
+      "2023-08-08T13:16Z",
+      "2023-08-08T01:55Z",
+      "warning_in_selected_window"
+    ],
+    [
+      "2023-08-08T13:17Z",
+      "2023-08-08T13:17Z",
+      "warning_in_selected_window"
+    ],
+    [
+      "2023-08-09T00:55Z",
+      "2023-08-08T13:17Z",
+      "warning_in_selected_window"
+    ],
+    [
+      "2023-08-09T01:38Z",
+      "2023-08-08T13:17Z",
+      "warning_in_selected_window"
+    ],
+    [
+      "2023-08-09T01:39Z",
+      "2023-08-09T01:39Z",
+      "warning_in_selected_window"
+    ],
+    [
+      "2023-08-09T13:17Z",
+      "2023-08-09T13:15Z",
+      "warning_in_selected_window"
+    ],
+    [
+      "2023-08-09T13:18Z",
+      "2023-08-09T13:18Z",
+      "warning_in_selected_window"
+    ],
+    [
+      "2023-08-09T16:00Z",
+      "2023-08-09T13:18Z",
+      "warning_in_selected_window"
+    ],
+    [
+      "2023-08-10T01:03Z",
+      "2023-08-09T13:18Z",
+      "warning_in_selected_window"
+    ],
+    [
+      "2023-08-10T01:04Z",
+      "2023-08-10T01:04Z",
+      "warning_in_selected_window"
+    ],
+    [
+      "2023-08-10T04:00Z",
+      "2023-08-10T01:04Z",
+      "warning_in_selected_window"
+    ],
+    [
+      "2023-08-10T06:48Z",
+      "2023-08-10T01:04Z",
+      "warning_in_selected_window"
+    ],
+    [
+      "2023-08-10T06:49Z",
+      "2023-08-10T06:49Z",
+      "warning_cancelled"
+    ],
+    [
+      "2023-08-10T07:00Z",
+      "2023-08-10T06:49Z",
+      "warning_cancelled"
+    ]
+  ]
+}
