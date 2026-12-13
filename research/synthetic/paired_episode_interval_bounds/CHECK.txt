@@ -1,0 +1,2 @@
+8 episodes / 12 declarations and 4,096 added two-row episodes checked by exact boundary/midpoint/tail enumeration.
+Paired roster support and separate-marginal extrema reproduced; five malformed cases rejected; method-swap and nesting checked.

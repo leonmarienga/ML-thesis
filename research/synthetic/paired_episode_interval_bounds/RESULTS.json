@@ -1,0 +1,196 @@
+{
+  "attainable_paired_numerators": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "episode_count": 8,
+  "episodes": [
+    {
+      "differences": [
+        1
+      ],
+      "id": "A",
+      "separate_marginals": [
+        1,
+        1
+      ],
+      "states": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "differences": [
+        0
+      ],
+      "id": "B",
+      "separate_marginals": [
+        -1,
+        1
+      ],
+      "states": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "differences": [
+        -1,
+        0
+      ],
+      "id": "C",
+      "separate_marginals": [
+        -1,
+        0
+      ],
+      "states": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "differences": [
+        0,
+        1
+      ],
+      "id": "D",
+      "separate_marginals": [
+        -1,
+        1
+      ],
+      "states": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "differences": [
+        -1,
+        0,
+        1
+      ],
+      "id": "E",
+      "separate_marginals": [
+        -1,
+        1
+      ],
+      "states": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "differences": [
+        0
+      ],
+      "id": "F",
+      "separate_marginals": [
+        0,
+        0
+      ],
+      "states": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "differences": [
+        -1,
+        0,
+        1
+      ],
+      "id": "G",
+      "separate_marginals": [
+        -1,
+        1
+      ],
+      "states": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "differences": [
+        0
+      ],
+      "id": "H",
+      "separate_marginals": [
+        -1,
+        1
+      ],
+      "states": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "paired_numerator_endpoints": [
+    -2,
+    4
+  ],
+  "separate_marginal_numerator_endpoints": [
+    -5,
+    6
+  ]
+}
