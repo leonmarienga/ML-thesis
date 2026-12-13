@@ -1,0 +1,2 @@
+18 exact design/report pairs, 162 independent model outputs, mass closure and all stratum metrics checked.
+Exact two-binary replay passed; altered final storage (+0.1 m³) was refused.
