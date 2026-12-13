@@ -1,0 +1,163 @@
+{
+  "archived_station_runs": [
+    {
+      "base_comparison": {
+        "0": {
+          "match_under_1e-9_degrees": 71,
+          "maximum_euclidean_coordinate_error_degrees": 1.464821375527116e-14
+        },
+        "1": {
+          "match_under_1e-9_degrees": 0,
+          "maximum_euclidean_coordinate_error_degrees": 0.0124412459252917
+        }
+      },
+      "code_dir_release_hint": "nosofs.v3.2.0.3",
+      "fractional_index_n": 4,
+      "grid_file_attribute": "nos.tbofs.romsgrid.nc",
+      "index0_ij": [
+        130,
+        256
+      ],
+      "index11": {
+        "datum_fields_m": {
+          "mhhwtomsl": 0.3227,
+          "mllwtomsl": -0.3678,
+          "navd88tomsl": 0.0921
+        },
+        "ij_zero_based": [
+          51,
+          149
+        ],
+        "lon_lat": [
+          -82.62290428517521,
+          27.760193762696062
+        ],
+        "wet_mask": 1.0
+      },
+      "name": "nos.tbofs.stations.forecast.20201111.t12z.nc",
+      "station_file_attribute": "nos.tbofs.stations.in"
+    },
+    {
+      "base_comparison": {
+        "0": {
+          "match_under_1e-9_degrees": 71,
+          "maximum_euclidean_coordinate_error_degrees": 1.464821375527116e-14
+        },
+        "1": {
+          "match_under_1e-9_degrees": 0,
+          "maximum_euclidean_coordinate_error_degrees": 0.0124412459252917
+        }
+      },
+      "code_dir_release_hint": "nosofs.v3.2.0.3",
+      "fractional_index_n": 4,
+      "grid_file_attribute": "nos.tbofs.romsgrid.nc",
+      "index0_ij": [
+        130,
+        256
+      ],
+      "index11": {
+        "datum_fields_m": {
+          "mhhwtomsl": 0.3227,
+          "mllwtomsl": -0.3678,
+          "navd88tomsl": 0.0921
+        },
+        "ij_zero_based": [
+          51,
+          149
+        ],
+        "lon_lat": [
+          -82.62290428517521,
+          27.760193762696062
+        ],
+        "wet_mask": 1.0
+      },
+      "name": "nos.tbofs.stations.forecast.20201111.t00z.nc",
+      "station_file_attribute": "nos.tbofs.stations.in"
+    },
+    {
+      "base_comparison": {
+        "0": {
+          "match_under_1e-9_degrees": 71,
+          "maximum_euclidean_coordinate_error_degrees": 1.464821375527116e-14
+        },
+        "1": {
+          "match_under_1e-9_degrees": 0,
+          "maximum_euclidean_coordinate_error_degrees": 0.0124412459252917
+        }
+      },
+      "code_dir_release_hint": "nosofs.v3.5.3",
+      "fractional_index_n": 4,
+      "grid_file_attribute": "nos.tbofs.romsgrid.nc",
+      "index0_ij": [
+        120,
+        262
+      ],
+      "index11": {
+        "datum_fields_m": {
+          "mhhwtomsl": 0.3227,
+          "mllwtomsl": -0.3678,
+          "navd88tomsl": 0.0921
+        },
+        "ij_zero_based": [
+          51,
+          149
+        ],
+        "lon_lat": [
+          -82.62290428517521,
+          27.760193762696062
+        ],
+        "wet_mask": 1.0
+      },
+      "name": "nos.tbofs.stations.forecast.20230829.t12z.nc",
+      "station_file_attribute": "nos.tbofs.stations.in"
+    },
+    {
+      "base_comparison": {
+        "0": {
+          "match_under_1e-9_degrees": 71,
+          "maximum_euclidean_coordinate_error_degrees": 1.464821375527116e-14
+        },
+        "1": {
+          "match_under_1e-9_degrees": 0,
+          "maximum_euclidean_coordinate_error_degrees": 0.0124412459252917
+        }
+      },
+      "code_dir_release_hint": "nosofs.v3.5.3",
+      "fractional_index_n": 4,
+      "grid_file_attribute": "nos.tbofs.romsgrid.nc",
+      "index0_ij": [
+        120,
+        262
+      ],
+      "index11": {
+        "datum_fields_m": {
+          "mhhwtomsl": 0.3227,
+          "mllwtomsl": -0.3678,
+          "navd88tomsl": 0.0921
+        },
+        "ij_zero_based": [
+          51,
+          149
+        ],
+        "lon_lat": [
+          -82.62290428517521,
+          27.760193762696062
+        ],
+        "wet_mask": 1.0
+      },
+      "name": "nos.tbofs.stations.forecast.20230829.t00z.nc",
+      "station_file_attribute": "nos.tbofs.stations.in"
+    }
+  ],
+  "datum_attributes": {
+    "mhhwtomsl": "mean higher high water minus mean sea level",
+    "mllwtomsl": "mean lower low water minus mean sea level",
+    "navd88tomsl": "North American Vertical Datum of 1988 minus mean sea level"
+  },
+  "datum_creation_attribute": "23-Aug-2010 00:00:00",
+  "grid_shape_eta_xi": [
+    290,
+    176
+  ],
+  "grid_vs_datum_max_axis_delta_degrees": 5.684341886080802e-14
+}

@@ -1,0 +1,4 @@
+284/284 zero-based matches; 0/284 one-based matches; four fractional positions per file.
+Index 11 offset: -0.3678 m (grid field). For a hypothetical MSL-zero reading, subtracting versus adding the field differs by 0.7356 m.
+Gauge MSL above MLLW: 0.366 m. Absolute difference from grid offset magnitude: 0.0018 m.
+No signed historical datum transformation or release clock was assumed.

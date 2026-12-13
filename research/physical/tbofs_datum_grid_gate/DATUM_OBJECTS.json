@@ -1,0 +1,53 @@
+{
+  "downloads": [
+    {
+      "last_modified": "Fri, 16 Feb 2024 16:12:22 GMT",
+      "local_name": "tbofs.romsgrid.nc",
+      "sha256": "196d4ee14f4725bdcbdc0d99414dd14f688b06a9064e8b8b5860bdb9c5a8f60f",
+      "size": 13049532,
+      "url": "https://noaa-nos-ofs-pds.s3.amazonaws.com/OFS_Grid_Datum/tbofs.romsgrid.nc"
+    },
+    {
+      "last_modified": "Mon, 13 Nov 2023 14:12:51 GMT",
+      "local_name": "tbofs_vdatums.nc",
+      "sha256": "6a13819c437db7da30b6d6ab23da82b44f0f1a2970c228170b9dbf6fa946430c",
+      "size": 2864676,
+      "url": "https://noaa-nos-ofs-pds.s3.amazonaws.com/OFS_Grid_Datum/tbofs_vdatums.nc"
+    }
+  ],
+  "index": [
+    {
+      "keys": [],
+      "prefix": "tbofs/netcdf/202409/tbofs.t00z.20240926.stations"
+    },
+    {
+      "keys": [],
+      "prefix": "tbofs/netcdf/202409/tbofs.t06z.20240926.stations"
+    },
+    {
+      "keys": [],
+      "prefix": "tbofs/netcdf/202409/tbofs.t12z.20240926.stations"
+    },
+    {
+      "keys": [],
+      "prefix": "tbofs/netcdf/202409/tbofs.t18z.20240926.stations"
+    },
+    {
+      "keys": [],
+      "prefix": "tbofs/netcdf/2024/09/26/"
+    },
+    {
+      "keys": [
+        {
+          "key": "OFS_Grid_Datum/tbofs.romsgrid.nc",
+          "modified": "2024-02-16T16:12:22.000Z"
+        },
+        {
+          "key": "OFS_Grid_Datum/tbofs_vdatums.nc",
+          "modified": "2023-11-13T14:12:51.000Z"
+        }
+      ],
+      "prefix": "OFS_Grid_Datum/tbofs"
+    }
+  ]
+}
