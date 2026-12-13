@@ -1,0 +1,38 @@
+[
+  {
+    "before": "## Abstract",
+    "blocks": [
+      "*13 December 2026 source supplement: Controlled synthetic runoff. Sections 3.32, 4.32, 5.1 and 6.5 add evidence on storm timing, peak transfer and recession. The sealed supervisor-review files are unchanged.*"
+    ]
+  },
+  {
+    "before": "## Chapter 4 Results",
+    "blocks": [
+      "### 3.32 Controlled runoff transfer and recession",
+      "Three linked studies asked whether a compact physical surrogate could reproduce subcatchment runoff under unseen forcing and geometry. The [storm-shape fixture](https://github.com/leonmarienga/ML-thesis/blob/858cf6dedd3d5d45faf98b93b2b8fc8d2b8e0af5/research/synthetic/swmm_storm_shape/REPORT.md) used a pinned EPA SWMM 5.2.4 build and a fictional, fully impervious one-hectare catchment. Six one-hour storms delivered the same 24 mm with different within-hour profiles. Compare rainfall-depth and maximum-intensity proxies with simulated overland runoff peaks, and check the simulation summaries on two wet and routing step settings. The rainfall profiles were prescribed in full rather than forecast.",
+      "In the [memory transfer study](https://github.com/leonmarienga/ML-thesis/blob/20b3a56191269e6ea1c1a9020035ef8f6b5f9126/research/synthetic/swmm_memory_transfer/REPORT.md), fit the peak-intensity gain and choose the shared and geometry-scaled linear response timescales on 48 synthetic training cases only. Compare against the fixed mean- and maximum-intensity proxies. Evaluate 54 held cases at unseen depths; 18 also change storm shape, 24 also change geometry, and 12 change both. No complete rainfall forcing series appears in both partitions. Score the runoff peak in liters per second and inspect surface volume remaining at the four-hour cutoff separately from total water-balance closure.",
+      "The [nonlinear reduction](https://github.com/leonmarienga/ML-thesis/blob/12c188d1b62886560c1737517622732699825175/research/synthetic/swmm_nonlinear_recession/REPORT.md) freezes both linear controls and defines a single surface-depth state $h$ with $dh/dt=r-c h^{5/3}$, where $r$ is rainfall rate and $c=(W/A)\\sqrt{s}/n$ for width $W$, area $A$, fractional slope $s$ and Manning roughness $n$ in SI units. Integrate wet steps using fourth-order Runge–Kutta and solve dry recession analytically. Compare peak runoff and remaining surface water against SWMM on 18 new combinations of three forcing shapes, two geometries and three depths. The nonlinear coefficient comes from the prescribed geometry; no parameter is fitted."
+    ]
+  },
+  {
+    "before": "## Chapter 5 Discussion and limitations",
+    "blocks": [
+      "### 4.32 Synthetic runoff peak and remaining storage",
+      "At fixed 24 mm depth, the average-rate proxy gave 66.67 L/s for all six storms; simulated peaks spanned 66.66–258.03 L/s. The reversed ramps had the same maximum intensity but produced 121.50 and 98.46 L/s. Moving from a contiguous pulse to a split pulse at the same depth and maximum intensity reduced the peak from 258.03 to 231.05 L/s. Both SWMM step settings agreed to the printed peak precision on these fixtures.",
+      "On the 12 jointly held combinations, the geometry-scaled linear model reduced peak MAE to 13.51 L/s, from 52.81 L/s for both the shared-memory model and the training-calibrated peak-intensity control. On the slow geometry alone, it lost to the mean-intensity proxy (26.67 versus 10.95 L/s). Despite satisfying the water-balance identity, it retained less than 0.001 m³ in each of those six slow cases, while SWMM retained 16.24–19.32 m³ at four hours.",
+      "On the separate 18-case test, peak MAE was 69.761 L/s for shared linear memory, 15.054 L/s for geometry-scaled linear memory and 0.109 L/s for the nonlinear reduction. Corresponding surface-storage MAE was 5.1733, 5.1733 and 0.0185 m³. The largest nonlinear errors were 0.207 L/s and 0.0416 m³. Two SWMM builds reproduced the ledger exactly. A separate implementation checked input and report pairs and recomputed the reduced trajectory with a midpoint integrator; this establishes arithmetic and integration consistency, not independent physics."
+    ]
+  },
+  {
+    "before": "### 5.2 What the archived forecast comparison reproduces",
+    "blocks": [
+      "The synthetic runoff studies establish two checks for reduced physical models. Peak error can improve while recession remains wrong, even when both models conserve the same total water. Close agreement with a simulator derived from the same overland-flow law is an internal consistency result. The test forcings were known, the surfaces were deliberately loss-free, and the validation quantities were simulated overland runoff and surface storage. Neither pipe discharge nor Bellinge inlet level was a target. Treat the reduction as a controlled implementation check before testing infiltration, depression storage, connected catchments and independently observed responses; do not use it as evidence about flood impacts, obligations or resource need."
+    ]
+  },
+  {
+    "before": "## References",
+    "blocks": [
+      "For transfer from synthetic runoff, preserve the forcing history and evaluate peak and recession separately. Proceed to a field test only with independently measured runoff or storage on matched catchments and with the version of every input documented at the chosen decision cutoff. The shared-law fixture supports numerical verification and provides no field model promotion."
+    ]
+  }
+]
