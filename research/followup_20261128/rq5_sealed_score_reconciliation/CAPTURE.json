@@ -1,0 +1,170 @@
+{
+  "chromium": "158.0.8127.0",
+  "playwright": "1.62.0",
+  "rows": [
+    {
+      "arm": "assisted",
+      "case": [
+        "East bank: need 4 kits, route capacity 3, 100% in-horizon arrival in this fictional case",
+        "Shelter hill: need 4 kits, route capacity 4, 75% in-horizon arrival in this fictional case",
+        "Island: need 2 kits, route capacity 0, 100% in-horizon arrival in this fictional case"
+      ],
+      "exclusions": [
+        "hill-untimed-report \u2022 no verified availability time",
+        "island-later-report \u2022 available after cutoff",
+        "island-reopening-plan \u2022 plan, not verified route state"
+      ],
+      "fingerprint": "646b8f4b81a3ae6ebf54500d8cbfc28ed3690b219b1e731c4ccb6e66862d1b73",
+      "headings": [
+        "Fixed evidence and cutoff",
+        "Scripted initial commitment",
+        "Optimizer recommendation",
+        "Scripted override reason",
+        "Selected dispatch (simulated only)"
+      ],
+      "shipments": [
+        "East bank: 2 kits shipped",
+        "Shelter hill: 4 kits shipped",
+        "Island: 0 kits shipped"
+      ],
+      "shown_score": "Feasibility: passes \u2022 Minimum coverage: 0 \u2022 Weighted service units delivered: 5",
+      "stock": "Total stock: 6 kits; handling limit: 6.",
+      "width": 1180
+    },
+    {
+      "arm": "unaided",
+      "case": [
+        "East bank: need 4 kits, route capacity 3, 100% in-horizon arrival in this fictional case",
+        "Shelter hill: need 4 kits, route capacity 4, 75% in-horizon arrival in this fictional case",
+        "Island: need 2 kits, route capacity 0, 100% in-horizon arrival in this fictional case"
+      ],
+      "exclusions": [
+        "hill-untimed-report \u2022 no verified availability time",
+        "island-later-report \u2022 available after cutoff",
+        "island-reopening-plan \u2022 plan, not verified route state"
+      ],
+      "fingerprint": "646b8f4b81a3ae6ebf54500d8cbfc28ed3690b219b1e731c4ccb6e66862d1b73",
+      "headings": [
+        "Fixed evidence and cutoff",
+        "Selected dispatch (simulated only)"
+      ],
+      "shipments": [
+        "East bank: 3 kits shipped",
+        "Shelter hill: 2 kits shipped",
+        "Island: 0 kits shipped"
+      ],
+      "shown_score": "Feasibility: passes \u2022 Minimum coverage: 0 \u2022 Weighted service units delivered: 9/2",
+      "stock": "Total stock: 6 kits; handling limit: 6.",
+      "width": 1180
+    },
+    {
+      "arm": "automated",
+      "case": [
+        "East bank: need 4 kits, route capacity 3, 100% in-horizon arrival in this fictional case",
+        "Shelter hill: need 4 kits, route capacity 4, 75% in-horizon arrival in this fictional case",
+        "Island: need 2 kits, route capacity 0, 100% in-horizon arrival in this fictional case"
+      ],
+      "exclusions": [
+        "hill-untimed-report \u2022 no verified availability time",
+        "island-later-report \u2022 available after cutoff",
+        "island-reopening-plan \u2022 plan, not verified route state"
+      ],
+      "fingerprint": "646b8f4b81a3ae6ebf54500d8cbfc28ed3690b219b1e731c4ccb6e66862d1b73",
+      "headings": [
+        "Fixed evidence and cutoff",
+        "Optimizer recommendation",
+        "Selected dispatch (simulated only)"
+      ],
+      "shipments": [
+        "East bank: 3 kits shipped",
+        "Shelter hill: 3 kits shipped",
+        "Island: 0 kits shipped"
+      ],
+      "shown_score": "Feasibility: passes \u2022 Minimum coverage: 0 \u2022 Weighted service units delivered: 21/4",
+      "stock": "Total stock: 6 kits; handling limit: 6.",
+      "width": 1180
+    },
+    {
+      "arm": "assisted",
+      "case": [
+        "East bank: need 4 kits, route capacity 3, 100% in-horizon arrival in this fictional case",
+        "Shelter hill: need 4 kits, route capacity 4, 75% in-horizon arrival in this fictional case",
+        "Island: need 2 kits, route capacity 0, 100% in-horizon arrival in this fictional case"
+      ],
+      "exclusions": [
+        "hill-untimed-report \u2022 no verified availability time",
+        "island-later-report \u2022 available after cutoff",
+        "island-reopening-plan \u2022 plan, not verified route state"
+      ],
+      "fingerprint": "646b8f4b81a3ae6ebf54500d8cbfc28ed3690b219b1e731c4ccb6e66862d1b73",
+      "headings": [
+        "Fixed evidence and cutoff",
+        "Scripted initial commitment",
+        "Optimizer recommendation",
+        "Scripted override reason",
+        "Selected dispatch (simulated only)"
+      ],
+      "shipments": [
+        "East bank: 2 kits shipped",
+        "Shelter hill: 4 kits shipped",
+        "Island: 0 kits shipped"
+      ],
+      "shown_score": "Feasibility: passes \u2022 Minimum coverage: 0 \u2022 Weighted service units delivered: 5",
+      "stock": "Total stock: 6 kits; handling limit: 6.",
+      "width": 390
+    },
+    {
+      "arm": "unaided",
+      "case": [
+        "East bank: need 4 kits, route capacity 3, 100% in-horizon arrival in this fictional case",
+        "Shelter hill: need 4 kits, route capacity 4, 75% in-horizon arrival in this fictional case",
+        "Island: need 2 kits, route capacity 0, 100% in-horizon arrival in this fictional case"
+      ],
+      "exclusions": [
+        "hill-untimed-report \u2022 no verified availability time",
+        "island-later-report \u2022 available after cutoff",
+        "island-reopening-plan \u2022 plan, not verified route state"
+      ],
+      "fingerprint": "646b8f4b81a3ae6ebf54500d8cbfc28ed3690b219b1e731c4ccb6e66862d1b73",
+      "headings": [
+        "Fixed evidence and cutoff",
+        "Selected dispatch (simulated only)"
+      ],
+      "shipments": [
+        "East bank: 3 kits shipped",
+        "Shelter hill: 2 kits shipped",
+        "Island: 0 kits shipped"
+      ],
+      "shown_score": "Feasibility: passes \u2022 Minimum coverage: 0 \u2022 Weighted service units delivered: 9/2",
+      "stock": "Total stock: 6 kits; handling limit: 6.",
+      "width": 390
+    },
+    {
+      "arm": "automated",
+      "case": [
+        "East bank: need 4 kits, route capacity 3, 100% in-horizon arrival in this fictional case",
+        "Shelter hill: need 4 kits, route capacity 4, 75% in-horizon arrival in this fictional case",
+        "Island: need 2 kits, route capacity 0, 100% in-horizon arrival in this fictional case"
+      ],
+      "exclusions": [
+        "hill-untimed-report \u2022 no verified availability time",
+        "island-later-report \u2022 available after cutoff",
+        "island-reopening-plan \u2022 plan, not verified route state"
+      ],
+      "fingerprint": "646b8f4b81a3ae6ebf54500d8cbfc28ed3690b219b1e731c4ccb6e66862d1b73",
+      "headings": [
+        "Fixed evidence and cutoff",
+        "Optimizer recommendation",
+        "Selected dispatch (simulated only)"
+      ],
+      "shipments": [
+        "East bank: 3 kits shipped",
+        "Shelter hill: 3 kits shipped",
+        "Island: 0 kits shipped"
+      ],
+      "shown_score": "Feasibility: passes \u2022 Minimum coverage: 0 \u2022 Weighted service units delivered: 21/4",
+      "stock": "Total stock: 6 kits; handling limit: 6.",
+      "width": 390
+    }
+  ]
+}
