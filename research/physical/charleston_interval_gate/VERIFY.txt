@@ -1,0 +1,1 @@
+1056 expected timestamps, 96 exact common heights, ten flagged rows and ten eligible phase maxima confirmed.

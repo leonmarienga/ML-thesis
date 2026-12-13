@@ -1,0 +1,4 @@
+matthew_water_level.json	https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20161008&end_date=20161009&station=8665530&product=water_level&datum=MHHW&time_zone=gmt&units=metric&format=json&application=research
+matthew_hourly_height.json	https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20161008&end_date=20161009&station=8665530&product=hourly_height&datum=MHHW&time_zone=gmt&units=metric&format=json&application=research
+idalia_water_level.json	https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20230830&end_date=20230831&station=8665530&product=water_level&datum=MHHW&time_zone=gmt&units=metric&format=json&application=research
+idalia_hourly_height.json	https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20230830&end_date=20230831&station=8665530&product=hourly_height&datum=MHHW&time_zone=gmt&units=metric&format=json&application=research
