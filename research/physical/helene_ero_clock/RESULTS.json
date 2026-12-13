@@ -1,0 +1,173 @@
+{
+  "dbf_sha256": "9b522bfd375acfff40e02d46a6ba356ed9247adfb8c12b11c50d4352522b493e",
+  "dbf_attribute_rows": 139,
+  "edition_window_tuples": 69,
+  "blank_category_and_threshold": [
+    [
+      5,
+      "202409270816",
+      "202410011200",
+      "202410021200"
+    ],
+    [
+      5,
+      "202409271904",
+      "202410011200",
+      "202410021200"
+    ]
+  ],
+  "panel_match_count": 8,
+  "rows": [
+    {
+      "day": 5,
+      "prodiss": "202409220732",
+      "valid_start": "202409261200",
+      "valid_end": "202409271200",
+      "cycle": [
+        8
+      ],
+      "exact": true,
+      "overlap_minutes": 1440,
+      "lead_dam_minutes": 6622,
+      "lead_weather_minutes": 7207
+    },
+    {
+      "day": 5,
+      "prodiss": "202409221855",
+      "valid_start": "202409261200",
+      "valid_end": "202409271200",
+      "cycle": [
+        20
+      ],
+      "exact": true,
+      "overlap_minutes": 1440,
+      "lead_dam_minutes": 5939,
+      "lead_weather_minutes": 6524
+    },
+    {
+      "day": 4,
+      "prodiss": "202409230731",
+      "valid_start": "202409261200",
+      "valid_end": "202409271200",
+      "cycle": [
+        8
+      ],
+      "exact": true,
+      "overlap_minutes": 1440,
+      "lead_dam_minutes": 5183,
+      "lead_weather_minutes": 5768,
+      "nhc_panel_hours": 96
+    },
+    {
+      "day": 4,
+      "prodiss": "202409231948",
+      "valid_start": "202409261200",
+      "valid_end": "202409271200",
+      "cycle": [
+        20
+      ],
+      "exact": true,
+      "overlap_minutes": 1440,
+      "lead_dam_minutes": 4446,
+      "lead_weather_minutes": 5031,
+      "nhc_panel_hours": 84
+    },
+    {
+      "day": 3,
+      "prodiss": "202409240812",
+      "valid_start": "202409261200",
+      "valid_end": "202409271200",
+      "cycle": [
+        8
+      ],
+      "exact": true,
+      "overlap_minutes": 1440,
+      "lead_dam_minutes": 3702,
+      "lead_weather_minutes": 4287,
+      "nhc_panel_hours": 72
+    },
+    {
+      "day": 3,
+      "prodiss": "202409241949",
+      "valid_start": "202409261200",
+      "valid_end": "202409271200",
+      "cycle": [
+        20
+      ],
+      "exact": true,
+      "overlap_minutes": 1440,
+      "lead_dam_minutes": 3005,
+      "lead_weather_minutes": 3590,
+      "nhc_panel_hours": 60
+    },
+    {
+      "day": 2,
+      "prodiss": "202409250824",
+      "valid_start": "202409261200",
+      "valid_end": "202409271200",
+      "cycle": [
+        8
+      ],
+      "exact": true,
+      "overlap_minutes": 1440,
+      "lead_dam_minutes": 2250,
+      "lead_weather_minutes": 2835,
+      "nhc_panel_hours": 48
+    },
+    {
+      "day": 2,
+      "prodiss": "202409251931",
+      "valid_start": "202409261200",
+      "valid_end": "202409271200",
+      "cycle": [
+        20
+      ],
+      "exact": true,
+      "overlap_minutes": 1440,
+      "lead_dam_minutes": 1583,
+      "lead_weather_minutes": 2168
+    },
+    {
+      "day": 1,
+      "prodiss": "202409260815",
+      "valid_start": "202409261200",
+      "valid_end": "202409271200",
+      "cycle": [
+        8
+      ],
+      "exact": true,
+      "overlap_minutes": 1440,
+      "lead_dam_minutes": 819,
+      "lead_weather_minutes": 1404,
+      "nhc_panel_hours": 24
+    },
+    {
+      "day": 1,
+      "prodiss": "202409261515",
+      "valid_start": "202409261600",
+      "valid_end": "202409271200",
+      "cycle": [
+        16
+      ],
+      "exact": false,
+      "overlap_minutes": 1200,
+      "lead_dam_minutes": 399,
+      "lead_weather_minutes": 984,
+      "nhc_panel_hours": 18
+    },
+    {
+      "day": 1,
+      "prodiss": "202409270056",
+      "valid_start": "202409270100",
+      "valid_end": "202409271200",
+      "cycle": [
+        1
+      ],
+      "exact": false,
+      "overlap_minutes": 660,
+      "lead_dam_minutes": -182,
+      "lead_weather_minutes": 403,
+      "nhc_panel_hours": 7
+    }
+  ]
+}
