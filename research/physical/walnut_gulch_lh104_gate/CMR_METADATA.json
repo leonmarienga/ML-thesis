@@ -1,0 +1,72 @@
+[
+  {
+    "id": "G2736781965-ORNL_CLOUD",
+    "collection_concept_id": "C2736725173-ORNL_CLOUD",
+    "title": "SoilSCAPE_V2.soil_30min_LuckyHills_AZ_n1506.nc",
+    "time_start": "2022-08-15T23:56:23.000Z",
+    "time_end": "2023-02-03T17:38:16.000Z",
+    "points": [
+      "31.744 -110.053"
+    ]
+  },
+  {
+    "id": "G2736781966-ORNL_CLOUD",
+    "collection_concept_id": "C2736725173-ORNL_CLOUD",
+    "title": "SoilSCAPE_V2.soil_30min_LuckyHills_AZ_n1502.nc",
+    "time_start": "2022-08-15T23:56:23.000Z",
+    "time_end": "2023-02-03T17:38:16.000Z",
+    "points": [
+      "31.7427 -110.053"
+    ]
+  },
+  {
+    "id": "G2736781972-ORNL_CLOUD",
+    "collection_concept_id": "C2736725173-ORNL_CLOUD",
+    "title": "SoilSCAPE_V2.soil_30min_LuckyHills_AZ_n1505.nc",
+    "time_start": "2022-08-15T23:56:23.000Z",
+    "time_end": "2023-02-03T17:38:16.000Z",
+    "points": [
+      "31.7445 -110.052"
+    ]
+  },
+  {
+    "id": "G2736781973-ORNL_CLOUD",
+    "collection_concept_id": "C2736725173-ORNL_CLOUD",
+    "title": "SoilSCAPE_V2.soil_30min_LuckyHills_AZ_n1501.nc",
+    "time_start": "2022-08-15T23:56:23.000Z",
+    "time_end": "2023-02-03T17:38:16.000Z",
+    "points": [
+      "31.7425 -110.053"
+    ]
+  },
+  {
+    "id": "G2736781978-ORNL_CLOUD",
+    "collection_concept_id": "C2736725173-ORNL_CLOUD",
+    "title": "SoilSCAPE_V2.soil_30min_LuckyHills_AZ_n1503.nc",
+    "time_start": "2022-08-15T23:56:23.000Z",
+    "time_end": "2023-02-03T17:38:16.000Z",
+    "points": [
+      "31.743 -110.053"
+    ]
+  },
+  {
+    "id": "G2736781980-ORNL_CLOUD",
+    "collection_concept_id": "C2736725173-ORNL_CLOUD",
+    "title": "SoilSCAPE_V2.soil_30min_LuckyHills_AZ_n1507.nc",
+    "time_start": "2022-08-15T23:56:23.000Z",
+    "time_end": "2023-02-03T17:38:16.000Z",
+    "points": [
+      "31.743 -110.053"
+    ]
+  },
+  {
+    "id": "G2736781993-ORNL_CLOUD",
+    "collection_concept_id": "C2736725173-ORNL_CLOUD",
+    "title": "SoilSCAPE_V2.soil_30min_LuckyHills_AZ_n1504.nc",
+    "time_start": "2022-08-15T23:56:23.000Z",
+    "time_end": "2023-02-03T17:38:16.000Z",
+    "points": [
+      "31.7427 -110.053"
+    ]
+  }
+]

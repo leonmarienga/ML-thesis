@@ -1,0 +1,391 @@
+{
+  "crs": 26912,
+  "polygons": [
+    {
+      "id": 102,
+      "object_id": 21,
+      "layer_area_field": 24682.92578125,
+      "grid_area_m2": 17786.58
+    },
+    {
+      "id": 103,
+      "object_id": 17,
+      "layer_area_field": 31827.59375,
+      "grid_area_m2": 22934.667
+    },
+    {
+      "id": 104,
+      "object_id": 22,
+      "layer_area_field": 31298.83203125,
+      "grid_area_m2": 22554.56
+    },
+    {
+      "id": 106,
+      "object_id": 23,
+      "layer_area_field": 4649.23828125,
+      "grid_area_m2": 3350.293
+    }
+  ],
+  "sensors": [
+    {
+      "name": "wg_rg083",
+      "type": "Raingage",
+      "id": 83,
+      "xy": [
+        589700.2999999998,
+        3512423.0999999996
+      ],
+      "digital_years": "2000-Present",
+      "catalogued_in_db": "Yes",
+      "catalogued_published": "Yes",
+      "area_acres": null,
+      "polygons": [
+        {
+          "id": 102,
+          "inside": false,
+          "boundary_distance_m": 20.826
+        },
+        {
+          "id": 103,
+          "inside": true,
+          "boundary_distance_m": 18.748
+        },
+        {
+          "id": 104,
+          "inside": false,
+          "boundary_distance_m": 122.948
+        },
+        {
+          "id": 106,
+          "inside": false,
+          "boundary_distance_m": 136.969
+        }
+      ],
+      "distance_to_flume104_m": 284.801
+    },
+    {
+      "name": "wg_rg183",
+      "type": "Raingage",
+      "id": 183,
+      "xy": [
+        589700.2999999998,
+        3512423.0999999996
+      ],
+      "digital_years": "2010-Present",
+      "catalogued_in_db": "Yes",
+      "catalogued_published": "Yes",
+      "area_acres": null,
+      "polygons": [
+        {
+          "id": 102,
+          "inside": false,
+          "boundary_distance_m": 20.826
+        },
+        {
+          "id": 103,
+          "inside": true,
+          "boundary_distance_m": 18.748
+        },
+        {
+          "id": 104,
+          "inside": false,
+          "boundary_distance_m": 122.948
+        },
+        {
+          "id": 106,
+          "inside": false,
+          "boundary_distance_m": 136.969
+        }
+      ],
+      "distance_to_flume104_m": 284.801
+    },
+    {
+      "name": "wg_rg104",
+      "type": "Raingage",
+      "id": 104,
+      "xy": [
+        589728,
+        3512146
+      ],
+      "digital_years": "2016-Present",
+      "catalogued_in_db": "Yes",
+      "catalogued_published": "Yes",
+      "area_acres": null,
+      "polygons": [
+        {
+          "id": 102,
+          "inside": false,
+          "boundary_distance_m": 107.439
+        },
+        {
+          "id": 103,
+          "inside": false,
+          "boundary_distance_m": 215.492
+        },
+        {
+          "id": 104,
+          "inside": true,
+          "boundary_distance_m": 2.416
+        },
+        {
+          "id": 106,
+          "inside": false,
+          "boundary_distance_m": 127.869
+        }
+      ],
+      "distance_to_flume104_m": 29.069
+    },
+    {
+      "name": "wg_rg384",
+      "type": "Raingage",
+      "id": 384,
+      "xy": [
+        589649.7999999998,
+        3512283.4000000004
+      ],
+      "digital_years": "2000-Present",
+      "catalogued_in_db": "Yes",
+      "catalogued_published": "Yes",
+      "area_acres": null,
+      "polygons": [
+        {
+          "id": 102,
+          "inside": false,
+          "boundary_distance_m": 6.801
+        },
+        {
+          "id": 103,
+          "inside": false,
+          "boundary_distance_m": 58.714
+        },
+        {
+          "id": 104,
+          "inside": true,
+          "boundary_distance_m": 6.801
+        },
+        {
+          "id": 106,
+          "inside": false,
+          "boundary_distance_m": 18.733
+        }
+      ],
+      "distance_to_flume104_m": 175.853
+    },
+    {
+      "name": "wg_flum104",
+      "type": "Flume",
+      "id": 104,
+      "xy": [
+        589757,
+        3512144
+      ],
+      "digital_years": "2000-Present",
+      "catalogued_in_db": "Yes",
+      "catalogued_published": "Yes",
+      "area_acres": "11.2",
+      "polygons": [
+        {
+          "id": 102,
+          "inside": false,
+          "boundary_distance_m": 110.697
+        },
+        {
+          "id": 103,
+          "inside": false,
+          "boundary_distance_m": 230.612
+        },
+        {
+          "id": 104,
+          "inside": false,
+          "boundary_distance_m": 3.147
+        },
+        {
+          "id": 106,
+          "inside": false,
+          "boundary_distance_m": 151.25
+        }
+      ],
+      "distance_to_flume104_m": 0.0
+    },
+    {
+      "name": "lh_met",
+      "type": "Met",
+      "id": 1,
+      "xy": [
+        589772.5421000002,
+        3512432.755999999
+      ],
+      "digital_years": "2000-Present",
+      "catalogued_in_db": "Yes",
+      "catalogued_published": "Yes",
+      "area_acres": null,
+      "polygons": [
+        {
+          "id": 102,
+          "inside": false,
+          "boundary_distance_m": 1.756
+        },
+        {
+          "id": 103,
+          "inside": false,
+          "boundary_distance_m": 10.353
+        },
+        {
+          "id": 104,
+          "inside": false,
+          "boundary_distance_m": 108.187
+        },
+        {
+          "id": 106,
+          "inside": false,
+          "boundary_distance_m": 194.878
+        }
+      ],
+      "distance_to_flume104_m": 289.174
+    },
+    {
+      "name": "LHJPLTDR1",
+      "type": "Soil Moisture",
+      "id": 128,
+      "xy": [
+        589567.4519999996,
+        3512295.9399999995
+      ],
+      "digital_years": null,
+      "catalogued_in_db": "No",
+      "catalogued_published": "No",
+      "area_acres": null,
+      "polygons": [
+        {
+          "id": 102,
+          "inside": false,
+          "boundary_distance_m": 65.531
+        },
+        {
+          "id": 103,
+          "inside": false,
+          "boundary_distance_m": 42.873
+        },
+        {
+          "id": 104,
+          "inside": false,
+          "boundary_distance_m": 52.33
+        },
+        {
+          "id": 106,
+          "inside": false,
+          "boundary_distance_m": 21.656
+        }
+      ],
+      "distance_to_flume104_m": 242.928
+    },
+    {
+      "name": "LHJPLTDR2",
+      "type": "Soil Moisture",
+      "id": 129,
+      "xy": [
+        589792.949,
+        3512420.26
+      ],
+      "digital_years": null,
+      "catalogued_in_db": "No",
+      "catalogued_published": "No",
+      "area_acres": null,
+      "polygons": [
+        {
+          "id": 102,
+          "inside": false,
+          "boundary_distance_m": 6.312
+        },
+        {
+          "id": 103,
+          "inside": false,
+          "boundary_distance_m": 31.909
+        },
+        {
+          "id": 104,
+          "inside": false,
+          "boundary_distance_m": 95.866
+        },
+        {
+          "id": 106,
+          "inside": false,
+          "boundary_distance_m": 204.106
+        }
+      ],
+      "distance_to_flume104_m": 278.589
+    },
+    {
+      "name": "LHTrench",
+      "type": "Soil Moisture",
+      "id": 130,
+      "xy": [
+        589799.1730000004,
+        3512411.8100000005
+      ],
+      "digital_years": null,
+      "catalogued_in_db": "No",
+      "catalogued_published": "No",
+      "area_acres": null,
+      "polygons": [
+        {
+          "id": 102,
+          "inside": false,
+          "boundary_distance_m": 14.745
+        },
+        {
+          "id": 103,
+          "inside": false,
+          "boundary_distance_m": 40.88
+        },
+        {
+          "id": 104,
+          "inside": false,
+          "boundary_distance_m": 88.456
+        },
+        {
+          "id": 106,
+          "inside": false,
+          "boundary_distance_m": 205.047
+        }
+      ],
+      "distance_to_flume104_m": 271.11
+    },
+    {
+      "name": "SoilScape: Node#1502",
+      "type": "Soil Moisture",
+      "id": 1502,
+      "xy": [
+        589741.5925000003,
+        3512309.8797999993
+      ],
+      "digital_years": null,
+      "catalogued_in_db": "No",
+      "catalogued_published": "Yes",
+      "area_acres": null,
+      "polygons": [
+        {
+          "id": 102,
+          "inside": true,
+          "boundary_distance_m": 26.548
+        },
+        {
+          "id": 103,
+          "inside": false,
+          "boundary_distance_m": 91.852
+        },
+        {
+          "id": 104,
+          "inside": false,
+          "boundary_distance_m": 26.548
+        },
+        {
+          "id": 106,
+          "inside": false,
+          "boundary_distance_m": 113.984
+        }
+      ],
+      "distance_to_flume104_m": 166.594
+    }
+  ]
+}
