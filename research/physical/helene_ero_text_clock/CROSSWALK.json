@@ -1,0 +1,58 @@
+[
+  {
+    "id": "202409250824-KWNH-MENU98-RBG98E",
+    "sha256": "1fc3e37e7af22b1fab0e59f835e83a2fb5d618ccc0840760e9d2db45c9e6aca6",
+    "bulletin_header": "202409250824",
+    "bulletin_body_utc": "202409250824",
+    "decoded_prodiss": "202409250824",
+    "cycle": "8",
+    "day": 2,
+    "valid_start": "202409261200",
+    "valid_end": "202409271200",
+    "decoded_layer_rows": 4,
+    "offset_minutes": 0,
+    "phase": "clock-only; product equivalence and receipt unverified"
+  },
+  {
+    "id": "202409250824-KWNH-MENU98-RBG99E",
+    "sha256": "2ddbc36b9a2394dfa2416798643b1233c5b2edab4337117d65dc5ed6834a25ba",
+    "bulletin_header": "202409250824",
+    "bulletin_body_utc": "202409250824",
+    "decoded_prodiss": "202409250824",
+    "cycle": "8",
+    "day": 3,
+    "valid_start": "202409271200",
+    "valid_end": "202409281200",
+    "decoded_layer_rows": 3,
+    "offset_minutes": 0,
+    "phase": "clock-only; product equivalence and receipt unverified"
+  },
+  {
+    "id": "202409251930-KWNH-MENU98-RBG98E",
+    "sha256": "ff5b492390db1181432513295503fa9c7e5a6c5df1baf9a18ce7beba569f80b7",
+    "bulletin_header": "202409251930",
+    "bulletin_body_utc": "202409251930",
+    "decoded_prodiss": "202409251931",
+    "cycle": "20",
+    "day": 2,
+    "valid_start": "202409261200",
+    "valid_end": "202409271200",
+    "decoded_layer_rows": 4,
+    "offset_minutes": 1,
+    "phase": "clock-only; product equivalence and receipt unverified"
+  },
+  {
+    "id": "202409251930-KWNH-MENU98-RBG99E",
+    "sha256": "ef26914828f6a95a5189585fb5b11de1eb37ae2f486e7e66ad758e6637e0cc7e",
+    "bulletin_header": "202409251930",
+    "bulletin_body_utc": "202409251930",
+    "decoded_prodiss": "202409251931",
+    "cycle": "20",
+    "day": 3,
+    "valid_start": "202409271200",
+    "valid_end": "202409281200",
+    "decoded_layer_rows": 3,
+    "offset_minutes": 1,
+    "phase": "clock-only; product equivalence and receipt unverified"
+  }
+]
