@@ -1,0 +1,7 @@
+fine 5 minutes: 9 of 12 one-minute reference peaks reach 50 L/s;
+fine 15 minutes: 9 of 12 one-minute reference peaks reach 50 L/s;
+fine 30 minutes: 9 of 12 one-minute reference peaks reach 50 L/s;
+coarse 5 minutes: 9 of 12 one-minute reference peaks reach 50 L/s;
+coarse 15 minutes: 9 of 12 one-minute reference peaks reach 50 L/s;
+coarse 30 minutes: 9 of 12 one-minute reference peaks reach 50 L/s;
+48 vectors, 2400 phase peaks, 144 block peaks and six summaries match.
