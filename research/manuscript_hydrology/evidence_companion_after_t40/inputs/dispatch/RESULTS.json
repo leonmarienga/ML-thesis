@@ -1,0 +1,80 @@
+[
+  {
+    "arm": "assisted",
+    "feasible_plans": 19,
+    "minimum": "0",
+    "optimum_weighted_service": "21/4",
+    "shipped": {
+      "East bank": 2,
+      "Island": 0,
+      "Shelter hill": 4
+    },
+    "weighted_service": "5",
+    "width": 1180
+  },
+  {
+    "arm": "unaided",
+    "feasible_plans": 19,
+    "minimum": "0",
+    "optimum_weighted_service": "21/4",
+    "shipped": {
+      "East bank": 3,
+      "Island": 0,
+      "Shelter hill": 2
+    },
+    "weighted_service": "9/2",
+    "width": 1180
+  },
+  {
+    "arm": "automated",
+    "feasible_plans": 19,
+    "minimum": "0",
+    "optimum_weighted_service": "21/4",
+    "shipped": {
+      "East bank": 3,
+      "Island": 0,
+      "Shelter hill": 3
+    },
+    "weighted_service": "21/4",
+    "width": 1180
+  },
+  {
+    "arm": "assisted",
+    "feasible_plans": 19,
+    "minimum": "0",
+    "optimum_weighted_service": "21/4",
+    "shipped": {
+      "East bank": 2,
+      "Island": 0,
+      "Shelter hill": 4
+    },
+    "weighted_service": "5",
+    "width": 390
+  },
+  {
+    "arm": "unaided",
+    "feasible_plans": 19,
+    "minimum": "0",
+    "optimum_weighted_service": "21/4",
+    "shipped": {
+      "East bank": 3,
+      "Island": 0,
+      "Shelter hill": 2
+    },
+    "weighted_service": "9/2",
+    "width": 390
+  },
+  {
+    "arm": "automated",
+    "feasible_plans": 19,
+    "minimum": "0",
+    "optimum_weighted_service": "21/4",
+    "shipped": {
+      "East bank": 3,
+      "Island": 0,
+      "Shelter hill": 3
+    },
+    "weighted_service": "21/4",
+    "width": 390
+  }
+]

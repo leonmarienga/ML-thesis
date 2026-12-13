@@ -1,0 +1,323 @@
+{
+  "case_interval_triage_pairs": [
+    [
+      "DR-4933-IN",
+      "DR-4945-OH"
+    ],
+    [
+      "DR-4931-MP",
+      "DR-4946-GU"
+    ],
+    [
+      "DR-4935-TX",
+      "DR-4946-GU"
+    ],
+    [
+      "DR-4939-MO",
+      "DR-4946-GU"
+    ],
+    [
+      "DR-4942-IA",
+      "DR-4946-GU"
+    ],
+    [
+      "DR-4944-CO",
+      "DR-4946-GU"
+    ],
+    [
+      "DR-4929-MO",
+      "DR-4947-NH"
+    ],
+    [
+      "DR-4940-KS",
+      "DR-4947-NH"
+    ],
+    [
+      "DR-4931-MP",
+      "DR-4948-UT"
+    ],
+    [
+      "DR-4932-WV",
+      "DR-4948-UT"
+    ],
+    [
+      "DR-4935-TX",
+      "DR-4948-UT"
+    ],
+    [
+      "DR-4937-KY",
+      "DR-4948-UT"
+    ],
+    [
+      "DR-4938-SD",
+      "DR-4948-UT"
+    ],
+    [
+      "DR-4939-MO",
+      "DR-4948-UT"
+    ],
+    [
+      "DR-4942-IA",
+      "DR-4948-UT"
+    ],
+    [
+      "DR-4943-KS",
+      "DR-4948-UT"
+    ],
+    [
+      "DR-4944-CO",
+      "DR-4948-UT"
+    ],
+    [
+      "DR-4935-TX",
+      "DR-4949-WI"
+    ],
+    [
+      "DR-4944-CO",
+      "DR-4949-WI"
+    ],
+    [
+      "DR-4931-MP",
+      "DR-4950-OK"
+    ],
+    [
+      "DR-4942-IA",
+      "DR-4950-OK"
+    ],
+    [
+      "DR-4944-CO",
+      "DR-4950-OK"
+    ],
+    [
+      "DR-4933-IN",
+      "DR-4951-HI"
+    ],
+    [
+      "DR-4933-IN",
+      "DR-4953-WV"
+    ],
+    [
+      "DR-4932-WV",
+      "DR-4954-NM"
+    ],
+    [
+      "DR-4935-TX",
+      "DR-4954-NM"
+    ],
+    [
+      "DR-4944-CO",
+      "DR-4954-NM"
+    ]
+  ],
+  "conflicts": {},
+  "disposition": "DISCOVERY_ONLY",
+  "distinct_mirror": 0,
+  "distinct_openfema": 13,
+  "firm_episode_pair": [
+    "DR-4931-MP",
+    "DR-4946-GU"
+  ],
+  "mirror_missing": [
+    "DR-4945-OH",
+    "DR-4946-GU",
+    "DR-4947-NH",
+    "DR-4948-UT",
+    "DR-4949-WI",
+    "DR-4950-OK",
+    "DR-4951-HI",
+    "DR-4952-HI",
+    "DR-4953-WV",
+    "DR-4954-NM",
+    "DR-4955-FL",
+    "DR-4956-FL",
+    "DR-4957-FL"
+  ],
+  "mirror_only": [],
+  "openfema_response_utc": "2026-12-13T22:10:15.313Z",
+  "roster": [
+    {
+      "declaration": "DR-4945-OH",
+      "declared": "2026-10-02",
+      "episode_status": "UNADJUDICATED",
+      "first_later_maturity_day": "2030-01-01",
+      "hazard": "Flood",
+      "incident_begin": "2026-08-10",
+      "incident_end": "2026-08-23",
+      "mirror_status": "MISSING",
+      "openfema_area_rows": 17,
+      "outcomes": "UNOPENED",
+      "review_clock": "UNVERIFIED",
+      "title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, FLOODING, AND LANDSLIDES"
+    },
+    {
+      "declaration": "DR-4946-GU",
+      "declared": "2026-10-07",
+      "episode_status": "CONSERVATIVE_BAVI_LINK_TO_DR-4931-MP",
+      "first_later_maturity_day": "2030-01-06",
+      "hazard": "Typhoon",
+      "incident_begin": "2026-07-04",
+      "incident_end": "2026-07-12",
+      "mirror_status": "MISSING",
+      "openfema_area_rows": 1,
+      "outcomes": "UNOPENED",
+      "review_clock": "UNVERIFIED",
+      "title": "SUPER TYPHOON BAVI"
+    },
+    {
+      "declaration": "DR-4947-NH",
+      "declared": "2026-10-07",
+      "episode_status": "UNADJUDICATED",
+      "first_later_maturity_day": "2030-01-06",
+      "hazard": "Severe Storm",
+      "incident_begin": "2026-06-10",
+      "incident_end": "2026-06-11",
+      "mirror_status": "MISSING",
+      "openfema_area_rows": 1,
+      "outcomes": "UNOPENED",
+      "review_clock": "UNVERIFIED",
+      "title": "SEVERE STORM AND FLOODING"
+    },
+    {
+      "declaration": "DR-4948-UT",
+      "declared": "2026-10-07",
+      "episode_status": "UNADJUDICATED",
+      "first_later_maturity_day": "2030-01-06",
+      "hazard": "Flood",
+      "incident_begin": "2026-06-22",
+      "incident_end": "2026-07-24",
+      "mirror_status": "MISSING",
+      "openfema_area_rows": 2,
+      "outcomes": "UNOPENED",
+      "review_clock": "UNVERIFIED",
+      "title": "COTTONWOOD FIRE, FLOODING, AND MUDSLIDES"
+    },
+    {
+      "declaration": "DR-4949-WI",
+      "declared": "2026-10-07",
+      "episode_status": "UNADJUDICATED",
+      "first_later_maturity_day": "2030-01-06",
+      "hazard": "Tornado",
+      "incident_begin": "2026-07-27",
+      "incident_end": "2026-07-27",
+      "mirror_status": "MISSING",
+      "openfema_area_rows": 4,
+      "outcomes": "UNOPENED",
+      "review_clock": "UNVERIFIED",
+      "title": "SEVERE STORMS AND TORNADOES"
+    },
+    {
+      "declaration": "DR-4950-OK",
+      "declared": "2026-10-07",
+      "episode_status": "UNADJUDICATED",
+      "first_later_maturity_day": "2030-01-06",
+      "hazard": "Severe Storm",
+      "incident_begin": "2026-07-04",
+      "incident_end": "2026-07-04",
+      "mirror_status": "MISSING",
+      "openfema_area_rows": 4,
+      "outcomes": "UNOPENED",
+      "review_clock": "UNVERIFIED",
+      "title": "SEVERE STORM AND STRAIGHT-LINE WINDS"
+    },
+    {
+      "declaration": "DR-4951-HI",
+      "declared": "2026-10-07",
+      "episode_status": "UNADJUDICATED",
+      "first_later_maturity_day": "2030-01-06",
+      "hazard": "Hurricane",
+      "incident_begin": "2026-08-14",
+      "incident_end": "2026-08-16",
+      "mirror_status": "MISSING",
+      "openfema_area_rows": 3,
+      "outcomes": "UNOPENED",
+      "review_clock": "UNVERIFIED",
+      "title": "HURRICANE LALA"
+    },
+    {
+      "declaration": "DR-4952-HI",
+      "declared": "2026-10-07",
+      "episode_status": "UNADJUDICATED",
+      "first_later_maturity_day": "2030-01-06",
+      "hazard": "Hurricane",
+      "incident_begin": "2026-09-06",
+      "incident_end": "2026-09-09",
+      "mirror_status": "MISSING",
+      "openfema_area_rows": 2,
+      "outcomes": "UNOPENED",
+      "review_clock": "UNVERIFIED",
+      "title": "HURRICANE LOWELL"
+    },
+    {
+      "declaration": "DR-4953-WV",
+      "declared": "2026-10-07",
+      "episode_status": "UNADJUDICATED",
+      "first_later_maturity_day": "2030-01-06",
+      "hazard": "Severe Storm",
+      "incident_begin": "2026-08-14",
+      "incident_end": "2026-08-18",
+      "mirror_status": "MISSING",
+      "openfema_area_rows": 3,
+      "outcomes": "UNOPENED",
+      "review_clock": "UNVERIFIED",
+      "title": "SEVERE STORMS AND FLOODING"
+    },
+    {
+      "declaration": "DR-4954-NM",
+      "declared": "2026-10-07",
+      "episode_status": "UNADJUDICATED",
+      "first_later_maturity_day": "2030-01-06",
+      "hazard": "Flood",
+      "incident_begin": "2026-07-16",
+      "incident_end": "2026-07-21",
+      "mirror_status": "MISSING",
+      "openfema_area_rows": 1,
+      "outcomes": "UNOPENED",
+      "review_clock": "UNVERIFIED",
+      "title": "SEVERE STORMS AND FLOODING"
+    },
+    {
+      "declaration": "DR-4955-FL",
+      "declared": "2026-10-27",
+      "episode_status": "UNADJUDICATED",
+      "first_later_maturity_day": "2030-01-26",
+      "hazard": "Hurricane",
+      "incident_begin": "2026-10-06",
+      "incident_end": "2026-10-12",
+      "mirror_status": "MISSING",
+      "openfema_area_rows": 15,
+      "outcomes": "UNOPENED",
+      "review_clock": "UNVERIFIED",
+      "title": "HURRICANE ISAIAS"
+    },
+    {
+      "declaration": "DR-4956-FL",
+      "declared": "2026-11-24",
+      "episode_status": "UNADJUDICATED",
+      "first_later_maturity_day": "2030-02-23",
+      "hazard": "Flood",
+      "incident_begin": "2026-10-31",
+      "incident_end": "2026-12-05",
+      "mirror_status": "MISSING",
+      "openfema_area_rows": 7,
+      "outcomes": "UNOPENED",
+      "review_clock": "UNVERIFIED",
+      "title": "SEVERE STORMS AND FLOODING"
+    },
+    {
+      "declaration": "DR-4957-FL",
+      "declared": "2026-11-26",
+      "episode_status": "UNADJUDICATED",
+      "first_later_maturity_day": "2030-02-25",
+      "hazard": "Flood",
+      "incident_begin": "2026-11-16",
+      "incident_end": null,
+      "mirror_status": "MISSING",
+      "openfema_area_rows": 8,
+      "outcomes": "UNOPENED",
+      "review_clock": "UNVERIFIED",
+      "title": "SEVERE STORMS AND FLOODING"
+    }
+  ],
+  "rows_openfema": 68,
+  "strict_source_agreement": false
+}
