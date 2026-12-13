@@ -1,0 +1,79 @@
+{
+  "case": "Joplin, Missouri, 22 May 2011",
+  "evidence_commit": "517244c4a611d67f27e089dcf1c2b985024d1ec2",
+  "cutoff_utc": "22:30",
+  "mode": "issued",
+  "rule": "Filter on issue minute; original receipt is unverified.",
+  "issued_products": [
+    {
+      "archive_id": "201105222200-KSGF-WWUS53-SVSSGF",
+      "bytes": "1697",
+      "first_prose_cdt": "500 PM",
+      "mentions_joplin": "false",
+      "sha256": "74efec5dad98c6b6a33e75056852e4343c51cb04f10f167e854211f6064ffb27",
+      "vtec": "O.CAN.KSGF.TO.W.0028.000000T0000Z-110522T2215Z;O.CON.KSGF.TO.W.0028.000000T0000Z-110522T2215Z",
+      "warning_coordinates": "3734 9483 3716 9488 3723 9504 3734 9501;3734 9483 3716 9488 3723 9504 3734 9501",
+      "wmo_issue": "222200"
+    },
+    {
+      "archive_id": "201105222209-KSGF-WFUS53-TORSGF",
+      "bytes": "1738",
+      "first_prose_cdt": "509 PM",
+      "mentions_joplin": "true",
+      "sha256": "444b0404159330d9926a75ecbd5121b4604d1f962c14117fb7d18f66bcf423df",
+      "vtec": "O.NEW.KSGF.TO.W.0030.110522T2209Z-110522T2300Z",
+      "warning_coordinates": "3733 9461 3735 9436 3708 9430 3711 9462 3720 9462",
+      "wmo_issue": "222209"
+    },
+    {
+      "archive_id": "201105222217-KSGF-WFUS53-TORSGF",
+      "bytes": "1925",
+      "first_prose_cdt": "517 PM",
+      "mentions_joplin": "true",
+      "sha256": "6df6df48c4fc0cbb50e9559c7f74ea787dc6749105359e121b44431c4dccae41",
+      "vtec": "O.NEW.KSGF.TO.W.0031.110522T2217Z-110522T2300Z",
+      "warning_coordinates": "3716 9479 3707 9426 3697 9430 3701 9479",
+      "wmo_issue": "222217"
+    },
+    {
+      "archive_id": "201105222220-KSGF-WWUS53-SVSSGF",
+      "bytes": "1653",
+      "first_prose_cdt": "520 PM",
+      "mentions_joplin": "false",
+      "sha256": "d118bd6cc79e0798011382dc281873c27a5e4a8b2c489f69115dd46a0afe5af4",
+      "vtec": "O.CON.KSGF.SV.W.0195.000000T0000Z-110522T2245Z",
+      "warning_coordinates": "3752 9507 3756 9462 3706 9464 3721 9508 3738 9508 3739 9509",
+      "wmo_issue": "222220"
+    },
+    {
+      "archive_id": "201105222224-KSGF-WWUS53-SVSSGF",
+      "bytes": "1528",
+      "first_prose_cdt": "524 PM",
+      "mentions_joplin": "false",
+      "sha256": "f42d2424b30a4cade1ba943b39f42cb497951bfd14546e85f8743416dc47a7ed",
+      "vtec": "O.CON.KSGF.SV.W.0196.000000T0000Z-110522T2315Z",
+      "warning_coordinates": "3844 9262 3843 9241 3834 9239 3833 9219 3828 9220 3812 9298 3822 9303 3831 9303 3852 9274",
+      "wmo_issue": "222224"
+    },
+    {
+      "archive_id": "201105222228-KSGF-WWUS53-SVSSGF",
+      "bytes": "1677",
+      "first_prose_cdt": "528 PM",
+      "mentions_joplin": "false",
+      "sha256": "272f9240aa7b572f3dc55bd916daccf36d075dd084aa499ecbe46dfe64de9000",
+      "vtec": "O.CON.KSGF.SV.W.0195.000000T0000Z-110522T2245Z",
+      "warning_coordinates": "3752 9507 3756 9462 3706 9464 3721 9508 3738 9508 3739 9509",
+      "wmo_issue": "222228"
+    },
+    {
+      "archive_id": "201105222230-KSGF-WWUS53-SVSSGF",
+      "bytes": "1348",
+      "first_prose_cdt": "530 PM",
+      "mentions_joplin": "true",
+      "sha256": "3861b63f1dc0013f6af434a3dcac50c33022d53607d45877e8768f769b15bc87",
+      "vtec": "O.CON.KSGF.TO.W.0031.000000T0000Z-110522T2300Z",
+      "warning_coordinates": "3701 9472 3715 9472 3707 9426 3697 9430",
+      "wmo_issue": "222230"
+    }
+  ]
+}

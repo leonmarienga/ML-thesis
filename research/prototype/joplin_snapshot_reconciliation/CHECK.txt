@@ -1,0 +1,4 @@
+Chromium 158.0.8127.0
+1180px: 20 original copied snapshots reconciled; no external requests or browser errors.
+320px: 20 original copied snapshots reconciled; no external requests or browser errors.
+10 mutations rejected: version, digest, coordinates, stale mode and cutoff, receipt assertions, elapsed interval, event meaning, new and duplicate fields.

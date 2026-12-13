@@ -1,0 +1,23 @@
+{
+  "archive_evidence_commit": "517244c4a611d67f27e089dcf1c2b985024d1ec2",
+  "audit": "https://github.com/leonmarienga/ML-thesis/blob/517244c4a611d67f27e089dcf1c2b985024d1ec2/research/followup_20261128/joplin_warning_gate/REPORT.md",
+  "case": "Joplin, Missouri, 22 May 2011",
+  "copied_snapshot_sha256": "bf5598acac36c69487d18e6a282c6dfabdc946b8f1133338007122f0bd2f34e0",
+  "cutoff_basis": "archive_issue_minute",
+  "cutoff_utc": "2011-05-22T22:30:00Z",
+  "decision_time_lead_minutes": null,
+  "event_attribution_at_cutoff": "not_established_by_archive_issue",
+  "issued_count": 7,
+  "issued_ids": [
+    "201105222200-KSGF-WWUS53-SVSSGF",
+    "201105222209-KSGF-WFUS53-TORSGF",
+    "201105222217-KSGF-WFUS53-TORSGF",
+    "201105222220-KSGF-WWUS53-SVSSGF",
+    "201105222224-KSGF-WWUS53-SVSSGF",
+    "201105222228-KSGF-WWUS53-SVSSGF",
+    "201105222230-KSGF-WWUS53-SVSSGF"
+  ],
+  "mode": "issued",
+  "recipient_receipt_status": "unverified",
+  "schema": "joplin-issue-snapshot-reconciliation-v1"
+}

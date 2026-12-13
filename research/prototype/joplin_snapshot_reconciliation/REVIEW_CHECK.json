@@ -1,0 +1,73 @@
+{
+  "archive_evidence_commit": "517244c4a611d67f27e089dcf1c2b985024d1ec2",
+  "audit": "https://github.com/leonmarienga/ML-thesis/blob/517244c4a611d67f27e089dcf1c2b985024d1ec2/research/followup_20261128/joplin_warning_gate/REPORT.md",
+  "case": "Joplin, Missouri, 22 May 2011",
+  "copied_snapshot_sha256": "e01f3cdb19d4c0bf4bf2c6ae6220ea5c36e2d5c7c3fe1485fda79c355066d586",
+  "cutoff_basis": "archive_issue_minute",
+  "cutoff_utc": "2011-05-22T22:30:00Z",
+  "decision_time_lead_minutes": null,
+  "event_attribution_at_cutoff": "not_established_by_archive_issue",
+  "issued_count": 7,
+  "issued_ids": [
+    "201105222200-KSGF-WWUS53-SVSSGF",
+    "201105222209-KSGF-WFUS53-TORSGF",
+    "201105222217-KSGF-WFUS53-TORSGF",
+    "201105222220-KSGF-WWUS53-SVSSGF",
+    "201105222224-KSGF-WWUS53-SVSSGF",
+    "201105222228-KSGF-WWUS53-SVSSGF",
+    "201105222230-KSGF-WWUS53-SVSSGF"
+  ],
+  "later_assessment_only": {
+    "classification": "0030 addressed a different storm circulation; 0031 is attributed to the target tornado.",
+    "nws_endpoint_intervals": [
+      {
+        "local_time": "17:34 CDT",
+        "meaning": "Estimated first touchdown from survey and radar",
+        "minutes_after_archive_issue": 17,
+        "source": "NWS service assessment",
+        "utc": "22:34"
+      },
+      {
+        "local_time": "17:36 CDT",
+        "meaning": "Approximate entry into western suburbs",
+        "minutes_after_archive_issue": 19,
+        "source": "NWS service assessment",
+        "utc": "22:36"
+      },
+      {
+        "local_time": "17:38 CDT",
+        "meaning": "Approximate Schifferdecker Avenue crossing",
+        "minutes_after_archive_issue": 21,
+        "source": "NWS service assessment",
+        "utc": "22:38"
+      }
+    ],
+    "nws_source": "https://www.weather.gov/media/publications/assessments/Joplin_tornado.pdf#page=23",
+    "original_archive_issue_utc": "22:17",
+    "original_target_warning_in_issued_list": true,
+    "other_source_events": [
+      {
+        "local_time": "17:34 CDT",
+        "meaning": "First reported touchdown",
+        "source": "NIST NCSTAR 3",
+        "utc": "22:34"
+      },
+      {
+        "local_time": "17:38 CDT",
+        "meaning": "Police report of seeing tornado entering city",
+        "source": "NIST NCSTAR 3",
+        "utc": "22:38"
+      },
+      {
+        "local_time": "16:40 CST-6",
+        "meaning": "Start of Jasper County record, not initial touchdown",
+        "source": "NCEI EVENT_ID 296617",
+        "utc": "22:40"
+      }
+    ],
+    "use": "retrospective_only"
+  },
+  "mode": "review",
+  "recipient_receipt_status": "unverified",
+  "schema": "joplin-issue-snapshot-reconciliation-v1"
+}
