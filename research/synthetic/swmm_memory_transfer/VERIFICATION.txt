@@ -1,0 +1,2 @@
+Verified 102 exact INP/RPT cases, 918 independent prediction/volume calculations, training choices, six error tables and split exclusions.
+Both SWMM builds reproduced the full ledger byte for byte; a +1 L/s mutation was refused.
