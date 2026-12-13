@@ -1,0 +1,1 @@
+68 projected rows, 13 distinct declarations, 27 date-overlap leads, zero GIS matches.
