@@ -1,0 +1,17 @@
+id	report_date_or_asof	evidence_locator	geography	quantity	unit	amount	fields_absent
+s_tx	2018-09-30	FEMA Sep 2018 Appendix B p10	4332-TX	net_FY2017_plus_FY2018_all_DRF	USD_millions	5884	MA_program_and_action_breakdown
+s_la	2018-09-30	FEMA Sep 2018 Appendix B p10	4345-LA	net_FY2017_plus_FY2018_all_DRF	USD_millions	11	MA_program_and_action_breakdown
+s_all	2018-09-30	FEMA Sep 2018 Appendix C p11	Harvey	net_through_FY2018_all_DRF	USD_millions	5895	declaration_program_cross_tab
+s_ops	2018-09-30	FEMA Sep 2018 Appendix C p11	Harvey	net_through_FY2018_Operations	USD_millions	240	MA_identity_and_full_program_mapping
+s_ops_q4	2018-09-30	FEMA Sep 2018 Appendix C p11	Harvey	FY2018_Q4_Operations	USD_millions	-7	MA_identity_and_full_program_mapping
+d_tx	2018-11-30	FEMA Dec 2018 Appendix B p11	4332-TX	prior_FY2018_net_all_DRF_later_vintage	USD_millions	5843	MA_program_and_action_breakdown
+d_la	2018-11-30	FEMA Dec 2018 Appendix B p11	4345-LA	prior_FY2018_net_all_DRF_later_vintage	USD_millions	10	MA_program_and_action_breakdown
+d_all	2018-11-30	FEMA Dec 2018 Appendix C p12	Harvey	prior_FY2018_net_all_DRF_later_vintage	USD_millions	5853	declaration_program_cross_tab
+d_ops	2018-11-30	FEMA Dec 2018 Appendix C p12	Harvey	prior_FY2018_net_Operations_later_vintage	USD_millions	235	MA_identity_and_full_program_mapping
+gao_ma	2018-09	GAO-18-472 Figure 16 p78	Harvey	actual_through_Apr_plus_projected_through_Sep	USD_millions	264	realized_MA_balance_and_declaration_breakdown
+epa_personnel	2019-10-23	EPA OIG 20-P-0010 Table 3 p4	EPA Harvey	recipient_expended	USD	1664024.86	MA_identity_posting_date_and_amendments
+epa_travel	2019-10-23	EPA OIG 20-P-0010 Table 3 p4	EPA Harvey	recipient_expended	USD	660019.49	MA_identity_posting_date_and_amendments
+epa_site_travel	2019-10-23	EPA OIG 20-P-0010 Table 3 p4	EPA Harvey	recipient_expended	USD	7006.98	MA_identity_posting_date_and_amendments
+epa_expenses	2019-10-23	EPA OIG 20-P-0010 Table 3 p4	EPA Harvey	recipient_expended	USD	35122.21	MA_identity_posting_date_and_amendments
+epa_contracts	2019-10-23	EPA OIG 20-P-0010 Table 3 p4	EPA Harvey	recipient_expended	USD	8668404.42	MA_identity_posting_date_and_amendments
+epa_total	2019-10-23	EPA OIG 20-P-0010 Table 3 p4	EPA Harvey	recipient_expended_total	USD	11034577.96	MA_identity_posting_date_and_amendments
