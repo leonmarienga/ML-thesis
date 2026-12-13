@@ -1,0 +1,37 @@
+[
+  {
+    "before": "## Abstract",
+    "blocks": [
+      "*13 December 2026 source supplement: Forecast window and paired receipt evidence. Sections 3.33, 4.33, 5.12 and 6.5 distinguish forecast vintage, observation support and the evidence needed to rank simulated allocations. This source update does not replace the sealed supervisor-review files.*"
+    ]
+  },
+  {
+    "before": "## Chapter 4 Results",
+    "blocks": [
+      "### 3.33 Compare like forecast windows and pair evidence about deliveries",
+      "Record the raw bulletin issue time, decoded-product issue time, interval of validity and authenticated user availability in separate fields. Admit a comparison to a fixed full-window score only when both validity endpoints match the intended observation support. An overlapping or shorter update can support a separately specified comparison, not a new prediction for hours that have already elapsed. Where a model grid and a gauge share horizontal coordinates, still verify the historic vertical reference, units and sign of the conversion before scoring heights.",
+      "For a receipt review, hold the dispatch plans and service horizon fixed. Calculate paired contrasts only over feasible shared route states, conditioning on evidence received by the cutoff when present. Apply the same latent state to both alternatives. Report the smallest and largest attained contrasts for total usable service and for the least-served zone; keep ties possible when the envelope includes zero. Candidate route access alone is not proof of arrival or usable receipt."
+    ]
+  },
+  {
+    "before": "## Chapter 5 Discussion and limitations",
+    "blocks": [
+      "### 4.33 Forecast windows, reference elevations and shared delivery evidence",
+      "The [Helene outlook archive](https://github.com/leonmarienga/ML-thesis/blob/e8a4c20980b83125309709c2f01d39938fdd2168/research/physical/helene_ero_clock/REPORT.md) matched eight of nine figure panels exactly on the decoded issue minute and outlook day. Among those eight matches, six covered the full 24-hour heading; the last two covered 20 and 11 hours. The [raw bulletin crosswalk](https://github.com/leonmarienga/ML-thesis/blob/ab39ab8149a2e3aaa492d68cfcacf05ea95688bf/research/physical/helene_ero_text_clock/REPORT.md) corroborated the 19:30 UTC Day 2 bulletin issue time in both the header and body, while the decoded archive reported 19:31. Both evening horizons showed the same clock difference; the two morning records agreed. The raw time does not establish GIS identity or prove receipt. The final issuance preceded the selected weather-driven emergency endpoint by 6 h 43 min but followed the dam-release endpoint by 3 h 2 min. These are documentary clock differences, not personal warning lead or forecast skill.",
+      "The [Tampa Bay grid and datum audit](https://github.com/leonmarienga/ML-thesis/blob/3ad473a46e68f685d9141e1a3306527959e73426/research/physical/tbofs_datum_grid_gate/REPORT.md) reconciled 284 indexed locations across four archived runs over two storms. Zero-based bilinear indexing matched the stored coordinates, but did not verify the historic vertical reference. At the near-gauge grid point, hypothetical opposite signs of the datum adjustment differ by 0.7356 m. Forecast or observation heights were not scored.",
+      "In the fictional [paired receipt audit](https://github.com/leonmarienga/ML-thesis/blob/bb00ea0b933338da637b97ae43387539f6b8a477/research/logistics/paired_receipt_audit/REPORT.md), confirmation of a common four-crate receipt did not change the total difference. Under the shared-state stress assumption, a certified absence of that shipment changed the least-zone contrast from −4 to +3 crates to a range of 0 to +1 crate, leaving a tie possible. No single audit guaranteed a strict preference or exact tie across both possible reports under any tested support. The result depends on the stipulated transport states and measures no real service gain."
+    ]
+  },
+  {
+    "before": "### 5.13 Protect the timing",
+    "blocks": [
+      "The same extra evidence may be decisive for one objective and irrelevant to another. Show whether an approval depends on total service, least-zone service, or a verified cutoff; do not turn an interval narrowing into a policy win. A late receipt can change retrospective certainty without changing what was knowable at dispatch. Likewise, equal forecast end times or agreed horizontal coordinates do not certify a common verification window or vertical datum."
+    ]
+  },
+  {
+    "before": "## References",
+    "blocks": [
+      "Two further checks inform the framework without changing the model conclusions: either establish common forecast support and time-valid provenance or withhold the score; and either identify a paired allocation contrast under defensible evidence assumptions or show that the ranking remains uncertain. Neither extension promotes a funding model or replaces prospective participant and field validation."
+    ]
+  }
+]
