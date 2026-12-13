@@ -1,0 +1,94 @@
+[
+  [
+    "Historical rule uses dollars",
+    [
+      "actual cleaned obligations below $50 million before making the held-year split",
+      "not a target-blind evaluation"
+    ]
+  ],
+  [
+    "Historical result in conclusions",
+    [
+      "830 of 912 historical cases (91.01%)",
+      "$5.015 million mean absolute error"
+    ]
+  ],
+  [
+    "Embargo",
+    [
+      "All 143 reserved FY2025 outcomes remain unopened"
+    ]
+  ],
+  [
+    "Oracle comparator",
+    [
+      "$32.179M routed MAE versus $12.063M with held true bands",
+      "True-band assignment is an oracle diagnostic"
+    ]
+  ],
+  [
+    "Matched interval denominator",
+    [
+      "covered 281 of 308 cases",
+      "none of the nine cases at or above $50M"
+    ]
+  ],
+  [
+    "Review versus coverage",
+    [
+      "Review does not turn an interval miss into coverage",
+      "two unflagged extreme failures"
+    ]
+  ],
+  [
+    "CQR narrative correction",
+    [
+      "CQR count is 7/9",
+      "rather than the 6/9 stated in an older narrative"
+    ]
+  ],
+  [
+    "No timing validation",
+    [
+      "They do not by themselves establish hydraulic response, original receipt or operational forecast skill"
+    ]
+  ],
+  [
+    "No catastrophic promotion",
+    [
+      "Neither the specialist nor an alternative architecture earned promotion on independently comparable catastrophic outcomes"
+    ]
+  ],
+  [
+    "Dispatch not receipt",
+    [
+      "Planned dispatch, receipt and fulfillment remain different outcomes"
+    ]
+  ],
+  [
+    "Human comparison not measured",
+    [
+      "No human-only versus AI-only versus hybrid effect was measured",
+      "requires institutional approval"
+    ]
+  ],
+  [
+    "Separate AI-only stock",
+    [
+      "fictional independent AI-only rollout verify software behavior and separate stock trajectories",
+      "not how people make decisions"
+    ]
+  ],
+  [
+    "No participant evidence",
+    [
+      "No participant evidence is included in this thesis draft"
+    ]
+  ],
+  [
+    "Target type",
+    [
+      "physical damage are not substitutes for comparable signed federal Mission Assignment postings"
+    ]
+  ]
+]
