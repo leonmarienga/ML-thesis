@@ -1,0 +1,31 @@
+[
+  {
+    "before": "## Chapter 4 Results",
+    "blocks": [
+      "### 3.34 Separate storm forcing, antecedent state and field support",
+      "To isolate the role of prior wetting, hold the one-hectare geometry, 18 mm probe storm and its sampling window fixed in the [antecedent-state SWMM experiment](https://github.com/leonmarienga/ML-thesis/blob/35eec412c262a301daad7cb5778efda82f1c1ba1/research/synthetic/swmm_antecedent_state/REPORT.md). Cross dry and prewetted conditions with two Horton drying settings, and include an impervious control. Run the antecedent storm alone to check for persistent runoff during the same observation window. Compare one-minute subcatchment runoff peaks and window volumes on two numerical step settings; do not interpret either quantity as a gauge reading or a native solver peak.",
+      "For a field comparison, establish the gauge type, drainage geometry and valid measurement window independently of the runoff values. A rain gauge within one mapped unit does not necessarily represent the drainage area of a flume. Determine whether a polygon describes an incremental unit or the entire contributing area. Select storm windows from verified rainfall coverage before opening the held hydrographs, and compare past-only rainfall and measured soil moisture as distinct predictors. Verify the time coordinate, time zone, depth, quality flags and publication or delivery latency where the intended test requires those clocks."
+    ]
+  },
+  {
+    "before": "## Chapter 5 Discussion and limitations",
+    "blocks": [
+      "### 4.34 Equal probe rainfall, unequal runoff",
+      "The initially dry pervious catchment reached a sampled peak of 30.55 L/s. With the same probe six hours after a 20 mm antecedent storm, the one-day and seven-day Horton settings reached 52.39 and 72.44 L/s, respectively. Sampled runoff volumes over the fixed window were 20.08 m³ without prior rain and 52.97 and 101.92 m³ after wetting. Neither pervious antecedent-only run produced reported runoff during that window; the impervious half-hour control still carried 9.16 L/s at its start. The control separates persistent surface runoff from changes in infiltration capacity in these fixtures; it is not a hydrograph subtraction. Both solver builds gave identical 48-run ledgers, and the peak difference between numerical step pairs was at most 0.0236 L/s. These are model responses, not field transfer scores.",
+      "In the [Lucky Hills admission audit](https://github.com/leonmarienga/ML-thesis/blob/17a3cb7c26e232d256364f28cf96f2c68a7f120d/research/physical/walnut_gulch_lh104_gate/REPORT.md), two rain gauges fell in GIS unit 104, while Flume 104 lay 3.147 m outside that incremental polygon. The sum of unit 104 and the two documented tributary units 102 and 106 was 43,691.43 m², about 3.6% below the catalogued outlet drainage area. That difference leaves the exact historical boundary unresolved. SoilSCAPE node 1502 was inside tributary unit 102. Its granule catalogue and site-level documentation gave different start dates; the protected measurements and exact observation windows were not checked. No field event or measured soil, rainfall or runoff series was admitted."
+    ]
+  },
+  {
+    "before": "## Chapter 6 Conclusion",
+    "blocks": [
+      "### 5.25 Initial state and measurement support limit transfer",
+      "The dry and prewetted cases in the synthetic experiment cannot be distinguished from probe rainfall and initial sampled runoff alone. The result narrows the required design of a field test: the initial-state evidence must contain information beyond the new storm and must be available before use. Antecedent precipitation can be a practical proxy, but it is not measured soil moisture, and a point moisture observation does not directly identify a catchment-scale drying parameter. The Lucky Hills geometry audit helps locate candidate instruments; it cannot validate the synthetic parameter settings or establish disaster-scale skill."
+    ]
+  },
+  {
+    "before": "## References",
+    "blocks": [
+      "The antecedent-state experiment adds a separate transfer requirement: compare fixed forecasting methods on independent events using only initial-state evidence available at the declared cutoff, and score held runoff peaks and recession separately. The Lucky Hills geometry identifies a candidate for that test, not an admitted dataset. No result changes the frozen historical funding benchmark, the FY2025 embargo, or the limits on interpreting modeled allocation as humanitarian effectiveness."
+    ]
+  }
+]
