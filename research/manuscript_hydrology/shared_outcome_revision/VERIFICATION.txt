@@ -1,0 +1,2 @@
+All 688 prior blocks retained; seven new paragraphs; six chapter headings and the same 11 figures; four exact evidence links.
+Two source and HTML constructions matched byte for byte; a one-byte predecessor change was rejected.
