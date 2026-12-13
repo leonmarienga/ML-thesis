@@ -1,0 +1,2 @@
+Four forecast headers verified: two storm dates, 48-hour spans, 71 coordinate entries with one changed index, two ROMS versions, 396 m approximate nearest-node offset.
+September 26, 2024 absent in the consulted NCEI catalog; first publication and historical vertical-datum/station mapping not established.

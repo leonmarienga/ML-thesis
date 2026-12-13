@@ -1,0 +1,81 @@
+{
+  "catalogs": {
+    "20201111": {
+      "catalog_bytes": 318553,
+      "catalog_sha256": "814932a03daf16b57904eb36c311861318cf157899baa5eaf5d4c33e4c16ab35",
+      "day_exact_objects": 32,
+      "most_recent_listed_day": "20201130",
+      "selected": [
+        {
+          "modified": "2024-02-08T02:52:03.754Z",
+          "name": "nos.tbofs.stations.forecast.20201111.t12z.nc",
+          "path": "model-tbofs-files/2020/11/nos.tbofs.stations.forecast.20201111.t12z.nc"
+        },
+        {
+          "modified": "2024-02-08T02:52:03.434Z",
+          "name": "nos.tbofs.stations.forecast.20201111.t00z.nc",
+          "path": "model-tbofs-files/2020/11/nos.tbofs.stations.forecast.20201111.t00z.nc"
+        }
+      ]
+    },
+    "20230829": {
+      "catalog_bytes": 329803,
+      "catalog_sha256": "2b25db955aafd5aa8ddf611de2fd054cfa7b8581aa75a18c5597babb2752e2c4",
+      "day_exact_objects": 32,
+      "most_recent_listed_day": "20230831",
+      "selected": [
+        {
+          "modified": "2024-02-08T04:07:05.385Z",
+          "name": "nos.tbofs.stations.forecast.20230829.t12z.nc",
+          "path": "model-tbofs-files/2023/08/nos.tbofs.stations.forecast.20230829.t12z.nc"
+        },
+        {
+          "modified": "2024-02-08T04:07:05.346Z",
+          "name": "nos.tbofs.stations.forecast.20230829.t00z.nc",
+          "path": "model-tbofs-files/2023/08/nos.tbofs.stations.forecast.20230829.t00z.nc"
+        }
+      ]
+    },
+    "20240926": {
+      "catalog_bytes": 221400,
+      "catalog_sha256": "53d1f012a384d74da410e266a85a5d183220cdd9746b9b31d0dc0a22365ae1b9",
+      "day_exact_objects": 0,
+      "most_recent_listed_day": "20240929",
+      "selected": []
+    }
+  },
+  "downloads": [
+    {
+      "bytes": 8528966,
+      "http_last_modified": "Thu, 08 Feb 2024 02:52:03 GMT",
+      "modified": "2024-02-08T02:52:03.754Z",
+      "name": "nos.tbofs.stations.forecast.20201111.t12z.nc",
+      "path": "model-tbofs-files/2020/11/nos.tbofs.stations.forecast.20201111.t12z.nc",
+      "sha256": "460f66614a71fc8ecba5d053d26e9dc62973a62c2140af90458dc39cb62eaf07"
+    },
+    {
+      "bytes": 8528966,
+      "http_last_modified": "Thu, 08 Feb 2024 02:52:03 GMT",
+      "modified": "2024-02-08T02:52:03.434Z",
+      "name": "nos.tbofs.stations.forecast.20201111.t00z.nc",
+      "path": "model-tbofs-files/2020/11/nos.tbofs.stations.forecast.20201111.t00z.nc",
+      "sha256": "652c7ff2c7fe9a4528bc4336b7c9a9b676a2059e4f5c4e8a73e8ae726e4ecaa8"
+    },
+    {
+      "bytes": 8528921,
+      "http_last_modified": "Thu, 08 Feb 2024 04:07:05 GMT",
+      "modified": "2024-02-08T04:07:05.385Z",
+      "name": "nos.tbofs.stations.forecast.20230829.t12z.nc",
+      "path": "model-tbofs-files/2023/08/nos.tbofs.stations.forecast.20230829.t12z.nc",
+      "sha256": "dd83168d256bd65f24d9d40559ac79b436439a1b781f954a60daf6ec796350be"
+    },
+    {
+      "bytes": 8528921,
+      "http_last_modified": "Thu, 08 Feb 2024 04:07:05 GMT",
+      "modified": "2024-02-08T04:07:05.346Z",
+      "name": "nos.tbofs.stations.forecast.20230829.t00z.nc",
+      "path": "model-tbofs-files/2023/08/nos.tbofs.stations.forecast.20230829.t00z.nc",
+      "sha256": "7d75b9c55e2d08f0d3c84e0426b1d82175f3c10601a88bb5691730922aea6853"
+    }
+  ]
+}
