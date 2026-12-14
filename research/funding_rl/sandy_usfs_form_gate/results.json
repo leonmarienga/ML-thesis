@@ -1,0 +1,16 @@
+{
+  "namedInstrumentAmountsTotalDiagnosticOnly": 2350000,
+  "datedPostingActionIds": [
+    "4085DR-NY-USFS-07"
+  ],
+  "datedPostingActionDollars": 500000,
+  "exactDecisionTimeFeatureRows": 0,
+  "completeMatureInstrumentChains": 0,
+  "independentEpisodeLabels": 0,
+  "plannedBeforePosting": [
+    {
+      "instrument": "4085DR-NY-USFS-07",
+      "days": 8
+    }
+  ]
+}

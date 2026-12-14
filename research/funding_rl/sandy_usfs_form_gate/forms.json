@@ -1,0 +1,58 @@
+[
+  {
+    "id": "4085DR-NY-USFS-02",
+    "url": "https://www.fs.usda.gov/sites/default/files/2019-07/4085dr-ny-usfs-02_f9a110.pdf#page=1",
+    "amount": 275000,
+    "amendment": "00",
+    "status": "Open",
+    "federalApproval": null,
+    "postingDate": null,
+    "postingMarker": null,
+    "start": null,
+    "episode": "Sandy",
+    "exactPublicReceipt": null,
+    "completeSignedChain": false
+  },
+  {
+    "id": "4085DR-NY-USFS-03",
+    "url": "https://www.fs.usda.gov/sites/default/files/2019-07/4085dr-ny-usfs-03_f9a116.pdf#page=1",
+    "amount": 1500000,
+    "amendment": "00",
+    "status": "Closed",
+    "federalApproval": "2012-11-01",
+    "postingDate": null,
+    "postingMarker": null,
+    "start": "2012-10-31",
+    "episode": "Sandy",
+    "exactPublicReceipt": null,
+    "completeSignedChain": false
+  },
+  {
+    "id": "4085DR-NY-USFS-05",
+    "url": "https://www.fs.usda.gov/sites/default/files/2019-07/4085dr-ny-usfs-05_f9a124.pdf#page=1",
+    "amount": 75000,
+    "amendment": "00",
+    "status": "Open",
+    "federalApproval": null,
+    "postingDate": null,
+    "postingMarker": null,
+    "start": null,
+    "episode": "Sandy",
+    "exactPublicReceipt": null,
+    "completeSignedChain": false
+  },
+  {
+    "id": "4085DR-NY-USFS-07",
+    "url": "https://www.fs.usda.gov/sites/default/files/2019-07/4085dr-ny-usfs-07_f9a126.pdf#page=1",
+    "amount": 500000,
+    "amendment": "00",
+    "status": "IFMIS Closed",
+    "federalApproval": "2012-11-07",
+    "postingDate": "2012-11-08",
+    "postingMarker": "IFMIS",
+    "start": "2012-10-31",
+    "episode": "Sandy",
+    "exactPublicReceipt": null,
+    "completeSignedChain": false
+  }
+]
