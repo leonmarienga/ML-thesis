@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Route evidence and timing | Research prototype</title>
+<style>
+:root{font:100%/1.5 system-ui,sans-serif;color:#143047;background:#eff4f7}
+body{margin:0}main{max-width:56rem;margin:auto;padding:clamp(.75rem,4vw,2rem)}
+h1,h2,p{margin:.5rem 0}.notice,section{padding:1rem;border-radius:.6rem;margin:1rem 0}
+section{background:white;border:1px solid #c0d2df}.notice{color:#513000;background:#fff4cd;border-left:4px solid #ae6100}
+label{display:block;font-weight:700;margin:.45rem 0}select,button,textarea{font:inherit;max-width:100%;box-sizing:border-box}
+input[type=range],textarea{width:100%;box-sizing:border-box}button{background:#184e73;color:white;border:none;border-radius:.35rem;padding:.55rem .8rem}
+:focus-visible{outline:3px solid #b65500;outline-offset:2px}
+dt{font-weight:700}dd{margin:0 0 .65rem}li{margin:.55rem 0}a{overflow-wrap:anywhere}
+</style>
+<main>
+<h1>Route evidence and timing</h1>
+<p>Companion to the disaster-relief allocation research prototype.</p>
+<p class="notice"><strong>Research only.</strong> No live route advice, observed capacity, or dispatch decision.</p>
+<section aria-labelledby="configuration"><h2 id="configuration">Evidence mode</h2>
+<label for="mode">Dataset</label>
+<select id="mode"><option value="historical">Historical records · Migori</option><option value="fictional">Fictional exercise · 2040</option></select>
+<div id="fictional" hidden>
+<label for="asset">Fictional asset</label><select id="asset"><option value="main">Exercise bridge</option><option value="other">Exercise detour</option></select>
+<label for="cutoff">Exercise cutoff (fixed UTC+03:00)</label>
+<input id="cutoff" type="range" min="539" max="720" value="599" aria-describedby="current">
+<output id="current" for="cutoff"></output>
+</div></section>
+<section aria-labelledby="assessment"><h2 id="assessment">Evidence assessment</h2>
+<dl id="claims" aria-live="polite"></dl>
+</section>
+<section aria-labelledby="ledger"><h2 id="ledger">Records</h2><ul id="records"></ul>
+<p id="source"><a href="https://github.com/leonmarienga/ML-thesis/blob/f31d3d038564dec482ed37014c86db3c74c98c20/research/logistics/migori_route_evidence/REPORT.md">Pinned source and verification notes</a></p>
+</section>
+<section aria-labelledby="snapshot"><h2 id="snapshot">Review snapshot</h2>
+<button type="button" id="snapshotButton">Generate copyable snapshot</button>
+<div id="snapshotPanel" hidden><label for="snapshotText">Copyable evidence summary</label><textarea id="snapshotText" rows="7" readonly></textarea></div>
+</section>
+</main>
+<script>
+"use strict";
+const byId=id=>document.getElementById(id);
+const historical=[
+ ["2026-03-07","Migori River Bridge","Closure recorded in a reproduced authority notice"],
+ ["2026-03-07","Kiringi Bridge","Alternative advised in that notice"],
+ ["2026-08-06","Migori River Bridge","Reconstruction plan reported"],
+ ["2026-11-25","Migori River Bridge","Preliminary works reported"],
+ ["2026-12-01","Kiringi Bridge","Detour use reported; retrieved edition updated 2026-12-12"]
+];
+const exercise=[
+ {id:"close",asset:"main",kind:"closure",effective:540,received:540,text:"Fictional authority closure"},
+ {id:"works",asset:"main",kind:"report",effective:585,received:585,text:"Fictional repair report"},
+ {id:"reopen",asset:"main",kind:"reopening",effective:600,received:660,text:"Fictional authority reopening"},
+ {id:"detour",asset:"other",kind:"report",effective:600,received:600,text:"Fictional detour report"}
+];
+const names={main:"Exercise bridge",other:"Exercise detour"};
+const clock=m=>String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0");
+const add=(parent,tag,value)=>{const e=document.createElement(tag);e.textContent=value;parent.append(e);};
+let snapshot;
+function render(){
+ const fict=byId("mode").value==="fictional";
+ const asset=byId("asset").value,t=Number(byId("cutoff").value);
+ byId("fictional").hidden=!fict;
+ byId("source").hidden=fict;
+ byId("current").textContent=clock(t);
+ byId("cutoff").setAttribute("aria-valuetext",clock(t)+" UTC+03:00");
+ byId("claims").replaceChildren();
+ byId("records").replaceChildren();
+ byId("snapshotText").value="";
+ byId("snapshotPanel").hidden=true;
+ let claims,records;
+ if(!fict){
+   claims={"Last located authority action":"Closure dated 7 March 2026 in the source set; no current status inferred.",
+     "Cutoff replay":"Unavailable: exact effective and receipt timestamps were not established.",
+     "Physical access":"Unverified", "Vehicle capacity":"Unverified"};
+   records=historical.map(([day,a,description])=>day+" · "+a+" · "+description);
+ }else{
+   const observed=exercise.filter(x=>x.asset===asset&&x.received<=t);
+   const eligible=observed.filter(x=>x.effective<=t&&x.kind!=="report");
+   const latest=Math.max(...eligible.map(x=>x.effective));
+   const kinds=[...new Set(eligible.filter(x=>x.effective===latest).map(x=>x.kind))];
+   const state=kinds.length===0?"Unknown":kinds.length>1?"Conflicting notices":kinds[0]==="closure"?"Closed by notice":"Reopened by notice";
+   claims={"Fictional notice state":state,"Physical access":"Unverified","Vehicle capacity":"Unverified"};
+   records=observed.map(x=>x.text+" · received "+clock(x.received)+" · effective "+clock(x.effective));
+ }
+ for(const [k,v] of Object.entries(claims)){
+  add(byId("claims"),"dt",k);add(byId("claims"),"dd",v);
+ }
+ for(const r of records.length?records:["No scoped records available by cutoff."])add(byId("records"),"li",r);
+ snapshot={mode:fict?"fictional":"historical_documents_only",asset:fict?names[asset]:null, cutoff:fict?"2040-01-01T"+clock(t)+":00+03:00":null,claims,records,dispatch_authority:false};
+}
+for(const id of ["mode","asset","cutoff"])byId(id).addEventListener("input",render);
+byId("snapshotButton").addEventListener("click",()=>{
+ byId("snapshotText").value=JSON.stringify(snapshot,null,2);
+ byId("snapshotPanel").hidden=false;
+ byId("snapshotText").focus();
+});
+render();
+</script>
