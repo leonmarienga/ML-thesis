@@ -1,0 +1,1423 @@
+{
+  "matched_antecedent": [
+    40.0,
+    44,
+    "2000-01-02 03:30:00",
+    "2000-01-02 16:55:00"
+  ],
+  "max_cross_step_peak_difference_Lps": 0.010500000000000398,
+  "runs": [
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        0,
+        0,
+        0
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        0,
+        0,
+        0
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        0,
+        0,
+        0
+      ],
+      "peak_Lps": 30.5484,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 20.076594
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        0,
+        0,
+        0
+      ],
+      "peak_Lps": 30.5466,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 20.074644
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        0,
+        0,
+        0
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        0,
+        0,
+        0
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        0,
+        0,
+        0
+      ],
+      "peak_Lps": 30.5484,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 20.076594
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        0,
+        0,
+        0
+      ],
+      "peak_Lps": 30.5466,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 20.074644
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        0,
+        0,
+        0
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        0,
+        0,
+        0
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1862,
+      "order": [
+        0,
+        0,
+        0
+      ],
+      "peak_Lps": 95.6023,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 178.369482
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1862,
+      "order": [
+        0,
+        0,
+        0
+      ],
+      "peak_Lps": 95.6023,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 178.369482
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        12,
+        22
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        12,
+        22
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        12,
+        22
+      ],
+      "peak_Lps": 50.2366,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 48.725154
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        12,
+        22
+      ],
+      "peak_Lps": 50.2471,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 48.743814
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        12,
+        22
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        12,
+        22
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        12,
+        22
+      ],
+      "peak_Lps": 73.0913,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 103.75971
+    },
+    {
+      "continuity_percent": -0.006,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        12,
+        22
+      ],
+      "peak_Lps": 73.0909,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 103.758696
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        12,
+        22
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": -0.008,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        12,
+        22
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1863,
+      "order": [
+        6,
+        12,
+        22
+      ],
+      "peak_Lps": 95.6642,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 179.004327
+    },
+    {
+      "continuity_percent": -0.009,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1863,
+      "order": [
+        6,
+        12,
+        22
+      ],
+      "peak_Lps": 95.6642,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 179.004327
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        22,
+        12
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        22,
+        12
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        22,
+        12
+      ],
+      "peak_Lps": 49.3545,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 47.069646
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        22,
+        12
+      ],
+      "peak_Lps": 49.3649,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 47.089806
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        22,
+        12
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        22,
+        12
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        22,
+        12
+      ],
+      "peak_Lps": 72.9912,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 103.47774
+    },
+    {
+      "continuity_percent": -0.006,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        22,
+        12
+      ],
+      "peak_Lps": 72.9939,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 103.485852
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        22,
+        12
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": -0.008,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        6,
+        22,
+        12
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1863,
+      "order": [
+        6,
+        22,
+        12
+      ],
+      "peak_Lps": 95.6631,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 178.993287
+    },
+    {
+      "continuity_percent": -0.009,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1863,
+      "order": [
+        6,
+        22,
+        12
+      ],
+      "peak_Lps": 95.6631,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 178.993287
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        6,
+        22
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        6,
+        22
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        6,
+        22
+      ],
+      "peak_Lps": 50.1296,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 48.522528
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        6,
+        22
+      ],
+      "peak_Lps": 50.1399,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 48.539904
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        6,
+        22
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        6,
+        22
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        6,
+        22
+      ],
+      "peak_Lps": 73.0843,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 103.739934
+    },
+    {
+      "continuity_percent": -0.006,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        6,
+        22
+      ],
+      "peak_Lps": 73.0838,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 103.738788
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        6,
+        22
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": -0.008,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        6,
+        22
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1863,
+      "order": [
+        12,
+        6,
+        22
+      ],
+      "peak_Lps": 95.6642,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 179.004327
+    },
+    {
+      "continuity_percent": -0.009,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1863,
+      "order": [
+        12,
+        6,
+        22
+      ],
+      "peak_Lps": 95.6642,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 179.004327
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        22,
+        6
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        22,
+        6
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        22,
+        6
+      ],
+      "peak_Lps": 45.6926,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 40.66548
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        22,
+        6
+      ],
+      "peak_Lps": 45.6947,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 40.667334
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        22,
+        6
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        22,
+        6
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        22,
+        6
+      ],
+      "peak_Lps": 72.6918,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 102.636504
+    },
+    {
+      "continuity_percent": -0.006,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        22,
+        6
+      ],
+      "peak_Lps": 72.6944,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 102.644274
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        22,
+        6
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": -0.008,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        12,
+        22,
+        6
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1863,
+      "order": [
+        12,
+        22,
+        6
+      ],
+      "peak_Lps": 95.6614,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 178.975893
+    },
+    {
+      "continuity_percent": -0.009,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1863,
+      "order": [
+        12,
+        22,
+        6
+      ],
+      "peak_Lps": 95.6614,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 178.975893
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        6,
+        12
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        6,
+        12
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        6,
+        12
+      ],
+      "peak_Lps": 48.6892,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 45.85515
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        6,
+        12
+      ],
+      "peak_Lps": 48.6877,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 45.85332
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        6,
+        12
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        6,
+        12
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        6,
+        12
+      ],
+      "peak_Lps": 72.988,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 103.468734
+    },
+    {
+      "continuity_percent": -0.006,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        6,
+        12
+      ],
+      "peak_Lps": 72.9908,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 103.476852
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        6,
+        12
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": -0.008,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        6,
+        12
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1863,
+      "order": [
+        22,
+        6,
+        12
+      ],
+      "peak_Lps": 95.6631,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 178.993287
+    },
+    {
+      "continuity_percent": -0.009,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1863,
+      "order": [
+        22,
+        6,
+        12
+      ],
+      "peak_Lps": 95.6631,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 178.993287
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        12,
+        6
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        12,
+        6
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        12,
+        6
+      ],
+      "peak_Lps": 45.3223,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_m3": 40.055304
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        12,
+        6
+      ],
+      "peak_Lps": 45.3207,
+      "probe": 1,
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_m3": 40.053444
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        12,
+        6
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        12,
+        6
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        12,
+        6
+      ],
+      "peak_Lps": 72.691,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_m3": 102.634296
+    },
+    {
+      "continuity_percent": -0.005,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        12,
+        6
+      ],
+      "peak_Lps": 72.6938,
+      "probe": 1,
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_m3": 102.642726
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        12,
+        6
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": -0.008,
+      "first_Lps": 0.0,
+      "last_Lps": 0.0,
+      "order": [
+        22,
+        12,
+        6
+      ],
+      "peak_Lps": 0.0,
+      "probe": 0,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 0.0
+    },
+    {
+      "continuity_percent": 0.0,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1863,
+      "order": [
+        22,
+        12,
+        6
+      ],
+      "peak_Lps": 95.6614,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "fine",
+      "volume_m3": 178.975887
+    },
+    {
+      "continuity_percent": -0.009,
+      "first_Lps": 0.0,
+      "last_Lps": 0.1863,
+      "order": [
+        22,
+        12,
+        6
+      ],
+      "peak_Lps": 95.6614,
+      "probe": 1,
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_m3": 178.975887
+    }
+  ],
+  "strict_reversals_between_grids": 0,
+  "summary": [
+    {
+      "count_reaching_threshold": {
+        "35": 6,
+        "40": 6,
+        "50": 2
+      },
+      "dry_probe_peak_Lps": 30.5484,
+      "no_probe_max_Lps": 0.0,
+      "opposite_orders_peak_Lps": [
+        50.2366,
+        45.3223
+      ],
+      "peak_range_Lps": [
+        45.3223,
+        50.2366
+      ],
+      "setting": "horton_day1",
+      "step": "fine",
+      "volume_range_m3": [
+        40.055304,
+        48.725154
+      ],
+      "worst_case_point_lower_bound_Lps": 2.457150000000002
+    },
+    {
+      "count_reaching_threshold": {
+        "35": 6,
+        "40": 6,
+        "50": 2
+      },
+      "dry_probe_peak_Lps": 30.5466,
+      "no_probe_max_Lps": 0.0,
+      "opposite_orders_peak_Lps": [
+        50.2471,
+        45.3207
+      ],
+      "peak_range_Lps": [
+        45.3207,
+        50.2471
+      ],
+      "setting": "horton_day1",
+      "step": "coarse",
+      "volume_range_m3": [
+        40.053444,
+        48.743814
+      ],
+      "worst_case_point_lower_bound_Lps": 2.4632000000000005
+    },
+    {
+      "count_reaching_threshold": {
+        "35": 6,
+        "40": 6,
+        "50": 6
+      },
+      "dry_probe_peak_Lps": 30.5484,
+      "no_probe_max_Lps": 0.0,
+      "opposite_orders_peak_Lps": [
+        73.0913,
+        72.691
+      ],
+      "peak_range_Lps": [
+        72.691,
+        73.0913
+      ],
+      "setting": "horton_day7",
+      "step": "fine",
+      "volume_range_m3": [
+        102.634296,
+        103.75971
+      ],
+      "worst_case_point_lower_bound_Lps": 0.20015000000000072
+    },
+    {
+      "count_reaching_threshold": {
+        "35": 6,
+        "40": 6,
+        "50": 6
+      },
+      "dry_probe_peak_Lps": 30.5466,
+      "no_probe_max_Lps": 0.0,
+      "opposite_orders_peak_Lps": [
+        73.0909,
+        72.6938
+      ],
+      "peak_range_Lps": [
+        72.6938,
+        73.0909
+      ],
+      "setting": "horton_day7",
+      "step": "coarse",
+      "volume_range_m3": [
+        102.642726,
+        103.758696
+      ],
+      "worst_case_point_lower_bound_Lps": 0.19855000000000445
+    },
+    {
+      "count_reaching_threshold": {
+        "35": 6,
+        "40": 6,
+        "50": 6
+      },
+      "dry_probe_peak_Lps": 95.6023,
+      "no_probe_max_Lps": 0.0,
+      "opposite_orders_peak_Lps": [
+        95.6642,
+        95.6614
+      ],
+      "peak_range_Lps": [
+        95.6614,
+        95.6642
+      ],
+      "setting": "impervious",
+      "step": "fine",
+      "volume_range_m3": [
+        178.975887,
+        179.004327
+      ],
+      "worst_case_point_lower_bound_Lps": 0.0013999999999967372
+    },
+    {
+      "count_reaching_threshold": {
+        "35": 6,
+        "40": 6,
+        "50": 6
+      },
+      "dry_probe_peak_Lps": 95.6023,
+      "no_probe_max_Lps": 0.0,
+      "opposite_orders_peak_Lps": [
+        95.6642,
+        95.6614
+      ],
+      "peak_range_Lps": [
+        95.6614,
+        95.6642
+      ],
+      "setting": "impervious",
+      "step": "coarse",
+      "volume_range_m3": [
+        178.975887,
+        179.004327
+      ],
+      "worst_case_point_lower_bound_Lps": 0.0013999999999967372
+    }
+  ],
+  "times": [
+    "00:00:00",
+    "03:59:00",
+    240
+  ]
+}
