@@ -1,0 +1,11 @@
+{
+  "archived_runtime": "3.12.14",
+  "held_prediction_byte_digest_matches": true,
+  "independent_promotion_gate": false,
+  "outcome_stress_origins": 6,
+  "prediction_digest": "98a4f73981cf1818c7aac30a32c3ab68b44de62a31a342ef192fd88d9b3a06fd",
+  "runtime": "3.12.16",
+  "summary_keys_different": [
+    "python"
+  ]
+}
