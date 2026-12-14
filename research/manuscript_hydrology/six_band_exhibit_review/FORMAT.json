@@ -1,0 +1,26 @@
+{
+  "cover_text_blocks_updated": 2,
+  "docx_sha256": "85b40730094bb1d5a2c52e2aedf626104a295018d75bd7727a12134e0ab0e9ff",
+  "figures": [
+    11,
+    11
+  ],
+  "inherited_body_blocks": 1072,
+  "inserted_body_blocks": 91,
+  "native_math_objects": [
+    162,
+    170
+  ],
+  "new_relationships": 32,
+  "pages": 92,
+  "pages_pixel_manifest_sha256": "2a7aba29a315b992d85b16ee3f247b31f3fa7e329dbe3f5ce14f495f37b98040",
+  "pdf_sha256": "c38c5c723dc46b66e3b51aa5820f078d0bb6d9378756567ce4e3e45e1a9d0d0b",
+  "preserved_external_and_internal_relationships": 261,
+  "same_text_links_outlines_and_105dpi_pixels": true,
+  "second_pdf_sha256": "6539d4cae35931b394adff0ba119cf7114ed1af252eb99216995010c3d95b7f5",
+  "table_T42_page": 30,
+  "tables": [
+    44,
+    45
+  ]
+}
