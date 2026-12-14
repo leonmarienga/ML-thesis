@@ -1,0 +1,61 @@
+{
+  "declaration_weighted_accuracy_difference": 0.09574468085106383,
+  "declaration_weighted_percentile_interval": [
+    0.04922279792746114,
+    0.1428661162957644
+  ],
+  "declarations": 376,
+  "equal_group_accuracy_difference": 0.08579487179487179,
+  "equal_group_percentile_interval": [
+    0.04005128205128205,
+    0.13359102564102562
+  ],
+  "fixed_tail_alert": {
+    "conditional_percentile_interval": [
+      0.2,
+      0.7777777777777778
+    ],
+    "hit_fraction_difference": 0.46153846153846156,
+    "metadata_alerts": 4,
+    "metadata_hits": 0,
+    "mission_alerts": 8,
+    "mission_hits": 6,
+    "undefined_draws": 0
+  },
+  "group_exact_match_effect_counts": {
+    "improved": 53,
+    "unchanged": 251,
+    "worse": 21
+  },
+  "groups": 325,
+  "leave_one_group_out": {
+    "declaration_weighted_range": [
+      0.09090909090909091,
+      0.1
+    ],
+    "equal_group_range": [
+      0.08297325102880658,
+      0.08914609053497942
+    ],
+    "metadata_tail_hit_count_range": [
+      0.0,
+      0.0
+    ],
+    "mission_tail_hit_count_range": [
+      5.0,
+      6.0
+    ],
+    "positive_count_range": [
+      11.0,
+      13.0
+    ]
+  },
+  "macro_f1_difference": 0.14612163433038938,
+  "macro_f1_percentile_interval": [
+    0.07900621668827781,
+    0.2149223475412166
+  ],
+  "numpy": "2.3.5",
+  "positive_declarations": 13,
+  "positive_groups": 11
+}
