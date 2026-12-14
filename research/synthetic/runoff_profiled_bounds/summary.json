@@ -1,0 +1,197 @@
+{
+  "alternative": {
+    "bias2": {
+      "calls": 21,
+      "common_profile_width": null,
+      "feasible": 24,
+      "hull_cover": 9,
+      "mean_width": 2.506786,
+      "union_cover": 9,
+      "wrong": 0
+    },
+    "common_profile_n": 36,
+    "fixed2": {
+      "calls": 11,
+      "common_profile_width": null,
+      "feasible": 13,
+      "hull_cover": 1,
+      "mean_width": 1.372072,
+      "union_cover": 1,
+      "wrong": 1
+    },
+    "profile2": {
+      "calls": 30,
+      "common_profile_width": 3.361441,
+      "feasible": 36,
+      "hull_cover": 36,
+      "mean_width": 3.361441,
+      "union_cover": 36,
+      "wrong": 0
+    },
+    "profile3": {
+      "calls": 32,
+      "common_profile_width": 1.954244,
+      "feasible": 36,
+      "hull_cover": 36,
+      "mean_width": 1.954244,
+      "union_cover": 36,
+      "wrong": 0
+    }
+  },
+  "bias": {
+    "bias2": {
+      "calls": 33,
+      "common_profile_width": null,
+      "feasible": 36,
+      "hull_cover": 36,
+      "mean_width": 3.063363,
+      "union_cover": 36,
+      "wrong": 0
+    },
+    "common_profile_n": 36,
+    "fixed2": {
+      "calls": 23,
+      "common_profile_width": null,
+      "feasible": 24,
+      "hull_cover": 12,
+      "mean_width": 1.32423,
+      "union_cover": 12,
+      "wrong": 2
+    },
+    "profile2": {
+      "calls": 33,
+      "common_profile_width": 3.372885,
+      "feasible": 36,
+      "hull_cover": 36,
+      "mean_width": 3.372885,
+      "union_cover": 36,
+      "wrong": 0
+    },
+    "profile3": {
+      "calls": 34,
+      "common_profile_width": 1.642488,
+      "feasible": 36,
+      "hull_cover": 36,
+      "mean_width": 1.642488,
+      "union_cover": 36,
+      "wrong": 0
+    }
+  },
+  "excess_bias": {
+    "bias2": {
+      "calls": 11,
+      "common_profile_width": null,
+      "feasible": 13,
+      "hull_cover": 1,
+      "mean_width": 1.703966,
+      "union_cover": 1,
+      "wrong": 1
+    },
+    "common_profile_n": 2,
+    "fixed2": {
+      "calls": 2,
+      "common_profile_width": null,
+      "feasible": 3,
+      "hull_cover": 0,
+      "mean_width": 1.266739,
+      "union_cover": 0,
+      "wrong": 0
+    },
+    "profile2": {
+      "calls": 16,
+      "common_profile_width": 3.25584,
+      "feasible": 18,
+      "hull_cover": 9,
+      "mean_width": 2.04192,
+      "union_cover": 9,
+      "wrong": 1
+    },
+    "profile3": {
+      "calls": 2,
+      "common_profile_width": 0.644005,
+      "feasible": 2,
+      "hull_cover": 0,
+      "mean_width": 0.644005,
+      "union_cover": 0,
+      "wrong": 2
+    }
+  },
+  "nominal": {
+    "bias2": {
+      "calls": 33,
+      "common_profile_width": null,
+      "feasible": 36,
+      "hull_cover": 36,
+      "mean_width": 3.842519,
+      "union_cover": 36,
+      "wrong": 0
+    },
+    "common_profile_n": 36,
+    "fixed2": {
+      "calls": 34,
+      "common_profile_width": null,
+      "feasible": 36,
+      "hull_cover": 36,
+      "mean_width": 2.067886,
+      "union_cover": 36,
+      "wrong": 0
+    },
+    "profile2": {
+      "calls": 33,
+      "common_profile_width": 4.23767,
+      "feasible": 36,
+      "hull_cover": 36,
+      "mean_width": 4.23767,
+      "union_cover": 36,
+      "wrong": 0
+    },
+    "profile3": {
+      "calls": 34,
+      "common_profile_width": 2.900437,
+      "feasible": 36,
+      "hull_cover": 36,
+      "mean_width": 2.900437,
+      "union_cover": 36,
+      "wrong": 0
+    }
+  },
+  "unlisted_rates": {
+    "bias2": {
+      "calls": 15,
+      "common_profile_width": null,
+      "feasible": 15,
+      "hull_cover": 3,
+      "mean_width": 0.764851,
+      "union_cover": 3,
+      "wrong": 1
+    },
+    "common_profile_n": 14,
+    "fixed2": {
+      "calls": 0,
+      "common_profile_width": null,
+      "feasible": 0,
+      "hull_cover": 0,
+      "mean_width": null,
+      "union_cover": 0,
+      "wrong": 0
+    },
+    "profile2": {
+      "calls": 24,
+      "common_profile_width": 1.465307,
+      "feasible": 25,
+      "hull_cover": 15,
+      "mean_width": 1.756771,
+      "union_cover": 12,
+      "wrong": 0
+    },
+    "profile3": {
+      "calls": 14,
+      "common_profile_width": 1.031434,
+      "feasible": 14,
+      "hull_cover": 9,
+      "mean_width": 1.031434,
+      "union_cover": 9,
+      "wrong": 0
+    }
+  }
+}
