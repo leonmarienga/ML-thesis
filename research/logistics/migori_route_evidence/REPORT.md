@@ -1,0 +1,20 @@
+# Migori: a repair update is not a road reopening
+
+**Research use:** retrospective documentary case and separate fictional software transfer fixture for RQ4. Not a road advisory, route recommendation, field passability validation, or evidence of humanitarian service. This work adds a companion test; it does not modify the sealed T42 viewer.
+
+## Dated evidence
+
+| Record | Narrow admissible statement | Not established |
+|---|---|---|
+| March 7 authority notice | A KeNHA notice reproduced by the [Nile Basin Initiative, PDF page 27](https://nilebasin.org/sites/default/files/2026-06/Nile%20Basin%20Seasonal%20Hydrological%20Outlook%20%26%20Advisory%20June-September%20%28JJAS%29%202026.pdf#page=27) dated the Migori River Bridge closure from March 7, until further notice, and advised the Kiringi Bridge alternative on the Migori–Kehancha Road. Stored as two separate asset claims. | Exact release or receipt time, permission for any truck class, or observed detour capacity. |
+| August 6 project announcement | [Kenya News Agency](https://www.kenyanews.go.ke/govt-to-reconstruct-damaged-migori-bridge/) reported government reconstruction plans. Separately, the National Assembly [statements tracker, p. 19](https://parliament.go.ke/sites/default/files/2026-10/STATEMENTS%20TRACKER%20AS%20AT%20THURSDAY%2C%2015TH%20OCTOBER%202026.pdf#page=19) records a June 18 request and June 24 response on rehabilitation. | Construction execution, contractual completion, and approval to cross remain distinct. A completion date is not inferred from the response. |
+| November 25 reported works | The [National Assembly Hansard, printed pp. 2–3](https://www.parliament.go.ke/sites/default/files/2026-11/The%20Hansard%20-%20Wednesday%2C%2025%20November%202026%20%28A%29.pdf#page=5) records a member's account of mobilization and preliminary works, plus a request for updated status and interim safety measures. | Inspection or completion certificate, official reopening, exact start, or observed capacity. |
+| December 1/12 reported detour | [Citizen Digital](https://citizen.digital/article/migori-residents-want-bridge-works-expedited-n394870) describes motorists using the Kiringi alternative. The retrieved page says published December 1 and updated December 12. Its current content is not backdated to the original edition without original bytes. | A primary road authority status, dispatch-specific travel times, daily use counts, permission, or route usability by commodity/vehicle class. |
+
+Last authority action located in this bounded source set: the March 7 closure. An aged closure notice does not imply reopening, and absence of a located reopening does not prove current physical closure. No numeric capacity, distance, transport cost, or demand is inferred. Record days and edition days are merely labels; exact receipt and effective timestamps are blank throughout the historical fixture.
+
+## Reproduction and diagnostic
+
+Run `python3 -I replay.py | cmp summary.json -`. Twelve checks use **fictional 2040 timestamps**, separate from the authentic ledger. A same-asset authority instruction may enter the historical-state *replay* at a cutoff only when both effective and received times are known and not later than the cutoff. For admitted instructions the latest effective time governs; contradictory kinds at that exact time produce a conflict state. Neither a new repair report nor a detour report changes this notice state. In the fictional fixture an effective reopening remains inadmissible before receipt and is recognized at receipt; a notice received before effectiveness remains inactive until effectiveness. Historical records provide no clock-certified decision replay. An admissible authority notice is still not measurement of physical passability.
+
+Recommended prototype display: (1) last located authority action and date, (2) separately labeled event reports and edition dates, (3) current physical access and vehicle capacity unverified. Do not translate any of these into an automatic dispatch decision. No participant sessions, real dispatches, Track A changes or FY2025 outcomes.

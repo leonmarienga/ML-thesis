@@ -1,0 +1,6 @@
+id,record_day,edition_day,kind,asset,received_at,scenario
+closure,2026-03-07,,authority_closure,Migori River Bridge,,historical
+alternate,2026-03-07,,advised_alternate,Kiringi Bridge,,historical
+reconstruction,2026-08-06,2026-08-06,construction_plan,Migori River Bridge,,historical
+works,2026-11-25,2026-11-25,reported_works,Migori River Bridge,,historical
+detour,2026-12-01,2026-12-12,reported_detour,Kiringi Bridge,,historical

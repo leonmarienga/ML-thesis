@@ -1,0 +1,21 @@
+{
+  "archival_records": 5,
+  "fictional_checks": {
+    "alternate_does_not_prove_status": "unknown",
+    "before_notice": "unknown",
+    "conflicting_exact_effective_time": "conflicting_authority_instructions",
+    "delayed_old_closure": "reopened_by_notice",
+    "effective_after_receipt": "closed_by_notice",
+    "equivalent_utc_clock": "closed_by_notice",
+    "exact_notice_boundary": "closed_by_notice",
+    "fictional_reopening_received": "reopened_by_notice",
+    "historical_scope_isolated": "unknown",
+    "issued_but_not_received": "closed_by_notice",
+    "other_asset_does_not_override": "closed_by_notice",
+    "plan_and_works_do_not_reopen": "closed_by_notice"
+  },
+  "historical_exact_clock_records": 0,
+  "historical_last_located_authority_record": "closure",
+  "physical_access": "unmeasured",
+  "truck_capacity": "unverified"
+}
