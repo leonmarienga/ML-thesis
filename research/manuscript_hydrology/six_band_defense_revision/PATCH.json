@@ -1,0 +1,29 @@
+[
+  {
+    "before": "### 3.29 Match the support of evidence, service and comparison",
+    "blocks": [
+      "Keep three questions separate when evaluating the six-band architecture: whether the correct band was selected, whether a large obligation was flagged at all, and how far the dollar forecast missed. The [replayed workbook forest](https://github.com/leonmarienga/ML-thesis/blob/f8c1cf28532c20ca4dabbccdbe30c41498f24984/research/funding_rl/openfema_forest_replay/REPORT.md) excluded each held funding amount from the features and used earlier-year, episode-separated training. Its inputs nevertheless included eventual administrative counts and its training labels were from the final workbook. To estimate early use, fix a decision cutoff and require authenticated feature and training-label vintages. Treat the separate fixed 36-month outcome experiment using received-date screens as a timing proxy, not as an operational validation."
+    ]
+  },
+  {
+    "before": "### Physical observations and synthetic experiments",
+    "blocks": [
+      "#### Historical forest: exact routing by band",
+      "The 80-tree workbook forest matched 308 of 376 historical funding bands (81.91%; macro F1 39.93%; mean absolute dollar error $18.30M). Its own metadata-only control matched 272 and the always-lowest-class control matched 266. This is a different experiment from the [matched timing ablation](https://github.com/leonmarienga/ML-thesis/blob/238d03a7655b1e8dd7d6b8e41a8d2ab1d245a751/research/funding_rl/track_a_claim_validity/REPORT.md), where the 72-hour mission proxy matched 241 of 376 and was not validated against records known to have been visible at the cutoff. The frozen 830/912 result remains the historical outcome-conditioned reconstruction.",
+      "**Table T42.** Exact historical band matches for the workbook forest. These are row-wise recalls, not deployable accuracy estimates.\n\n| Eventual obligation band | Held declarations | Exact matches | Recall |\n| --- | ---: | ---: | ---: |\n| Under $100K | 266 | 245 | 92.11% |\n| $100K to under $1M | 50 | 33 | 66.00% |\n| $1M to under $50M | 47 | 28 | 59.57% |\n| $50M to under $200M | 9 | 2 | 22.22% |\n| $200M to under $500M | 1 | 0 | 0.00% |\n| $500M and above | 3 | 0 | 0.00% |\n| Overall | 376 | 308 | 81.91% |",
+      "Only two of 13 cases of at least $50M landed in their exact band. Six were flagged as $50M or above at the same model's eight alerts, including the two exactly routed cases. The separate received-date study matched 80 of 135 at its day-30 proxy, using a different target and cohort; the difference between those percentages cannot measure the effect of leakage."
+    ]
+  },
+  {
+    "before": "## Chapter 6 Conclusion",
+    "blocks": [
+      "These results explain the purpose of retaining bands: a useful $500M warning is a different decision from distinguishing two relatively small obligations. They also show why the bands alone do not solve the rare-event problem. With one and three held cases in the two highest bands, independent dollar specialists cannot be justified by the pooled 81.91% result. Retain six bands for reporting and auditing, compare a direct large-obligation screen under a fixed review budget, and allow partial pooling or a fallback for sparse dollar strata. The [clean historical target-blind refit](https://github.com/leonmarienga/ML-thesis/blob/4b03303fdfd6a4bba8334b1af31d80d4e0fcc215/research/funding_rl/target_blind_clean_rebuild/REPORT.md) reproduced the earlier candidate's predictions but did not change its no-promotion decision."
+    ]
+  },
+  {
+    "before": "### 6.2 Defensible use and next validation",
+    "blocks": [
+      "The six bands make the error pattern visible; superiority of six separate estimators has not been established. The defensible claim is historical performance under the stated information set. A decision-time claim needs independently comparable outcomes and predictors whose dates and versions can be verified."
+    ]
+  }
+]
