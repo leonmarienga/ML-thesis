@@ -1,0 +1,108 @@
+{
+  "arms": {
+    "T0_action_proxy": {
+      "correct": 182,
+      "episode_groups_with_changed_correctness": 17,
+      "fixes_vs_metadata": 13,
+      "losses_vs_metadata": 4,
+      "macro_f1": "24.10",
+      "mae_m": "19.793",
+      "percent": "48.40",
+      "tail_alerts": 44,
+      "tail_identified": 10
+    },
+    "T72_action_and_recent_advisory_proxy": {
+      "correct": 242,
+      "episode_groups_with_changed_correctness": 109,
+      "fixes_vs_metadata": 93,
+      "losses_vs_metadata": 24,
+      "macro_f1": "36.66",
+      "mae_m": "19.580",
+      "percent": "64.36",
+      "tail_alerts": 23,
+      "tail_identified": 9
+    },
+    "T72_action_proxy": {
+      "correct": 241,
+      "episode_groups_with_changed_correctness": 108,
+      "fixes_vs_metadata": 92,
+      "losses_vs_metadata": 24,
+      "macro_f1": "30.86",
+      "mae_m": "19.460",
+      "percent": "64.10",
+      "tail_alerts": 23,
+      "tail_identified": 9
+    },
+    "archived_track_A_descriptive": {
+      "correct": 333,
+      "episode_groups_with_changed_correctness": 162,
+      "fixes_vs_metadata": 177,
+      "losses_vs_metadata": 17,
+      "macro_f1": "89.01",
+      "mae_m": "6.478",
+      "percent": "88.56",
+      "tail_alerts": 14,
+      "tail_identified": 13
+    },
+    "final_mission_counts_retrospective_only": {
+      "correct": 273,
+      "episode_groups_with_changed_correctness": 150,
+      "fixes_vs_metadata": 135,
+      "losses_vs_metadata": 35,
+      "macro_f1": "47.87",
+      "mae_m": "18.261",
+      "percent": "72.61",
+      "tail_alerts": 18,
+      "tail_identified": 10
+    },
+    "fixed_metadata_lag36_proxy": {
+      "correct": 181,
+      "episode_groups_with_changed_correctness": 71,
+      "fixes_vs_metadata": 42,
+      "losses_vs_metadata": 34,
+      "macro_f1": "19.16",
+      "mae_m": "19.922",
+      "percent": "48.14",
+      "tail_alerts": 31,
+      "tail_identified": 6
+    },
+    "fixed_metadata_purged_LFYO_descriptive": {
+      "correct": 198,
+      "episode_groups_with_changed_correctness": 47,
+      "fixes_vs_metadata": 38,
+      "losses_vs_metadata": 13,
+      "macro_f1": "22.24",
+      "mae_m": "19.850",
+      "percent": "52.66",
+      "tail_alerts": 47,
+      "tail_identified": 11
+    },
+    "fixed_metadata_purged_forward": {
+      "correct": 173,
+      "episode_groups_with_changed_correctness": 0,
+      "fixes_vs_metadata": 0,
+      "losses_vs_metadata": 0,
+      "macro_f1": "22.37",
+      "mae_m": "19.864",
+      "percent": "46.01",
+      "tail_alerts": 45,
+      "tail_identified": 10
+    },
+    "metadata_without_program_flags": {
+      "correct": 153,
+      "episode_groups_with_changed_correctness": 79,
+      "fixes_vs_metadata": 32,
+      "losses_vs_metadata": 52,
+      "macro_f1": "21.15",
+      "mae_m": "19.903",
+      "percent": "40.69",
+      "tail_alerts": 40,
+      "tail_identified": 9
+    }
+  },
+  "episode_groups": 325,
+  "frozen_830_of_912": 830,
+  "lowest_band_baseline_correct": 266,
+  "matched_held": 376,
+  "matched_tail": 13
+}
