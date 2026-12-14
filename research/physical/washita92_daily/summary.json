@@ -1,0 +1,36 @@
+{
+  "ARS521": {
+    "available": 45,
+    "largest_two_changes_fraction_of_absolute_error": 0.4003314393939394,
+    "maximum_daily_mean_cfs": 1110.0,
+    "peak_date": "1992-06-06",
+    "persistence_mae_cfs": 96.0,
+    "persistence_median_ae_cfs": 33.0
+  },
+  "ARS526": {
+    "available": 46,
+    "largest_two_changes_fraction_of_absolute_error": 0.33009211873080857,
+    "maximum_daily_mean_cfs": 425.0,
+    "peak_date": "1992-06-06",
+    "persistence_mae_cfs": 44.40909090909091,
+    "persistence_median_ae_cfs": 17.5
+  },
+  "reported_dry_at_both_gauges": {
+    "begin_and_end_cfs": [
+      [
+        237,
+        67
+      ],
+      [
+        81,
+        27
+      ]
+    ],
+    "dates": "1992-06-10 through 1992-06-18",
+    "days": 9
+  },
+  "two_gauge_rain_depth_sums_mm": [
+    225.8,
+    253.3
+  ]
+}
