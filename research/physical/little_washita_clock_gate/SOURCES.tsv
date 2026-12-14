@@ -1,0 +1,12 @@
+role	url	finding
+ARS five minute specification	https://ars.mesonet.org/data-files/documentation/	Fixed CST time field; UTC cumulative rainfall specification; ambiguous midnight note; ending interval; per-field QC and service flag.
+ARS site history	https://ars.mesonet.org/news	A134 moved to A234 in January 2011; eight further relocations; January 2012 cadence change.
+USGS historical outlet	https://pubs.usgs.gov/wdr/2004/wdr-ok-04-2/pdf/wdr-ok-04-2.pdf#page=170	07327550 east of Ninnekah; historical 236 square miles.
+USGS catalogue outlet	https://waterdata.usgs.gov/monitoring-location/USGS-07327550/	Current 232 square miles; monitoring identifier.
+USGS alternative gauge	https://waterdata.usgs.gov/monitoring-location/USGS-07327500	Separate gauge at Ninnekah, 227 square miles.
+NOAA relay metadata	https://hads.ncep.noaa.gov/cgi-bin/hads/interactiveDisplays/displayMetaData.pl?nesdis_id=16FFA636&table=dcp	NKHO2 with listed 15-minute stage reporting and 60-minute transmission interval; not approved discharge.
+ARS acquisition page	https://ars.mesonet.org/data-files/data-request/	Interactive submission requires notification email; no request submitted.
+ARS data policy	https://ars.mesonet.org/data-files/data-policy/	Public-domain provenance and acknowledgment request.
+Network methods	https://doi.org/10.2134/jeq2013.08.0312	Provider methods for meteorological and soil measurement networks.
+Alternative historical soil record	https://data.ucar.edu/en/dataset/noaa-atdd-little-washita-30-min-soil-moisture	Catalogue lists a single NOAA/ATDD site near Chickasha in Apr 1997–Mar 1998. No exact documentation bytes obtained; not paired to the modern network.
+SMEX03 soil campaign	https://nsidc.org/data/nsidc-0320/versions/1	Separate 30-minute 2003 campaign; not substitute for modern native five-minute records.
