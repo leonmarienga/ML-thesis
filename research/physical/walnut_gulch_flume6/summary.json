@@ -1,0 +1,18 @@
+{
+  "accum_decreases": 11,
+  "codes": {
+    "0": 186,
+    "1": 169
+  },
+  "final_accumulated_inches": "0.051007",
+  "last_elapsed_min": 362,
+  "left_inches": "0.0510214500",
+  "max_absolute_accum_discrepancy_inches": "0.0000060058",
+  "max_decrease_inches": "0.0000048000",
+  "max_gap_minutes": 3,
+  "n": 355,
+  "peak_elapsed_min": 67,
+  "peak_inches_per_hour": "0.03641",
+  "right_inches": "0.0509907833",
+  "trapezoids_inches": "0.0510061167"
+}
