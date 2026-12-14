@@ -1,0 +1,38 @@
+{
+  "archived_routed": {
+    "archived_amount_mae": 83974473.05109385,
+    "branch_counts": {
+      "target_free_200_300_specialist": 3,
+      "target_free_300_500_specialist": 3
+    },
+    "n": 6,
+    "routed_median_baseline_mae": 89221531.39999999,
+    "routed_stack_mae": 83974473.05109385,
+    "source_connected_groups": 5
+  },
+  "archived_true_band_oracle": {
+    "archived_amount_mae": 56410844.517312616,
+    "branch_counts": {
+      "target_free_200_300_specialist": 3,
+      "target_free_300_500_specialist": 2
+    },
+    "n": 5,
+    "routed_median_baseline_mae": 66113489.67099999,
+    "routed_stack_mae": 56410844.517312616,
+    "source_connected_groups": 5
+  },
+  "input_feature_columns_after_id": 751,
+  "input_ids": 971,
+  "new_model_fit": false,
+  "original_actions_bytes_identity": "unverified",
+  "overlap_declarations": 5,
+  "roster_fy_max": 2024,
+  "roster_fy_min": 2010,
+  "scale_join": {
+    "matched_all": 51,
+    "matched_nonbiological": 19,
+    "matched_specialist_union": 6
+  },
+  "standalone_and_zipped_csv_exact_bytes_agree": true,
+  "unique_replay_rows_required": 6
+}
