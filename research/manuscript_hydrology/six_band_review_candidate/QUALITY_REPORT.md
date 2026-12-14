@@ -1,0 +1,11 @@
+# Native manuscript review and staged companion package
+
+Reading-scale inspection found that the nonlinear runoff paragraph on page 26 displayed raw TeX delimiters, although the structure-only check passed. The formatter now converts the eight exact expressions in that paragraph to native Word math, including the (5/3) exponent and square root. The 162 existing objects remain unchanged and the total is now 170. Two clean builds match as Word files and as rendered pages. At 132 dpi the correction changes only page 26; the index correction preceding it changed only page 4. The corrected equation, index, and historical results table were read on the final page images. The full document received an overview pass; the remaining reading-scale inspection is not represented as complete.
+
+The PDF has 32 internal links and each matched the expected heading and coordinates. All 92 pages were scanned for replacement characters; none was extracted. Link geometry verifies navigation in this PDF, not ongoing web availability.
+
+The staged package includes the 92-page Word/PDF, exact source, the pinned notebook and offline receipt-clock viewer, and the unchanged T33 package as a separate nested archive. In a fresh staging tree, five notebook checks reproduced the exact executed notebook and transcript. The offline browser test independently matched 480 policy rows, exercised 60 scenarios at two viewport widths, and reproduced the exported example and trace. These tests do not retrain models, run SWMM, establish decision-time forecasting or assess participants.
+
+Two package builds were byte-identical: SHA-256 `1f9bb58bd2ed9cabb7041a1ca6c44ca6d00693baf67bb067e834756c60dd7851`, 51,317,824 bytes, 45 files plus manifest. Reopened and extracted package contents verified against the manifest. No package was sent or submitted. The sealed baseline, frozen Track A and FY2025 outcome embargo are unchanged.
+
+Use the format recipe from the preceding checkpoint with the amended formatter and verifier. To assemble, supply its output directory, exact T42 Markdown, a staging folder containing the documented pinned notebook and prototype directories, and the original sealed T33 ZIP to `pack.py`. The assembler requires the archived PDF's exact byte hash: the two cold renders differ only in the PDF container and are not interchangeable under that packaging pin.
