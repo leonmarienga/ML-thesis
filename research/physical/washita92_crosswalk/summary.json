@@ -1,0 +1,40 @@
+{
+  "USGS-07327447": {
+    "api_only": [],
+    "common_pair_persistence_mae_cfs": {
+      "USDA": 44.40909090909091,
+      "USGS": 44.40909090909091
+    },
+    "exact": 46,
+    "maximum_abs_source_disagreement_cfs": 0,
+    "mismatches": [],
+    "paired": 46
+  },
+  "USGS-07327550": {
+    "api_only": [
+      [
+        "1992-05-16",
+        48
+      ]
+    ],
+    "common_pair_persistence_mae_cfs": {
+      "USDA": 96.0,
+      "USGS": 96.77272727272727
+    },
+    "exact": 43,
+    "maximum_abs_source_disagreement_cfs": 27,
+    "mismatches": [
+      [
+        "1992-06-27",
+        84,
+        67
+      ],
+      [
+        "1992-06-28",
+        454,
+        427
+      ]
+    ],
+    "paired": 45
+  }
+}
