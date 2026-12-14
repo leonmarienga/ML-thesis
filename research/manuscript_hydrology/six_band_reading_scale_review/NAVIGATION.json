@@ -1,0 +1,209 @@
+{
+  "distinct_outgoing_urls": 273,
+  "internal_links": [
+    {
+      "destination_page": 1,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Abstract"
+    },
+    {
+      "destination_page": 67,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix A Reproduction and claim tracing"
+    },
+    {
+      "destination_page": 69,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix B Allocation frontier"
+    },
+    {
+      "destination_page": 69,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix C Prospective tabletop evaluation"
+    },
+    {
+      "destination_page": 69,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix D Implemented formulations"
+    },
+    {
+      "destination_page": 74,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix E Retrospective physical records and decision-time provenance"
+    },
+    {
+      "destination_page": 75,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix F Incomplete requests and simulated minimum service"
+    },
+    {
+      "destination_page": 77,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix G Conditional service loss after dispatch"
+    },
+    {
+      "destination_page": 77,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix H Archived cyclone rainfall on common land support"
+    },
+    {
+      "destination_page": 78,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix I Funding research evidence map"
+    },
+    {
+      "destination_page": 78,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix J Hydrology and road evidence chain"
+    },
+    {
+      "destination_page": 79,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix K Archived Saint Helena forecasts and clean replay scope"
+    },
+    {
+      "destination_page": 79,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix L Decision-time evidence and allocation under uncertain arrivals"
+    },
+    {
+      "destination_page": 82,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix M Rainfall response and early-action implementation evidence"
+    },
+    {
+      "destination_page": 83,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix N Physical verification: terrain, time and observed quantities"
+    },
+    {
+      "destination_page": 85,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix O Map vintages, rare-event priors and joint route access"
+    },
+    {
+      "destination_page": 86,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix P Decision units and admission"
+    },
+    {
+      "destination_page": 87,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix Q Further evidence on what was available to decide"
+    },
+    {
+      "destination_page": 88,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix R Episode integrity, transfer sensitivity and scripted evaluation"
+    },
+    {
+      "destination_page": 89,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix S Evidence when verification is incomplete"
+    },
+    {
+      "destination_page": 90,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix T Geographic support and service thresholds"
+    },
+    {
+      "destination_page": 91,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix U Joint route disruption and validation boundaries"
+    },
+    {
+      "destination_page": 92,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Appendix V Timing and causal stock safeguards"
+    },
+    {
+      "destination_page": 4,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Chapter 1 Introduction"
+    },
+    {
+      "destination_page": 5,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Chapter 2 Literature and conceptual framework"
+    },
+    {
+      "destination_page": 8,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Chapter 3 Methodology"
+    },
+    {
+      "destination_page": 27,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Chapter 4 Results"
+    },
+    {
+      "destination_page": 52,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Chapter 5 Discussion and limitations"
+    },
+    {
+      "destination_page": 62,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "Chapter 6 Conclusion"
+    },
+    {
+      "destination_page": 65,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 2,
+      "label": "References"
+    },
+    {
+      "destination_page": 69,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 8,
+      "label": "Appendix D"
+    },
+    {
+      "destination_page": 78,
+      "distance_to_heading_pt": 0.0,
+      "from_page": 29,
+      "label": "Appendix I"
+    }
+  ],
+  "internal_links_checked": 32,
+  "only_changed_pages_after_appendix_correction": [
+    73,
+    80,
+    81,
+    82
+  ],
+  "outgoing_annotations": 357,
+  "pages": 92,
+  "pdf_sha256": "37d5e6024553f7089a074e487d1f225c061491e240ac4afe8d4b6016dfe79175",
+  "pixel_comparison_dpi": 132,
+  "replacement_character_pages": []
+}

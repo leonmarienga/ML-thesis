@@ -1,0 +1,20 @@
+{
+  "allocation_objectives_visible": 3,
+  "both_renders_equal_in_text_links_outlines_and_pixels": true,
+  "changed_pdf_pages_at_132dpi": [
+    73,
+    80,
+    81,
+    82
+  ],
+  "docx_sha256": "4899f1ee28f3d9b38202a0df05bb79c788acfdf14349f9e6c9bd5d1e69fbff00",
+  "legacy_reward_terms_visible": 5,
+  "math_counts": [
+    170,
+    173
+  ],
+  "modification_scope": "Formatting only; two appendix blocks. Other OOXML package parts byte-identical.",
+  "page_count": 92,
+  "pdf_pixel_manifest_sha256": "4ec7a80ad498a41081f91482185fe054f509579041d7bf98dfacd06a290e7026",
+  "pdf_sha256": "37d5e6024553f7089a074e487d1f225c061491e240ac4afe8d4b6016dfe79175"
+}
