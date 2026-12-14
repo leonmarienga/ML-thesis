@@ -1,0 +1,93 @@
+{
+  "07327447": {
+    "missing_expected_utc": [],
+    "n": 289,
+    "window_max_cfs": 710.0,
+    "window_max_utc": "1992-06-06T09:00:00+00:00",
+    "windows": {
+      "June05_UTCstart00": {
+        "complete_mean_cfs": 60.635417,
+        "samples": 96
+      },
+      "June05_UTCstart05": {
+        "complete_mean_cfs": 70.208333,
+        "samples": 96
+      },
+      "June05_UTCstart06": {
+        "complete_mean_cfs": 78.958333,
+        "samples": 96
+      },
+      "June06_UTCstart00": {
+        "complete_mean_cfs": 391.947917,
+        "samples": 96
+      },
+      "June06_UTCstart05": {
+        "complete_mean_cfs": 424.8125,
+        "samples": 96
+      },
+      "June06_UTCstart06": {
+        "complete_mean_cfs": 423.333333,
+        "samples": 96
+      },
+      "June07_UTCstart00": {
+        "complete_mean_cfs": 168.517708,
+        "samples": 96
+      },
+      "June07_UTCstart05": {
+        "complete_mean_cfs": null,
+        "samples": 77
+      },
+      "June07_UTCstart06": {
+        "complete_mean_cfs": null,
+        "samples": 73
+      }
+    }
+  },
+  "07327550": {
+    "missing_expected_utc": [
+      "1992-06-06T04:30:00+00:00",
+      "1992-06-06T04:45:00+00:00"
+    ],
+    "n": 287,
+    "window_max_cfs": 1950.0,
+    "window_max_utc": "1992-06-06T14:45:00+00:00",
+    "windows": {
+      "June05_UTCstart00": {
+        "complete_mean_cfs": 140.604167,
+        "samples": 96
+      },
+      "June05_UTCstart05": {
+        "complete_mean_cfs": null,
+        "samples": 94
+      },
+      "June05_UTCstart06": {
+        "complete_mean_cfs": null,
+        "samples": 94
+      },
+      "June06_UTCstart00": {
+        "complete_mean_cfs": null,
+        "samples": 94
+      },
+      "June06_UTCstart05": {
+        "complete_mean_cfs": 1105.572917,
+        "samples": 96
+      },
+      "June06_UTCstart06": {
+        "complete_mean_cfs": 1117.822917,
+        "samples": 96
+      },
+      "June07_UTCstart00": {
+        "complete_mean_cfs": 445.479167,
+        "samples": 96
+      },
+      "June07_UTCstart05": {
+        "complete_mean_cfs": null,
+        "samples": 77
+      },
+      "June07_UTCstart06": {
+        "complete_mean_cfs": null,
+        "samples": 73
+      }
+    }
+  }
+}
