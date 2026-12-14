@@ -1,0 +1,29 @@
+[
+  {
+    "before": "## Chapter 4 Results",
+    "blocks": [
+      "For a peak comparison, record the sampling interval, phase, aggregation rule, datum and quality flag before matching times. Compare fine observations with the subset on the coarser time grid before attributing residual differences to the instruments or models; analyze block means separately from point samples. For a forward funding discovery frame, fix the declaration window without consulting amounts and group independently corroborated physical episodes across fiscal-year boundaries. A current registry copy does not establish which features were available at the initial decision."
+    ]
+  },
+  {
+    "before": "## Chapter 5 Discussion and limitations",
+    "blocks": [
+      "### 4.35 Measurement support, episode separation and review outputs",
+      "On the existing [fictional SWMM reports](https://github.com/leonmarienga/ML-thesis/blob/11c7fdd81e8047b3a9b8b0afe91e38c48d82fc3f/research/synthetic/swmm_report_support/REPORT.md), 30-minute sampling missed as much as 56.31 L/s relative to the one-minute reporting grid across sampled phases. The sign of the six-hour antecedent-state contrast survived all tested shared phases, although its magnitude varied. At [NOAA's Charleston gauge](https://github.com/leonmarienga/ML-thesis/blob/1eba9502c0e0b74899f5071db06d76256e9d6e0a/research/physical/charleston_interval_gate/REPORT.md), all 96 common hourly heights exactly matched the six-minute source on the hour across two selected storms. For Idalia the six-minute peak reached 1.056 m above MHHW at 00:18 UTC, against 1.037 m at 00:00 in the hourly archive. Matthew's full-window peak comparison was withheld because ten six-minute values were inferred, despite the verified status of the product. These comparisons concern sample support, not continuous peaks or prediction errors.",
+      "The [October–November FY2027 discovery frame](https://github.com/leonmarienga/ML-thesis/blob/0523dbf287224c9bd574912ce7ce3810e74d17f8/research/funding_rl/forward_fy27_oct_nov/REPORT.md) obtained 68 area rows for 13 declarations in OpenFEMA, but the queried FEMA GIS representation returned none. All outcomes remain unopened and all 13 cases fail the strict admission gate. The Guam and Northern Mariana Islands records identify the same July 2026 Bavi episode on either side of the fiscal-year boundary, so they belong in a single conservative purge group. Other overlap pairs were not treated as links.",
+      "In the [sealed viewer audit](https://github.com/leonmarienga/ML-thesis/blob/025c8a4493fd5d646c2df75259221e73e4ac1107/research/followup_20261128/rq5_sealed_score_reconciliation/REPORT.md), all six displayed scores independently reconciled with the three fictional dispatch plans at two screen widths. The minimum served fraction was zero for every plan because the closed island still had positive demand. Weighted in-horizon service was 4.50 for the unaided script, 5.00 for the assisted script and 5.25 for the automated comparator. The 19-plan enumeration confirmed the optimizer's unique tie-break winner for this case. The result verifies the replay and scoring contract, not the behavior of participants or real relief delivery."
+    ]
+  },
+  {
+    "before": "## Chapter 6 Conclusion",
+    "blocks": [
+      "The archive, simulation and reviewer replay expose different risks in apparently comparable quantities. An hourly peak can omit a valid higher sample; a fiscal-year split can put two records from the same physical event on opposite sides of a test; and an aggregate service gain can coexist with no gain in minimum coverage. Review decisions must preserve the time grid and quality flags, the episode grouping and the full service denominator. None of these checks substitutes for field validation or a participant comparison."
+    ]
+  },
+  {
+    "before": "## Appendix B Allocation frontier",
+    "blocks": [
+      "The separately versioned [post-review evidence notebook](https://github.com/leonmarienga/ML-thesis/blob/faf14447ca11daf68bad80b3f8810c61cf425bbf/research/manuscript_hydrology/evidence_companion_after_t40/REPORT.md) replayed the Charleston and FY2027 archive checks, aggregated the synthetic peak tables, and rescored the saved browser captures using 20 pinned inputs. Two isolated runs produced identical notebook and transcript bytes. This supplement does not rerun SWMM or the browser, obtain new funding labels, or retrain any funding model."
+    ]
+  }
+]
