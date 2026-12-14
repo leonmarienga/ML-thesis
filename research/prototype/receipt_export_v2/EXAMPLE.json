@@ -1,0 +1,464 @@
+{
+  "schema": "rq4-receipt-clock-replay-v2",
+  "scope": "Fictional finite scenario; not operational guidance or field evidence.",
+  "source_commit": "54abb5d3a8719512cff90ee6303a0a01426ad670",
+  "case_number": 34,
+  "admissible_report_at_decision": null,
+  "diagnostic_rule_not_admissible": "issue_diagnostic",
+  "site_order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "model": {
+    "blocked_from_tick": 4,
+    "clock_unit": "fictional tick",
+    "deadlines": {
+      "A": 9,
+      "B": 14,
+      "C": 16
+    },
+    "demand": {
+      "A": 2,
+      "B": 4,
+      "C": 4
+    },
+    "detour_does_not_reload": true,
+    "detour_modes": [
+      "nominal",
+      "DB_plus1",
+      "AD_blocked"
+    ],
+    "initial_delays": [
+      0,
+      1
+    ],
+    "interrupt_cancels_remaining_route_not_prior_service": true,
+    "paths": {
+      "detour": [
+        "D",
+        "A",
+        "D",
+        "B",
+        "D"
+      ],
+      "direct": [
+        "D",
+        "A",
+        "B",
+        "D"
+      ],
+      "truck2": [
+        "D",
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "reports": [
+      [
+        "none",
+        null,
+        null
+      ],
+      [
+        "closed",
+        3,
+        3
+      ],
+      [
+        "closed",
+        4,
+        4
+      ],
+      [
+        "closed",
+        3,
+        5
+      ],
+      [
+        "open",
+        4,
+        4
+      ]
+    ],
+    "return_deadline": 20,
+    "road_report_edge": "AB",
+    "rules": [
+      "direct",
+      "detour",
+      "receipt",
+      "issue_diagnostic"
+    ],
+    "same_tick_receipt_usable": true,
+    "site_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "travel_ticks": {
+      "AB": 2,
+      "AC": 4,
+      "AD": 3,
+      "BD": 5,
+      "CD": 6,
+      "DA": 3,
+      "DB": 5
+    },
+    "truck_load": [
+      {
+        "A": 1,
+        "B": 3
+      },
+      {
+        "A": 1,
+        "C": 3
+      }
+    ],
+    "unit": "crate",
+    "unload_or_turnaround_ticks": 1
+  },
+  "model_sha256": "adb0e4da620e2241c1356106f7719317b87c41f930e9fa83555edd544b859b46",
+  "rows": [
+    {
+      "ab_blocked": true,
+      "detour": "nominal",
+      "da_plus": 0,
+      "report": [
+        "closed",
+        3,
+        5
+      ],
+      "cutoff": 4,
+      "visible": false,
+      "rule": "direct",
+      "route": "direct",
+      "delivered": [
+        2,
+        0,
+        3
+      ],
+      "late": [
+        0,
+        0,
+        0
+      ],
+      "total": 5,
+      "min4": 0,
+      "drive": 16,
+      "status": [
+        "interrupted",
+        "returned"
+      ],
+      "legs": [
+        [
+          [
+            "DA",
+            0,
+            3,
+            4,
+            1,
+            0
+          ],
+          [
+            "AB",
+            4,
+            null,
+            null,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "DA",
+            0,
+            3,
+            4,
+            1,
+            0
+          ],
+          [
+            "AC",
+            4,
+            8,
+            9,
+            3,
+            0
+          ],
+          [
+            "CD",
+            9,
+            15,
+            15,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "ab_blocked": true,
+      "detour": "nominal",
+      "da_plus": 0,
+      "report": [
+        "closed",
+        3,
+        5
+      ],
+      "cutoff": 4,
+      "visible": false,
+      "rule": "detour",
+      "route": "detour",
+      "delivered": [
+        2,
+        3,
+        3
+      ],
+      "late": [
+        0,
+        0,
+        0
+      ],
+      "total": 8,
+      "min4": 3,
+      "drive": 29,
+      "status": [
+        "returned",
+        "returned"
+      ],
+      "legs": [
+        [
+          [
+            "DA",
+            0,
+            3,
+            4,
+            1,
+            0
+          ],
+          [
+            "AD",
+            4,
+            7,
+            8,
+            0,
+            0
+          ],
+          [
+            "DB",
+            8,
+            13,
+            14,
+            3,
+            0
+          ],
+          [
+            "BD",
+            14,
+            19,
+            19,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "DA",
+            0,
+            3,
+            4,
+            1,
+            0
+          ],
+          [
+            "AC",
+            4,
+            8,
+            9,
+            3,
+            0
+          ],
+          [
+            "CD",
+            9,
+            15,
+            15,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "ab_blocked": true,
+      "detour": "nominal",
+      "da_plus": 0,
+      "report": [
+        "closed",
+        3,
+        5
+      ],
+      "cutoff": 4,
+      "visible": false,
+      "rule": "receipt",
+      "route": "direct",
+      "delivered": [
+        2,
+        0,
+        3
+      ],
+      "late": [
+        0,
+        0,
+        0
+      ],
+      "total": 5,
+      "min4": 0,
+      "drive": 16,
+      "status": [
+        "interrupted",
+        "returned"
+      ],
+      "legs": [
+        [
+          [
+            "DA",
+            0,
+            3,
+            4,
+            1,
+            0
+          ],
+          [
+            "AB",
+            4,
+            null,
+            null,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "DA",
+            0,
+            3,
+            4,
+            1,
+            0
+          ],
+          [
+            "AC",
+            4,
+            8,
+            9,
+            3,
+            0
+          ],
+          [
+            "CD",
+            9,
+            15,
+            15,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "ab_blocked": true,
+      "detour": "nominal",
+      "da_plus": 0,
+      "report": [
+        "closed",
+        3,
+        5
+      ],
+      "cutoff": 4,
+      "visible": false,
+      "rule": "issue_diagnostic",
+      "route": "detour",
+      "delivered": [
+        2,
+        3,
+        3
+      ],
+      "late": [
+        0,
+        0,
+        0
+      ],
+      "total": 8,
+      "min4": 3,
+      "drive": 29,
+      "status": [
+        "returned",
+        "returned"
+      ],
+      "legs": [
+        [
+          [
+            "DA",
+            0,
+            3,
+            4,
+            1,
+            0
+          ],
+          [
+            "AD",
+            4,
+            7,
+            8,
+            0,
+            0
+          ],
+          [
+            "DB",
+            8,
+            13,
+            14,
+            3,
+            0
+          ],
+          [
+            "BD",
+            14,
+            19,
+            19,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "DA",
+            0,
+            3,
+            4,
+            1,
+            0
+          ],
+          [
+            "AC",
+            4,
+            8,
+            9,
+            3,
+            0
+          ],
+          [
+            "CD",
+            9,
+            15,
+            15,
+            0,
+            0
+          ]
+        ]
+      ]
+    }
+  ]
+}

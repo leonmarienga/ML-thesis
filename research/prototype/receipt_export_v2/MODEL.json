@@ -1,0 +1,21 @@
+{
+  "unit": "crate",
+  "clock_unit": "fictional tick",
+  "road_report_edge": "AB",
+  "blocked_from_tick": 4,
+  "unload_or_turnaround_ticks": 1,
+  "return_deadline": 20,
+  "site_order": ["A","B","C"],
+  "demand": {"A":2,"B":4,"C":4},
+  "deadlines": {"A":9,"B":14,"C":16},
+  "travel_ticks": {"DA":3,"AB":2,"BD":5,"AC":4,"CD":6,"AD":3,"DB":5},
+  "paths": {"direct":["D","A","B","D"],"detour":["D","A","D","B","D"],"truck2":["D","A","C","D"]},
+  "truck_load": [{"A":1,"B":3},{"A":1,"C":3}],
+  "detour_modes": ["nominal","DB_plus1","AD_blocked"],
+  "initial_delays": [0,1],
+  "reports": [["none",null,null],["closed",3,3],["closed",4,4],["closed",3,5],["open",4,4]],
+  "rules": ["direct","detour","receipt","issue_diagnostic"],
+  "same_tick_receipt_usable": true,
+  "interrupt_cancels_remaining_route_not_prior_service": true,
+  "detour_does_not_reload": true
+}

@@ -1,0 +1,2 @@
+Chromium 158.0.8127.0: 120 case/viewport payloads, 480 legacy policy rows, 8 real downloads.
+Six inconsistent exports refused: denominator, receipt clock, case identity, score, leg timing and diagnostic label.
