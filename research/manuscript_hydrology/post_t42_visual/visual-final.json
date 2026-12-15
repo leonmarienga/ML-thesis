@@ -1,0 +1,44 @@
+{
+  "changed_after_indent_repair": [
+    2
+  ],
+  "full_page_raster_matches_to_reviewed_intermediate": 94,
+  "locators": {
+    "Appendix A Reproduction and claim tracing": 70,
+    "Appendix B Allocation frontier": 72,
+    "Appendix C Prospective tabletop evaluation": 72,
+    "Appendix D Implemented formulations": 72,
+    "Appendix E Retrospective physical records and decision-time provenance": 77,
+    "Appendix F Incomplete requests and simulated minimum service": 78,
+    "Appendix G Conditional service loss after dispatch": 79,
+    "Appendix H Archived cyclone rainfall on common land support": 80,
+    "Appendix I Funding research evidence map": 81,
+    "Appendix J Hydrology and road evidence chain": 81,
+    "Appendix K Archived Saint Helena forecasts and clean replay scope": 82,
+    "Appendix L Decision-time evidence and allocation under uncertain arrivals": 82,
+    "Appendix M Rainfall response and early-action implementation evidence": 85,
+    "Appendix N Physical verification: terrain, time and observed quantities": 86,
+    "Appendix O Map vintages, rare-event priors and joint route access": 88,
+    "Appendix P Decision units and admission": 89,
+    "Appendix Q Further evidence on what was available to decide": 90,
+    "Appendix R Episode integrity, transfer sensitivity and scripted evaluation": 91,
+    "Appendix S Evidence when verification is incomplete": 92,
+    "Appendix T Geographic support and service thresholds": 93,
+    "Appendix U Joint route disruption and validation boundaries": 94,
+    "Appendix V Timing and causal stock safeguards": 95,
+    "Chapter 1 Introduction": 4,
+    "Chapter 2 Literature and conceptual framework": 5,
+    "Chapter 3 Methodology": 8,
+    "Chapter 4 Results": 27,
+    "Chapter 5 Discussion and limitations": 54,
+    "Chapter 6 Conclusion": 64,
+    "References": 68
+  },
+  "pdf_sha256": "7931453219243430fe1290f8445e9e296382f1957688658a83d2e3f4fb43fdb0",
+  "verified_child_links": {
+    "3.35 Align": 27,
+    "4.36 New evidence": 53,
+    "5.26 What": 64,
+    "6.6 Scope": 68
+  }
+}
