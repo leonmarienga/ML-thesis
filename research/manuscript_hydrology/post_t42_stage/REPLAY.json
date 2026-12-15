@@ -1,0 +1,17 @@
+{
+  "offline_route_browser": {
+    "chromium": "158.0.8127.0",
+    "network_requests": 0,
+    "page_errors": 0,
+    "tested_widths": [
+      320,
+      390,
+      1180
+    ]
+  },
+  "pinned_files": 15,
+  "runoff_complete_ledger": "matched",
+  "scope": "next-edition supplement only",
+  "source_commit": "e3208cf87858aaf4dc6e7f52e557a413ff830bca",
+  "walnut_unit_arithmetic": "matched"
+}

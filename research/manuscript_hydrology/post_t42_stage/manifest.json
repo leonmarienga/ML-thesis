@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "blob": "ca0d8ee4519294e67238fa56dde33873bd7ff0b8",
+      "path": "research/synthetic/runoff_profiled_bounds/PROTOCOL.md",
+      "sha256": "7e90b585fe77997e82c353f15221837084c4f4ec619a28ba5308ddab46e7a9c4"
+    },
+    {
+      "blob": "2abb7151a10a61b31a083c7b578be2ea3b2005b5",
+      "path": "research/synthetic/runoff_profiled_bounds/study.py",
+      "sha256": "2db213cf778648d60cd9a94c18a5c36d7d651f5e5f0388cf46dad3c33292bc77"
+    },
+    {
+      "blob": "00750152c823f9c2fe2a37168310fb06dc562418",
+      "path": "research/synthetic/runoff_profiled_bounds/results.json.gz",
+      "sha256": "3474f7d25afdd97a3d5b71188d4374f9ce18d873ffe575aae829a1b404b3534d"
+    },
+    {
+      "blob": "a0eebdaa6ead79a18af764bd030a6416d985bafd",
+      "path": "research/synthetic/runoff_profiled_bounds/summary.json",
+      "sha256": "aaea7f6e00c4e6f4708bc03b77543691471b768a66ff16129e5ade1a209874fa"
+    },
+    {
+      "blob": "008572c12968e618cab1c4f9d6f6b6afc47e32dd",
+      "path": "research/synthetic/runoff_profiled_bounds/REPORT.md",
+      "sha256": "e753bacb9bf7433fd7a4783234669b336d684e0c4d648a445a94637880b1f8c9"
+    },
+    {
+      "blob": "674ef199471682a418a0bb8ec8a331da5bd09be3",
+      "path": "research/synthetic/runoff_profiled_bounds/SHA256SUMS",
+      "sha256": "f61bc41b2280e65ce1c3b6d61ee647c501172acd9bd32c4c4ad9b548bc64b00e"
+    },
+    {
+      "blob": "79841d49e22e63e1c95313515da9a1d43076ca3b",
+      "path": "research/prototype/migori_evidence_panel/index.html",
+      "sha256": "f29bec30c4c7d81fc1d9292647d3f4741b94b065b4722a354a712624ce34cc88"
+    },
+    {
+      "blob": "d53110e4899af95f97e97264296f2c55913e3fe9",
+      "path": "research/prototype/migori_evidence_panel/test.py",
+      "sha256": "c3ed5eb1c5703814c51763df521163477f199a4664fd0d43d99195b786699ffe"
+    },
+    {
+      "blob": "84756ed5c3e0a7f529472299eefd6925273deeaf",
+      "path": "research/prototype/migori_evidence_panel/result.json",
+      "sha256": "4a82af473703b543f6fd47247beb1ce099d90876f8bdfd0f849bbf0452dab385"
+    },
+    {
+      "blob": "5a04330c091f24f7552ecdc4540a1c54a4291da5",
+      "path": "research/prototype/migori_evidence_panel/REPORT.md",
+      "sha256": "5d51ec5f912c63692eac9226bbe52c741ab74bb11643e979956e1b2a1f118e44"
+    },
+    {
+      "blob": "f87d14486eeaf146d6423f1f591adc4238c31126",
+      "path": "research/physical/walnut_gulch_pairing_gate/area_check.py",
+      "sha256": "be96f9af93b8adf682db960087d2f00a0fd64c27849f480a63708e91214e3642"
+    },
+    {
+      "blob": "f53bfa1f8cdc748e66f293e96e3a193edf2d5e76",
+      "path": "research/physical/walnut_gulch_pairing_gate/arithmetic.json",
+      "sha256": "38f4d0f00918b518e32c53e94f5d33789ddabc8630dde9c3ec8b6ed84303cfb1"
+    },
+    {
+      "blob": "9076e70f05c4ce7b6dc34c9ac2d934159873471f",
+      "path": "research/physical/walnut_gulch_pairing_gate/REPORT.md",
+      "sha256": "97b6d5cfa2b1c592564aa67aa0b501e252f0b1783b074f862e03a326a97e4ffa"
+    },
+    {
+      "blob": "853ac2f78013c19a27075589f5ab2e91b1e720e8",
+      "path": "research/manuscript_hydrology/post_t42_20261214/CHAPTER_INSERTS.md",
+      "sha256": "6eb0b441877cf6c870773150ff2538b9529aba80f11c4e08f8a11bd910debb31"
+    },
+    {
+      "blob": "0eef60d3fc231b05a34e150b99e58fe48198d57b",
+      "path": "research/manuscript_hydrology/post_t42_20261214/INTEGRATION.md",
+      "sha256": "3b66f93a48e1236d6ffc2a5539e30e9d899fdd46de2ff7bfbba84d649b4f77fa"
+    }
+  ],
+  "source_commit": "e3208cf87858aaf4dc6e7f52e557a413ff830bca"
+}

@@ -1,0 +1,9 @@
+# Next-edition evidence staging and clean replay
+
+This staging receipt verifies a 15-file supplement against immutable repository content. It does not rebuild, replace, or deliver the sealed T42 edition. The pinned set includes the draft inserts for Chapters 3–6, the profiled runoff experiment, Walnut Gulch area arithmetic, and the offline Migori route panel. Source-research conclusions do not change.
+
+1. Obtain the paths in `manifest.json` from the recorded source commit and preserve their relative locations under one directory. A checkout at that commit works as the directory argument.
+2. Run `python -BI verify_stage.py DIRECTORY | cmp - REPLAY.json` with Python 3.12 and Playwright with Chromium 158.0.8127.0. Set `CHROMIUM_PATH` when using an existing Chromium executable. The pinned run used a fresh directory populated from the committed blobs, with no mutable copies as inputs.
+3. The verifier checks both Git blob identity and file SHA-256 before executing the selected checks. It matches the entire synthetic runoff ledger, recomputes the Walnut Gulch unit arithmetic, and opens the actual panel in offline Chromium at three widths. Review the manuscript inserts and research reports alongside the receipt.
+
+This is a package-level consistency check, not new independent model validation. It does not refit funding models, replay original USGS/USDA servers, re-run the independent HiGHS check, or validate live roads or human effectiveness. The standalone profiled-bounds report retains the independent solver recipe. A new review edition still requires inserting and rendering the text, updating cross-references and the manifest for the full package, and retaining the original review edition. No institutional submission, real participant session, frozen Track A modification, or reserved FY2025 outcome access.
