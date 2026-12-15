@@ -1,0 +1,59 @@
+{
+  "discharge_breakpoint": {
+    "member": "streamflow/breakpoint/breakpoint166x76discharge.zip",
+    "nested_sha256": "5e5a65688d9b6b8f333ab6730c78823ba45db6dcf9f473c0f143d7742a75ce1b",
+    "normalized_header_sha256": "7dcd2f65364c824f9ca04254e97b881948a6ce2ba60f47e0a83e7f320da85225",
+    "period": "1January1963-1October1996.",
+    "utm_zone11": [
+      519954,
+      4768494
+    ]
+  },
+  "discharge_hourly": {
+    "member": "streamflow/hourly/hourly166x76discharge.zip",
+    "nested_sha256": "3b2262ae9baf4d1caf4fa20818035018c7055d3e623fb489f7019103d1bc8651",
+    "normalized_header_sha256": "5f75ca9ef0f140c97e14a92cea72cecaa54b7c8b484704638a61476f2687884a",
+    "period": "1January1963-1October1996.",
+    "utm_zone11": [
+      519954,
+      4768494
+    ]
+  },
+  "nearest_three": [
+    {
+      "member": "precipitation/breakpoint/breakpoint166x94precipitation.zip",
+      "nested_sha256": "e99b9f39d62822837d6f4fa82309030667700fd4edfaee68bce7b81e3bcbcc42",
+      "normalized_header_sha256": "011311c06be2329f2e514af9f3da68f87383424f42511a6cb60b9ed1508ad6c5",
+      "outlet_planar_distance_m": 270.083,
+      "period": "1January1968-31December1975.",
+      "utm_zone11": [
+        519690,
+        4768437
+      ]
+    },
+    {
+      "member": "precipitation/breakpoint/breakpoint176x07precipitation.zip",
+      "nested_sha256": "d35e9499106b5bc696a173b2e4f01e6f4b1027cfe2eb89c9008f389a5fd437e7",
+      "normalized_header_sha256": "ab93c7a340ea11c667ffcaa3242e2925896f148737575718ac4a7574e4514017",
+      "outlet_planar_distance_m": 390.295,
+      "period": "6January1962-1October1996.",
+      "utm_zone11": [
+        520055,
+        4768117
+      ]
+    },
+    {
+      "member": "precipitation/breakpoint/breakpoint176x14precipitation.zip",
+      "nested_sha256": "7f076abda2121305648c55b38a0b52a713ba7293173dd7002490bb9829d9df88",
+      "normalized_header_sha256": "b522704c6800951452cf2ef472eb725a991df82ef51d6de933a139f95d793e4b",
+      "outlet_planar_distance_m": 627.823,
+      "period": "1January1968-1October1996.",
+      "utm_zone11": [
+        519693,
+        4767923
+      ]
+    }
+  ],
+  "outcome_rows_parsed": 0,
+  "precipitation_breakpoint_station_count": 53
+}
