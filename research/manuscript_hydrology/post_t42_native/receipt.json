@@ -1,0 +1,44 @@
+{
+  "candidate_counts": {
+    "drawings": 11,
+    "math": 175,
+    "tables": 46
+  },
+  "candidate_docx_sha256": "d5bd98cd1e5731fbc9c7fbdadc84b737b3b6b736d2a04ed60ad05aa6be4dedfd",
+  "candidate_pdf_sha256": "66fb14d28e0b880930aa40a3db9f90bee9566da7b899e87e5fc46f7f061c544d",
+  "inherited_docx_blocks": 1170,
+  "local_pdf_pages": 95,
+  "marker_pages": {
+    "3.35 Align": [
+      2,
+      27
+    ],
+    "4.36 New evidence": [
+      2,
+      53
+    ],
+    "5.26 What": [
+      2,
+      64
+    ],
+    "6.6 Scope": [
+      2,
+      68
+    ],
+    "Table T43.": [
+      53
+    ]
+  },
+  "new_word_bookmarks": 4,
+  "sealed_counts": {
+    "drawings": 11,
+    "math": 173,
+    "tables": 45
+  },
+  "verified_pdf_child_destinations": [
+    27,
+    53,
+    64,
+    68
+  ]
+}
