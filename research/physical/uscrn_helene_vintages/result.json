@@ -1,0 +1,26 @@
+{
+  "yearly_utc_day_mm": "142.2",
+  "yearly_peak_mm": "31.2",
+  "hourly_changes": [
+    {
+      "ending_utc": "202409271200",
+      "yearly_minus_bulletin_mm": "0.0",
+      "header_day_matches_filename": true
+    },
+    {
+      "ending_utc": "202409271300",
+      "yearly_minus_bulletin_mm": "-0.2",
+      "header_day_matches_filename": false
+    },
+    {
+      "ending_utc": "202409271400",
+      "yearly_minus_bulletin_mm": "0.2",
+      "header_day_matches_filename": false
+    },
+    {
+      "ending_utc": "202409271500",
+      "yearly_minus_bulletin_mm": "0.0",
+      "header_day_matches_filename": false
+    }
+  ]
+}

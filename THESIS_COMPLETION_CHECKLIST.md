@@ -1486,3 +1486,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 **RQ3 signed target revisions (synthetic, tested and independently recomputed):** [Exact paired MAE bounds](research/synthetic/signed_target_revision/REPORT.md) retain both rank orders when a key episode’s signed accounting revisions are unresolved. No fitted or promoted model; common-maturity authentication remains required.
 
 **Supervisor-review question crosswalk (tested on staged edition):** [RQ1–RQ5 claim boundaries](research/manuscript_hydrology/review_claim_crosswalk/REVIEW_QUESTIONS.md) references the exact 95-page PDF; 19 anchors on 14 pages verified. Separate from ZIP; no submission, delivery or approval implied.
+
+**RQ2 NOAA Helene station audit (authentic extracts, tested arithmetic):** [Asheville hourly vintages](research/physical/uscrn_helene_vintages/REPORT.md) matched four observations across products; two changed by opposite 0.2 mm differences, and three header day groups conflict with filename day. Five-minute alignment and historical receipt unverified; no new model or independent event validation.
