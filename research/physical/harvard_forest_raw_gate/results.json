@@ -1,0 +1,26 @@
+{
+  "prec": {
+    "bytes": 66885542,
+    "sha256": "52801d84b5bb6b17a4dd83fa52668aa7ba664af0018e1327155734b6013bf140",
+    "matched_keys": 672,
+    "flags": {
+      "<blank>": 672
+    },
+    "admissible": 672
+  },
+  "au.dis": {
+    "bytes": 82903759,
+    "sha256": "7af46d73e8d9b6375ee7cdd05197bcd94f2e6455b1bad2bf4018166564879c8a",
+    "matched_keys": 672,
+    "flags": {
+      "<blank>": 672
+    },
+    "admissible": 672
+  },
+  "exact_key_pairs": 672,
+  "paired_unflagged": 672,
+  "rain_wet_quarters": 34,
+  "rain_full_window_total_mm": "19.5",
+  "first_end_utc": "2018-06-01T05:15:00+00:00",
+  "last_end_utc": "2018-06-08T05:00:00+00:00"
+}

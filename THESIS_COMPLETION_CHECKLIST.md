@@ -1497,3 +1497,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 **RQ2 NOAA Helene station audit (authentic extracts, tested arithmetic):** [Asheville hourly vintages](research/physical/uscrn_helene_vintages/REPORT.md) matched four observations across products; two changed by opposite 0.2 mm differences, and three header day groups conflict with filename day. Five-minute alignment and historical receipt unverified; no new model or independent event validation.
 
 **RQ2 Harvard Forest independent-site candidate:** [Versioned sources and fixed-clock fixture](research/physical/harvard_forest_admission/REPORT.md); release metadata and source arithmetic checked, exact spatial representativeness and rows not admitted. No reuse of examinee outcomes or independence claim from multiple nested/parallel outlets.
+
+**RQ2 Harvard Forest raw gate:** [Exact downloaded CSV hashes, 672 clean development pairs and provider map](research/physical/harvard_forest_raw_gate/REPORT.md). Map confirms the nearby Fisher rain gauge is outside the primary Arthur Upper basin; hold as a point-proxy sensitivity only. No held result or model fit.
