@@ -1,0 +1,11 @@
+{
+  "provider_metadata_gauge_to_outlet_km": {
+    "Nelson Big": 0.317,
+    "Nelson Little": 0.305,
+    "Arthur Lower": 1.584,
+    "Arthur Upper": 1.532
+  },
+  "fictional_fixed_EST_example_UTC": "2024-07-01T17:00:00+00:00",
+  "incorrect_DST_mapping_UTC": "2024-07-01T16:00:00+00:00",
+  "fixture_midnight_hour_mm": "6.0"
+}

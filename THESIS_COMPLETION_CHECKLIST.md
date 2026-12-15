@@ -1495,3 +1495,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 **Supervisor-review question crosswalk (tested on staged edition):** [RQ1–RQ5 claim boundaries](research/manuscript_hydrology/review_claim_crosswalk/REVIEW_QUESTIONS.md) references the exact 95-page PDF; 19 anchors on 14 pages verified. Separate from ZIP; no submission, delivery or approval implied.
 
 **RQ2 NOAA Helene station audit (authentic extracts, tested arithmetic):** [Asheville hourly vintages](research/physical/uscrn_helene_vintages/REPORT.md) matched four observations across products; two changed by opposite 0.2 mm differences, and three header day groups conflict with filename day. Five-minute alignment and historical receipt unverified; no new model or independent event validation.
+
+**RQ2 Harvard Forest independent-site candidate:** [Versioned sources and fixed-clock fixture](research/physical/harvard_forest_admission/REPORT.md); release metadata and source arithmetic checked, exact spatial representativeness and rows not admitted. No reuse of examinee outcomes or independence claim from multiple nested/parallel outlets.
