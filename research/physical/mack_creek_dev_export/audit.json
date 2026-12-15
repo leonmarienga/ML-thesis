@@ -1,0 +1,33 @@
+{
+  "fish_est": {
+    "A": 288
+  },
+  "fish_rating": {
+    "34": 288
+  },
+  "hour_bins": 24,
+  "input_sha256": {
+    "fish.csv": "146a415b0359fb22747b45f6b3f2ef526d91b315e4d5f6d003976a7aa0bef12f",
+    "logger.csv": "57aa356e58a81196632acd10227593a11d32d68926c31f5f56ab2985af08fe3e",
+    "main.csv": "fb820e9d59e3ba17a45f970da5043917c0443a3cbd901ab4ad2b3fc52f4ab6c3"
+  },
+  "main_est": {
+    "A": 288
+  },
+  "main_rating": {
+    "35": 288
+  },
+  "naive_labels_intersection": 288,
+  "positive_five_minute_rain": 0,
+  "provisional_component_sum_bounds_cfs": [
+    "0.933",
+    "1.000"
+  ],
+  "quarter_hour_bins": 96,
+  "rain_flags": {
+    "": 288
+  },
+  "rain_total_mm": "0.00",
+  "window_first_label": "2019-10-01 00:05:00",
+  "window_last_label": "2019-10-02 00:00:00"
+}
