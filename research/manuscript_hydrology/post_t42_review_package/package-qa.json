@@ -1,0 +1,33 @@
+{
+  "archive_sha256": "d60eee9d123bead4429ea85e9cbf93c57206ae2227333b8c05c88d94e7089a98",
+  "notebook_transcript": "matched",
+  "offline_html_entry_checks": [
+    [
+      390,
+      "START_HERE.html"
+    ],
+    [
+      390,
+      "prototype/viewer.html"
+    ],
+    [
+      390,
+      "evidence/research/prototype/migori_evidence_panel/index.html"
+    ],
+    [
+      1180,
+      "START_HERE.html"
+    ],
+    [
+      1180,
+      "prototype/viewer.html"
+    ],
+    [
+      1180,
+      "evidence/research/prototype/migori_evidence_panel/index.html"
+    ]
+  ],
+  "payload_hashes_verified": 63,
+  "receipt_viewer_json": "replayed",
+  "staged_supplement": "replayed"
+}
