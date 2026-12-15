@@ -1,0 +1,29 @@
+{
+  "0": {
+    "cases": 32,
+    "unseen": 24,
+    "arrivals_cached": 16,
+    "arrivals_future": 16,
+    "cached_only": 6,
+    "future_only": 6,
+    "paired_arrivals": 10,
+    "paired_time_differences": {
+      "-6": 4,
+      "-2": 2,
+      "0": 4
+    }
+  },
+  "30": {
+    "cases": 32,
+    "unseen": 32,
+    "arrivals_cached": 16,
+    "arrivals_future": 16,
+    "cached_only": 8,
+    "future_only": 8,
+    "paired_arrivals": 8,
+    "paired_time_differences": {
+      "-6": 6,
+      "-2": 2
+    }
+  }
+}

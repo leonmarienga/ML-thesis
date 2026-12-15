@@ -1480,3 +1480,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Implemented, tested and independently recomputed (synthetic scope):** [coarse versus finer rainfall timings](research/synthetic/rainfall_coarsening/REPORT.md), 8,649 profiles in nine total-pair strata. Sharper nominal peak bounds narrowed in all 8,649 and retained nominal coverage by construction, but generated 2,465 false alarms under slower routing and 1,118 under higher infiltration loss; no model promoted.
 - **Outstanding:** authenticate simultaneous storm rain and gauge-vintage clocks and pre-register a genuinely separate observed timing benchmark before assigning field meaning to these bounds.
+
+**RQ4 map-topology vintage (synthetic, implemented/tested and independently recomputed):** [64-case paired replay](research/prototype/map_topology_vintage/REPORT.md); equal marginal arrivals concealed 28 paired reversals and 56 recommendations relying on roads missing from the cached edition. Road-project area and historical snapshots remain unverified; no operational validation or manuscript-package change.
