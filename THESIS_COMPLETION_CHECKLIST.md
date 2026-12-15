@@ -1503,3 +1503,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 **RQ2 alternative headwater source gate:** [Hubbard access and Reynolds Creek breakpoint arithmetic](research/physical/reynolds_breakpoint_gate/REPORT.md), pinned Reynolds Mountain East candidate and tested fictional preprocessing; no field rows admitted or model result.
 
 **RQ2 Reynolds Creek raw archives:** [Public ZIPs downloaded and exact headers verified](research/physical/reynolds_raw_archive/REPORT.md). All 53 precipitation station headers ranked by distance to the pinned East outlet. Spatial representativeness and precipitation phase remain unverified; no outcome rows scored.
+
+**RQ2 Reynolds Creek phase and snow storage:** [Companion lineage and synthetic exact bounds](research/physical/reynolds_phase_gate/REPORT.md). Nearest legacy gauge has no overlap with the 1983-start phase/storage companions; longer candidates unadmitted. 49,000 synthetic finite cases passed. No observed discharge scored; rainfall-only validation withheld.

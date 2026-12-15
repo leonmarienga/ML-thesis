@@ -1,0 +1,152 @@
+{
+  "cases": {
+    "contradictory_SWE_increase": {
+      "liquid_mm": null,
+      "max_liquid_state": null,
+      "min_liquid_state": null,
+      "n_integer_states": 0
+    },
+    "exact_SWE_end_known_all_rain": {
+      "liquid_mm": [
+        18,
+        18
+      ],
+      "max_liquid_state": [
+        18,
+        12,
+        6,
+        0,
+        24,
+        0
+      ],
+      "min_liquid_state": [
+        18,
+        12,
+        6,
+        0,
+        24,
+        0
+      ],
+      "n_integer_states": 1
+    },
+    "exact_SWE_end_unknown_phase": {
+      "liquid_mm": [
+        18,
+        18
+      ],
+      "max_liquid_state": [
+        18,
+        12,
+        6,
+        0,
+        24,
+        0
+      ],
+      "min_liquid_state": [
+        18,
+        0,
+        18,
+        12,
+        24,
+        0
+      ],
+      "n_integer_states": 13
+    },
+    "phase_unknown_no_SWE_end": {
+      "liquid_mm": [
+        0,
+        42
+      ],
+      "max_liquid_state": [
+        42,
+        12,
+        30,
+        0,
+        0,
+        0
+      ],
+      "min_liquid_state": [
+        0,
+        0,
+        0,
+        12,
+        42,
+        0
+      ],
+      "n_integer_states": 481
+    },
+    "precipitation_is_all_rain_no_SWE_end": {
+      "liquid_mm": [
+        12,
+        42
+      ],
+      "max_liquid_state": [
+        42,
+        12,
+        30,
+        0,
+        0,
+        0
+      ],
+      "min_liquid_state": [
+        12,
+        12,
+        0,
+        0,
+        30,
+        0
+      ],
+      "n_integer_states": 31
+    },
+    "uncertain_SWE_and_loss": {
+      "liquid_mm": [
+        14,
+        20
+      ],
+      "max_liquid_state": [
+        20,
+        12,
+        8,
+        0,
+        22,
+        0
+      ],
+      "min_liquid_state": [
+        14,
+        0,
+        14,
+        12,
+        26,
+        2
+      ],
+      "n_integer_states": 195
+    }
+  },
+  "grid_checks": 49000,
+  "same_total_opposite_phase": [
+    [
+      18,
+      12,
+      6,
+      0,
+      24,
+      0
+    ],
+    [
+      18,
+      0,
+      18,
+      12,
+      24,
+      0
+    ]
+  ],
+  "state_order": [
+    "liquid_mm",
+    "rain_mm",
+    "melt_mm",
+    "new_snow_mm",
+    "final_SWE_mm",
+    "loss_mm"
+  ]
+}
