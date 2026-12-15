@@ -1482,3 +1482,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 - **Outstanding:** authenticate simultaneous storm rain and gauge-vintage clocks and pre-register a genuinely separate observed timing benchmark before assigning field meaning to these bounds.
 
 **RQ4 map-topology vintage (synthetic, implemented/tested and independently recomputed):** [64-case paired replay](research/prototype/map_topology_vintage/REPORT.md); equal marginal arrivals concealed 28 paired reversals and 56 recommendations relying on roads missing from the cached edition. Road-project area and historical snapshots remain unverified; no operational validation or manuscript-package change.
+
+**RQ3 signed target revisions (synthetic, tested and independently recomputed):** [Exact paired MAE bounds](research/synthetic/signed_target_revision/REPORT.md) retain both rank orders when a key episode’s signed accounting revisions are unresolved. No fitted or promoted model; common-maturity authentication remains required.

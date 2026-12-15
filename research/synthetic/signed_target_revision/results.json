@@ -1,0 +1,336 @@
+{
+  "row_only": {
+    "states": 4160,
+    "metrics": {
+      "episode": {
+        "early": "-1/3",
+        "min": "-13/3",
+        "max": "13/3",
+        "min_witness": [
+          1,
+          1,
+          -2,
+          -1,
+          -5
+        ],
+        "max_witness": [
+          -1,
+          -1,
+          1,
+          2,
+          7
+        ]
+      },
+      "declaration": {
+        "early": "-1/5",
+        "min": "-17/5",
+        "max": "17/5",
+        "min_witness": [
+          1,
+          1,
+          -2,
+          -1,
+          -5
+        ],
+        "max_witness": [
+          -1,
+          -1,
+          1,
+          2,
+          7
+        ]
+      },
+      "omit_C": {
+        "early": "0",
+        "min": "-2",
+        "max": "2",
+        "min_witness": [
+          1,
+          1,
+          -2,
+          -1,
+          -5
+        ],
+        "max_witness": [
+          -1,
+          -1,
+          1,
+          2,
+          7
+        ]
+      }
+    },
+    "count_breakdown_y_ge_5": [
+      2,
+      5
+    ]
+  },
+  "net_zero_AB": {
+    "states": 208,
+    "metrics": {
+      "episode": {
+        "early": "-1/3",
+        "min": "-3",
+        "max": "3",
+        "min_witness": [
+          -2,
+          2,
+          -2,
+          2,
+          -5
+        ],
+        "max_witness": [
+          1,
+          -1,
+          1,
+          -1,
+          7
+        ]
+      },
+      "declaration": {
+        "early": "-1/5",
+        "min": "-9/5",
+        "max": "9/5",
+        "min_witness": [
+          -2,
+          2,
+          -2,
+          2,
+          -5
+        ],
+        "max_witness": [
+          1,
+          -1,
+          1,
+          -1,
+          7
+        ]
+      },
+      "omit_C": {
+        "early": "0",
+        "min": "0",
+        "max": "0",
+        "min_witness": [
+          -2,
+          2,
+          -2,
+          2,
+          -5
+        ],
+        "max_witness": [
+          1,
+          -1,
+          1,
+          -1,
+          7
+        ]
+      }
+    },
+    "count_breakdown_y_ge_5": [
+      3,
+      4
+    ]
+  },
+  "net_mixed_AB": {
+    "states": 117,
+    "metrics": {
+      "episode": {
+        "early": "-1/3",
+        "min": "-4",
+        "max": "8/3",
+        "min_witness": [
+          1,
+          1,
+          -1,
+          0,
+          -5
+        ],
+        "max_witness": [
+          2,
+          0,
+          -2,
+          1,
+          7
+        ]
+      },
+      "declaration": {
+        "early": "-1/5",
+        "min": "-3",
+        "max": "7/5",
+        "min_witness": [
+          1,
+          1,
+          -1,
+          0,
+          -5
+        ],
+        "max_witness": [
+          2,
+          0,
+          -2,
+          1,
+          7
+        ]
+      },
+      "omit_C": {
+        "early": "0",
+        "min": "-3/2",
+        "max": "-1/2",
+        "min_witness": [
+          1,
+          1,
+          -1,
+          0,
+          -5
+        ],
+        "max_witness": [
+          2,
+          0,
+          -2,
+          1,
+          7
+        ]
+      }
+    },
+    "count_breakdown_y_ge_5": [
+      3,
+      5
+    ]
+  },
+  "net_mixed_C_zero": {
+    "states": 9,
+    "metrics": {
+      "episode": {
+        "early": "-1/3",
+        "min": "-4/3",
+        "max": "-2/3",
+        "min_witness": [
+          1,
+          1,
+          -1,
+          0,
+          0
+        ],
+        "max_witness": [
+          2,
+          0,
+          -2,
+          1,
+          0
+        ]
+      },
+      "declaration": {
+        "early": "-1/5",
+        "min": "-7/5",
+        "max": "-3/5",
+        "min_witness": [
+          1,
+          1,
+          -1,
+          0,
+          0
+        ],
+        "max_witness": [
+          2,
+          0,
+          -2,
+          1,
+          0
+        ]
+      },
+      "omit_C": {
+        "early": "0",
+        "min": "-3/2",
+        "max": "-1/2",
+        "min_witness": [
+          1,
+          1,
+          -1,
+          0,
+          0
+        ],
+        "max_witness": [
+          2,
+          0,
+          -2,
+          1,
+          0
+        ]
+      }
+    },
+    "count_breakdown_y_ge_5": [
+      3,
+      5
+    ]
+  },
+  "net_mixed_C_plus7": {
+    "states": 9,
+    "metrics": {
+      "episode": {
+        "early": "-1/3",
+        "min": "2",
+        "max": "8/3",
+        "min_witness": [
+          1,
+          1,
+          -1,
+          0,
+          7
+        ],
+        "max_witness": [
+          2,
+          0,
+          -2,
+          1,
+          7
+        ]
+      },
+      "declaration": {
+        "early": "-1/5",
+        "min": "3/5",
+        "max": "7/5",
+        "min_witness": [
+          1,
+          1,
+          -1,
+          0,
+          7
+        ],
+        "max_witness": [
+          2,
+          0,
+          -2,
+          1,
+          7
+        ]
+      },
+      "omit_C": {
+        "early": "0",
+        "min": "-3/2",
+        "max": "-1/2",
+        "min_witness": [
+          1,
+          1,
+          -1,
+          0,
+          7
+        ],
+        "max_witness": [
+          2,
+          0,
+          -2,
+          1,
+          7
+        ]
+      }
+    },
+    "count_breakdown_y_ge_5": [
+      3,
+      5
+    ]
+  },
+  "contradiction": {
+    "states": 0,
+    "status": "infeasible"
+  }
+}
