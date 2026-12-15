@@ -1,0 +1,8 @@
+{
+  "request_start": "20191019",
+  "request_end": "20191021",
+  "selection_day_precip_mm": "30.00",
+  "peak_hour_mm": "6.00",
+  "peak_quarter_hour_mm": "2.80",
+  "logger_sha256": "57aa356e58a81196632acd10227593a11d32d68926c31f5f56ab2985af08fe3e"
+}
