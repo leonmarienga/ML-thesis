@@ -1,0 +1,1 @@
+PASS fictional fixed-PST, midnight, same-window aggregation, 6 row orders, missing/rejected/nonfinite/negative/off-grid/duplicate/zero cases
