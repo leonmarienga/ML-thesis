@@ -1,0 +1,15 @@
+{
+  "rain_quarter_mm": [
+    "23/5",
+    "3",
+    "12/5",
+    "0"
+  ],
+  "discharge_quarter_liters": [
+    "3825",
+    "6675",
+    "5625",
+    "4275"
+  ],
+  "discharge_hour_liters": 20400
+}

@@ -1499,3 +1499,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 **RQ2 Harvard Forest independent-site candidate:** [Versioned sources and fixed-clock fixture](research/physical/harvard_forest_admission/REPORT.md); release metadata and source arithmetic checked, exact spatial representativeness and rows not admitted. No reuse of examinee outcomes or independence claim from multiple nested/parallel outlets.
 
 **RQ2 Harvard Forest raw gate:** [Exact downloaded CSV hashes, 672 clean development pairs and provider map](research/physical/harvard_forest_raw_gate/REPORT.md). Map confirms the nearby Fisher rain gauge is outside the primary Arthur Upper basin; hold as a point-proxy sensitivity only. No held result or model fit.
+
+**RQ2 alternative headwater source gate:** [Hubbard access and Reynolds Creek breakpoint arithmetic](research/physical/reynolds_breakpoint_gate/REPORT.md), pinned Reynolds Mountain East candidate and tested fictional preprocessing; no field rows admitted or model result.
