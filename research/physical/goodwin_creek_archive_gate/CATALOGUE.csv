@@ -1,0 +1,8 @@
+source,table_or_route,observed_parameter,admission
+STEWARDS,Goodwin Creek Rainfall,daily precipitation mm,reject for subhour forcing
+STEWARDS,Goodwin Creek Weather,daily precipitation mm or mm/day,reject for subhour forcing
+STEWARDS,Goodwin Creek Weather - NOAA,no rain parameter shown,discovery only
+STEWARDS,Goodwin Creek Discharge,instantaneous m3/s at MSGC01 to MSGC14,candidate target pending exact archive
+STEWARDS,Goodwin Creek Discharge Daily,separate table not inspected,not an instantaneous target
+Legacy USDA,PREC*.BRK,minute-stamped rainfall breakpoint with CST label,candidate forcing pending exact archive
+Legacy USDA,rosed*.dat,runoff rate and separate summaries with CST label,candidate target pending exact archive
