@@ -1,0 +1,23 @@
+{
+  "matched_hours": 24,
+  "day_mm": 142.2,
+  "peak_5min_mm": 4.5,
+  "peak_5min_end_utc": "202409271250",
+  "aligned_15min_peak_mm": 11.9,
+  "aligned_15min_peak_end_utc": "202409271245",
+  "peak_hour_5min_tenths_mm": [
+    14,
+    12,
+    12,
+    16,
+    17,
+    22,
+    34,
+    43,
+    42,
+    45,
+    27,
+    28
+  ],
+  "uniform_15min_peak_mm": 7.8
+}
