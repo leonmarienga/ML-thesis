@@ -1,0 +1,12 @@
+{
+  "admitted_decision_time_feature": false,
+  "admitted_signed_maturity_target": false,
+  "arithmetic_fos_plus_dfa_federal_usd_not_signed_net": 319822385,
+  "elapsed_calendar_days": 140,
+  "ma_clock_utc": "2023-02-16T14:18:00+00:00",
+  "ma_scope_reported_total_not_active": 141,
+  "minutes_ma_to_compiled": 282,
+  "minutes_ma_to_finance": 14,
+  "negative_checks": 7,
+  "report_total_minus_available_ma_usd": 166094722
+}

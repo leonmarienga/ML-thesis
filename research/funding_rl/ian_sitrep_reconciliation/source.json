@@ -1,0 +1,32 @@
+{
+  "disaster": "4673-DR-FL",
+  "declaration_date": "2022-09-29",
+  "report_number": 22,
+  "source_url": "https://content.govdelivery.com/attachments/USDHSFEMA/2023/02/16/file_attachments/2412461/DR4673_SitRep_22%2002162023.pdf",
+  "ma_reported_at": "2023-02-16T09:18:00-05:00",
+  "finance_reported_at": "2023-02-16T09:32:00-05:00",
+  "compiled_at": "2023-02-16T14:00:00-05:00",
+  "operational_period_ends": "2023-02-16T07:00:00-05:00",
+  "first_public_receipt": null,
+  "ma_page": 28,
+  "ma": {
+    "fos": [133, 15, 125163830],
+    "dfa": [25, 2, 195849463],
+    "reported_total": [158, 17, 321013293],
+    "dfa_federal_usd": 194658555,
+    "dfa_state_usd": 1190908
+  },
+  "finance": {
+    "available_grants_temporary_housing_usd": 143792942,
+    "available_mission_assignments_usd": 154918571,
+    "available_all_other_usd": 741668352,
+    "available_obligations_total_usd": 1040379865,
+    "available_commitments_usd": 18242243,
+    "expenditures_usd": 1895497356,
+    "funds_available_usd": 139588872,
+    "allocations_total_usd": 3093708336
+  },
+  "signed_transactions_attached": false,
+  "closed_net_obligation_verified": false,
+  "unique_assignment_ids_attached": false
+}
