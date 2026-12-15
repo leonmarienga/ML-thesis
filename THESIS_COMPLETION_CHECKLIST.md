@@ -1,10 +1,17 @@
 # Thesis completion checklist
 
-**Current author handoff (14 December 2026, 18:08 Istanbul):** [Six-Band Analysis Revision](research/manuscript_hydrology/six_band_reading_scale_review/VISUAL_REPORT.md) (T42), the sealed 92-page supervisor-review edition, was delivered privately to the author as an owner-only link to the full ZIP. Extract it and open `START_HERE.html`. Use the [exact-edition review map](research/manuscript_hydrology/six_band_reading_scale_review/REVIEW_MAP.md). The prior [84-page T33 edition](research/manuscript_hydrology/record_range_revision/release/REPORT.md) remains intact inside the ZIP. Author handoff does not establish supervisor receipt, approval or university filing. No private delivery links are stored in Git.
+**Current author handoff (15 December 2026, 18:43 Istanbul):** [Evidence and Timing Revision](research/manuscript_hydrology/post_t42_review_package/RELEASE.md) (T43) was delivered privately to the author as a verified ZIP attachment. Extract it and open `START_HERE.html`. The [supervisor-review crosswalk](research/manuscript_hydrology/review_claim_crosswalk/REVIEW_QUESTIONS.md) separately maps RQ1–RQ5 to verified PDF pages. No supervisor receipt, approval or university filing is implied.
 
-## Next-edition completion gates (15 December 2026, Istanbul)
+- **Six chapters: drafted, built, visually checked, and ready for supervisor review via the author.** 95-page PDF, editable Word, complete revised Markdown, 11 figures, 46 tables, 175 native math objects. [Final visual audit](research/manuscript_hydrology/post_t42_visual/VISUAL_REPORT.md). Native Windows Office rendering has not been tested.
+- **Prototype and reproducibility: implemented and tested at review scope.** Two identical archives; verified 63 payload hashes, three offline HTML entry points, a sample dispatch replay, an executed selected-evidence notebook and the separate 15-artifact supplement. The notebook does not retrain the funding models, rerun SWMM, or verify a live route or human study.
+- **Research: not promoted or certified for operations.** Unchanged historical Track A and FY2025 embargo. Independent comparable obligations at matched maturity, timed physical validation and approved participant evidence remain open. [Helene rainfall reconciliation](research/physical/uscrn_helene_subhour/REPORT.md) is newer research outside the ZIP.
+- **Formal filing: not cleared.** EUL template, registered title and candidate/supervisor details, declarations and supervisor approval remain open. No supervisor or university was contacted. Earlier sealed editions are unchanged.
 
-This work is separate from the current T42 author handoff. No new native release or formal submission has occurred.
+**Previous author handoff (14 December 2026, 18:08 Istanbul):** [Six-Band Analysis Revision](research/manuscript_hydrology/six_band_reading_scale_review/VISUAL_REPORT.md) (T42), the sealed 92-page supervisor-review edition, was delivered privately to the author as an owner-only link to the full ZIP. Extract it and open `START_HERE.html`. Use the [exact-edition review map](research/manuscript_hydrology/six_band_reading_scale_review/REVIEW_MAP.md). The prior [84-page T33 edition](research/manuscript_hydrology/record_range_revision/release/REPORT.md) remains intact inside the ZIP. Author handoff does not establish supervisor receipt, approval or university filing. No private delivery links are stored in Git.
+
+## Pre-handoff development gates for T43 (historical, superseded above)
+
+This table records the pre-release work and its then-open gates. For verified handoff status, see the current edition summary above.
 
 | Workstream or deliverable | Verified status | Next acceptance gate |
 | --- | --- | --- |
@@ -16,7 +23,7 @@ This work is separate from the current T42 author handoff. No new native release
 | Logistics software and human comparison | **Offline companion implemented and tested.** [Route evidence panel](research/prototype/migori_evidence_panel/REPORT.md) separates historical documents from a fictional exercise. | Preserve the field and real-participant gates; supervisor and ethics approval before participant work. |
 | Institutional completion | **Blocked for formal filing; not blocked for author-mediated review.** | Confirm the official template, registered title and candidate details, declarations and approvals. The sealed T42 handoff stays current until a separately verified release is delivered. |
 
-## Current completion decision (14 December 2026, Istanbul)
+## Previous completion decision (14 December 2026, Istanbul)
 
 | Component | Verified status | Outstanding or blocked |
 | --- | --- | --- |
