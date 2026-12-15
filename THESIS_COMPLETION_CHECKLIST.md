@@ -2,6 +2,20 @@
 
 **Current author handoff (14 December 2026, 18:08 Istanbul):** [Six-Band Analysis Revision](research/manuscript_hydrology/six_band_reading_scale_review/VISUAL_REPORT.md) (T42), the sealed 92-page supervisor-review edition, was delivered privately to the author as an owner-only link to the full ZIP. Extract it and open `START_HERE.html`. Use the [exact-edition review map](research/manuscript_hydrology/six_band_reading_scale_review/REVIEW_MAP.md). The prior [84-page T33 edition](research/manuscript_hydrology/record_range_revision/release/REPORT.md) remains intact inside the ZIP. Author handoff does not establish supervisor receipt, approval or university filing. No private delivery links are stored in Git.
 
+## Next-edition completion gates (15 December 2026, Istanbul)
+
+This work is separate from the current T42 author handoff. No new native release or formal submission has occurred.
+
+| Workstream or deliverable | Verified status | Next acceptance gate |
+| --- | --- | --- |
+| Chapters 1–2 | **Retained** from the current version. | Keep research questions, objectives and terminology synchronized with the final results. |
+| Chapters 3–6 and Table T43 | **Integrated and structurally verified.** [Full six-chapter Markdown](research/manuscript_hydrology/post_t42_integrated/Manuscript_Source.md); retained 729 prior blocks and added 16. | Apply the navigation repair, render Word/PDF, update page locators and check every page at reading scale. Retain mathematical notation and figures; no change to the frozen benchmark. |
+| Next-edition evidence replay | **Implemented and tested on a fresh staged directory.** [15 pinned artifacts](research/manuscript_hydrology/post_t42_stage/REPORT.md); verified the synthetic ledger, area arithmetic and offline browser panel. | Incorporate selected results and links into the next reviewer entry point and clearly state what the notebook does not reproduce. |
+| Authentic data and prediction | **Evidence source audited; no promoted model.** [Sandy form action](research/funding_rl/sandy_usfs_form_gate/REPORT.md), [Washita discharge](research/physical/washita92_subdaily/REPORT.md), [Walnut Gulch catchment and qualifiers](research/physical/walnut_gulch_pairing_gate/REPORT.md). | Complete signed accounting chains at common maturity and independent events; authenticate measurement clocks and active rain-gauge support. Maintain all FY2025 outcome exclusions. |
+| Synthetic methods and uncertainty | **Exercised and independently solver-checked at design scope.** [Profiled runoff bounds](research/synthetic/runoff_profiled_bounds/REPORT.md) preserve the outside-family and excess-bias failures. | Do not claim empirical coverage; test independent observed storms only after source admission. |
+| Logistics software and human comparison | **Offline companion implemented and tested.** [Route evidence panel](research/prototype/migori_evidence_panel/REPORT.md) separates historical documents from a fictional exercise. | Preserve the field and real-participant gates; supervisor and ethics approval before participant work. |
+| Institutional completion | **Blocked for formal filing; not blocked for author-mediated review.** | Confirm the official template, registered title and candidate details, declarations and approvals. The sealed T42 handoff stays current until a separately verified release is delivered. |
+
 ## Current completion decision (14 December 2026, Istanbul)
 
 | Component | Verified status | Outstanding or blocked |

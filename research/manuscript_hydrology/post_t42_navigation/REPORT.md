@@ -1,0 +1,5 @@
+# Next-edition source navigation
+
+This reversible change adds four links to the new sections and restores the list entries for Tables T42 and T43. Headings and captions are verified separately; an entry in a list does not create or rename a result. None of the 1,995 predecessor source lines were removed or reordered. Duplicate builds matched. Pandoc's HTML proof resolved all four added links to unique targets. This check does not establish Word or PDF page navigation.
+
+Run `python -BI navigation.py PINNED_MANUSCRIPT.md Next_Manuscript.md` from this directory. The input is the [integrated post-T42 source](https://github.com/leonmarienga/ML-thesis/blob/d41b0a419eb8a0d807367cce5d890b3145f284b5/research/manuscript_hydrology/post_t42_integrated/Manuscript_Source.md); altering it refuses the operation. The output hash is in RESULT.txt. A native build should format and verify PDF destinations against those section titles and reconcile figure and table locators after pagination. Do not replace or resend the sealed review edition based on this source check.
