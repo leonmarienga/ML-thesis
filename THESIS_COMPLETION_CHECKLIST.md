@@ -1475,3 +1475,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ## 12 December: flood-routing and shipment-evidence manuscript update (RQ4)
 
 - **Integrated source drafted and structurally verified; no new submission export:** [T34 revision](research/manuscript_hydrology/flood_route_comparator_revision/REPORT.md) adds two publisher-verified flood routing and facility-siting references, differentiates them from finite-stock decision comparisons, and discusses the independently replayed two-truck stress result. The six-chapter source and local HTML were checked: 657 predecessor blocks unchanged, eight added paragraphs, 11 figures embedded. The sealed 84-page review package remains unchanged.
+
+## Synthetic rainfall timing and structural error (15 December 2026)
+
+- **Implemented, tested and independently recomputed (synthetic scope):** [coarse versus finer rainfall timings](research/synthetic/rainfall_coarsening/REPORT.md), 8,649 profiles in nine total-pair strata. Sharper nominal peak bounds narrowed in all 8,649 and retained nominal coverage by construction, but generated 2,465 false alarms under slower routing and 1,118 under higher infiltration loss; no model promoted.
+- **Outstanding:** authenticate simultaneous storm rain and gauge-vintage clocks and pre-register a genuinely separate observed timing benchmark before assigning field meaning to these bounds.
