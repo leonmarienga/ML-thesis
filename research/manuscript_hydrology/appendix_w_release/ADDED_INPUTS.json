@@ -1,0 +1,67 @@
+[
+  {
+    "path": "research/prototype/paired_service_view/Viewer.html",
+    "commit": "67211f31607c0291aa4e3f91950225e7052012cc",
+    "blob_sha1": "d104a140285e59beaec19355fccc694b6b486f10"
+  },
+  {
+    "path": "research/prototype/paired_service_view/REPORT.md",
+    "commit": "67211f31607c0291aa4e3f91950225e7052012cc",
+    "blob_sha1": "15da0835f01b40cdfc32076612be8faa27cba025"
+  },
+  {
+    "path": "research/prototype/paired_service_view/build.py",
+    "commit": "67211f31607c0291aa4e3f91950225e7052012cc",
+    "blob_sha1": "71b5161f659c5bcca0801f6a28e86437a967e018"
+  },
+  {
+    "path": "research/prototype/paired_service_view/check_browser.py",
+    "commit": "67211f31607c0291aa4e3f91950225e7052012cc",
+    "blob_sha1": "9b3be49525fd74910ee2c319ef14c39ea095adab"
+  },
+  {
+    "path": "research/prototype/paired_service_view/CHECK.txt",
+    "commit": "67211f31607c0291aa4e3f91950225e7052012cc",
+    "blob_sha1": "887bf53091de88e7e2e3046f03f9d28e707fa6c2"
+  },
+  {
+    "path": "research/synthetic/paired_household_service/results.json",
+    "commit": "ceaa6be61a934680defa45e34a59b2d2849868bd",
+    "blob_sha1": "bc7021063e93824219cc6d122a16d40359169b8f"
+  },
+  {
+    "path": "research/funding_rl/fiona_cop_late/REPORT.md",
+    "commit": "52bad06884c9c8f0e7a26e149f81751258b00a4f",
+    "blob_sha1": "09edd6805bb6b4b74cc35315c713437233265a16"
+  },
+  {
+    "path": "research/authentic/ahero_sampling_support/rain_archive/ROAD_EVIDENCE_CLOCKS.md",
+    "commit": "af1d30b177cf6ad7470037f72bfa0620c0d86bb7",
+    "blob_sha1": "1663d13fd02082a55bd36e9a28ea525ea75bb7b9"
+  },
+  {
+    "path": "research/prototype/paired_service_view/viewer.template.html",
+    "commit": "67211f31607c0291aa4e3f91950225e7052012cc",
+    "blob_sha1": "b02ebbd617d480bebdcedf4720e8732dcb76392c"
+  },
+  {
+    "path": "research/funding_rl/fiona_cop_late/transcription.json",
+    "commit": "52bad06884c9c8f0e7a26e149f81751258b00a4f",
+    "blob_sha1": "ffe56628b50d585ed3a46f40889423643cedddef"
+  },
+  {
+    "path": "research/funding_rl/fiona_cop_late/verify.py",
+    "commit": "52bad06884c9c8f0e7a26e149f81751258b00a4f",
+    "blob_sha1": "fbf909bf7e919e59569760f65b8607154573ce40"
+  },
+  {
+    "path": "research/funding_rl/fiona_cop_late/result.json",
+    "commit": "52bad06884c9c8f0e7a26e149f81751258b00a4f",
+    "blob_sha1": "f615ded38d235c51e5c77aa2a08157d9dcf34bed"
+  },
+  {
+    "path": "research/funding_rl/fiona_cop_revisions/REPORT.md",
+    "commit": "7a32609760a1a799306ce684a7b0b89052a9aaf6",
+    "blob_sha1": "a939f3f33d3c0bb4b6665a065510e38ed78da4ed"
+  }
+]

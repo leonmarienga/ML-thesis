@@ -1529,3 +1529,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 - **Outstanding:** package-level Appendix W links and offline household service module, clean extraction and replay, then author handoff if replacing T43. No protected data change.
 
 **Ahero evidence timing:** [road evidence clocks](research/authentic/ahero_sampling_support/rain_archive/ROAD_EVIDENCE_CLOCKS.md) distinguishes the locked rainfall dates, retrospective bridge-overflow chronology, edited traffic-report edition and later dyke inspection. No route-label admission, change to rainfall scores or alteration of the staged native manuscript.
+
+### Appendix W review ZIP (16 December 2026)
+- **Built and clean-replayed:** [package scope, hashes and verification](research/manuscript_hydrology/appendix_w_release/RELEASE.md). Six chapters and Appendix W in 97 A4 pages, editable Word, local prototype links and executed scoped evidence notebook. 77 payload hashes and byte-repeatable ZIP. Paced service exports replayed all 42 cases after rapid export timeout; bulk throughput and other browsers unverified.
+- **Review only:** preserve T43; updated ZIP staged for author handoff. Not an official submission, full model retraining, or real participant evaluation.
