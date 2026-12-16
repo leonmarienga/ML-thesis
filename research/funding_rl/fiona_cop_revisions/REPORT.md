@@ -1,0 +1,19 @@
+# Hurricane Fiona: two authentic obligation snapshots place the same declaration in different bands
+
+The [14 February 2023](https://content.govdelivery.com/attachments/USDHSFEMA/2023/02/14/file_attachments/2409591/DR-4671-PR_Hurricane_Fiona_COP_20230214.pdf#page=10) and [28 March 2023](https://content.govdelivery.com/attachments/USDHSFEMA/2023/03/28/file_attachments/2450281/DR-4671-PR_Hurricane_Fiona_COP_20230328.pdf#page=10) FEMA Common Operating Pictures identify DR-4671-PR and label the Mission Assignment tables as sourced to eCAPS/IFMIS. Rendered pages and parsed text matched. The [initial legal notice](https://www.govinfo.gov/content/pkg/FR-2022-09-29/html/2022-21106.htm) dates the major declaration to 21 September 2022; the notice was published 29 September. The two system snapshots, at 09:00 and 11:00 AST, are day 146 and 188 after declaration. The presentation labels say 14:00 AST in both; neither is a verified public receipt time.
+
+| Reported quantity, USD unless count | 14 Feb | 28 Mar | Later minus earlier |
+|---|---:|---:|---:|
+| Original assignments in IFMIS | 56 | 56 | 0 |
+| Agencies | 18 | 18 | 0 |
+| Disaster assignment obligation summary | 53,208,923 | 523,608,024 | +470,399,101 |
+| Expenditures in the assignment summary | 29,657,048 | 27,228,842 | −2,428,206 |
+| Sum of five displayed open assignment rows | 45,517,708 | 516,448,031 | +470,930,323 |
+
+The engineering agency's grid-stabilization row carries most of the displayed change, **+$470,929,523**, and changes its displayed end date from 30 April to 30 October 2023. The DOE row rises by $800. The other three displayed amounts are unchanged. These are text-key matches by normalized purpose, agency, type and start date, **not proven financial-system root IDs or signed amendment joins**. The open-row sum grows $531,222 more than the summary. Subtracting the two published totals is valid arithmetic; attributing the remaining difference to any particular closed mission, reversal or expenditure is not supported. The expenditure line moves down despite the obligation line increasing, underscoring that the two printed categories and editions cannot substitute for transaction-level flows.
+
+Applying the thesis band cut points **only to the displayed vintage totals** gives Band 4 ($50M–$200M) in February and Band 6 (at least $500M) in March despite the same reported original count. This is a within-declaration documentation example, not a new training label, revised outcome score, same-maturity comparison or an independent validation of a predictor. Two displayed performance start dates precede the major declaration, including one for temporary power; they cannot date approval, posting, internal receipt or signed obligation. The [September USACE deployment record](https://www.dvidshub.net/image/7424503/usace-deploys-personnel-fema-missions-puerto-rico-response-hurricane-fiona) independently supports reported activity and receipt by the agency at a coarse level, but gives no complete assignment lineage or signed amounts. Keep the separate emergency declaration ID out of any major-declaration sum.
+
+## Reproduction and admission
+
+Run `python -IB verify.py | cmp - result.json` and `node audit.cjs` in a clean copy. The transcript preserves displayed facts and explicit unavailable clocks. The verifier tests 4 negative substitutions; Node rechecks days, monetary partition differences and band boundaries with independent calculations. No raw PDF is redistributed. ADMIT as dated, descriptive documentary evidence only. WITHHOLD as an early feature, authenticated signed target, closed net obligation or field/need proxy until identifiers, full signed actions and common maturity are certified. No FEMA model fit, no FY2025 reserved outcomes, no Track A or sealed review package changes.

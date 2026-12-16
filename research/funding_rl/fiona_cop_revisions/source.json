@@ -1,0 +1,34 @@
+{
+  "scope": "4671-DR-PR",
+  "declaration_date": "2022-09-21",
+  "editions": [
+    {
+      "source": "https://content.govdelivery.com/attachments/USDHSFEMA/2023/02/14/file_attachments/2409591/DR-4671-PR_Hurricane_Fiona_COP_20230214.pdf#page=10",
+      "snapshot": "2023-02-14T09:00:00-04:00",
+      "presentation": "2023-02-14T14:00:00-04:00",
+      "first_public_receipt": null,
+      "summary": {"original": 56, "agencies": 18, "obligated": 53208923, "expended": 29657048},
+      "rows": [
+        ["power_stabilization","COE","DFA","2022-11-16","2023-04-30",2936600],
+        ["power_stabilization","EPA","DFA","2022-11-16","2023-04-14",363100],
+        ["power_stabilization","DOE","DFA","2022-11-16","2023-04-14",347000],
+        ["activation_leasing","GSA","FOS","2022-09-19","2023-04-20",30000],
+        ["temporary_power","COE","DFA","2022-09-13","2023-06-01",41841008]
+      ]
+    },
+    {
+      "source": "https://content.govdelivery.com/attachments/USDHSFEMA/2023/03/28/file_attachments/2450281/DR-4671-PR_Hurricane_Fiona_COP_20230328.pdf#page=10",
+      "snapshot": "2023-03-28T11:00:00-04:00",
+      "presentation": "2023-03-28T14:00:00-04:00",
+      "first_public_receipt": null,
+      "summary": {"original": 56, "agencies": 18, "obligated": 523608024, "expended": 27228842},
+      "rows": [
+        ["power_stabilization","COE","DFA","2022-11-16","2023-10-30",473866123],
+        ["power_stabilization","EPA","DFA","2022-11-16","2023-04-14",363100],
+        ["power_stabilization","DOE","DFA","2022-11-16","2023-04-14",347800],
+        ["activation_leasing","GSA","FOS","2022-09-19","2023-04-20",30000],
+        ["temporary_power","COE","DFA","2022-09-13","2023-06-01",41841008]
+      ]
+    }
+  ]
+}

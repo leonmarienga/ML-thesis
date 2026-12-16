@@ -1,0 +1,35 @@
+{
+  "decision_time_feature_admitted": false,
+  "descriptive_vintage_bands": [
+    4,
+    6
+  ],
+  "displayed_open_sum_difference_usd": 470930323,
+  "displayed_row_changes_usd": {
+    "activation_leasing:GSA:FOS:2022-09-19": 0,
+    "power_stabilization:COE:DFA:2022-11-16": 470929523,
+    "power_stabilization:DOE:DFA:2022-11-16": 800,
+    "power_stabilization:EPA:DFA:2022-11-16": 0,
+    "temporary_power:COE:DFA:2022-09-13": 0
+  },
+  "elapsed_days": [
+    146,
+    188
+  ],
+  "ending_date_changes": 1,
+  "expenditure_difference_usd": -2428206,
+  "negative_tests": 4,
+  "obligation_difference_usd": 470399101,
+  "open_sum_usd": [
+    45517708,
+    516448031
+  ],
+  "pre_declaration_displayed_start_count": 2,
+  "signed_maturity_target_admitted": false,
+  "unchanged_counts": [
+    true,
+    true
+  ],
+  "unreconciled_summary_change_usd": -531222,
+  "vintage_separation_days": 42
+}
