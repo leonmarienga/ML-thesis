@@ -1523,3 +1523,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### Appendix W funding maturity and household service integration (16 December 2026)
 - **Drafted and structurally tested:** [six-chapter successor source notes](research/manuscript_hydrology/evidence_admission_followup/REVIEW_NOTES.md) link the Fiona accounting evidence and the browser-tested fictional paired-service module. All 755 previous Pandoc blocks retained; eight added. MathML and inline currency checked in HTML.
 - **Not yet typeset or packaged:** T43 remains the delivered supervisor-review package. Link the offline module inside the next consolidated release, then rerender and verify Word/PDF, package hashes and fresh replay before any replacement handoff. No funding target admission, participant claim or relaxed validation gate.
+
+### Native Appendix W staging (16 December 2026)
+- **Rendered and visually checked:** [native staging record](research/manuscript_hydrology/appendix_w_native_stage/NATIVE_STAGE.md). Built on the actual delivered T43 source/Word files to retain review navigation. 97 A4 pages, original 95 pages identical in text and full-page pixels, two addition pages read visually. Official submission and native Microsoft Word remain unverified.
+- **Outstanding:** package-level Appendix W links and offline household service module, clean extraction and replay, then author handoff if replacing T43. No protected data change.
