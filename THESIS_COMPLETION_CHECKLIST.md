@@ -1527,3 +1527,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### Native Appendix W staging (16 December 2026)
 - **Rendered and visually checked:** [native staging record](research/manuscript_hydrology/appendix_w_native_stage/NATIVE_STAGE.md). Built on the actual delivered T43 source/Word files to retain review navigation. 97 A4 pages, original 95 pages identical in text and full-page pixels, two addition pages read visually. Official submission and native Microsoft Word remain unverified.
 - **Outstanding:** package-level Appendix W links and offline household service module, clean extraction and replay, then author handoff if replacing T43. No protected data change.
+
+**Ahero evidence timing:** [road evidence clocks](research/authentic/ahero_sampling_support/rain_archive/ROAD_EVIDENCE_CLOCKS.md) distinguishes the locked rainfall dates, retrospective bridge-overflow chronology, edited traffic-report edition and later dyke inspection. No route-label admission, change to rainfall scores or alteration of the staged native manuscript.
