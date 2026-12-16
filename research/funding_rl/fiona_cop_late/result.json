@@ -1,0 +1,26 @@
+[
+  {
+    "day": 244,
+    "edition_lag_days": 0,
+    "open_sum": 1176692980,
+    "summary_less_open": 6531069,
+    "delta_obligated": 659616025,
+    "delta_expended": 34704745
+  },
+  {
+    "day": 258,
+    "edition_lag_days": 7,
+    "open_sum": 1176692980,
+    "summary_less_open": 6543375,
+    "delta_obligated": 12306,
+    "delta_expended": 2256699
+  },
+  {
+    "day": 279,
+    "edition_lag_days": 14,
+    "open_sum": 1176692980,
+    "summary_less_open": 6539513,
+    "delta_obligated": -3862,
+    "delta_expended": 41352778
+  }
+]

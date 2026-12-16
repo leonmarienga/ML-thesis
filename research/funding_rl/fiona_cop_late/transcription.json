@@ -1,0 +1,109 @@
+{
+  "declaration": "DR-4671-PR",
+  "declared": "2022-09-21",
+  "march": {
+    "ifmis": "2023-03-28T11:00:00-04:00",
+    "original": 56,
+    "agencies": 18,
+    "obligated": 523608024,
+    "open_rows": 516448031,
+    "expended": 27228842,
+    "pin": "7a32609760a1a799306ce684a7b0b89052a9aaf6"
+  },
+  "vintages": [
+    {
+      "ifmis": "2023-05-23T11:44:00-04:00",
+      "edition": "2023-05-23T14:00:00-04:00",
+      "page": 10,
+      "original": 60,
+      "agencies": 23,
+      "obligated": 1183224049,
+      "expended": 61933587,
+      "agency_cells": [
+        "COE",
+        "EPA",
+        "DOE",
+        "COE"
+      ],
+      "temp_end": "2023-06-01",
+      "url": "https://content.govdelivery.com/attachments/USDHSFEMA/2023/05/23/file_attachments/2506533/DR-4671-PR_Hurricane_Fiona_COP_20230523.pdf#page=10",
+      "receipt": null,
+      "signed_chain": null
+    },
+    {
+      "ifmis": "2023-06-06T09:24:00-04:00",
+      "edition": "2023-06-13T14:00:00-04:00",
+      "page": 10,
+      "original": 60,
+      "agencies": 23,
+      "obligated": 1183236355,
+      "expended": 64190286,
+      "agency_cells": [
+        "COE",
+        "EPA",
+        "DOE",
+        "COE"
+      ],
+      "temp_end": "2023-08-01",
+      "url": "https://content.govdelivery.com/attachments/USDHSFEMA/2023/06/13/file_attachments/2525947/DR-4671-PR_Hurricane_Fiona_COP_20230613.pdf#page=10",
+      "receipt": null,
+      "signed_chain": null
+    },
+    {
+      "ifmis": "2023-06-27T13:39:00-04:00",
+      "edition": "2023-07-11T14:00:00-04:00",
+      "page": 9,
+      "original": 60,
+      "agencies": 23,
+      "obligated": 1183232493,
+      "expended": 105543064,
+      "agency_cells": [
+        "COE-05",
+        "EPA-06",
+        "DOE-OE-05",
+        "COE-LRD-01"
+      ],
+      "temp_end": "2023-08-01",
+      "url": "https://content.govdelivery.com/attachments/USDHSFEMA/2023/07/11/file_attachments/2551532/DR-4671-PR_Hurricane_Fiona_COP_20230711.pdf#page=9",
+      "receipt": null,
+      "signed_chain": null
+    }
+  ],
+  "displayed_total_vectors": [
+    [
+      1133866122,
+      458050,
+      527800,
+      41841008
+    ],
+    [
+      1133866122,
+      458050,
+      527800,
+      41841008
+    ],
+    [
+      1133866122,
+      458050,
+      527800,
+      41841008
+    ]
+  ],
+  "row_types": [
+    "DFA",
+    "DFA",
+    "DFA",
+    "DFA"
+  ],
+  "start_dates": [
+    "2022-11-16",
+    "2022-11-16",
+    "2022-11-16",
+    "2022-09-13"
+  ],
+  "other_end_dates": [
+    "2023-10-30",
+    "2023-07-14",
+    "2023-07-14"
+  ]
+}
