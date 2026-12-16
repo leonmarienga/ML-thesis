@@ -1,0 +1,1 @@
+Offline Chromium: 42 views, 630 displayed metrics, 42 real JSON downloads, 2 invalid-state refusals; no remote requests.

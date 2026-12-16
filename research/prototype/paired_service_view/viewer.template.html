@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Complete household service | Thesis research prototype</title>
+<style>
+:root{color-scheme:light;--ink:#142f39;--muted:#3f535d;--accent:#005b52;--paper:#f4f6f3;--line:#c9d6d2}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.52 system-ui,sans-serif}
+main{max-width:68rem;margin:auto;padding:clamp(1rem,4vw,3rem)}h1{font-size:clamp(1.8rem,4vw,3rem);line-height:1.1;margin:.4rem 0 .8rem}h2{font-size:1.2rem;margin:0 0 .4rem}p{margin:.4rem 0 .85rem}.tag{font-size:.8rem;text-transform:uppercase;font-weight:750;letter-spacing:.09em;color:var(--accent)}
+.controls,.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.8rem;margin:1rem 0}.controls>div,.card,.note{padding:1rem;background:#fff;border:1px solid var(--line);border-radius:.65rem}.controls label{display:block;font-weight:650}.controls select{width:100%;padding:.55rem;background:white;color:var(--ink);margin-top:.35rem;font:inherit;border:1px solid var(--muted);border-radius:.3rem}.card{border-top:.22rem solid var(--accent)}.card dl{margin:.55rem 0}.card dl>div{display:flex;gap:.5rem;justify-content:space-between;padding:.38rem 0;border-bottom:1px solid var(--line)}dd{margin:0;font-weight:750;text-align:right}dt{color:var(--muted)}.scope,small{color:var(--muted)}ul{padding-left:1.3rem}button{font:inherit;font-weight:700;background:var(--accent);color:white;border:1px solid transparent;border-radius:.35rem;padding:.62rem .9rem;cursor:pointer}button:disabled{opacity:.6;cursor:not-allowed}:focus-visible{outline:.2rem solid #ae4600;outline-offset:.15rem}code{overflow-wrap:anywhere}
+</style>
+</head>
+<body><main>
+<header><p class="tag">Thesis research prototype · Fictional scenario</p><h1>How many households get both items?</h1>
+<p>Compare delivered item counts with the number of households that could actually receive one of each. A full pair means one A and one B delivered to the same household.</p></header>
+<section aria-label="Scenario settings" class="controls">
+<div><label for="budget">Handling slots available</label><select id="budget"><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></div>
+<div><label for="overhead">Extra handling slots per kit</label><select id="overhead"><option>0</option><option selected>1</option><option>2</option></select></div>
+</section>
+<p id="status" role="status"></p>
+<noscript>This offline comparison needs JavaScript. No calculation runs without it.</noscript>
+<section class="cards" id="cards" aria-label="Policy results"></section>
+<section class="note" aria-labelledby="trade-title">
+<h2 id="trade-title">Best attainable tradeoffs</h2><p>Each line is a combination of total items and a minimum-zone guarantee that cannot be improved on both measures within this fixture.</p>
+<ul id="frontier"></ul>
+<button id="download" type="button" disabled>Download comparison data</button>
+</section>
+<section aria-labelledby="scope-title"><h2 id="scope-title">What these numbers mean</h2>
+<p class="scope">Two zones of four fictional households, four units of A and four of B in stock. Loose receipts can overlap or go to different households. Verified kits are received by distinct households and are additional to the loose-recipient groups. A manifest entry alone does not verify a kit receipt. The endpoints are logical bounds, not probabilities. No participant or field results.</p>
+<p class="scope">Fixture Git revision <code id="revision"></code>. This page runs offline and stores no information about recipients.</p></section>
+<script id="fixture" type="application/json">@@FIXTURE@@</script>
+<script>
+"use strict";
+const pin="ceaa6be61a934680defa45e34a59b2d2849868bd";
+const digest="@@SHA@@";
+const dataset=JSON.parse(document.getElementById("fixture").textContent);
+const get=id=>document.getElementById(id);
+const names={baseline:"Most items, balanced across zones",guarantee:"Highest guaranteed complete service",possible:"Highest possible complete service"};
+const scope="fictional_tabletop_no_field_or_participant_evidence";
+function add(node,tag,text){const e=document.createElement(tag);e.textContent=text;node.append(e);return e}
+function render(){
+  const budget=Number(get("budget").value), overhead=Number(get("overhead").value);
+  const cell=dataset.cells[budget+":"+overhead];
+  const cards=get("cards"), frontier=get("frontier");
+  cards.replaceChildren();frontier.replaceChildren();
+  get("download").disabled=!cell;
+  if(!cell){get("status").textContent="This combination is not in the pinned fixture.";return null}
+  get("status").textContent=budget+" handling slots, "+overhead+" extra per kit. "+cell.fits+" feasible plans.";
+  for(const [id,title] of Object.entries(names)){
+    const p=cell[id], card=add(cards,"article","");
+    card.id=id;card.className="card";
+    add(card,"h2",title);
+    const list=add(card,"dl","");
+    for(const [k,label] of [["units","Items across both zones"],["minimum_zone_units","Items in the less-served zone"],["guaranteed_minimum_pairs","Guaranteed pairs in the less-served zone"],["possible_minimum_pairs","Possible pairs in the less-served zone"],["handling","Handling slots used"]]){
+      const row=add(list,"div","");add(row,"dt",label);
+      const unit=k.endsWith("_pairs")?" of 4 households":"";
+      const readout=add(row,"dd",p[k]+unit);readout.dataset.metric=k;
+    }
+    add(card,"p","Zone 1: "+p.plan.slice(0,3).join(" / ")+"; Zone 2: "+p.plan.slice(3).join(" / ")+" (kits / loose A / loose B).");
+    if(id==="possible")add(card,"small","The maximum attainable overlap is not a guarantee.");
+  }
+  for(const [items,pairs] of cell.frontier)add(frontier,"li",items+" items; "+pairs+" of 4 households guaranteed both items in the less-served zone.");
+  return {schema:"paired-household-service-v1",scope,fixture:{revision:pin,sha256:digest},scenario:{budget,overhead,households_per_zone:[4,4],stock:{item_a:4,item_b:4},plan_fields:["kits","loose_a","loose_b"],pair_metric:"minimum across both positive-demand zones"},comparison:cell};
+}
+get("revision").textContent=pin;
+for(const id of ["budget","overhead"])get(id).addEventListener("change",render);
+get("download").addEventListener("click",()=>{
+  const receipt=render();if(!receipt)return;
+  const link=document.createElement("a");
+  const url=URL.createObjectURL(new Blob([JSON.stringify(receipt,null,2)+"\n"],{type:"application/json"}));
+  link.href=url;link.download="paired-service-"+receipt.scenario.budget+"-"+receipt.scenario.overhead+".json";link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+render();
+</script>
+</main></body>
+</html>
