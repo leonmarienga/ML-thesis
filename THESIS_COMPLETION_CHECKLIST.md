@@ -1533,3 +1533,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### Appendix W review ZIP (16 December 2026)
 - **Built and clean-replayed:** [package scope, hashes and verification](research/manuscript_hydrology/appendix_w_release/RELEASE.md). Six chapters and Appendix W in 97 A4 pages, editable Word, local prototype links and executed scoped evidence notebook. 77 payload hashes and byte-repeatable ZIP. Paced service exports replayed all 42 cases after rapid export timeout; bulk throughput and other browsers unverified.
 - **Review only:** preserve T43; updated ZIP staged for author handoff. Not an official submission, full model retraining, or real participant evaluation.
+
+**RQ2 phase and rating gates:** [Senator Beck metadata and reproducible checks](research/physical/senator_beck_measurement_gate/REPORT.md). Calendar envelopes, fixed-MST end keys and 28 fictional nonlinear rating comparisons independently replayed. Raw observations, operational receipt, continuous phase/storage equivalence and field validation not admitted; no change to the staged review ZIP or embargo.

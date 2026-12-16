@@ -1,0 +1,63 @@
+{
+  "season_rows": [
+    {
+      "year": 2005,
+      "calendar_days": 365,
+      "inclusive_span_days": 173,
+      "outside_span_days": 192
+    },
+    {
+      "year": 2006,
+      "calendar_days": 365,
+      "inclusive_span_days": 210,
+      "outside_span_days": 155
+    },
+    {
+      "year": 2007,
+      "calendar_days": 365,
+      "inclusive_span_days": 249,
+      "outside_span_days": 116
+    },
+    {
+      "year": 2008,
+      "calendar_days": 366,
+      "inclusive_span_days": 254,
+      "outside_span_days": 112
+    },
+    {
+      "year": 2009,
+      "calendar_days": 365,
+      "inclusive_span_days": 263,
+      "outside_span_days": 102
+    },
+    {
+      "year": 2010,
+      "calendar_days": 365,
+      "inclusive_span_days": 265,
+      "outside_span_days": 100
+    },
+    {
+      "year": 2011,
+      "calendar_days": 365,
+      "inclusive_span_days": 246,
+      "outside_span_days": 119
+    },
+    {
+      "year": 2012,
+      "calendar_days": 366,
+      "inclusive_span_days": 243,
+      "outside_span_days": 123
+    }
+  ],
+  "outside_total": 1019,
+  "clock_examples": [
+    "2012-03-01T07:00:00+00:00",
+    "2012-03-01T08:00:00+00:00",
+    "2013-01-01T07:00:00+00:00",
+    "2011-06-29T08:00:00+00:00"
+  ],
+  "synthetic_pairs": 28,
+  "max_order_gap_cfs": 0.322622224,
+  "threshold_disagreements": 6,
+  "relative_log_step": 0.304791226
+}
