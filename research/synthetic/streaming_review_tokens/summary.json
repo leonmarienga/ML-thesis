@@ -1,0 +1,541 @@
+{
+  "drift": {
+    "ledger_sha256": "07eb9b3999107681cac825a873971f8b71e711f23d2529c4bd5f2aaf45b39a51",
+    "summaries": {
+      "greedy": {
+        "all": {
+          "false": 480,
+          "hit1": 480,
+          "hit2": 240,
+          "hits": 960,
+          "losses": 480,
+          "misses": 1200,
+          "orders": 720,
+          "review2": 720,
+          "reviews": 1440,
+          "ties": 240,
+          "wins": 0
+        },
+        "early": {
+          "false": 24,
+          "hit1": 24,
+          "hit2": 120,
+          "hits": 264,
+          "losses": 24,
+          "misses": 168,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 120,
+          "wins": 0
+        },
+        "late": {
+          "false": 132,
+          "hit1": 132,
+          "hit2": 12,
+          "hits": 156,
+          "losses": 132,
+          "misses": 276,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 12,
+          "wins": 0
+        },
+        "spread": {
+          "false": 324,
+          "hit1": 324,
+          "hit2": 108,
+          "hits": 540,
+          "losses": 324,
+          "misses": 756,
+          "orders": 432,
+          "review2": 432,
+          "reviews": 864,
+          "ties": 108,
+          "wins": 0
+        }
+      },
+      "high": {
+        "all": {
+          "false": 0,
+          "hit0": 720,
+          "hits": 0,
+          "losses": 720,
+          "misses": 2160,
+          "orders": 720,
+          "review0": 720,
+          "reviews": 0,
+          "ties": 0,
+          "wins": 0
+        },
+        "early": {
+          "false": 0,
+          "hit0": 144,
+          "hits": 0,
+          "losses": 144,
+          "misses": 432,
+          "orders": 144,
+          "review0": 144,
+          "reviews": 0,
+          "ties": 0,
+          "wins": 0
+        },
+        "late": {
+          "false": 0,
+          "hit0": 144,
+          "hits": 0,
+          "losses": 144,
+          "misses": 432,
+          "orders": 144,
+          "review0": 144,
+          "reviews": 0,
+          "ties": 0,
+          "wins": 0
+        },
+        "spread": {
+          "false": 0,
+          "hit0": 432,
+          "hits": 0,
+          "losses": 432,
+          "misses": 1296,
+          "orders": 432,
+          "review0": 432,
+          "reviews": 0,
+          "ties": 0,
+          "wins": 0
+        }
+      },
+      "oracle": {
+        "all": {
+          "false": 0,
+          "hit2": 720,
+          "hits": 1440,
+          "losses": 0,
+          "misses": 720,
+          "orders": 720,
+          "review2": 720,
+          "reviews": 1440,
+          "ties": 720,
+          "wins": 0
+        },
+        "early": {
+          "false": 0,
+          "hit2": 144,
+          "hits": 288,
+          "losses": 0,
+          "misses": 144,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 144,
+          "wins": 0
+        },
+        "late": {
+          "false": 0,
+          "hit2": 144,
+          "hits": 288,
+          "losses": 0,
+          "misses": 144,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 144,
+          "wins": 0
+        },
+        "spread": {
+          "false": 0,
+          "hit2": 432,
+          "hits": 864,
+          "losses": 0,
+          "misses": 432,
+          "orders": 432,
+          "review2": 432,
+          "reviews": 864,
+          "ties": 432,
+          "wins": 0
+        }
+      },
+      "rank": {
+        "all": {
+          "false": 0,
+          "hit2": 720,
+          "hits": 1440,
+          "losses": 0,
+          "misses": 720,
+          "orders": 720,
+          "review2": 720,
+          "reviews": 1440,
+          "ties": 720,
+          "wins": 0
+        },
+        "early": {
+          "false": 0,
+          "hit2": 144,
+          "hits": 288,
+          "losses": 0,
+          "misses": 144,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 144,
+          "wins": 0
+        },
+        "late": {
+          "false": 0,
+          "hit2": 144,
+          "hits": 288,
+          "losses": 0,
+          "misses": 144,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 144,
+          "wins": 0
+        },
+        "spread": {
+          "false": 0,
+          "hit2": 432,
+          "hits": 864,
+          "losses": 0,
+          "misses": 432,
+          "orders": 432,
+          "review2": 432,
+          "reviews": 864,
+          "ties": 432,
+          "wins": 0
+        }
+      },
+      "reserve": {
+        "all": {
+          "false": 432,
+          "hit0": 48,
+          "hit1": 480,
+          "hit2": 192,
+          "hits": 864,
+          "losses": 528,
+          "misses": 1296,
+          "orders": 720,
+          "review1": 144,
+          "review2": 576,
+          "reviews": 1296,
+          "ties": 192,
+          "wins": 0
+        },
+        "early": {
+          "false": 84,
+          "hit0": 12,
+          "hit1": 132,
+          "hits": 132,
+          "losses": 144,
+          "misses": 300,
+          "orders": 144,
+          "review1": 72,
+          "review2": 72,
+          "reviews": 216,
+          "ties": 0,
+          "wins": 0
+        },
+        "late": {
+          "false": 132,
+          "hit1": 132,
+          "hit2": 12,
+          "hits": 156,
+          "losses": 132,
+          "misses": 276,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 12,
+          "wins": 0
+        },
+        "spread": {
+          "false": 216,
+          "hit0": 36,
+          "hit1": 216,
+          "hit2": 180,
+          "hits": 576,
+          "losses": 252,
+          "misses": 720,
+          "orders": 432,
+          "review1": 72,
+          "review2": 360,
+          "reviews": 792,
+          "ties": 180,
+          "wins": 0
+        }
+      }
+    }
+  },
+  "high": {
+    "ledger_sha256": "c910468d75df4e53fcc5b9ae38a4c4140e59d05b7926e7e1db603d44a16003be",
+    "summaries": {
+      "greedy": {
+        "all": {
+          "false": 720,
+          "hit0": 120,
+          "hit1": 480,
+          "hit2": 120,
+          "hits": 720,
+          "losses": 120,
+          "misses": 1440,
+          "orders": 720,
+          "review2": 720,
+          "reviews": 1440,
+          "ties": 480,
+          "wins": 120
+        },
+        "early": {
+          "false": 144,
+          "hit0": 12,
+          "hit1": 120,
+          "hit2": 12,
+          "hits": 144,
+          "losses": 12,
+          "misses": 288,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 120,
+          "wins": 12
+        },
+        "late": {
+          "false": 144,
+          "hit0": 12,
+          "hit1": 120,
+          "hit2": 12,
+          "hits": 144,
+          "losses": 12,
+          "misses": 288,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 120,
+          "wins": 12
+        },
+        "spread": {
+          "false": 432,
+          "hit0": 96,
+          "hit1": 240,
+          "hit2": 96,
+          "hits": 432,
+          "losses": 96,
+          "misses": 864,
+          "orders": 432,
+          "review2": 432,
+          "reviews": 864,
+          "ties": 240,
+          "wins": 96
+        }
+      },
+      "high": {
+        "all": {
+          "false": 720,
+          "hit1": 720,
+          "hits": 720,
+          "losses": 0,
+          "misses": 1440,
+          "orders": 720,
+          "review2": 720,
+          "reviews": 1440,
+          "ties": 720,
+          "wins": 0
+        },
+        "early": {
+          "false": 144,
+          "hit1": 144,
+          "hits": 144,
+          "losses": 0,
+          "misses": 288,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 144,
+          "wins": 0
+        },
+        "late": {
+          "false": 144,
+          "hit1": 144,
+          "hits": 144,
+          "losses": 0,
+          "misses": 288,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 144,
+          "wins": 0
+        },
+        "spread": {
+          "false": 432,
+          "hit1": 432,
+          "hits": 432,
+          "losses": 0,
+          "misses": 864,
+          "orders": 432,
+          "review2": 432,
+          "reviews": 864,
+          "ties": 432,
+          "wins": 0
+        }
+      },
+      "oracle": {
+        "all": {
+          "false": 0,
+          "hit2": 720,
+          "hits": 1440,
+          "losses": 0,
+          "misses": 720,
+          "orders": 720,
+          "review2": 720,
+          "reviews": 1440,
+          "ties": 0,
+          "wins": 720
+        },
+        "early": {
+          "false": 0,
+          "hit2": 144,
+          "hits": 288,
+          "losses": 0,
+          "misses": 144,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 0,
+          "wins": 144
+        },
+        "late": {
+          "false": 0,
+          "hit2": 144,
+          "hits": 288,
+          "losses": 0,
+          "misses": 144,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 0,
+          "wins": 144
+        },
+        "spread": {
+          "false": 0,
+          "hit2": 432,
+          "hits": 864,
+          "losses": 0,
+          "misses": 432,
+          "orders": 432,
+          "review2": 432,
+          "reviews": 864,
+          "ties": 0,
+          "wins": 432
+        }
+      },
+      "rank": {
+        "all": {
+          "false": 720,
+          "hit1": 720,
+          "hits": 720,
+          "losses": 0,
+          "misses": 1440,
+          "orders": 720,
+          "review2": 720,
+          "reviews": 1440,
+          "ties": 720,
+          "wins": 0
+        },
+        "early": {
+          "false": 144,
+          "hit1": 144,
+          "hits": 144,
+          "losses": 0,
+          "misses": 288,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 144,
+          "wins": 0
+        },
+        "late": {
+          "false": 144,
+          "hit1": 144,
+          "hits": 144,
+          "losses": 0,
+          "misses": 288,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 144,
+          "wins": 0
+        },
+        "spread": {
+          "false": 432,
+          "hit1": 432,
+          "hits": 432,
+          "losses": 0,
+          "misses": 864,
+          "orders": 432,
+          "review2": 432,
+          "reviews": 864,
+          "ties": 432,
+          "wins": 0
+        }
+      },
+      "reserve": {
+        "all": {
+          "false": 720,
+          "hit0": 150,
+          "hit1": 420,
+          "hit2": 150,
+          "hits": 720,
+          "losses": 150,
+          "misses": 1440,
+          "orders": 720,
+          "review2": 720,
+          "reviews": 1440,
+          "ties": 420,
+          "wins": 150
+        },
+        "early": {
+          "false": 144,
+          "hit0": 12,
+          "hit1": 120,
+          "hit2": 12,
+          "hits": 144,
+          "losses": 12,
+          "misses": 288,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 120,
+          "wins": 12
+        },
+        "late": {
+          "false": 144,
+          "hit0": 36,
+          "hit1": 72,
+          "hit2": 36,
+          "hits": 144,
+          "losses": 36,
+          "misses": 288,
+          "orders": 144,
+          "review2": 144,
+          "reviews": 288,
+          "ties": 72,
+          "wins": 36
+        },
+        "spread": {
+          "false": 432,
+          "hit0": 102,
+          "hit1": 228,
+          "hit2": 102,
+          "hits": 432,
+          "losses": 102,
+          "misses": 864,
+          "orders": 432,
+          "review2": 432,
+          "reviews": 864,
+          "ties": 228,
+          "wins": 102
+        }
+      }
+    }
+  }
+}
