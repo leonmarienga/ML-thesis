@@ -1,0 +1,20 @@
+{
+  "cells": 7840,
+  "state_pair_checks": 70560,
+  "narrower": 3878,
+  "additional_strict_directions": 686,
+  "excluded_apparent_reversals": 630,
+  "first_witness": [
+    2,
+    2,
+    2,
+    4,
+    4,
+    5,
+    0,
+    630,
+    210,
+    420
+  ],
+  "digest": "85dbc4d847e7d89e8ab7e73827632b419712cd3f87d1f118761d0745976e0615"
+}
