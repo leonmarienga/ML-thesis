@@ -1553,3 +1553,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 **RQ4 paired uncertain-demand bounds:** [Exact allocation contrast and two independent enumerators](research/synthetic/paired_demand_bounds/REPORT.md). Across 7,840 fictional cells, same-demand pairing establishes 686 strict directions missed by separate policy score envelopes. No field inference, protected outcomes, or review-edition change.
 
 **Clean offline model launch:** [Numerical wheel hash lock and launch gate](research/reproducibility/offline_launch_gate/REPORT.md). Clean CPython installed eleven exact wheels and fit fictional data; the original CLI still needs GeoPandas, and the full offline resolver first reports missing openpyxl. No historical refit or review-edition change.
+
+**Original model CLI portability:** [Hash-locked 20-wheel launch check](research/reproducibility/offline_launch_expanded/REPORT.md). Fresh offline install launched the unmodified CLI and passed fictional geometry, geodesic and workbook checks. Full offline resolution still lacks requests; no refitting, protected outcomes or review ZIP change.
