@@ -1,0 +1,163 @@
+{
+  "authenticated_receipt_versions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "body_header_delta_min": [
+    2,
+    3,
+    2,
+    1
+  ],
+  "body_versions": [
+    0,
+    1,
+    1,
+    1,
+    2,
+    2
+  ],
+  "both_markers_versions": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    2
+  ],
+  "old_and_new_shoelace_twice_area_grid_units": [
+    386,
+    390
+  ],
+  "rows": [
+    {
+      "action": "issued",
+      "body": "1911",
+      "code_expires": "2045",
+      "filename": "FRWOUN_202303311911.txt",
+      "header": "1913",
+      "points": [
+        [
+          3584,
+          9730
+        ],
+        [
+          3572,
+          9731
+        ],
+        [
+          3572,
+          9737
+        ],
+        [
+          3573,
+          9749
+        ],
+        [
+          3581,
+          9750
+        ]
+      ],
+      "sha256": "5b676b714f0b2fdb692a026c31d490de2faea5843b8b9130ea215b051ab73a51",
+      "zone": "OKZ019"
+    },
+    {
+      "action": "issued",
+      "body": "1925",
+      "code_expires": "2100",
+      "filename": "FRWOUN_202303311925.txt",
+      "header": "1928",
+      "points": [
+        [
+          3562,
+          9754
+        ],
+        [
+          3565,
+          9733
+        ],
+        [
+          3553,
+          9732
+        ],
+        [
+          3554,
+          9751
+        ]
+      ],
+      "sha256": "8b37c38e70ddee678d3bbcf2390f695ce7c0c996846d520af2f68fc046d6b7ea",
+      "zone": "OKZ025"
+    },
+    {
+      "action": "issued",
+      "body": "2035",
+      "code_expires": "2200",
+      "filename": "FRWOUN_202303312035.txt",
+      "header": "2037",
+      "points": [
+        [
+          3572,
+          9695
+        ],
+        [
+          3579,
+          9698
+        ],
+        [
+          3583,
+          9684
+        ],
+        [
+          3571,
+          9681
+        ]
+      ],
+      "sha256": "058410b084dfc68b1774f743b106f7bbf22a5cb845366afc01365c443c2bbbaa",
+      "zone": "OKZ026"
+    },
+    {
+      "action": "continued",
+      "body": "2037",
+      "code_expires": "2200",
+      "filename": "FRWOUN_202303312037.txt",
+      "header": "2038",
+      "points": [
+        [
+          3584,
+          9730
+        ],
+        [
+          3572,
+          9731
+        ],
+        [
+          3572,
+          9741
+        ],
+        [
+          3573,
+          9749
+        ],
+        [
+          3581,
+          9750
+        ]
+      ],
+      "sha256": "92b87805a1178f64a888d718399ef38965708ae3a2d56f2547dedb0b6432ab8e",
+      "zone": "OKZ019"
+    }
+  ],
+  "shared_vertices": 4,
+  "test_cutoffs": [
+    "1910",
+    "1911",
+    "1912",
+    "1913",
+    "2037",
+    "2038"
+  ]
+}
