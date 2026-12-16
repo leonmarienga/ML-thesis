@@ -1,0 +1,15 @@
+{
+  "supported_intervals": 6,
+  "unknown_intervals": 2,
+  "supported_sae_donor_minus_robust": 16,
+  "donor_copy_sae_delta": -8,
+  "reference_grid_pairs": 289,
+  "reference_grid_prefers_donor": 138,
+  "reference_grid_ties": 21,
+  "unknown_truth_grid_pairs": 529,
+  "unknown_truth_sae_delta_bounds": [
+    -8,
+    40
+  ],
+  "known_only_alternative_example_delta": 38
+}

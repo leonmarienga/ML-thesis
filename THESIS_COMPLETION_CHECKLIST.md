@@ -1535,3 +1535,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 - **Review only:** preserve T43; updated ZIP staged for author handoff. Not an official submission, full model retraining, or real participant evaluation.
 
 **RQ2 phase and rating gates:** [Senator Beck metadata and reproducible checks](research/physical/senator_beck_measurement_gate/REPORT.md). Calendar envelopes, fixed-MST end keys and 28 fictional nonlinear rating comparisons independently replayed. Raw observations, operational receipt, continuous phase/storage equivalence and field validation not admitted; no change to the staged review ZIP or embargo.
+
+**RQ2 discharge-reference lineage:** [Niwot/Como archive diagnosis and fictional donor test](research/physical/niwot_como_release_gate/REPORT.md). Separate daily infill from independent outcomes and distinguish NEON release correction, resampling and donor fills. Reproduced signed ranking reversal on fixed synthetic pairs only; no authentic site fit or review ZIP change.
