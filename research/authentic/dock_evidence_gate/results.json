@@ -1,0 +1,41 @@
+[
+  {
+    "bays": 5,
+    "service": 5,
+    "staff": 5,
+    "arrivals": 600,
+    "first_end": 5,
+    "last_end": 1445,
+    "median": 265,
+    "p95": 505,
+    "over120": 474,
+    "over360": 174,
+    "sha256": "673eb5027f2604a201ebdfb62f2a7fc73b871d3ff85186ad42ed0bfe089d466a"
+  },
+  {
+    "bays": 1,
+    "service": 5,
+    "staff": 5,
+    "arrivals": 600,
+    "first_end": 5,
+    "last_end": 3000,
+    "median": 1465,
+    "p95": 2780,
+    "over120": 575,
+    "over360": 527,
+    "sha256": "b847e314a453fc85e6239eecbb8ef3cb3b9bb0459acd2939317ce243fdcc4aa4"
+  },
+  {
+    "bays": 5,
+    "service": 20,
+    "staff": 5,
+    "arrivals": 600,
+    "first_end": 20,
+    "last_end": 2400,
+    "median": 1160,
+    "p95": 2200,
+    "over120": 565,
+    "over360": 505,
+    "sha256": "4fb66f74fe6381528893345c016d7f0aa7bcde7c0d07a1c03fa06e7994209f36"
+  }
+]
