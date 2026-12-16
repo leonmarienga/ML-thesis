@@ -1,0 +1,12 @@
+{
+  "pages": 98,
+  "format": "A4",
+  "destinations": {
+    "3.36 Shared deadlines, common demand and portable training checks": 27,
+    "4.37 Deadline, demand and training-replay sensitivity": 54,
+    "5.27 Report the constraint that determines the comparison": 65,
+    "6.7 Reproducibility and the next decision-study gate": 69
+  },
+  "verified_external_evidence_urls": 5,
+  "pdf_sha256": "147ec1b620556008dabb8e7c245a23f7a362c23ede1dd6f6dbb0fc55eb8a7604"
+}
