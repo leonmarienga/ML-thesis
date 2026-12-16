@@ -1,0 +1,32 @@
+{
+  "gaps": [
+    31,
+    24,
+    5,
+    1
+  ],
+  "nominal_nonretrospective_clock_counts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    4
+  ],
+  "printed_row_mean_exact": "71/8",
+  "receipt_gate_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "utc": {
+    "approx_ignition": "18:40",
+    "hotspot_notification": "18:47",
+    "potentially_dangerous_notification": "19:06",
+    "warning_decision": "19:10",
+    "warning_issue": "19:11"
+  }
+}

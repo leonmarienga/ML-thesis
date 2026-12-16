@@ -1,0 +1,12 @@
+const a=require('./CLOCKS.json'),b=require('./results.json'),assert=require('node:assert/strict');
+const txt=a.rows.map(([,s])=>new Date(s).toISOString().slice(11,16));
+assert.deepEqual(txt,['18:40','18:47','19:06','19:10','19:11']);
+assert.deepEqual(a.rows.map(([k])=>b.utc[k]),txt);
+const m=s=>Number(s.slice(0,2))*60+Number(s.slice(3));
+const last=m(txt.at(-1));
+assert.deepEqual(txt.slice(0,-1).map(s=>last-m(s)),b.gaps);
+assert.deepEqual(b.nominal_nonretrospective_clock_counts,a.cutoffs_utc.map(c=>txt.slice(1).filter(t=>m(t)<=m(c)).length));
+assert(a.independent_recipient_receipt===null&&b.receipt_gate_counts.every(n=>n===0));
+assert.equal(a.table2_minutes.reduce((s,t)=>s+t)/8,Number(b.printed_row_mean_exact.split('/')[0])/8);
+assert.equal(b.printed_row_mean_exact,'71/8');
+console.log('5 clock conversions, 4 elapsed gaps, 6 cutoffs and Table 2 mean verified');

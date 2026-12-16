@@ -1,0 +1,18 @@
+{
+  "case": "2023-03-31 Simpson Road, Logan County, Oklahoma",
+  "local_zone": "America/Chicago",
+  "rows": [
+    ["approx_ignition", "2023-03-31T13:40:00-05:00", "NOAA Testbed Appendix B.6", "retrospective approximate"],
+    ["hotspot_notification", "2023-03-31T13:47:00-05:00", "OFS/NWS slide p17", "reproduced message time"],
+    ["potentially_dangerous_notification", "2023-03-31T14:06:00-05:00", "OFS/NWS slide p18", "reproduced specialist message time"],
+    ["warning_decision", "2023-03-31T14:10:00-05:00", "OFS/NWS slide p19", "presentation step marker"],
+    ["warning_issue", "2023-03-31T14:11:00-05:00", "OFS/NWS slide p20", "presentation issue marker"]
+  ],
+  "table2_minutes": [14, 9, 3, 15, 5, 6, 4, 15],
+  "cutoffs_utc": ["18:45", "19:00", "19:08", "19:10", "19:11", "19:15"],
+  "slide_reported_surveyed_acres_approx": 3392,
+  "testbed_reported_burned_acres_estimate": 3000,
+  "independent_recipient_receipt": null,
+  "raw_issue_archive_verified": false,
+  "spread_forecast_edition_bytes_verified": false
+}
