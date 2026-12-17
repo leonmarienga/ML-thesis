@@ -1,0 +1,10 @@
+record_date,scope,kind,assertion,admission,url
+2019-03-19,N6 Inchope–Beira,status,Reported washed-out section at Nhamatanda,reported state only,https://s3.eu-west-1.amazonaws.com/logcluster-web-prod-files/public/logistics_cluster_mozambique_situation_update_190319.pdf#page=2
+2019-03-20,N6 Inchope–Beira,status,Continued reported impassability,reported state only,https://logcluster.org/sites/default/files/public/logisticsclustermozambiquesituationupdate_190320.pdf#page=2
+2019-03-22,Beira road access,status,Meeting recorded lack of current road access; no particular vehicle cohort,recorded discussion only,https://logcluster.org/sites/default/files/public/logisticsclustermozambiquemaputomeetingminutes_190323.pdf#page=2
+2019-03-22,Common transport service,rule,48 hours before expected cargo readiness; acknowledgment and review are separate steps,documented workflow not an observed request,https://cdn.logcluster.org/public/logistics_cluster_mozambique_sops_transport_20190322.pdf#page=3
+2019-03-23,Maputo/Chimoio–Beira,expectation,Reopening expected early next week,not a reopening,https://logcluster.org/sites/default/files/public/logisticsclustermozambiquesituationupdate190323_1.pdf#page=2
+2019-03-23,Caia–Beira,reported passage,Passage reported for both stated vehicle classes; severe difficulty for 30 mt,not a capacity or closure threshold,https://logcluster.org/sites/default/files/public/logisticsclustermozambiquesituationupdate190323_1.pdf#page=2
+2019-03-24,N6,status alert,All-traffic reopening including heavy trucks; web display 13:45 with timezone unverified,not a physical transition or recipient receipt,https://logcluster.org/en/alerts/warning-287
+2019-03-25,Maputo–Beira via N1/N6,status,Access described as of 24 March,retrospective by one calendar date; no receipt clock,https://cdn.logcluster.org/public/logistics_cluster_mozambique_situation_update_190325.pdf#page=2
+2019-03-26,Common transport/storage services,rule,24 hours in advance and 14:00 cutoff for next-day service,not an amendment or transaction timestamp,https://logcluster.org/sites/default/files/public/logisticsclustermozambiquesituationupdate_190326.pdf#page=1
