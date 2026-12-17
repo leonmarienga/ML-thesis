@@ -1625,3 +1625,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Verified** [dated archive order interface and UTC/CST window arithmetic](research/physical/washita_rain_products/NCAR_84005_ACCESS_GATE.md). The verified form offers a temporal subset and email notification, but no public station/day file list was found on the reviewed pages.
 - **Blocked on this route:** no order authorized or submitted, no native rows admitted. The locked May 2003 analysis window remains unchanged. This does not delay the supervisor-review package.
+
+### 2026-12-17 23:12 UTC: geographic service-floor audit (RQ4)
+
+- **Implemented and tested (fictional):** [exact zone-aggregation study](research/synthetic/equity_partition/REPORT.md). Three reporting partitions across nine fixed logistics settings preserved total coverage for the same plan, but a 50% reported group floor masked a physical community shortfall in ten coarse policy/cell combinations. Not a field rate or change to the staged edition.
