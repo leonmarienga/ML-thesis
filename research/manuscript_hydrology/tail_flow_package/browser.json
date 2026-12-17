@@ -1,0 +1,37 @@
+{
+  "tested_navigation_clicks": 6,
+  "external_requests": 0,
+  "page_errors": 0,
+  "results": [
+    {
+      "width": 1140,
+      "relative_path": "prototype/viewer.html",
+      "title": "When the road notice arrives | RQ4 replay"
+    },
+    {
+      "width": 1140,
+      "relative_path": "evidence/research/prototype/migori_evidence_panel/index.html",
+      "title": "Route evidence and timing | Research prototype"
+    },
+    {
+      "width": 1140,
+      "relative_path": "evidence/research/prototype/paired_service_view/Viewer.html",
+      "title": "Complete household service | Thesis research prototype"
+    },
+    {
+      "width": 375,
+      "relative_path": "prototype/viewer.html",
+      "title": "When the road notice arrives | RQ4 replay"
+    },
+    {
+      "width": 375,
+      "relative_path": "evidence/research/prototype/migori_evidence_panel/index.html",
+      "title": "Route evidence and timing | Research prototype"
+    },
+    {
+      "width": 375,
+      "relative_path": "evidence/research/prototype/paired_service_view/Viewer.html",
+      "title": "Complete household service | Thesis research prototype"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Rare-Band and Streamflow Review Edition
+
+**Ready for supervisor review; not submitted or approved for institutional submission.** The separately versioned ZIP brings together the [100-page A4 Word/PDF candidate](../tail_flow_native/REPORT.md), [layout audit](../tail_flow_native/LAYOUT_QA.md), [six-chapter source](../tail_flow_integration/REPORT.md), [executed 13-cell notebook](../tail_flow_notebook/REPORT.md), and three existing offline demonstrations. The previous delivered ZIP is unchanged. Neither version is an operational tool.
+
+Two ZIP builds matched byte for byte. All 100 checksums matched in a new extraction; the notebook and transcript replayed exactly from that extraction. There are 50 refreshed PDF locators and 13 validated local landing links. Appendix W is directly linked at page 99 (through page 100), even though the inherited Word contents still end at V. Six offline demo navigations at 1140 and 375 pixels completed with no external requests or page errors. The verified 6,186,922-byte archive was saved privately and retrieved byte for byte; the [package receipt](package.json) gives its SHA-256. User delivery is separate. No full historical model retraining, qualified independent catastrophic data, human study, field validation or FY2025 outcomes are included.
+
+## Build and test
+
+Run `python build_package.py BASELINE_REVIEW_ZIP NATIVE_DIR NOTEBOOK_DIR MANUSCRIPT.md NEW_ZIP` with PyMuPDF, the pinned December 17 delivered ZIP, and the staged native source files noted above. Verify the unpacked root manifest, replay the notebook using its README, and run `python browser_check.py UNPACKED_DIR CHROMIUM_EXECUTABLE` using Python Playwright and local Chromium. Rebuilt DOCX/PDF files may serialize differently; the packaging script deliberately rejects bytes other than those layout-verified for this exact staged release.
