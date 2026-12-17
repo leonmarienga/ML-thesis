@@ -1,0 +1,31 @@
+42 exact archived files, pinned to 10 commits.
+Charleston: 96 exact common hourly heights.
+Idalia reported peak: 1.056 m (six-minute), 1.037 m (hourly); MHHW.
+Matthew: peak comparison withheld; 10 inferred six-minute rows.
+Roster: 68 OpenFEMA area rows, 13 declarations, 0 mirror matches.
+27 cross-window date overlaps; one documented Bavi pair retained, not rechecked here.
+Zero cases admitted; funding outcomes and decision clocks not assessed.
+5 min: peak loss at most 8.1039 L/s; 3/45 illustrative threshold misses among positive-reference case-phases.
+15 min: peak loss at most 24.6640 L/s; 21/135 illustrative threshold misses among positive-reference case-phases.
+30 min: peak loss at most 56.3101 L/s; 106/270 illustrative threshold misses among positive-reference case-phases.
+Aggregation of archived simulation peaks, not a new SWMM run or a field validation.
+unaided: weighted service 9/2, minimum 0.
+assisted: weighted service 5, minimum 0.
+automated: weighted service 21/4, minimum 0.
+Exact fictional score replay from previously captured browser receipts; no browser rerun or human study.
+Fictional queue: 240 paired cells, four rules per cell, no participants.
+Short wait vs unaided: 36 losses at budget 8; 42 wins at budget 10. At budget 10 longer wait records 108 timely finals versus 144.
+Same-demand comparison: fictional demands unaffected by the allocation.
+686 strict directions become identifiable using a common demand vector rather than separate score ranges.
+Synthetic relative elevation error; no physical calibration.
+At zero nominal clearance, the probability all six cells flood is 1/3 with shared error versus 1/729 with independent error.
+Recomputed from a pinned USGS table transcription; no download or independent event validation.
+Nine of 15 pairs reorder after drainage-area normalization. The matched sites span two events; sites are not independent events.
+Recorded evidence only: separately tested 204 prediction rows across 17 variants after changing fictional held targets.
+This cell verifies the pinned report, not the outcome of model execution; the clean fold requires the separate wheel lock and two frozen source modules.
+Archived summaries only: 279–283 of 308 covered, 0/9 at or above $50M in all four upper-limit arms.
+At fixed workload 40 all three screening arms catch 4/4 at $200M+ and 3/3 at $500M+, despite 7 and 6 list replacements under swaps.
+No model or interval refit; the cohorts are already examined, not independent confirmation.
+Reproduced all 12 exact designs and 4 calibration rank rows; planning only, not observed model performance.
+Reconstructed 2,259 matched forecast-time slots and 45 summaries from pinned USGS transcriptions.
+One examined flood, emulated delays, no forecast issuance or independent physical validation.

@@ -1,0 +1,321 @@
+{
+  "entries": [
+    {
+      "bytes": 366,
+      "git_blob": "78e295490823e932bfd06534c58e3473e49dacbd",
+      "local": "inputs/coastal/INPUTS.sha256",
+      "sha256": "014ceb9a9d72c3ad71a975c68c3b9e1880112282e7e32134ac60dfc6942b208c",
+      "source": "research/physical/charleston_interval_gate/INPUTS.sha256"
+    },
+    {
+      "bytes": 2217,
+      "git_blob": "c015b13b4fffd9d004d561adba685f933fcad831",
+      "local": "inputs/coastal/RESULTS.json",
+      "sha256": "c81f4a0d3dad983510e5c69625952586efb79423fee5684e7cb52f02c427445f",
+      "source": "research/physical/charleston_interval_gate/RESULTS.json"
+    },
+    {
+      "bytes": 3093,
+      "git_blob": "1d8cdd56f5bbe9b900e51a5b0fd6c45d6ca368e1",
+      "local": "inputs/coastal/idalia_hourly_height.json",
+      "sha256": "ce78411c422d2a5149d3fbaad55538efb86b71d38bc30b521a59bf9c70b4b462",
+      "source": "research/physical/charleston_interval_gate/idalia_hourly_height.json"
+    },
+    {
+      "bytes": 36334,
+      "git_blob": "328eb3ee3834305505840047cec3a7d2267c01cf",
+      "local": "inputs/coastal/idalia_water_level.json",
+      "sha256": "4ea52a1bdfea3ac0738e2f3bfaafa82a9ca641a21a623eaf1c79e51bd6f22e3c",
+      "source": "research/physical/charleston_interval_gate/idalia_water_level.json"
+    },
+    {
+      "bytes": 3088,
+      "git_blob": "56ccbcf45e6d6d501de333d6b5e243403be6a0e7",
+      "local": "inputs/coastal/matthew_hourly_height.json",
+      "sha256": "3667564c722f96dad7a30998fc94e3a2d2fb3a6f45fdb3af961f4225006cf9e9",
+      "source": "research/physical/charleston_interval_gate/matthew_hourly_height.json"
+    },
+    {
+      "bytes": 36197,
+      "git_blob": "470480b15f78cd1cae0be3da7ed0d637edf85806",
+      "local": "inputs/coastal/matthew_water_level.json",
+      "sha256": "e07ba06c32e04aebf70bffceec9fafdac5d135ac14108759deaa7bd9824135de",
+      "source": "research/physical/charleston_interval_gate/matthew_water_level.json"
+    },
+    {
+      "bytes": 2235,
+      "git_blob": "401d75aa2c094d8f8c6a3fadc054800000767e34",
+      "local": "inputs/coastal/reconcile.py",
+      "sha256": "7051f150579486f114b8b1e7240a9e28553c6a9564f08f4325acb3fffc5cf8e1",
+      "source": "research/physical/charleston_interval_gate/reconcile.py"
+    },
+    {
+      "bytes": 7114,
+      "git_blob": "53f0e2ac3401fde939688d8bd01479e470ff7f04",
+      "local": "inputs/dispatch/CAPTURE.json",
+      "sha256": "00104014a960799d4dea70379cdd0261cb6317bdef1d08f7da9e3ffe9e9aa394",
+      "source": "research/followup_20261128/rq5_sealed_score_reconciliation/CAPTURE.json"
+    },
+    {
+      "bytes": 1534,
+      "git_blob": "71aab76910ffa081cdb9bb21b2a2ab8349dde06f",
+      "local": "inputs/dispatch/RESULTS.json",
+      "sha256": "5399ed6e523975d896e43d62530dab47d4f94b6f6a0c1a3d4f9af21e7cdc9789",
+      "source": "research/followup_20261128/rq5_sealed_score_reconciliation/RESULTS.json"
+    },
+    {
+      "bytes": 3181,
+      "git_blob": "509e9c6630998a171ed58cfb144ba4094ccf9356",
+      "local": "inputs/dispatch/reconcile.py",
+      "sha256": "990525abb654d5c0f62d699acdd281b022d41ec04a5c40369d60f0fa02cdc699",
+      "source": "research/followup_20261128/rq5_sealed_score_reconciliation/reconcile.py"
+    },
+    {
+      "bytes": 2291,
+      "commit": "caa60ccae2c37dcc920e9b21dfe9abeb17c31b51",
+      "git_blob": "13aeba160f62a5b9e9696fd8a513fd61c13ee612",
+      "local": "inputs/fold/REPORT.md",
+      "sha256": "ad8b7f80577c85ce906aa66af75948443776ee22c58e85c47e9b783b6e410d0f",
+      "source": "research/reproducibility/fictional_forward_fold/REPORT.md"
+    },
+    {
+      "bytes": 316,
+      "git_blob": "bd3265a051db9d08c587f6ba020b4c4cbb05eaa7",
+      "local": "inputs/frame/INPUTS.sha256",
+      "sha256": "cf1b08494980e82877da4652c091adf460a87ea421963ef8602504e4d7f7e1ee",
+      "source": "research/funding_rl/forward_fy27_oct_nov/INPUTS.sha256"
+    },
+    {
+      "bytes": 3115,
+      "git_blob": "d1c95eee28fd492cf0f0bcd2921745af5416f2ad",
+      "local": "inputs/frame/PINNED_PRIOR.tsv",
+      "sha256": "9edb832d632bb2275ade0537fd366c5f0eb334923d89bec6ed645ba15af05edd",
+      "source": "research/funding_rl/forward_fy27_oct_nov/PINNED_PRIOR.tsv"
+    },
+    {
+      "bytes": 1486,
+      "git_blob": "6adc289e6ce8cbf62dcfc3c9dde7ccdf204b4d24",
+      "local": "inputs/frame/PROTOCOL.md",
+      "sha256": "25b75fd0d92fd421e6e21f3dd49b2205e54c0a2dc97f485f7da9430567bdce90",
+      "source": "research/funding_rl/forward_fy27_oct_nov/PROTOCOL.md"
+    },
+    {
+      "bytes": 7870,
+      "git_blob": "7252566223922c67a36434d1771734d9796bca78",
+      "local": "inputs/frame/RESULTS.json",
+      "sha256": "e7da9a6e7ca17c1812e2b4054bf50b6aee041fc62afb601ff164bcda0bb13740",
+      "source": "research/funding_rl/forward_fy27_oct_nov/RESULTS.json"
+    },
+    {
+      "bytes": 86,
+      "git_blob": "231ab52805ae5d70848bcb8c913bdc94f8344da7",
+      "local": "inputs/frame/VERIFY.txt",
+      "sha256": "0818ac1ade8a609987c898eae1b2b1f5e3ee8541ec94330f2587888c1d46158a",
+      "source": "research/funding_rl/forward_fy27_oct_nov/VERIFY.txt"
+    },
+    {
+      "bytes": 3996,
+      "git_blob": "0a6adb94ef81bbe2f8823c41cfb6bf87739e9b48",
+      "local": "inputs/frame/analyze.py",
+      "sha256": "6ab2017a2be50e0d90e4c01f0ccd7c981af748a791897a068cda8c231da9af96",
+      "source": "research/funding_rl/forward_fy27_oct_nov/analyze.py"
+    },
+    {
+      "bytes": 131,
+      "git_blob": "0d152a38a6e489681541554d90a3b12df74c96fe",
+      "local": "inputs/frame/gis.json",
+      "sha256": "1fc423ae159c0a6192968e2e21dcdcc14f433100443c8a90144534292b03c808",
+      "source": "research/funding_rl/forward_fy27_oct_nov/gis.json"
+    },
+    {
+      "bytes": 23510,
+      "git_blob": "d617d1bd0e9b11990eb2b2d97b08dcace7c390bb",
+      "local": "inputs/frame/openfema.json",
+      "sha256": "9d1f35989ea994d5ce2602fad7b75053eadfde3222311e38252c58a973a60e34",
+      "source": "research/funding_rl/forward_fy27_oct_nov/openfema.json"
+    },
+    {
+      "bytes": 2940,
+      "git_blob": "b1fa1a212ac0e5517b8a0da97663d3b9e969b801",
+      "local": "inputs/frame/verify.py",
+      "sha256": "8a7c5521257f999bd24477c6e8722ff22852f637b0c12826e0de3c302e8f4c54",
+      "source": "research/funding_rl/forward_fy27_oct_nov/verify.py"
+    },
+    {
+      "bytes": 1092,
+      "commit": "1a3bc6f6300e5ab17041fc5545024249d92a9010",
+      "git_blob": "7a50a76c75411c0dc795e458781a2f928e22cdc4",
+      "local": "inputs/offset/replay.py",
+      "sha256": "0803a8b4e7bd3ffa15327b3f071169f0090ddb580605ecbb5e8108912499eae7",
+      "source": "research/synthetic/shared_elevation_offset/replay.py"
+    },
+    {
+      "bytes": 304,
+      "commit": "1a3bc6f6300e5ab17041fc5545024249d92a9010",
+      "git_blob": "deb2d4371ce4bb2a83ede094a32fb368e5a60834",
+      "local": "inputs/offset/results.json",
+      "sha256": "faa6645a401c53ba5efeb168e395c3fd220513afa841c007f884dff9bcc35963",
+      "source": "research/synthetic/shared_elevation_offset/results.json"
+    },
+    {
+      "bytes": 1538,
+      "commit": "4acf37e05abec38205be861a24c9e4e727379ccb",
+      "git_blob": "b5d26a1954aef1574daf6d45be0f4567c41abda7",
+      "local": "inputs/paired/replay.py",
+      "sha256": "3ce4d9cdcc4dbbf0344c074a5f932d5bca501c788147e2393bf29989ee8d5797",
+      "source": "research/synthetic/paired_demand_bounds/replay.py"
+    },
+    {
+      "bytes": 328,
+      "commit": "4acf37e05abec38205be861a24c9e4e727379ccb",
+      "git_blob": "a8a74d645e4850c7970a9277dad77f063818f5ac",
+      "local": "inputs/paired/results.json",
+      "sha256": "74c712aba84a18cb82df6077e53aae83b94bf9f70da41d19d374587218126d25",
+      "source": "research/synthetic/paired_demand_bounds/results.json"
+    },
+    {
+      "bytes": 28496,
+      "git_blob": "8437b4e3f22cfa27e8470c67d61e3ecef9fd70dc",
+      "local": "inputs/runoff/RESULTS.json",
+      "sha256": "ee54a4507d2abf04459dd45c030ba1f1fc88bd08903b38ee3c7beff17a5087c4",
+      "source": "research/synthetic/swmm_report_support/RESULTS.json"
+    },
+    {
+      "bytes": 532,
+      "commit": "ef1fde9b469ba0a733a744eb50236d59b9339d00",
+      "git_blob": "95e23b376138a0cba65b5635d4f8df0dde337727",
+      "local": "inputs/tailarchive/QUEUES.csv",
+      "sha256": "a1f5afa4bb98e49584db6af3b1282e77ce061a82628c9defb123b4f8d7331df2",
+      "source": "research/manuscript_hydrology/tail_evidence_successor/QUEUES.csv"
+    },
+    {
+      "bytes": 1737,
+      "commit": "140b7366b4c6a47c24e91ab9b44387db0c382202",
+      "git_blob": "f394d577693798a28cfb82b58d494d5205ea150d",
+      "local": "inputs/tailarchive/RESULTS.csv",
+      "sha256": "ecbb68caa92da1499c25c4c72fa9c1068f4aeb85a886b65d82b213842b9bcc1e",
+      "source": "research/funding_rl/upper_episode_calibration/RESULTS.csv"
+    },
+    {
+      "bytes": 712,
+      "commit": "c746191f71e234fecd2491dad853cd2ccd44bc5a",
+      "git_blob": "9553d3fc87bfeb095bce9e35131ac3f518ed9bce",
+      "local": "inputs/taildesign/DESIGN.csv",
+      "sha256": "c7c727e02d995948725b173d75d46cc65f92338d2a558e5b36f5e0530b5a3c4f",
+      "source": "research/funding_rl/tail_confirmation_design/DESIGN.csv"
+    },
+    {
+      "bytes": 179,
+      "commit": "c746191f71e234fecd2491dad853cd2ccd44bc5a",
+      "git_blob": "6934275bac6037fa40fb9ee6f565d2727b8824fe",
+      "local": "inputs/taildesign/FINITE_RANK.csv",
+      "sha256": "30aa61c5afd7a71c280f647012c7c7cf101cf05cb8f3f8d270f84d5eb9022bb1",
+      "source": "research/funding_rl/tail_confirmation_design/FINITE_RANK.csv"
+    },
+    {
+      "bytes": 1935,
+      "commit": "c746191f71e234fecd2491dad853cd2ccd44bc5a",
+      "git_blob": "d707247f24d301ab0af289124eefd9851ccf6364",
+      "local": "inputs/taildesign/build.py",
+      "sha256": "a054566a86b987e0d22211622f0863b75d5cf3c48c7ce17d4e07a32eed7f66ca",
+      "source": "research/funding_rl/tail_confirmation_design/build.py"
+    },
+    {
+      "bytes": 1430,
+      "commit": "c746191f71e234fecd2491dad853cd2ccd44bc5a",
+      "git_blob": "f41984ec4bfc03b5967adea1a22eaa615e00d6cd",
+      "local": "inputs/taildesign/verify.py",
+      "sha256": "256815b8ed7690fefbe8efaa4b7a2569255f20c9b3cdb887c59a4d30d3015bf5",
+      "source": "research/funding_rl/tail_confirmation_design/verify.py"
+    },
+    {
+      "bytes": 1497,
+      "commit": "499beb69bcbaf1eb84a250176d27be53992e9844",
+      "git_blob": "63a9ee18f264733ef715f900c885e46443641da9",
+      "local": "inputs/timed/replay.py",
+      "sha256": "8688c932b48fe1d0fde701e17540990768c752c4f88a0b9c792cc5a11960360d",
+      "source": "research/followup_20261128/rq5_fixed_time_budget/replay.py"
+    },
+    {
+      "bytes": 1645,
+      "commit": "499beb69bcbaf1eb84a250176d27be53992e9844",
+      "git_blob": "26965264ea58d2f4032683d0eb15e7df46f01028",
+      "local": "inputs/timed/results.json",
+      "sha256": "94d7707ccb7f8c6038a303c9a32beae35da10f84b3fd1ee0458bcd09b98d8ad8",
+      "source": "research/followup_20261128/rq5_fixed_time_budget/results.json"
+    },
+    {
+      "bytes": 1239,
+      "commit": "67756f212841db2ec956944e18f500e98e89be9f",
+      "git_blob": "766b525b1ebd4d225f49cee27702574f15725be5",
+      "local": "inputs/vermont/replay.py",
+      "sha256": "f4746bfd086b3233a6be1ef470ea2584d1b252dee0fae6da771f88117889952e",
+      "source": "research/physical/vermont_mark_support/replay.py"
+    },
+    {
+      "bytes": 520,
+      "commit": "67756f212841db2ec956944e18f500e98e89be9f",
+      "git_blob": "96ceef88eec3c56fc4eb9246564ea8997bd0a81a",
+      "local": "inputs/vermont/results.json",
+      "sha256": "db67d8ab2899967eff29cb0a4d842c7ec8f209aa34a37ecb49b36abae9665010",
+      "source": "research/physical/vermont_mark_support/results.json"
+    },
+    {
+      "bytes": 501,
+      "commit": "67756f212841db2ec956944e18f500e98e89be9f",
+      "git_blob": "3c005d3759f9e6374ccf6cf1923cf8fda7a155bc",
+      "local": "inputs/vermont/source_extract.json",
+      "sha256": "587eb68a3e4dfbcfad76f679a9ed7e978fd85ab1d3c62a1ff39b55e1d5fcd821",
+      "source": "research/physical/vermont_mark_support/source_extract.json"
+    },
+    {
+      "bytes": 65,
+      "commit": "63205dc140a04c63e11a7125c1b9f2c08abe70e0",
+      "git_blob": "689ee199228d84cf7297e42323bea4a0cda9be85",
+      "local": "inputs/washita/INPUT.sha256",
+      "sha256": "a7444f6a6e9bf62001579579dfe9f9164272a07469321187209381b81101c1f6",
+      "source": "research/physical/washita92_flow_increment/INPUT.sha256"
+    },
+    {
+      "bytes": 3644,
+      "commit": "63205dc140a04c63e11a7125c1b9f2c08abe70e0",
+      "git_blob": "43bce379a4ae02e18395cf52bd9ca301903acbcf",
+      "local": "inputs/washita/RESULTS.csv",
+      "sha256": "5396d529664922e8a5914e73a76a14963842e4ce846ecfda4c76d69bde3a0796",
+      "source": "research/physical/washita92_flow_increment/RESULTS.csv"
+    },
+    {
+      "bytes": 433,
+      "commit": "63205dc140a04c63e11a7125c1b9f2c08abe70e0",
+      "git_blob": "1b253c38a5da5e729dc532cf6acea55a20e197a0",
+      "local": "inputs/washita/VALIDATION.txt",
+      "sha256": "d64d187fe7da6fb3b1efd5bdc5cdaaf0e911cadabefda9c5292120754f23ae3a",
+      "source": "research/physical/washita92_flow_increment/VALIDATION.txt"
+    },
+    {
+      "bytes": 2205,
+      "commit": "63205dc140a04c63e11a7125c1b9f2c08abe70e0",
+      "git_blob": "9b0e17b4d7f49b497134d728535dd892ab1aa4fa",
+      "local": "inputs/washita/build.py",
+      "sha256": "58412c5d0d021caffde36496c00add0000561648d4dbefe93d8a364b51ee3b32",
+      "source": "research/physical/washita92_flow_increment/build.py"
+    },
+    {
+      "bytes": 1833,
+      "commit": "63205dc140a04c63e11a7125c1b9f2c08abe70e0",
+      "git_blob": "f36bc3cfa7f783e11d24ffaffb3966f0536dc46b",
+      "local": "inputs/washita/series.txt",
+      "sha256": "e80d648cb3bbc783e40f84776184421fea0ca39519388c46d40f18db11ac79ec",
+      "source": "research/physical/washita92_subdaily/series.txt"
+    },
+    {
+      "bytes": 2568,
+      "commit": "63205dc140a04c63e11a7125c1b9f2c08abe70e0",
+      "git_blob": "d30f2d2400fd20f00670ccb3933d2e485482c76e",
+      "local": "inputs/washita/verify.py",
+      "sha256": "6a619fc7c4cf2787252646b0ced8b92a1c7cb93daa0e591bb7d41e1849920b1a",
+      "source": "research/physical/washita92_flow_increment/verify.py"
+    }
+  ],
+  "source_commit": "0523dbf287224c9bd574912ce7ce3810e74d17f8"
+}

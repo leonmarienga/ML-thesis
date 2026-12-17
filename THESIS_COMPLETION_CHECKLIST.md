@@ -1605,3 +1605,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 **Rare-band and flow native revision:** [Word/PDF stage](research/manuscript_hydrology/tail_flow_native/REPORT.md). Implemented and locally tested: 100-page A4 candidate, eight new contents locators, eleven evidence URLs, preservation of all original Word body nodes. Full reflow inspection and release repackaging remain open; no change to the delivered ZIP.
 
 **Rare-band and flow candidate PDF layout:** [Page comparison and visual review](research/manuscript_hydrology/tail_flow_native/LAYOUT_QA.md). Verified 41 matched bodies, all 59 changed bodies visually checked in grouped renders, all 100 footers. Refresh notebook, Appendix W companion link and offline navigation before release.
+
+**100-page research edition notebook:** [Executed evidence companion](research/manuscript_hydrology/tail_flow_notebook/REPORT.md). Thirteen cells and 42 pinned inputs replayed exactly in a clean copy; tampered input refused. New evidence checks do not retrain historical models. Final package-navigation merge remains open.
