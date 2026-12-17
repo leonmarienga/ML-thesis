@@ -1593,3 +1593,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 **RQ1/RQ2 Band 5/6 synthetic state-season swap:** [Matched training-only experiment](research/funding_rl/tail_state_season_swap/REPORT.md). Swap exact recall 0/1 and 0/3 vs repeats 0/1 and 1/3; ranking declined, matched review catches unchanged. All six outer rosters checked, no independent validation or promotion.
 
 **Successor six-chapter thesis source:** [Four chapter inserts and review-queue verification](research/manuscript_hydrology/tail_evidence_successor/REPORT.md). Preserves the prior manuscript exactly on removal; integrates recent tail, uncertainty, allocation and logistics evidence. New Word/PDF build not yet tested; fixed supervisor-review package unchanged.
+
+**Gustav Texas action/threshold sources:** [3290-EM declaration match and fiscal-grain audit](research/funding_rl/gustav_3290_action_and_threshold/REPORT.md). Identified $600,000 in an official form reproduction and a separate above-$5M emergency funding notice. Neither closes the signed MA ledger; national event and state audit amounts remain separate.

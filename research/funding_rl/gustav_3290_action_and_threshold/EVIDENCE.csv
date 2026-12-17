@@ -1,0 +1,10 @@
+id,source_date,scope,amount_usd,qualification,source
+TX-EM,2008-09-17,FEMA-3290-EM,,Printed notice; emergency dated 2008-08-29,https://www.govinfo.gov/content/pkg/FR-2008-09-17/pdf/E8-21673.pdf
+TX-MA,2018-06,3290EM-TX-USFS-01,600000,Official-hosted training-example reproduction marks new amendment 00 and action/cumulative fields; obligation date displayed as 2008-08-31,https://health.mil/Reference-Center/Publications/2021/08/18/NDMS-FCC-Guide-2018#page=152
+TX-CONG,2008-10-03,FEMA-3290-EM,5000000,Strictly exceeded threshold for broad Stafford Title V response/recovery funding; House index not full letter,https://www.govinfo.gov/content/pkg/CREC-2008-10-03/pdf/CREC-2008-10-03-pt1-PgH10823-6.pdf#page=4
+LA-CONG,2008-10-03,FEMA-3289-EM,5000000,Separate threshold transmittal for same Gustav episode; not MA-only or numeric net,https://www.govinfo.gov/content/pkg/CREC-2008-10-03/pdf/CREC-2008-10-03-pt1-PgH10823-6.pdf#page=4
+GUSTAV-CRS-SUMMARY,2019-02-26,Hurricane Gustav MA event summary,160400000,Approximate narrative across listed entities; no declaration allocation,https://www.everycrsreport.com/files/20190226_R43139_134e047756470a45ec51311b7e7572966397e7ce.html
+GUSTAV-CRS-T18,2019-02-26,Hurricane Gustav MA event table,161322222,Net snapshot as of 2013-01-01; unpublished FEMA source supplied to CRS; no declaration allocation,https://www.everycrsreport.com/files/20190226_R43139_f6ba32cddab7a344f0987db7e3b985f30bdf523b.pdf#page=48
+TX-PA-768,2013,FEMA-3290-EM Public Assistance state audit,768,Questioned payroll costs in selected scope; not appropriation or MA obligation,https://sao.texas.gov/Reports/Main/13-023.pdf
+TX-PA-28451,2013,FEMA-3290-EM Public Assistance state audit,28451,Separate questioned-cost table; not appropriation or MA obligation,https://sao.texas.gov/Reports/Main/13-023.pdf
+TX-PA-ZERO,2013,FEMA-3290-EM Public Assistance state audit,0,Zero questioned costs in another table; not a zero disaster obligation,https://sao.texas.gov/Reports/Main/13-023.pdf#page=63
