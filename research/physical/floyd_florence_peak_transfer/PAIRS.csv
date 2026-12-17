@@ -1,0 +1,7 @@
+episode,pair,up_id,down_id,up_area_mi2,down_area_mi2,up_cfs,down_cfs,peak_dates,admission,source
+Floyd,Cape Fear,02105500,02105769,4852,5255,37500,40000,1999-09-17/1999-09-20,strict,WRIR 00-4093 Table 3 sites 39/40; regulated-period footnote e
+Florence,Cape Fear,02105500,02105769,4852,5255,87400,76700,2018-09-19/2018-09-21,strict,OFR 2018-1172 Table 1-1 sites 42/43; both regulated by Jordan Lake
+Floyd,Waccamaw,02109500,02110500,680,1110,31200,28200,1999-09-20 or 21/1999-09-22,mixed_vintage_only,WRIR 00-4093 Table 3 site 44 and OFR 2018-1172 Table 1-1 sites 47/49; Longs area from later source only
+Florence,Waccamaw,02109500,02110500,680,1110,53600,57500,2018-09-19/2018-09-20,mixed_vintage_only,OFR 2018-1172 Table 1-1 sites 47/49; Freeland peak stage from post-event high-water mark
+Floyd,Black Creek,02130900,02130910,,,,,,missing,Neither ID listed in WRIR 00-4093
+Florence,Black Creek,02130900,02130910,108,173,4940,5270,2018-09-17/2018-09-17,missing,OFR 2018-1172 Table 1-1 sites 61/62; Hartsville partly regulated; no paired Floyd rows

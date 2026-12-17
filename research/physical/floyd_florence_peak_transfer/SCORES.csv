@@ -1,0 +1,10 @@
+scope,pair,rule,predicted_cfs,relative_error,absolute_log_error
+strict,Cape Fear,no_scaling,87400.000000,0.13950456,0.13059357
+strict,Cape Fear,sqrt_area,90957.265769,0.18588352,0.17048808
+strict,Cape Fear,linear_area,94659.315746,0.23415014,0.21038259
+exploratory,Cape Fear,no_scaling,87400.000000,0.13950456,0.13059357
+exploratory,Cape Fear,sqrt_area,90957.265769,0.18588352,0.17048808
+exploratory,Cape Fear,linear_area,94659.315746,0.23415014,0.21038259
+exploratory,Waccamaw,no_scaling,53600.000000,-0.06782609,0.07023588
+exploratory,Waccamaw,sqrt_area,68481.272665,0.19097866,0.17477537
+exploratory,Waccamaw,linear_area,87494.117647,0.52163683,0.41978662
