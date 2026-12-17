@@ -1,0 +1,7 @@
+# Integrated Evidence Review Revision: ready for supervisor review
+
+The versioned ZIP remains byte-identical to the candidate described in [package.json](package.json). Its 6,148,843 bytes were archived privately and read back byte for byte, and the readback ZIP passed a decompression integrity test. No earlier edition was replaced. This is not a formal submission; nothing was sent to a supervisor or institution.
+
+All 56 page bodies whose rasters differed from the reviewed Appendix W edition were inspected at the native 108-dpi raster size: pages 2–4, 27–44 and 54–88. The other 42 body rasters matched the predecessor exactly; all 97 numbered footers matched the physical pages independently. No clipping or overlap was observed on the modified pages. The built-in table of contents retains the predecessor's A–V entries; Appendix W is directly linked from START_HERE and indexed in the companion page map. This is a known navigation limit, not missing appendix content. See [the navigation test](LANDING_QA.md) for browser coverage.
+
+The six-chapter manuscript, three offline demos and ten-cell notebook are ready for scholarly review within their documented scope. The notebook checks selected archived evidence, not full historical retraining. The funding forecast comparisons have not been independently confirmed; field validation and the proposed participant study remain outside this release. No FY2025 outcomes were accessed. Institutional template and approval gates remain separate.
