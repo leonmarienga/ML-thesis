@@ -1,0 +1,7 @@
+# Integrated Evidence Review Revision: package candidate
+
+Built as a separate edition from the exact delivered Appendix W ZIP. Includes the 98-page revised PDF, editable DOCX and Markdown, 10-cell executed offline notebook, and unchanged prototype/demonstration files. Recomputed 42 page locators and 13 local landing targets. Appendix W starts on PDF page 97.
+
+Two builds of the 88-member ZIP matched byte for byte. Fresh extraction verified 87 checksums and reproduced the notebook transcript and executed notebook bytes. PDF body rasters were compared with the original at 108 dpi: 42 exact matches. The other 56 were visually scanned in page contact sheets for clipped or overlapping blocks and interrupted exhibits. The 97 numbered footers match physical pages. This screen is not a full-size inspection; before delivery finish full-resolution review and exercise the revised landing navigation. No new prototype behavior is claimed.
+
+`pack_review.py` takes the exact prior ZIP, staged native directory, Markdown source, extended notebook directory and output ZIP. See [native stage](../post_w_native_stage/REPORT.md) and [notebook](../post_w_notebook/REPORT.md) for exact source and scope. The native and notebook candidate files are local artifacts, not output bytes stored in this checkpoint. `package.json` pins the candidate ZIP. No user or supervisor delivery occurred. No full historical model refit, FY2025 access or scientific outcome promotion.
