@@ -1620,3 +1620,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-17 21:12 UTC: 100-page release claim and walkthrough audit
 
 - **Tested:** [Supervisor-review guide](research/manuscript_hydrology/supervisor_claim_map/REVIEW_GUIDE.md) identifies eight key claims and their evidence limits; page text and 49 notebook-manifest hashes match the staged file. The full package does not require the older ZIP despite the notebook README's staging note. No change to the released or staged ZIP; carry the clarification with delivery.
+
+### 2026-12-17 22:12 UTC: NCAR retrieval feasibility
+
+- **Verified** [dated archive order interface and UTC/CST window arithmetic](research/physical/washita_rain_products/NCAR_84005_ACCESS_GATE.md). The verified form offers a temporal subset and email notification, but no public station/day file list was found on the reviewed pages.
+- **Blocked on this route:** no order authorized or submitted, no native rows admitted. The locked May 2003 analysis window remains unchanged. This does not delay the supervisor-review package.

@@ -1,0 +1,3 @@
+2016 expected slots; first end 2003-05-01 06:05 UTC; last end 2003-05-08 06:00 UTC
+May 8 contains 73 included UTC end stamps and one included CST end stamp
+bounded padded query encloses the target support; no archive behavior tested
