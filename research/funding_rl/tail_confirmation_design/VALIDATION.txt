@@ -1,0 +1,1 @@
+12 exact-test design rows and 4 finite-rank rows checked by independent decimal recurrence/inequalities

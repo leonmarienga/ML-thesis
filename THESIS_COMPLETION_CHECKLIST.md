@@ -1595,3 +1595,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 **Successor six-chapter thesis source:** [Four chapter inserts and review-queue verification](research/manuscript_hydrology/tail_evidence_successor/REPORT.md). Preserves the prior manuscript exactly on removal; integrates recent tail, uncertainty, allocation and logistics evidence. New Word/PDF build not yet tested; fixed supervisor-review package unchanged.
 
 **Gustav Texas action/threshold sources:** [3290-EM declaration match and fiscal-grain audit](research/funding_rl/gustav_3290_action_and_threshold/REPORT.md). Identified $600,000 in an official form reproduction and a separate above-$5M emergency funding notice. Neither closes the signed MA ledger; national event and state audit amounts remain separate.
+
+**Rare-band validation design:** [Finite rank, independent validation, and power](research/funding_rl/tail_confirmation_design/REPORT.md). Implemented, tested, independently recomputed: illustrative exact-binomial planning and calibration rank floors. An approved fixed design and eligible independent outcome episodes remain outstanding; no model or submission promotion.
