@@ -1,0 +1,1 @@
+Exact rational check matched all 24 summary rows.
