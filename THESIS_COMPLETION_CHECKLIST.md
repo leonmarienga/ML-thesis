@@ -1611,3 +1611,8 @@ This section belongs to the separate funding research branch. The fixed supervis
 **100-page Rare-Band and Streamflow Review Edition:** [Standalone release verification](research/manuscript_hydrology/tail_flow_package/RELEASE_QA.md). Ready for supervisor review: fixed artifacts, checksums, notebook replay, refreshed locators and offline navigation verified. Archived privately for the next scheduled report; no institutional submission or model promotion.
 
 **Little Washita rainfall clocks:** [Source admission and reset guard](research/physical/washita_rain_products/REPORT.md). Verified product metadata and eleven fictional failure cases; native rain bytes, station epochs, receipt clocks and independent episodes remain outstanding. No request submitted.
+
+### 2026-12-17 20:12 UTC: NCAR Little Washita schema
+
+- **Independently source-checked (documentation only):** recovered the official NCAR EOL 84.005 a5m001 guide; it specifies CST five-minute end-stamped rain, not the later ARS UTC-reset running counter. [Schema gate and outcome-blind accession plan](research/physical/washita_rain_products/NCAR_84005_SCHEMA_GATE.md).
+- **Outstanding:** native sample and boundary verification for the locked May 2003 window, historical station epochs and catchment weights. No authentic forcing values or decision-time validation added; FY2025 remained sealed.
