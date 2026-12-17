@@ -1,0 +1,5 @@
+# Offline navigation and focused render follow-up
+
+Extracted a fresh copy of the ZIP pinned in package.json. In Chromium 158.0.8127.0 with offline contexts at 390 and 1180 pixels, the landing page opened all three demo pages and returned successfully in each viewport. No overflow, HTTP(S) request or page error. The 13 local link targets and Appendix W page-97 pointer were checked; PDF rendering in browser and other applications was not part of this test. The system Chromium shim was not usable; the existing project browser was used instead.
+
+Rechecked actual raster images at native image resolution on PDF pages 2, 27, 28, 54, 65 and 69 (new contents entries, reflow across the new methods, Figure F6, new results/discussion/conclusion and native equations). No clipping or missing symbols observed there. A separate text check found no replacement glyphs or black-square indicators and no text spans outside the page bounds on all 98 pages. The earlier overview covers all 56 modified page bodies and the other 42 matched the reviewed predecessor raster. Full-size review of the remaining changed bodies remains open; no new package delivered.
