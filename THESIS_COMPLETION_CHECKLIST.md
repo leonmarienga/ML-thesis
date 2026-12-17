@@ -1581,3 +1581,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 **RQ2 Floyd–Florence peak transfer:** [Authentic peak comparison and admission record](research/physical/floyd_florence_peak_transfer/REPORT.md). One strictly comparable regulated site pair across two storms, one held episode. Both fixed area scalings raised held error; no fitted exponent, prospective claim, or promotion. Mixed-vintage and missing historical support documented separately.
 
 **Ahero gauge identity:** [Documentary crosswalk and admission boundary](research/authentic/ahero_sampling_support/rain_archive/ROAD_EVIDENCE_CLOCKS.md). Ogilo 1GD03 and Ahero Bridge 1GD02 are separately identified; the published Muhoroni panel still lacks a station match. No gauge or road truth admitted, no scoring changed, no archive purchased.
+
+**RQ4 synthetic case-mix robustness:** [Paired case-weight stress test](research/synthetic/rq4_weight_robustness/REPORT.md). After the 25% arrival shock, the efficiency lead can reverse at roughly 2× per-case weight, or 2.61× holding regime shares fixed. Independent LP verified 144 bounds and 12 break-even cases; no field claims or new policies.

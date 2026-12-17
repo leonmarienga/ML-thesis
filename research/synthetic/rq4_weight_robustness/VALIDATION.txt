@@ -1,0 +1,1 @@
+Verified 144 extrema and 12 break-even feasibility/minimum-cap problems.
