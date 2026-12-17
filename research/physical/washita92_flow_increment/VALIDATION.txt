@@ -1,0 +1,13 @@
+45 summaries and full prediction ledger independently checked.
+Post hoc sensitivity: extrapolate downstream trend over horizon plus delay; not a selection rule.
+0 1 275 18.887273
+0 3 259 118.308880
+0 6 235 388.127660
+1 1 271 44.664207
+1 3 255 179.300654
+1 6 231 468.367244
+3 1 263 130.357414
+3 3 247 327.336032
+3 6 223 623.434978
+2260 PREDICTIONS.csv
+fceb261416199dcad316b4f98e24bdec7d4e737c52df71c20055c6f2c066dfb3  PREDICTIONS.csv
