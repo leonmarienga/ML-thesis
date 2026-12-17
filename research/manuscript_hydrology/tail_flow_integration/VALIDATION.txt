@@ -1,0 +1,4 @@
+Six chapters, four new heading IDs, and four pinned evidence-link occurrences verified in Pandoc HTML.
+MANUSCRIPT.md: OK
+Two source builds identical; removing the three inserts returns the hash-pinned input byte for byte.
+Pandoc MathML conversion emitted no warnings; native layout not tested.

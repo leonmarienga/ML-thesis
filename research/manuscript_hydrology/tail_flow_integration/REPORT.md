@@ -1,0 +1,5 @@
+# Source checkpoint: rare-band design and upstream transfer
+
+New six-chapter manuscript source built on [ef1fde9](https://github.com/leonmarienga/ML-thesis/blob/ef1fde9b469ba0a733a744eb50236d59b9339d00/research/manuscript_hydrology/tail_evidence_successor/MANUSCRIPT.md). This source-only revision ties the Washita control and result to Chapters 3 and 4, and places the validation design and limits in Chapters 3 and 5. Other chapters and all existing exhibits were preserved byte-for-byte. It does not rerun underlying experiments or change the fixed review ZIP. It is not a rendered native Word/PDF release.
+
+Use the pinned predecessor as the first argument to `python build.py PREDECESSOR.md MANUSCRIPT.md`, verify `sha256sum -c OUTPUT.sha256`, then run `pandoc -f gfm MANUSCRIPT.md -t html5 -s --mathml --metadata title="Disaster Relief Thesis — Research Source" -o manuscript-preview.html && python verify_html.py`. The HTML checks are structural, not visual or native-document QA. See `VALIDATION.txt` for scope. No restricted data, model promotion, or participant claim was added.

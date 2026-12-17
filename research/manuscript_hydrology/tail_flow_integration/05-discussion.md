@@ -1,0 +1,6 @@
+### 5.29 The evidence cost of validation is not the cost of producing a score
+
+Under a fixed-sample, independent Bernoulli design, even perfect recovery would need at least 14 eligible positives out of 14 to reject recall at or below 80% at one-sided 5%. In an illustrative design where true recall is 90%, the first sample size attaining 80% power is 82 independent positive episodes for one claim. If separate success claims can be made about either upper band and a 2.5% error budget is used for each, the corresponding sample is 107 per band. These are planning assumptions rather than properties of the trained models. Neither synthetic positives nor repeated views of the same disaster fill those slots. [Design and assumptions](https://github.com/leonmarienga/ML-thesis/blob/c746191f71e234fecd2491dad853cd2ccd44bc5a/research/funding_rl/tail_confirmation_design/REPORT.md).
+
+The archived river experiment illustrates the parallel distinction between accuracy on repeated time samples and transfer to a new flood. The apparent longer-lead improvement warrants a fixed test on independent episodes with authenticated receipt times and strong downstream-only controls. It does not validate an operational hydrograph, a route closure threshold, or a humanitarian outcome.
+
