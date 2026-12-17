@@ -1609,3 +1609,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 **100-page research edition notebook:** [Executed evidence companion](research/manuscript_hydrology/tail_flow_notebook/REPORT.md). Thirteen cells and 42 pinned inputs replayed exactly in a clean copy; tampered input refused. New evidence checks do not retrain historical models. Final package-navigation merge remains open.
 
 **100-page Rare-Band and Streamflow Review Edition:** [Standalone release verification](research/manuscript_hydrology/tail_flow_package/RELEASE_QA.md). Ready for supervisor review: fixed artifacts, checksums, notebook replay, refreshed locators and offline navigation verified. Archived privately for the next scheduled report; no institutional submission or model promotion.
+
+**Little Washita rainfall clocks:** [Source admission and reset guard](research/physical/washita_rain_products/REPORT.md). Verified product metadata and eleven fictional failure cases; native rain bytes, station epochs, receipt clocks and independent episodes remain outstanding. No request submitted.

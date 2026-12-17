@@ -1,0 +1,12 @@
+Rejected UTC reset edge: reset edge not authenticated
+Rejected short-gap disaggregation: cannot allocate a gap to one bin
+Rejected unknown cycle: same authenticated accumulation cycle required
+Rejected moved station: same series required
+Rejected negative delta: unexplained decrease
+Rejected missing endpoint: bad data are not zero
+Rejected servicing at prior endpoint: bad data are not zero
+Rejected wrong product semantics: same series required
+Rejected accidental DST offset: expected documented fixed CST clock and five-minute grid
+Rejected untyped file: unknown product
+Rejected sentinel precipitation: bad data are not zero
+Equivalent interval/counter deltas and observed zeros accepted; 11 ambiguous or faulty inputs rejected.
