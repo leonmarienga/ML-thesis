@@ -1,0 +1,4 @@
+arm,band5_tp,band5_predicted,band5_actual,band6_tp,band6_predicted,band6_actual,p200_AP,p200_review_hits,p200_review_n,p500_AP,p500_review_hits,p500_review_n
+real,0,0,1,0,0,3,0.1304824561,4,40,0.2511111111,3,40
+repeat,0,7,1,1,1,3,0.1641002415,4,40,0.4204545455,3,40
+swap,0,7,1,0,1,3,0.1103858785,4,40,0.1327067669,3,40

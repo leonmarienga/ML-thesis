@@ -1,0 +1,7 @@
+year,real_train,band5_rows,band6_rows,donor_episodes_used,context_episodes_used,synthetic_rows,matching_real_vector
+2019,514,4,2,6,13,18,2
+2020,593,4,2,6,10,18,0
+2021,638,4,2,6,14,18,1
+2022,692,4,2,6,16,18,0
+2023,746,5,2,7,15,21,1
+2024,796,5,3,8,16,24,2

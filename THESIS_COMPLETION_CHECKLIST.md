@@ -1589,3 +1589,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 **RQ4/RQ5 Idai offline evidence inspector:** [Build, source and browser checks](research/prototype/idai_evidence_inspector/REPORT.md). Prototype component distinguishes corridor notices, reported passage and service timing; 12 filtered keyboard-export tests passed at three widths. No user evaluation or dispatch claim. Not included in the fixed supervisor-review edition.
 
 **RQ3 historical upper-limit calibration:** [Four chronological calibration comparisons](research/funding_rl/upper_episode_calibration/REPORT.md). Overall coverage near nominal coexists with 0/9 above $50M in all arms. Exact-rational verification of 24 summaries; no independent validation, forecast guarantee or candidate promotion.
+
+**RQ1/RQ2 Band 5/6 synthetic state-season swap:** [Matched training-only experiment](research/funding_rl/tail_state_season_swap/REPORT.md). Swap exact recall 0/1 and 0/3 vs repeats 0/1 and 1/3; ranking declined, matched review catches unchanged. All six outer rosters checked, no independent validation or promotion.
