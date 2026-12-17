@@ -1,0 +1,10 @@
+historical_routing 12,28 PASS
+exploratory_20x 29,33 PASS
+tail_coverage 34 PASS
+synthetic_augmentation 56 PASS
+physical_transfer 56 PASS
+human_comparison 36,37,75 PASS
+household_service 100 PASS
+replay_boundary 71 PASS
+standalone notebook manifest 49 PASS
+walkthrough erratum confirmed; archive unchanged

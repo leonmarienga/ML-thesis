@@ -1616,3 +1616,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 
 - **Independently source-checked (documentation only):** recovered the official NCAR EOL 84.005 a5m001 guide; it specifies CST five-minute end-stamped rain, not the later ARS UTC-reset running counter. [Schema gate and outcome-blind accession plan](research/physical/washita_rain_products/NCAR_84005_SCHEMA_GATE.md).
 - **Outstanding:** native sample and boundary verification for the locked May 2003 window, historical station epochs and catchment weights. No authentic forcing values or decision-time validation added; FY2025 remained sealed.
+
+### 2026-12-17 21:12 UTC: 100-page release claim and walkthrough audit
+
+- **Tested:** [Supervisor-review guide](research/manuscript_hydrology/supervisor_claim_map/REVIEW_GUIDE.md) identifies eight key claims and their evidence limits; page text and 49 notebook-manifest hashes match the staged file. The full package does not require the older ZIP despite the notebook README's staging note. No change to the released or staged ZIP; carry the clarification with delivery.
