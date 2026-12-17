@@ -1,0 +1,69 @@
+{
+  "original_nodes": 1238,
+  "added_nodes": 31,
+  "native_equations": 0,
+  "external_urls": [
+    "https://github.com/leonmarienga/ML-thesis/blob/140b7366b4c6a47c24e91ab9b44387db0c382202/research/funding_rl/upper_episode_calibration/PROTOCOL.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/140b7366b4c6a47c24e91ab9b44387db0c382202/research/funding_rl/upper_episode_calibration/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/166be0f10f56c12981bcf0521e8a7f34247aff12/research/manuscript_hydrology/funding_review_locator/REVIEW.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/1ef5be70dec1082ef02018012c0353086211433d/research/authentic/ahero_sampling_support/rain_archive/ROAD_EVIDENCE_CLOCKS.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/39acf689415a86ae24a20e4d2ef08b280345036a/research/synthetic/rq4_weight_robustness/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/63205dc140a04c63e11a7125c1b9f2c08abe70e0/research/physical/washita92_flow_increment/PROTOCOL.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/63205dc140a04c63e11a7125c1b9f2c08abe70e0/research/physical/washita92_flow_increment/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/bcad4b11ec057a232aba0a224a39e4c76a01ec4f/research/funding_rl/tail_state_season_swap/PROTOCOL.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/bcad4b11ec057a232aba0a224a39e4c76a01ec4f/research/funding_rl/tail_state_season_swap/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/c746191f71e234fecd2491dad853cd2ccd44bc5a/research/funding_rl/tail_confirmation_design/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/cd06e22b3ea00ee9b113e78dd00c956219c80474/research/prototype/idai_evidence_inspector/REPORT.md"
+  ],
+  "sections": [
+    [
+      "3.37 Separating catastrophic screening, exact routing and amount estimation",
+      "TailFlowSection1",
+      "Chapter 4 Results",
+      3
+    ],
+    [
+      "3.38 Forward validation needs two distinct rare-event samples",
+      "TailFlowSection2",
+      "Chapter 4 Results",
+      2
+    ],
+    [
+      "3.39 A local-trend control for archived upstream transfer",
+      "TailFlowSection3",
+      "Chapter 4 Results",
+      2
+    ],
+    [
+      "4.38 Catastrophic screening and classification do not fail in the same way",
+      "TailFlowSection4",
+      "Chapter 5 Discussion and limitations",
+      6
+    ],
+    [
+      "4.39 Longer-lead transfer within one archived episode",
+      "TailFlowSection5",
+      "Chapter 5 Discussion and limitations",
+      2
+    ],
+    [
+      "5.28 State which decision the score can support",
+      "TailFlowSection6",
+      "Chapter 6 Conclusion",
+      3
+    ],
+    [
+      "5.29 The evidence cost of validation is not the cost of producing a score",
+      "TailFlowSection7",
+      "Chapter 6 Conclusion",
+      3
+    ],
+    [
+      "6.8 Claims retained after the new tail and service tests",
+      "TailFlowSection8",
+      "References",
+      2
+    ]
+  ],
+  "docx_sha256": "4daf4c30771e42356799f516b2b70bc80c945c284609ba7067b113820aa46500"
+}

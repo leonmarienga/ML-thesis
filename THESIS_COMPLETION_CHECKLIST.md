@@ -1601,3 +1601,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 **RQ2 Washita short-horizon spatial transfer:** [Archive-based matched comparison](research/physical/washita92_flow_increment/REPORT.md), tested and independently recomputed. Fixed upstream increments help at longer leads in one development episode; ranking changes under delay or another error metric. Independent episodes, trustworthy receipt times and input/target validation remain outstanding.
 
 **Manuscript integration (rare-band design and Washita):** [Six-chapter source revision](research/manuscript_hydrology/tail_flow_integration/REPORT.md). Drafted, reproducibly assembled and structurally verified in HTML. Native Word/PDF and a separately versioned release remain open. The fixed review ZIP is unchanged.
+
+**Rare-band and flow native revision:** [Word/PDF stage](research/manuscript_hydrology/tail_flow_native/REPORT.md). Implemented and locally tested: 100-page A4 candidate, eight new contents locators, eleven evidence URLs, preservation of all original Word body nodes. Full reflow inspection and release repackaging remain open; no change to the delivered ZIP.
