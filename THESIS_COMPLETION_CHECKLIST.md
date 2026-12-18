@@ -1673,3 +1673,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 10:12 UTC: separate rainfall and forecast clocks for Ahero
 
 - **Verified source headings and tested clock arithmetic:** [Four original KMD editions](research/authentic/ahero_sampling_support/rain_archive/kmd_daily_clocks/REPORT.md) document separate station reporting and forecast windows. A nominal 09:00–09:00 local station interval spans parts of two UTC days, and cannot be equated to CHIRPS area totals. No depth, gauge identity, public receipt, skill, warning lead, household demand or FY2025 outcomes admitted.
+
+### 2026-12-18 11:12 UTC: integrate paired evidence bounds and observation support
+
+- **Drafted and tested at source level:** [Six-chapter successor](research/manuscript_hydrology/paired_support_integration/REPORT.md) adds methods, results, discussion and conclusion while preserving the fixed review edition. Deterministic exact rebuild; HTML/MathML preview checked; native formatting/delivery not claimed. FY2025 untouched.

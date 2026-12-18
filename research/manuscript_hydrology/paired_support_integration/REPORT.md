@@ -1,0 +1,5 @@
+# Six-chapter manuscript successor source
+
+Adds §§3.41, 4.41 and 5.31 and a conclusion paragraph to the [previous integrated source](https://github.com/leonmarienga/ML-thesis/blob/e268286b6ba91e8fed17e5c5668f082ca8d0825f/research/manuscript_hydrology/evidence_support_integration/MANUSCRIPT.md). Integrates paired Brier and screening, archived Washita sampling support, KMD observation windows and the fictional receipt inspector. Every added claim links to the prior evidence; this does not promote a new model or imply operational or participant validation.
+
+Run `python build.py BASE.md inserts.json MANUSCRIPT.md` with the pinned previous Markdown. Two rebuilds matched, inverting the edits exactly restored the predecessor, and the output retained all six chapter headings. Output SHA-256: `cf0b35f78cefb5cb23f240e105f8975afb598344a90b4c5b5d791d0aad29ddb3`. Pandoc standalone HTML/MathML rendered without warnings after specifying the document title. No Word/PDF/ZIP was regenerated; the current 100-page supervisor-review archive remains unchanged.
