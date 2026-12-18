@@ -1645,3 +1645,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 03:12 UTC: evidence support manuscript integration
 
 - **Drafted and structurally tested:** [separately versioned six-chapter source](research/manuscript_hydrology/evidence_support_integration/REPORT.md) adds three Sections 3.40, 4.40 and 5.30 on authenticated accounting scope, matched measurement cadence, and hidden community service. Exact rebuild and predecessor restoration checked. Not typeset or substituted for the staged supervisor-review ZIP.
+
+### 2026-12-18 04:12 UTC: archived gauge cadence sensitivity
+
+- **Tested and exact cross-checked (one already examined episode):** [archived Washita resampling](research/physical/washita_peak_support/REPORT.md) compares native quarter-hour observations to four hourly point phases and matched hourly averages, excluding an incomplete hour. Largest hourly averages were about 0.77% below each archived point maximum, much smaller than deliberately sharp synthetic pulses. No independent forecast or FY2025 claim.

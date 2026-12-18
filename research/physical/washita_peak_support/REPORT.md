@@ -1,0 +1,12 @@
+# Peak loss under hourly resampling of archived Washita observations
+
+**RQ2 | One previously examined event, no model fit.** This is an archive-based counterpart to the [synthetic pulse stress test](../../synthetic/peak_clock_alias/REPORT.md), using the existing June 1992 USGS transcriptions. The [fixed protocol](PROTOCOL.md) compares maxima on matching, complete UTC-aligned hours from June 5 00:00 through June 8 00:00 UTC (upper endpoint excluded). Four hourly point arms select the 00, 15, 30 and 45 minute positions. The averaging arm is the arithmetic mean of four archived points, not an independently provided hourly volume mean. Missing samples are not zero-filled.
+
+| Gauge | Complete hours | Largest 15-min sampled value | Range of four hourly point maxima | Largest 4-point mean (UTC hour start) |
+|---|---:|---:|---:|---:|
+| Cement, 07327447 | 72/72 | 710 cfs | 702–710 cfs | 704.5 cfs (Jun 6 09:00) |
+| East of Ninnekah, 07327550 | 71/72 | 1,950 cfs | 1,930–1,950 cfs | 1,935 cfs (Jun 6 14:00) |
+
+The two missing quarter-hour readings at East of Ninnekah remove one entire hour; excluding that hour does not change the largest available point. The hourly point losses relative to the archived maximum range from 0 to 8 cfs at Cement and 0 to 20 cfs at East of Ninnekah. The derived average maxima are about 0.77% smaller at both gauges. The broader archived peaks therefore show much smaller degradation than the deliberately sharp triangular examples. This is a contrast, not independent confirmation of a simulator or a reason to presume a universal correction. The largest hourly mean is labeled by its bin start, which must not be interpreted as the instantaneous peak or the time when its four inputs were available.
+
+**Reproduction.** Obtain the exact [input transcription](https://github.com/leonmarienga/ML-thesis/blob/a5c55262dedc705d64365426eabb28e92661a748/research/physical/washita92_subdaily/series.txt) and run `python -IB study.py /path/to/series.txt | cmp - CHECK.txt`. The script checks the immutable input digest, previously audited station sums, missing support, identity of maxima under the union of phases, and all 143 derived means against a second timestamp-based grouping. Source attributes and archive limitations remain in the [original gauge audit](../washita92_subdaily/REPORT.md). Results do not certify continuous peaks, warning validity, site independence, receipt timestamps, field performance, or FY2025 outcomes.

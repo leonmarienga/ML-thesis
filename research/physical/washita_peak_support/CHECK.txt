@@ -1,0 +1,12 @@
+07327447 hours 72 of 72; native peak 710 common hours 710
+point 0 710 1992-06-06 09:00Z loss 0
+point 15 705 1992-06-06 09:15Z loss 5
+point 30 702 1992-06-06 09:30Z loss 8
+point 45 707 1992-06-06 08:45Z loss 3
+4-point mean 704.5 1992-06-06 09:00Z loss 5.5
+07327550 hours 71 of 72; native peak 1950 common hours 1950
+point 0 1930 1992-06-06 15:00Z loss 20
+point 15 1940 1992-06-06 14:15Z loss 10
+point 30 1930 1992-06-06 14:30Z loss 20
+point 45 1950 1992-06-06 14:45Z loss 0
+4-point mean 1935 1992-06-06 14:00Z loss 15
