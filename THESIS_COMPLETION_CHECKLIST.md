@@ -1721,3 +1721,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 22:12 UTC: rare-band infrastructure evidence
 
 - **Sources and nominal clocks checked; predictive admission blocked:** [Impact provenance audit](research/authentic/rare_band_infrastructure_clocks/REPORT.md) identifies infrastructure and building damage editions across four already examined high-band cases. Printed chronology, differences in footprints and the Helene denominator inconsistency preclude a comparable forecast feature. No training, synthetic labeling, or FY2025 access.
+
+### 2026-12-18 23:12 UTC: Helene outage denominator diagnostic
+
+- **Source and arithmetic verification complete:** [DOE edition audit](research/authentic/helene_outage_denominator_audit/REPORT.md) shows North Carolina report #4 is incompatible with the surrounding four editions under a common denominator, even allowing ±1 percentage point. Preserve as printed, do not repair or model the trajectory; source cause and vintage remain unverified. No FY2025 data or modeling.

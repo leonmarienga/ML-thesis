@@ -1,0 +1,182 @@
+[
+  {
+    "report": 2,
+    "obs": "2024-09-28T19:00:00Z",
+    "edition": "2024-09-28T20:00:00Z",
+    "area": "FL",
+    "count": 378221,
+    "pct": "3.4",
+    "source": "https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_092824_PDF.pdf#page=2"
+  },
+  {
+    "report": 2,
+    "obs": "2024-09-28T19:00:00Z",
+    "edition": "2024-09-28T20:00:00Z",
+    "area": "GA",
+    "count": 773190,
+    "pct": "16",
+    "source": "https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_092824_PDF.pdf#page=2"
+  },
+  {
+    "report": 2,
+    "obs": "2024-09-28T19:00:00Z",
+    "edition": "2024-09-28T20:00:00Z",
+    "area": "SC",
+    "count": 1050208,
+    "pct": "37",
+    "source": "https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_092824_PDF.pdf#page=2"
+  },
+  {
+    "report": 2,
+    "obs": "2024-09-28T19:00:00Z",
+    "edition": "2024-09-28T20:00:00Z",
+    "area": "NC",
+    "count": 670224,
+    "pct": "13",
+    "source": "https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_092824_PDF.pdf#page=2"
+  },
+  {
+    "report": 3,
+    "obs": "2024-09-29T19:00:00Z",
+    "edition": "2024-09-29T20:00:00Z",
+    "area": "FL",
+    "count": 188807,
+    "pct": "1.7",
+    "source": "https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_092924.pdf#page=2"
+  },
+  {
+    "report": 3,
+    "obs": "2024-09-29T19:00:00Z",
+    "edition": "2024-09-29T20:00:00Z",
+    "area": "GA",
+    "count": 637830,
+    "pct": "13.2",
+    "source": "https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_092924.pdf#page=2"
+  },
+  {
+    "report": 3,
+    "obs": "2024-09-29T19:00:00Z",
+    "edition": "2024-09-29T20:00:00Z",
+    "area": "SC",
+    "count": 876835,
+    "pct": "30.6",
+    "source": "https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_092924.pdf#page=2"
+  },
+  {
+    "report": 3,
+    "obs": "2024-09-29T19:00:00Z",
+    "edition": "2024-09-29T20:00:00Z",
+    "area": "NC",
+    "count": 582386,
+    "pct": "11.4",
+    "source": "https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_092924.pdf#page=2"
+  },
+  {
+    "report": 4,
+    "obs": "2024-09-30T12:00:00Z",
+    "edition": "2024-09-30T13:00:00Z",
+    "area": "FL",
+    "count": 119338,
+    "pct": "1",
+    "source": "https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_093024.pdf#page=2"
+  },
+  {
+    "report": 4,
+    "obs": "2024-09-30T12:00:00Z",
+    "edition": "2024-09-30T13:00:00Z",
+    "area": "GA",
+    "count": 556495,
+    "pct": "11.5",
+    "source": "https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_093024.pdf#page=2"
+  },
+  {
+    "report": 4,
+    "obs": "2024-09-30T12:00:00Z",
+    "edition": "2024-09-30T13:00:00Z",
+    "area": "SC",
+    "count": 760068,
+    "pct": "26.6",
+    "source": "https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_093024.pdf#page=2"
+  },
+  {
+    "report": 4,
+    "obs": "2024-09-30T12:00:00Z",
+    "edition": "2024-09-30T13:00:00Z",
+    "area": "NC",
+    "count": 457608,
+    "pct": "19",
+    "source": "https://www.energy.gov/sites/default/files/2024-09/TLP%20CLEAR_Helene_ESF%2012-Sit%20Rep_093024.pdf#page=2"
+  },
+  {
+    "report": 5,
+    "obs": "2024-10-01T19:00:00Z",
+    "edition": "2024-10-01T20:00:00Z",
+    "area": "FL",
+    "count": 60280,
+    "pct": "<1",
+    "source": "https://www.energy.gov/sites/default/files/2024-10/Hurricane%20Helene%20Situation%20Report%205.pdf#page=2"
+  },
+  {
+    "report": 5,
+    "obs": "2024-10-01T19:00:00Z",
+    "edition": "2024-10-01T20:00:00Z",
+    "area": "GA",
+    "count": 446686,
+    "pct": "9.2",
+    "source": "https://www.energy.gov/sites/default/files/2024-10/Hurricane%20Helene%20Situation%20Report%205.pdf#page=2"
+  },
+  {
+    "report": 5,
+    "obs": "2024-10-01T19:00:00Z",
+    "edition": "2024-10-01T20:00:00Z",
+    "area": "SC",
+    "count": 581614,
+    "pct": "20.3",
+    "source": "https://www.energy.gov/sites/default/files/2024-10/Hurricane%20Helene%20Situation%20Report%205.pdf#page=2"
+  },
+  {
+    "report": 5,
+    "obs": "2024-10-01T19:00:00Z",
+    "edition": "2024-10-01T20:00:00Z",
+    "area": "NC",
+    "count": 416265,
+    "pct": "8.2",
+    "source": "https://www.energy.gov/sites/default/files/2024-10/Hurricane%20Helene%20Situation%20Report%205.pdf#page=2"
+  },
+  {
+    "report": 6,
+    "obs": "2024-10-02T19:00:00Z",
+    "edition": "2024-10-02T20:00:00Z",
+    "area": "FL",
+    "count": 38371,
+    "pct": "<1",
+    "source": "https://www.energy.gov/sites/default/files/2024-10/Hurricane%20Helene%20Situation%20Report%206.pdf#page=2"
+  },
+  {
+    "report": 6,
+    "obs": "2024-10-02T19:00:00Z",
+    "edition": "2024-10-02T20:00:00Z",
+    "area": "GA",
+    "count": 350386,
+    "pct": "7.2",
+    "source": "https://www.energy.gov/sites/default/files/2024-10/Hurricane%20Helene%20Situation%20Report%206.pdf#page=2"
+  },
+  {
+    "report": 6,
+    "obs": "2024-10-02T19:00:00Z",
+    "edition": "2024-10-02T20:00:00Z",
+    "area": "SC",
+    "count": 472602,
+    "pct": "16.5",
+    "source": "https://www.energy.gov/sites/default/files/2024-10/Hurricane%20Helene%20Situation%20Report%206.pdf#page=2"
+  },
+  {
+    "report": 6,
+    "obs": "2024-10-02T19:00:00Z",
+    "edition": "2024-10-02T20:00:00Z",
+    "area": "NC",
+    "count": 333662,
+    "pct": "6.6",
+    "source": "https://www.energy.gov/sites/default/files/2024-10/Hurricane%20Helene%20Situation%20Report%206.pdf#page=2"
+  }
+]
