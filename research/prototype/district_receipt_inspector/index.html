@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>District receipt inspector | Research prototype</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f2;color:#172625;font:1rem/1.55 system-ui,sans-serif}main{width:min(100%,46rem);margin:auto;padding:clamp(1rem,4vw,2.6rem)}h1{font-size:clamp(1.8rem,6vw,2.75rem);line-height:1.12}h2{margin:0;color:#15372e}.tag{color:#355e52;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:.82rem}.card,fieldset{background:white;border:1px solid #bbcbc7;border-radius:.7rem;padding:1rem;margin:1rem 0;min-width:0}.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr))}label{display:block;font-weight:600}select,input{width:100%;margin-top:.25rem;font:inherit;padding:.5rem;border:1px solid #6c8780;border-radius:.4rem;background:#fff;color:inherit}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:.3rem;border-bottom:1px solid #d3dfdc}thead th{font-size:.85rem}a{color:#145649}small{display:block}strong{font-weight:700}
+</style>
+<main>
+<p class="tag">Fictional logistics · Research prototype</p>
+<h1>District receipt inspector</h1>
+<p>A district can report half its demand served while a community receives nothing. Change the reported totals to see what they actually establish.</p>
+<form id="form"><fieldset><legend>Scenario and receipts</legend>
+<div class="grid">
+<label>Reporting groups<select id="part"><option value="bc">A | BC</option><option value="ab">AB | C</option></select></label>
+<label>Available stock<select id="stock"><option>6</option><option selected>8</option><option>10</option></select></label>
+<label>Maximum arrival at B<select id="cap"><option>0</option><option>1</option><option selected>2</option></select></label>
+</div><div class="grid">
+<label><span id="label1">District A</span> receipts<input id="first" type="number" min="0" max="10" step="1" value="4"></label>
+<label><span id="label2">District BC</span> receipts<input id="second" type="number" min="0" max="10" step="1" value="4"></label>
+</div></fieldset></form>
+<section class="card" aria-live="polite"><div class="tag">Community-level verdict</div><h2 id="status"></h2><p id="coarse"></p><p id="note"></p></section>
+<section id="bounds" class="card"><h2>Compatible community receipts</h2><p>These ranges are not observed deliveries; their endpoints need not occur together.</p>
+<table><thead><tr><th scope="col">Community</th><th scope="col">Demand</th><th scope="col">50% floor</th><th scope="col">Possible units</th></tr></thead><tbody id="rows"></tbody></table></section>
+<small>Assumes one commodity, a common receipt deadline and known community capacity limits. Not for field decisions or household-level inference.</small>
+<noscript>Enable JavaScript to run the local scenario checker.</noscript>
+</main><script src="inspector.js"></script>

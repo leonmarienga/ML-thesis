@@ -1,0 +1,2 @@
+650 valid receipt cells and 2392 invalid fixture combinations verified against enumeration.
+12 browser verdict checks at 320, 375 and 1200 px; keyboard, no overflow, no network and no page errors.

@@ -1653,3 +1653,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 05:12 UTC: Kisumu reported impact archive screen
 
 - **Access tested, no result admitted:** [DesInventar Kisumu flood screen](research/authentic/kisumu_desinventar/REPORT.md). Both fixed March 2026 submissions returned the region picker, not a result or a verified zero. No reported impacts were joined to the existing Ahero case; no FY2025 access.
+
+### 2026-12-18 06:12 UTC: offline district receipt inspector
+
+- **Implemented, tested offline:** [district receipt demonstration](research/prototype/district_receipt_inspector/REPORT.md) validates 650 receipt cells, 2,392 invalid combinations and 12 desktop/mobile Chromium verdicts. Distinguishes coarse floor from guaranteed, infeasible and unresolved community service. No participant, field or submission claim; staged ZIP unchanged.
