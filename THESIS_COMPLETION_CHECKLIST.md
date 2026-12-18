@@ -1705,3 +1705,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 18:12 UTC: 104-page review-edition final QA
 
 - **Ready for supervisor review, not formal submission:** [Final QA](research/manuscript_hydrology/paired_support_package/FINAL_QA.md) verified all printed page numbers and assessed 56 changed page bodies; 48 bodies matched the prior review exactly. Saved archive matched its source byte-for-byte. This does not mark independent validation, EUL submission, or the complete thesis research Goal as closed.
+
+### 2026-12-18 19:12 UTC: qualify a separate Washita episode
+
+- **Source verified; subdaily gate pending:** [June 1995 transfer candidate](research/physical/washita95_transfer_gate/REPORT.md) establishes the same exact stations and a later high-flow episode from USGS daily tables. The dated case is an outcome-informed same-network stress test, not independent population validation. Freeze the date window and original comparators before retrieving unit values; no model gain claimed.
