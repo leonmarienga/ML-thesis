@@ -1,0 +1,25 @@
+complete-only -0.106667
+count 0 0.016944,0.016944
+count 1 -0.094167,0.061389
+count 2 -0.160833,0.105833
+count 3 -0.227500,0.094722
+count 4 -0.238611,0.028056
+count 5 -0.194167,-0.038611
+count 6 -0.149722,-0.149722
+free -0.238611,0.105833
+audit 4 0.233333
+audit 5 0.300000
+audit 6 0.277778
+audit 7 0.333333
+audit 8 0.300000
+audit 9 0.277778
+minimax audit slots [4]
+1-2 -0.160833,0.105833
+audit 4 0.222222
+audit 5 0.222222
+audit 6 0.266667
+audit 7 0.266667
+audit 8 0.222222
+audit 9 0.266667
+minimax audit slots [4, 5, 8]
+All 33 endpoint sets cross-checked by direct Brier enumeration.

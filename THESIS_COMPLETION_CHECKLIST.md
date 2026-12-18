@@ -1657,3 +1657,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 06:12 UTC: offline district receipt inspector
 
 - **Implemented, tested offline:** [district receipt demonstration](research/prototype/district_receipt_inspector/REPORT.md) validates 650 receipt cells, 2,392 invalid combinations and 12 desktop/mobile Chromium verdicts. Distinguishes coarse floor from guaranteed, infeasible and unresolved community service. No participant, field or submission claim; staged ZIP unchanged.
+
+### 2026-12-18 07:12 UTC: paired Brier scoring with missing labels (RQ3)
+
+- **Implemented and exact checked (fictional):** [partial-label Brier audit](research/synthetic/brier_partial_labels/REPORT.md). A favorable verified-only score did not identify a winner; verified-count assumptions also changed which equal-cost label audits tied for the best bound. Thirty-three endpoint sets matched direct enumeration. No funding target or candidate promotion.
