@@ -1681,3 +1681,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 12:12 UTC: separate editable successor staging
 
 - **Implemented and structurally tested:** [Editable successor build](research/manuscript_hydrology/paired_support_native/REPORT.md) rendered to 103 A4 pages; 1,269 original body nodes preserved, six contents destinations and nine new source links checked. Full visual release QA and new package build outstanding. Current 100-page edition unchanged; no FY2025 access.
+
+### 2026-12-18 13:12 UTC: layout gate for the editable successor
+
+- **Tested; release hold for fixable layout:** [All-page audit](research/manuscript_hydrology/paired_support_native/LAYOUT_QA.md) verified 103 footers and 41 exact inherited visual bodies; found that F6's caption now splits across pp. 30–31. Fix caption grouping, check Appendix W navigation and then update locators and final visual QA. The 100-page review archive is unchanged; no outcomes read.
