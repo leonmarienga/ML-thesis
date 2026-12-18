@@ -1,0 +1,7 @@
+{
+  "RQ1": [[5,"RQ1. Can the historical six-band FEMA benchmark"],[29,"four historical routing rules used observed amounts"],[30,"Balanced accuracy averages the six band recalls"],[66,"did not change its no-promotion decision"],[67,"The target-blind alternatives and newly identified archives did not establish an independent forward improvement"]],
+  "RQ2": [[5,"RQ2. Can authentic hazard data"],[67,"Transfer gains did not persist consistently"],[99,"enumerated 8,649 possible within-hour profiles"],[99,"the finer bounds covered 260 rather than 3,656"]],
+  "RQ3": [[5,"RQ3. How well do uncertainty intervals"],[35,"covered 281 of 308 cases"],[35,"The CQR count is 7/9"],[56,"its denominator does not match the 376-case screen"]],
+  "RQ4": [[5,"RQ4. How do feasible policies trade off total service"],[36,"75.40% 8.15%"],[36,"48.41% 40.30%"],[68,"Planned dispatch, receipt and fulfillment remain different outcomes"]],
+  "RQ5": [[5,"RQ5. Can a reproducible human-in-the-loop prototype"],[37,"cannot stand in for participants"],[68,"No human-only versus AI-only versus hybrid effect was measured"],[87,"A comparable no-advice second look is necessary"]]
+}

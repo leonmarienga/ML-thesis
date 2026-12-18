@@ -1661,3 +1661,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 07:12 UTC: paired Brier scoring with missing labels (RQ3)
 
 - **Implemented and exact checked (fictional):** [partial-label Brier audit](research/synthetic/brier_partial_labels/REPORT.md). A favorable verified-only score did not identify a winner; verified-count assumptions also changed which equal-cost label audits tied for the best bound. Thirty-three endpoint sets matched direct enumeration. No funding target or candidate promotion.
+
+### 2026-12-18 08:12 UTC: review-edition research-question traceability
+
+- **Implemented and tested:** [Five-question review index](research/manuscript_hydrology/rq_review_index/REVIEW_INDEX.md) traces each evidence claim and next validation gate to the unchanged 100-page review PDF. [Check](research/manuscript_hydrology/rq_review_index/CHECK.txt) verifies the exact ZIP and PDF, printed pages and 21 text anchors. No new scientific validation, retraining, participant data, FY2025 access, or institutional clearance. The index is separate from the staged ZIP.

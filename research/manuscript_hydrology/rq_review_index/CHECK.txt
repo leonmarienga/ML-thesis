@@ -1,0 +1,6 @@
+RQ1: 5 anchors verified
+RQ2: 4 anchors verified
+RQ3: 4 anchors verified
+RQ4: 4 anchors verified
+RQ5: 4 anchors verified
+Exact staged PDF/ZIP SHA-256; 100 pages; 21 anchors.
