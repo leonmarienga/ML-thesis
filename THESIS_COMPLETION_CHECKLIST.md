@@ -1677,3 +1677,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 11:12 UTC: integrate paired evidence bounds and observation support
 
 - **Drafted and tested at source level:** [Six-chapter successor](research/manuscript_hydrology/paired_support_integration/REPORT.md) adds methods, results, discussion and conclusion while preserving the fixed review edition. Deterministic exact rebuild; HTML/MathML preview checked; native formatting/delivery not claimed. FY2025 untouched.
+
+### 2026-12-18 12:12 UTC: separate editable successor staging
+
+- **Implemented and structurally tested:** [Editable successor build](research/manuscript_hydrology/paired_support_native/REPORT.md) rendered to 103 A4 pages; 1,269 original body nodes preserved, six contents destinations and nine new source links checked. Full visual release QA and new package build outstanding. Current 100-page edition unchanged; no FY2025 access.

@@ -1,0 +1,55 @@
+{
+  "original_nodes": 1269,
+  "added_nodes": 22,
+  "native_equations": 4,
+  "external_urls": [
+    "https://github.com/leonmarienga/ML-thesis/blob/0e0ff4cb0483061d2e8b5ec423bbf64c7e65feb3/research/funding_rl/andrew_1992_accounting/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/321dbc1577c457f9666ee6f13f3f77659e72b467/research/synthetic/paired_review_budget/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/4bdeede36db2dbf35e8e03428f15cb781be78711/research/synthetic/brier_partial_labels/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/7a0fbdb4af21c1e78c334d228d004a0698522e3c/research/authentic/ahero_sampling_support/rain_archive/kmd_daily_clocks/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/94a682ce79ad8822b21d4dc66b09cf9584b84f6b/research/physical/washita_rain_products/NCAR_84005_SCHEMA_GATE.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/a5c55262dedc705d64365426eabb28e92661a748/research/synthetic/peak_clock_alias/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/acdba562e0a4ca4fda18f71dcd867fd56a124883/research/physical/washita_peak_support/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/c7330c0774732dc83811adfdb2628223196b23d5/research/prototype/district_receipt_inspector/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/e8a25aa4de68d3736dfc5287e6853d5e2f60b517/research/synthetic/district_service_certificate/REPORT.md"
+  ],
+  "sections": [
+    [
+      "3.40 Match the observation to the quantity being evaluated",
+      "PairedSupportSection1",
+      "Chapter 4 Results",
+      3
+    ],
+    [
+      "3.41 Paired verification with incomplete outcomes",
+      "PairedSupportSection2",
+      "Chapter 4 Results",
+      2
+    ],
+    [
+      "4.40 Accounting, cadence and service support",
+      "PairedSupportSection3",
+      "Chapter 5 Discussion and limitations",
+      2
+    ],
+    [
+      "4.41 What survives incomplete verification",
+      "PairedSupportSection4",
+      "Chapter 5 Discussion and limitations",
+      4
+    ],
+    [
+      "5.30 Preserve what aggregation removes",
+      "PairedSupportSection5",
+      "Chapter 6 Conclusion",
+      2
+    ],
+    [
+      "5.31 Separate uncertainty about labels from sampling uncertainty",
+      "PairedSupportSection6",
+      "Chapter 6 Conclusion",
+      2
+    ]
+  ],
+  "docx_sha256": "5a41d8d8d382b8ec0eafa74f396f57f6ac94d2eab1d6b4b46953ab706c6868d0"
+}
