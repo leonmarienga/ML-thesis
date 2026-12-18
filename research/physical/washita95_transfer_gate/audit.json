@@ -1,0 +1,32 @@
+{
+  "07327447": {
+    "sha256": "0a1758abc5d2e9a18b89976aa70275b3a2266cdd5b25e472aacdfc7b23dd680f",
+    "series": "62008099f3fa47b188a5dcee680eec48",
+    "rows": 769,
+    "missing_grid": 0,
+    "eligible": 769,
+    "metadata": [
+      [
+        "Approved",
+        "",
+        "2025-08-20 09:03:39.140856+00:00",
+        769
+      ]
+    ]
+  },
+  "07327550": {
+    "sha256": "7a5f4ae88f6bbfe7303e9f7392875f783447289de1faa0e9d762fc0c80369eec",
+    "series": "eac24d1ab2a14d7aaf97ca0e8c5fcb9b",
+    "rows": 769,
+    "missing_grid": 0,
+    "eligible": 769,
+    "metadata": [
+      [
+        "Approved",
+        "",
+        "2025-08-18 17:33:40.000208+00:00",
+        769
+      ]
+    ]
+  }
+}

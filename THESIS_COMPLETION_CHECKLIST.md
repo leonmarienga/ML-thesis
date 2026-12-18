@@ -1709,3 +1709,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 19:12 UTC: qualify a separate Washita episode
 
 - **Source verified; subdaily gate pending:** [June 1995 transfer candidate](research/physical/washita95_transfer_gate/REPORT.md) establishes the same exact stations and a later high-flow episode from USGS daily tables. The dated case is an outcome-informed same-network stress test, not independent population validation. Freeze the date window and original comparators before retrieving unit values; no model gain claimed.
+
+### 2026-12-18 20:12 UTC: execute the frozen June 1995 Washita transfer stress test
+
+- **Implemented and independently computation-checked:** [Same-network stress-test results](research/physical/washita95_transfer_gate/RESULTS.md), two exact USGS source CSVs, full ledger and replay. All nine settings retain 576 shared timestamps; square-root scaling beats persistence throughout, but local trend wins at fresh 1 h and no rule is promoted. Date-disjoint, outcome-informed case in the same watershed; no receipt-time or independent-population validation. FY2025 and the review archive remain untouched.
