@@ -1629,3 +1629,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-17 23:12 UTC: geographic service-floor audit (RQ4)
 
 - **Implemented and tested (fictional):** [exact zone-aggregation study](research/synthetic/equity_partition/REPORT.md). Three reporting partitions across nine fixed logistics settings preserved total coverage for the same plan, but a 50% reported group floor masked a physical community shortfall in ten coarse policy/cell combinations. Not a field rate or change to the staged edition.
+
+### 2026-12-18 00:12 UTC: certifying community coverage from grouped receipts
+
+- **Implemented, tested (fictional):** [sharp certificate](research/synthetic/district_service_certificate/REPORT.md) classifies all 650 receipt cells; among 38 passing district-level cases, one guarantees the community floor, 24 cannot meet it, and 13 are unresolved. All bounds checked by enumeration. No operational use or staged-package revision.
