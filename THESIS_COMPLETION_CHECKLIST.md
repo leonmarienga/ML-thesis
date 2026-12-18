@@ -1689,3 +1689,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 14:12 UTC: repair successor navigation and caption
 
 - **Implemented and tested:** [Native repair](research/manuscript_hydrology/paired_support_native/layout_repair/REPORT.md) keeps F6 and its caption on p. 31 and restores Appendix W in the contents (pp. 103–104). The separate 104-page candidate requires final package and layout checks. The staged 100-page handoff and FY2025 embargo remain unchanged.
+
+### 2026-12-18 15:12 UTC: refresh successor reviewer navigation
+
+- **Implemented and tested:** [58-anchor reviewer map](research/manuscript_hydrology/paired_support_native/refreshed_map/REPORT.md) points to the repaired 104-page candidate and supersedes old locators for that candidate only. Release QA, notebook reconciliation and packaging remain open. No FY2025 outcomes read.
