@@ -1713,3 +1713,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 20:12 UTC: execute the frozen June 1995 Washita transfer stress test
 
 - **Implemented and independently computation-checked:** [Same-network stress-test results](research/physical/washita95_transfer_gate/RESULTS.md), two exact USGS source CSVs, full ledger and replay. All nine settings retain 576 shared timestamps; square-root scaling beats persistence throughout, but local trend wins at fresh 1 h and no rule is promoted. Date-disjoint, outcome-informed case in the same watershed; no receipt-time or independent-population validation. FY2025 and the review archive remain untouched.
+
+### 2026-12-18 21:12 UTC: Band 5 chronological support audit
+
+- **Implemented and independently computation-checked:** [Cutoff audit](research/funding_rl/band5_chronological_support/REPORT.md) verifies 689 eligible historical declarations (313 before FY2019; 376 FY2019–24). The earlier FY2017 start holds four Band 5 cases but has just one in first-fold training; existing split retains one held Band 5 case. Do not reinterpret the older cohort as independent confirmation. No fitting, promotion, or FY2025 outcome access.
