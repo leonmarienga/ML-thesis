@@ -1697,3 +1697,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 16:12 UTC: extend portable evidence replay
 
 - **Implemented and tested:** [Successor notebook](research/manuscript_hydrology/paired_support_notebook/REPORT.md) executed 17 cells against 50 pinned inputs twice with exact equality. Four new checks cover archived cadence, two fictional paired comparisons, and documentary clocks. No retraining, human effects or FY2025 outcomes. Candidate archive not delivered.
+
+### 2026-12-18 17:12 UTC: standalone 104-page review archive
+
+- **Implemented and clean-extraction tested:** [Packaged successor](research/manuscript_hydrology/paired_support_package/REPORT.md) contains 110 members, 58 page locators, four offline demos and an exact replay notebook. Offline navigation and history-free execution passed. Final changed-page review and release remain separate; nothing new sent, Track A and FY2025 untouched.
