@@ -1649,3 +1649,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 04:12 UTC: archived gauge cadence sensitivity
 
 - **Tested and exact cross-checked (one already examined episode):** [archived Washita resampling](research/physical/washita_peak_support/REPORT.md) compares native quarter-hour observations to four hourly point phases and matched hourly averages, excluding an incomplete hour. Largest hourly averages were about 0.77% below each archived point maximum, much smaller than deliberately sharp synthetic pulses. No independent forecast or FY2025 claim.
+
+### 2026-12-18 05:12 UTC: Kisumu reported impact archive screen
+
+- **Access tested, no result admitted:** [DesInventar Kisumu flood screen](research/authentic/kisumu_desinventar/REPORT.md). Both fixed March 2026 submissions returned the region picker, not a result or a verified zero. No reported impacts were joined to the existing Ahero case; no FY2025 access.
