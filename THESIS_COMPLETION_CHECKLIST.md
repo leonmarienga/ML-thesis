@@ -1641,3 +1641,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 02:12 UTC: matching physical peak observations (RQ2)
 
 - **Implemented and exact-checked (synthetic):** [peak observation operator study](research/synthetic/peak_clock_alias/REPORT.md) tested 320 pulse/cadence/phase combinations. Hourly means preserved volume but missed every eligible instantaneous threshold on the fixed grid. Point sampling can reverse peak rankings. No authentic forecast promotion or change to the review edition.
+
+### 2026-12-18 03:12 UTC: evidence support manuscript integration
+
+- **Drafted and structurally tested:** [separately versioned six-chapter source](research/manuscript_hydrology/evidence_support_integration/REPORT.md) adds three Sections 3.40, 4.40 and 5.30 on authenticated accounting scope, matched measurement cadence, and hidden community service. Exact rebuild and predecessor restoration checked. Not typeset or substituted for the staged supervisor-review ZIP.
