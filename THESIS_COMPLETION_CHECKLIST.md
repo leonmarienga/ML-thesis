@@ -1665,3 +1665,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 08:12 UTC: review-edition research-question traceability
 
 - **Implemented and tested:** [Five-question review index](research/manuscript_hydrology/rq_review_index/REVIEW_INDEX.md) traces each evidence claim and next validation gate to the unchanged 100-page review PDF. [Check](research/manuscript_hydrology/rq_review_index/CHECK.txt) verifies the exact ZIP and PDF, printed pages and 21 text anchors. No new scientific validation, retraining, participant data, FY2025 access, or institutional clearance. The index is separate from the staged ZIP.
+
+### 2026-12-18 09:12 UTC: paired screening at a matched review capacity
+
+- **Implemented and independently checked within the synthetic fixture:** [Exact paired screening bounds](research/synthetic/paired_review_budget/REPORT.md). Shared label completion and direct enumeration agree for 280 cases; separate marginal hit intervals are strictly wider in 143 cases. This is not independent model validation, an empirical outcome, or a recommended workload. No FY2025 outcome access.
