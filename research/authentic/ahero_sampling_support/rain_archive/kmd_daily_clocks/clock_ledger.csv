@@ -1,0 +1,5 @@
+source_pdf,nominal_issue_utc,forecast_start_utc,forecast_end_utc,observation_start_utc,observation_end_utc,public_receipt,chart_depths
+https://meteo.go.ke/documents/3001/Daily_Weather_Forecast_valid_21st_March_2026.pdf,2026-03-20T12:00:00Z,2026-03-20T18:00:00Z,2026-03-21T18:00:00Z,2026-03-19T06:00:00Z,2026-03-20T06:00:00Z,unverified,not_transcribed
+https://meteo.go.ke/documents/3004/Daily_Weather_Forecast_valid_22nd_March_2026.pdf,2026-03-21T12:00:00Z,2026-03-21T18:00:00Z,2026-03-22T18:00:00Z,2026-03-20T06:00:00Z,2026-03-21T06:00:00Z,unverified,not_transcribed
+https://meteo.go.ke/documents/3008/Daily_Weather_Forecast_valid_23rd_March_2026.pdf,2026-03-22T12:00:00Z,2026-03-22T18:00:00Z,2026-03-23T18:00:00Z,2026-03-21T06:00:00Z,2026-03-22T06:00:00Z,unverified,not_transcribed
+https://meteo.go.ke/documents/3010/Daily_Weather_Forecast_valid_24th_March_2026.pdf,2026-03-23T12:00:00Z,2026-03-23T18:00:00Z,2026-03-24T18:00:00Z,2026-03-22T06:00:00Z,2026-03-23T06:00:00Z,unverified,not_transcribed

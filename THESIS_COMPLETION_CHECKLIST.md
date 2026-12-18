@@ -1669,3 +1669,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 09:12 UTC: paired screening at a matched review capacity
 
 - **Implemented and independently checked within the synthetic fixture:** [Exact paired screening bounds](research/synthetic/paired_review_budget/REPORT.md). Shared label completion and direct enumeration agree for 280 cases; separate marginal hit intervals are strictly wider in 143 cases. This is not independent model validation, an empirical outcome, or a recommended workload. No FY2025 outcome access.
+
+### 2026-12-18 10:12 UTC: separate rainfall and forecast clocks for Ahero
+
+- **Verified source headings and tested clock arithmetic:** [Four original KMD editions](research/authentic/ahero_sampling_support/rain_archive/kmd_daily_clocks/REPORT.md) document separate station reporting and forecast windows. A nominal 09:00–09:00 local station interval spans parts of two UTC days, and cannot be equated to CHIRPS area totals. No depth, gauge identity, public receipt, skill, warning lead, household demand or FY2025 outcomes admitted.
