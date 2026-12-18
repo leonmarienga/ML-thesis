@@ -1,0 +1,38 @@
+{
+  "pages": 104,
+  "page_size": "A4",
+  "destinations": {
+    "PairedSupportSection1": {
+      "section": "3.40",
+      "contents_page": 2,
+      "body_page": 29
+    },
+    "PairedSupportSection2": {
+      "section": "3.41",
+      "contents_page": 2,
+      "body_page": 30
+    },
+    "PairedSupportSection3": {
+      "section": "4.40",
+      "contents_page": 2,
+      "body_page": 58
+    },
+    "PairedSupportSection4": {
+      "section": "4.41",
+      "contents_page": 2,
+      "body_page": 59
+    },
+    "PairedSupportSection5": {
+      "section": "5.30",
+      "contents_page": 2,
+      "body_page": 70
+    },
+    "PairedSupportSection6": {
+      "section": "5.31",
+      "contents_page": 2,
+      "body_page": 70
+    }
+  },
+  "external_urls_verified": 9,
+  "pdf_sha256": "034eaecbae9c1736b428ac4c30af92e4dd2ceb8945007bae8a7c58ac9ecd7471"
+}

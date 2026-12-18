@@ -1,0 +1,7 @@
+# Native successor caption and Appendix W repair
+
+The two layout issues in the 103-page candidate were repaired without rewriting the thesis. The Word patch changes only the F6 image and caption pagination settings and adds an Appendix W bookmark to its existing heading. The only inserted body paragraph is the linked contents row. The other 1,288 inherited Word body nodes are unchanged as XML; paragraph text and table count are preserved.
+
+LibreOffice exported a separate 104-page A4 candidate. The complete Figure F6 and caption share p. 31 and are followed by the intact Table T4 on that page. The flow leaves extra whitespace at the end of p. 30; this avoids a broken caption without shrinking the figure. Appendix W is now linked from contents p. 3 to p. 103 and carries through p. 104. All folios, six earlier new section destinations, nine external evidence links and text bounds were rechecked. Targeted visual checks covered pp. 3, 30, 31 and 103. Final changed-page visual QA, regenerated locators, notebook reconciliation and package build remain open; this is not a user release.
+
+Reproduce with `python repair.py Paired_Support_Review.docx Paired_Support_Repaired.docx`, export the latter through the same LibreOffice runtime, then run the inherited PDF verifier and `python verify_repair.py Paired_Support_Repaired.pdf`. This recorded DOCX was SHA-256 `d0219f204920911f0a660c87df2dde3581913531227b451f543c9160d120a788`. The two receipts identify the PDF and tested scope. The prior 100-page staged handoff is unchanged; no FY2025 access or empirical work.

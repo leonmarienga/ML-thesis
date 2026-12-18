@@ -1685,3 +1685,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 13:12 UTC: layout gate for the editable successor
 
 - **Tested; release hold for fixable layout:** [All-page audit](research/manuscript_hydrology/paired_support_native/LAYOUT_QA.md) verified 103 footers and 41 exact inherited visual bodies; found that F6's caption now splits across pp. 30–31. Fix caption grouping, check Appendix W navigation and then update locators and final visual QA. The 100-page review archive is unchanged; no outcomes read.
+
+### 2026-12-18 14:12 UTC: repair successor navigation and caption
+
+- **Implemented and tested:** [Native repair](research/manuscript_hydrology/paired_support_native/layout_repair/REPORT.md) keeps F6 and its caption on p. 31 and restores Appendix W in the contents (pp. 103–104). The separate 104-page candidate requires final package and layout checks. The staged 100-page handoff and FY2025 embargo remain unchanged.
