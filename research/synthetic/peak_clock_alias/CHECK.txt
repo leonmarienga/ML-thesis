@@ -1,0 +1,7 @@
+5 point missed {5: 0, 10: 0, 20: 2} reversals 0 narrow-range 96/5 24
+5 mean missed {5: 0, 10: 0, 20: 3} reversals 0 narrow-range 18 522/25
+15 point missed {5: 2, 10: 12, 20: 12} reversals 2 narrow-range 36/5 24
+15 mean missed {5: 1, 10: 18, 20: 15} reversals 0 narrow-range 8 374/25
+60 point missed {5: 129, 10: 102, 20: 57} reversals 185 narrow-range 0 24
+60 mean missed {5: 180, 10: 120, 20: 60} reversals 0 narrow-range 2 4
+320 pulse/cadence/phase cases; each mean preserves volume

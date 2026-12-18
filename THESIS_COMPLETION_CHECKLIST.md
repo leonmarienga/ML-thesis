@@ -1637,3 +1637,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 01:12 UTC: Hurricane Andrew historical evidence gate
 
 - **Official-source audit (no eligible labels):** [Andrew accounting and service evidence](research/funding_rl/andrew_1992_accounting/REPORT.md) separates Corps authorizations, DOD and Corps cost estimates, recovery appropriations and water service stages. Florida and Louisiana are two declared leads in one episode; no authentic signed 36-month total, no FY2025 access, no model promotion.
+
+### 2026-12-18 02:12 UTC: matching physical peak observations (RQ2)
+
+- **Implemented and exact-checked (synthetic):** [peak observation operator study](research/synthetic/peak_clock_alias/REPORT.md) tested 320 pulse/cadence/phase combinations. Hourly means preserved volume but missed every eligible instantaneous threshold on the fixed grid. Point sampling can reverse peak rankings. No authentic forecast promotion or change to the review edition.
