@@ -1693,3 +1693,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 15:12 UTC: refresh successor reviewer navigation
 
 - **Implemented and tested:** [58-anchor reviewer map](research/manuscript_hydrology/paired_support_native/refreshed_map/REPORT.md) points to the repaired 104-page candidate and supersedes old locators for that candidate only. Release QA, notebook reconciliation and packaging remain open. No FY2025 outcomes read.
+
+### 2026-12-18 16:12 UTC: extend portable evidence replay
+
+- **Implemented and tested:** [Successor notebook](research/manuscript_hydrology/paired_support_notebook/REPORT.md) executed 17 cells against 50 pinned inputs twice with exact equality. Four new checks cover archived cadence, two fictional paired comparisons, and documentary clocks. No retraining, human effects or FY2025 outcomes. Candidate archive not delivered.

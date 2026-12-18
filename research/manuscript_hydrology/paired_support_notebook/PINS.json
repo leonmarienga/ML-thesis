@@ -1,0 +1,50 @@
+[
+  {
+    "commit": "acdba562e0a4ca4fda18f71dcd867fd56a124883",
+    "source": "research/physical/washita_peak_support/study.py",
+    "git_blob": "adc5c500bb7aaed41e51db922d26660b2e300325",
+    "local": "inputs/cadence/study.py"
+  },
+  {
+    "commit": "acdba562e0a4ca4fda18f71dcd867fd56a124883",
+    "source": "research/physical/washita_peak_support/CHECK.txt",
+    "git_blob": "e16b004ec1b4a3cb4696ab4b47c1c76ba2000d2d",
+    "local": "inputs/cadence/CHECK.txt"
+  },
+  {
+    "commit": "4bdeede36db2dbf35e8e03428f15cb781be78711",
+    "source": "research/synthetic/brier_partial_labels/study.py",
+    "git_blob": "96d1b14ac0d07951489ddabe7c26a8507a26bfad",
+    "local": "inputs/brier/study.py"
+  },
+  {
+    "commit": "4bdeede36db2dbf35e8e03428f15cb781be78711",
+    "source": "research/synthetic/brier_partial_labels/CHECK.txt",
+    "git_blob": "b13f71a608c3ba451675f9d2c4bb07475afaee72",
+    "local": "inputs/brier/CHECK.txt"
+  },
+  {
+    "commit": "321dbc1577c457f9666ee6f13f3f77659e72b467",
+    "source": "research/synthetic/paired_review_budget/study.py",
+    "git_blob": "b3a22d98fb684c09694dc69ba5322181eecbc0e3",
+    "local": "inputs/queues/study.py"
+  },
+  {
+    "commit": "321dbc1577c457f9666ee6f13f3f77659e72b467",
+    "source": "research/synthetic/paired_review_budget/result.json",
+    "git_blob": "490a43966e26f95e689a9c77d66d7d8a5dd510f2",
+    "local": "inputs/queues/result.json"
+  },
+  {
+    "commit": "7a0fbdb4af21c1e78c334d228d004a0698522e3c",
+    "source": "research/authentic/ahero_sampling_support/rain_archive/kmd_daily_clocks/verify.py",
+    "git_blob": "f2f974b5410f74aa7e1a340ea85ff2219827f042",
+    "local": "inputs/kmd/verify.py"
+  },
+  {
+    "commit": "7a0fbdb4af21c1e78c334d228d004a0698522e3c",
+    "source": "research/authentic/ahero_sampling_support/rain_archive/kmd_daily_clocks/clock_ledger.csv",
+    "git_blob": "44746d150767004c3e819fc1a9de96ffb93bc5b3",
+    "local": "inputs/kmd/clock_ledger.csv"
+  }
+]
