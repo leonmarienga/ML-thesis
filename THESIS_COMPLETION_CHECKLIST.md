@@ -1633,3 +1633,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 00:12 UTC: certifying community coverage from grouped receipts
 
 - **Implemented, tested (fictional):** [sharp certificate](research/synthetic/district_service_certificate/REPORT.md) classifies all 650 receipt cells; among 38 passing district-level cases, one guarantees the community floor, 24 cannot meet it, and 13 are unresolved. All bounds checked by enumeration. No operational use or staged-package revision.
+
+### 2026-12-18 01:12 UTC: Hurricane Andrew historical evidence gate
+
+- **Official-source audit (no eligible labels):** [Andrew accounting and service evidence](research/funding_rl/andrew_1992_accounting/REPORT.md) separates Corps authorizations, DOD and Corps cost estimates, recovery appropriations and water service stages. Florida and Louisiana are two declared leads in one episode; no authentic signed 36-month total, no FY2025 access, no model promotion.
