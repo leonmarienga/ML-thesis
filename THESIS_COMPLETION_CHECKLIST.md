@@ -1717,3 +1717,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 21:12 UTC: Band 5 chronological support audit
 
 - **Implemented and independently computation-checked:** [Cutoff audit](research/funding_rl/band5_chronological_support/REPORT.md) verifies 689 eligible historical declarations (313 before FY2019; 376 FY2019–24). The earlier FY2017 start holds four Band 5 cases but has just one in first-fold training; existing split retains one held Band 5 case. Do not reinterpret the older cohort as independent confirmation. No fitting, promotion, or FY2025 outcome access.
+
+### 2026-12-18 22:12 UTC: rare-band infrastructure evidence
+
+- **Sources and nominal clocks checked; predictive admission blocked:** [Impact provenance audit](research/authentic/rare_band_infrastructure_clocks/REPORT.md) identifies infrastructure and building damage editions across four already examined high-band cases. Printed chronology, differences in footprints and the Helene denominator inconsistency preclude a comparable forecast feature. No training, synthetic labeling, or FY2025 access.
