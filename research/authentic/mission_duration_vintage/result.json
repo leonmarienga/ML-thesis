@@ -1,0 +1,90 @@
+{
+  "result": [
+    {
+      "action": "2017-09-27",
+      "start": "2017-09-27",
+      "end": "2017-10-30",
+      "day_difference": 33
+    },
+    {
+      "action": "2017-10-20",
+      "start": "2017-09-27",
+      "end": "2018-03-31",
+      "day_difference": 185
+    },
+    {
+      "action": "2018-01-10",
+      "start": "2017-09-27",
+      "end": "2018-03-19",
+      "day_difference": 173
+    },
+    {
+      "action": "2018-02-06",
+      "start": null,
+      "end": null,
+      "day_difference": null
+    },
+    {
+      "action": "2018-03-01",
+      "start": "2017-09-27",
+      "end": "2018-04-18",
+      "day_difference": 203
+    },
+    {
+      "action": "2018-03-20",
+      "start": "2017-09-27",
+      "end": "2018-05-18",
+      "day_difference": 233
+    },
+    {
+      "action": "2018-05-10",
+      "start": "2017-09-27",
+      "end": "2018-06-17",
+      "day_difference": 263
+    }
+  ],
+  "replay": [
+    {
+      "start_of_day_cutoff": "2017-09-23",
+      "latest_documented_action": null,
+      "action_date_only_duration": null,
+      "gao_publication_only_duration": null
+    },
+    {
+      "start_of_day_cutoff": "2017-09-24",
+      "latest_documented_action": null,
+      "action_date_only_duration": null,
+      "gao_publication_only_duration": null
+    },
+    {
+      "start_of_day_cutoff": "2017-09-28",
+      "latest_documented_action": "2017-09-27",
+      "action_date_only_duration": 33,
+      "gao_publication_only_duration": null
+    },
+    {
+      "start_of_day_cutoff": "2017-10-21",
+      "latest_documented_action": "2017-10-20",
+      "action_date_only_duration": 185,
+      "gao_publication_only_duration": null
+    },
+    {
+      "start_of_day_cutoff": "2018-01-11",
+      "latest_documented_action": "2018-01-10",
+      "action_date_only_duration": 173,
+      "gao_publication_only_duration": null
+    },
+    {
+      "start_of_day_cutoff": "2018-02-07",
+      "latest_documented_action": "2018-02-06",
+      "action_date_only_duration": null,
+      "gao_publication_only_duration": null
+    },
+    {
+      "start_of_day_cutoff": "2018-05-11",
+      "latest_documented_action": "2018-05-10",
+      "action_date_only_duration": 263,
+      "gao_publication_only_duration": null
+    }
+  ]
+}

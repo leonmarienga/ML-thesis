@@ -1789,3 +1789,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 12:12 UTC: integrate clock and episode evidence into six-chapter source
 
 - **Drafted and structurally verified:** [Clock and episode successor](research/manuscript_hydrology/clock_and_episode_integration/REPORT.md) adds four connected sections without altering predecessor material. Native rendering and next release remain separate; the staged 104-page package is unchanged. No FY2025 access.
+
+### 2026-12-19 13:12 UTC: verify versioned planned mission duration
+
+- **Authentic worked example and date replay checked:** [Planned duration vintage gate](research/authentic/mission_duration_vintage/REPORT.md) confirms 33 versus 263 projected days, with shortening in between. No admissible duration at declaration or +72h, signed target change, new model, or FY2025 access.
