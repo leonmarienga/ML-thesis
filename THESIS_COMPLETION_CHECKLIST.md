@@ -1759,3 +1759,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 06:12 UTC: apply the Big Dry Creek coverage gate
 
 - **Archive retrieved and independently checked; no skill score:** [Big Dry Creek results](research/physical/big_dry_creek_2013_transfer/RESULTS.md) preserve two USGS originals and 754/960 eligible common slots. The locked overall, daily and gap limits failed. Do not trim the window or substitute station data.
+
+### 2026-12-19 07:12 UTC: compare timing arms at matched review workload
+
+- **Recomputed on previously examined records:** [Matched review timing](research/funding_rl/timing_equal_review_budget/REPORT.md) verifies 11/13 at declaration vs 13/13 at +72h proxy at 40 reviews; both increments arise from FY2022. Not a prospective result; no promotion or embargo access.

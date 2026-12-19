@@ -1,0 +1,243 @@
+{
+  "n": 376,
+  "positives": 13,
+  "arms": [
+    {
+      "arm": "fixed_metadata_purged_forward",
+      "by_year": [
+        {
+          "year": 2019,
+          "n": 68,
+          "positives": 4,
+          "quota": 7,
+          "hits": 4,
+          "cut_tie_straddles": false,
+          "min": 4,
+          "max": 4
+        },
+        {
+          "year": 2020,
+          "n": 43,
+          "positives": 1,
+          "quota": 5,
+          "hits": 1,
+          "cut_tie_straddles": false,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "year": 2021,
+          "n": 57,
+          "positives": 1,
+          "quota": 6,
+          "hits": 1,
+          "cut_tie_straddles": false,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "year": 2022,
+          "n": 52,
+          "positives": 3,
+          "quota": 6,
+          "hits": 1,
+          "cut_tie_straddles": false,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "year": 2023,
+          "n": 68,
+          "positives": 2,
+          "quota": 7,
+          "hits": 2,
+          "cut_tie_straddles": false,
+          "min": 2,
+          "max": 2
+        },
+        {
+          "year": 2024,
+          "n": 88,
+          "positives": 2,
+          "quota": 9,
+          "hits": 2,
+          "cut_tie_straddles": false,
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "quota": 40,
+      "hits": 11,
+      "hard_alerts": 45,
+      "hard_hits": 10
+    },
+    {
+      "arm": "T0_action_proxy",
+      "by_year": [
+        {
+          "year": 2019,
+          "n": 68,
+          "positives": 4,
+          "quota": 7,
+          "hits": 4,
+          "cut_tie_straddles": false,
+          "min": 4,
+          "max": 4
+        },
+        {
+          "year": 2020,
+          "n": 43,
+          "positives": 1,
+          "quota": 5,
+          "hits": 1,
+          "cut_tie_straddles": false,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "year": 2021,
+          "n": 57,
+          "positives": 1,
+          "quota": 6,
+          "hits": 1,
+          "cut_tie_straddles": false,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "year": 2022,
+          "n": 52,
+          "positives": 3,
+          "quota": 6,
+          "hits": 1,
+          "cut_tie_straddles": false,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "year": 2023,
+          "n": 68,
+          "positives": 2,
+          "quota": 7,
+          "hits": 2,
+          "cut_tie_straddles": false,
+          "min": 2,
+          "max": 2
+        },
+        {
+          "year": 2024,
+          "n": 88,
+          "positives": 2,
+          "quota": 9,
+          "hits": 2,
+          "cut_tie_straddles": false,
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "quota": 40,
+      "hits": 11,
+      "hard_alerts": 44,
+      "hard_hits": 10
+    },
+    {
+      "arm": "T72_action_proxy",
+      "by_year": [
+        {
+          "year": 2019,
+          "n": 68,
+          "positives": 4,
+          "quota": 7,
+          "hits": 4,
+          "cut_tie_straddles": true,
+          "min": 4,
+          "max": 4
+        },
+        {
+          "year": 2020,
+          "n": 43,
+          "positives": 1,
+          "quota": 5,
+          "hits": 1,
+          "cut_tie_straddles": false,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "year": 2021,
+          "n": 57,
+          "positives": 1,
+          "quota": 6,
+          "hits": 1,
+          "cut_tie_straddles": false,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "year": 2022,
+          "n": 52,
+          "positives": 3,
+          "quota": 6,
+          "hits": 3,
+          "cut_tie_straddles": false,
+          "min": 3,
+          "max": 3
+        },
+        {
+          "year": 2023,
+          "n": 68,
+          "positives": 2,
+          "quota": 7,
+          "hits": 2,
+          "cut_tie_straddles": false,
+          "min": 2,
+          "max": 2
+        },
+        {
+          "year": 2024,
+          "n": 88,
+          "positives": 2,
+          "quota": 9,
+          "hits": 2,
+          "cut_tie_straddles": false,
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "quota": 40,
+      "hits": 13,
+      "hard_alerts": 23,
+      "hard_hits": 9
+    }
+  ],
+  "paired_positive_overlap": {
+    "metadata_to_72h": {
+      "hard": {
+        "both": 7,
+        "first_only": 3,
+        "second_only": 2,
+        "neither": 1
+      },
+      "equal_quota": {
+        "both": 11,
+        "first_only": 0,
+        "second_only": 2,
+        "neither": 0
+      }
+    },
+    "t0_to_72h": {
+      "hard": {
+        "both": 7,
+        "first_only": 3,
+        "second_only": 2,
+        "neither": 1
+      },
+      "equal_quota": {
+        "both": 11,
+        "first_only": 0,
+        "second_only": 2,
+        "neither": 0
+      }
+    }
+  }
+}
