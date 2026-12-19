@@ -1,0 +1,22 @@
+{
+  "rectangle_epsg3857": [
+    -17442381.4018806,
+    2374652.56541554,
+    -17438717.2361381,
+    2380226.16962686
+  ],
+  "queries": [
+    {
+      "url": "https://services3.arcgis.com/fsrDo0QMPlK9CkZD/ArcGIS/rest/services/Maui_County_Building_Footprints_2018_2019/FeatureServer/0/query?where=1%3D1&geometry=-17442381.4018806%2C2374652.56541554%2C-17438717.2361381%2C2380226.16962686&geometryType=esriGeometryEnvelope&inSR=3857&spatialRel=esriSpatialRelIntersects&returnCountOnly=true&returnGeometry=false&f=json",
+      "response": {
+        "count": 3144
+      }
+    },
+    {
+      "url": "https://services3.arcgis.com/fsrDo0QMPlK9CkZD/ArcGIS/rest/services/MauiCountyBuildingFootprints2020/FeatureServer/0/query?where=1%3D1&geometry=-17442381.4018806%2C2374652.56541554%2C-17438717.2361381%2C2380226.16962686&geometryType=esriGeometryEnvelope&inSR=3857&spatialRel=esriSpatialRelIntersects&returnCountOnly=true&returnGeometry=false&f=json",
+      "response": {
+        "count": 3343
+      }
+    }
+  ]
+}

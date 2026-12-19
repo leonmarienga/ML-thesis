@@ -1729,3 +1729,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 00:12 UTC: structure-damage denominator admission
 
 - **Metadata verified and fictional stress test independently recomputed:** [Standing-footprint exclusion](research/authentic/structure_assessment_admission/REPORT.md) documents outcome-dependent omission in the post-fire source; do not use as a baseline roster. 307/1,755 constructed reversals, none certified under conservative bounds. FEMA filtered record access unresolved. No features, labels, fittings, or FY2025 data added.
+
+### 2026-12-19 01:12 UTC: identify and count two pre-fire Maui footprint inventories
+
+- **Source and aggregate acquisition verified:** [Pre-fire roster check](research/authentic/maui_prefire_roster/REPORT.md) confirms 3,144 versus 3,343 intersecting features in a common discovery rectangle. This is not the damage product's coverage or a unique-building match. Exact coverage and original grade vintage remain required; no outcomes or model changed.
