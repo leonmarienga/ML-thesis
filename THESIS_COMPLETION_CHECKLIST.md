@@ -1755,3 +1755,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 05:12 UTC: lock a cross-watershed hindcast before subdaily scoring
 
 - **Metadata and pre-value protocol:** [Big Dry Creek September 2013](research/physical/big_dry_creek_2013_transfer/PROTOCOL.md) fixes gauges, leads, coverage and a primary comparison. Verify station epochs and nesting before opening the archive. No observations scored.
+
+### 2026-12-19 06:12 UTC: apply the Big Dry Creek coverage gate
+
+- **Archive retrieved and independently checked; no skill score:** [Big Dry Creek results](research/physical/big_dry_creek_2013_transfer/RESULTS.md) preserve two USGS originals and 754/960 eligible common slots. The locked overall, daily and gap limits failed. Do not trim the window or substitute station data.

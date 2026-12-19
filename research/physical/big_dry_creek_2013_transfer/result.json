@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "up": {
+      "sha256": "647bfac3a6a570af6ec7b2c7c776f43202491040d156629e93ebc15e8920b3b5",
+      "count": 1021,
+      "series": "74958edd72254d1bbb18d246d3af6153",
+      "eligible": 1021,
+      "exclusions": {},
+      "missing_times": 0,
+      "coordinates": [
+        "-105.035388888889",
+        "39.9056805555556"
+      ],
+      "last_modified": [
+        "2025-08-14 14:45:56.872269+00:00"
+      ]
+    },
+    "down": {
+      "sha256": "d3959a411fbdff4e03ff55f8c0ce46cdd1cd74e431c26d177c9130616c8b9159",
+      "count": 995,
+      "series": "0465dadbf64d4664afc672c3d1e1fe1c",
+      "eligible": 995,
+      "exclusions": {},
+      "missing_times": 26,
+      "coordinates": [
+        "-104.831986",
+        "40.068833"
+      ],
+      "last_modified": [
+        "2025-08-13 10:04:31.544066+00:00"
+      ]
+    }
+  },
+  "preintersection": {
+    "0/1": 897,
+    "0/3": 888,
+    "0/6": 888,
+    "1/1": 893,
+    "1/3": 888,
+    "1/6": 890,
+    "3/1": 893,
+    "3/3": 886,
+    "3/6": 886
+  },
+  "common": 754,
+  "by_day": [
+    87,
+    96,
+    96,
+    96,
+    80,
+    19,
+    38,
+    83,
+    68,
+    91
+  ],
+  "max_gap_hours": 10.25,
+  "pass": false
+}
