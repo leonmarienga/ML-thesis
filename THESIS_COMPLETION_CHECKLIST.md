@@ -1747,3 +1747,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 04:12 UTC: reconcile review edition handoff and question locators
 
 - **Verified against pinned evidence:** [Versioned handoff and five-question crosswalk](research/manuscript_hydrology/review_edition_handoff/REPORT.md) distinguishes the staged 104-page archive from the author-delivered 100-page edition and checks 15 pointers. No change to either archival ZIP.
+
+### 2026-12-19: verify a prototype evaluation seed
+
+- **Aggregate replay and ledger parity:** [Evaluation comparison seed](research/software/openfema_evaluation_seed/REPORT.md) verifies 3,008 archived predictions and five metrics across eight arms. Comparability labels and FY2025 exclusion retained. No site deployed or duplicate private website created.
