@@ -1,0 +1,16 @@
+# California wildfire identity and accounting reconciliation
+
+**Resolved:** the archived $749.21M wildfire was DR-4344, declared October 10, **2017**, in U.S. federal **FY2018**. DR-4407 was declared November 12, **2018**, in **FY2019**, with an archived target of $60.58M. Fiscal year is not calendar year. These are historical research targets, not independently certified net obligations or economic losses.
+
+Matched the two IDs directly in the [pinned research cohort](https://github.com/leonmarienga/ML-thesis/blob/ac0d631f2e130cd7020f1c6d249882afce198d74/research/results/hazards/cohort_features.csv) to [GAO’s declaration scope](https://www.gao.gov/assets/gao-20-5.pdf#page=8) and the original private infrastructure pilot. The pilot archive was recovered from the user's saved files, passed archive CRC and all seven manifest digests, and was inspected for these two declarations only. **Its two joins are correct.** Its 2017 acreage and structure figures attach to DR-4344; its later three-fire report attaches to DR-4407. The misleading shorthand is the historical chat year label, not a confirmed pilot-file misjoin. The pilot is unchanged and is not redistributed here.
+
+| Declaration | GAO scope and eventual severity | Frozen / pilot band |
+| --- | --- | --- |
+| DR-4344 | October 2017 fires in the declaration; [240,138 acres and 8,924 destroyed structures](https://www.gao.gov/assets/gao-20-5.pdf#page=49) | B6 / B5 |
+| DR-4407 | November 2018 Camp, Woolsey and Hill; [254,816 acres and 20,295 destroyed structures](https://www.gao.gov/assets/gao-20-5.pdf#page=57) | B4 / B4 |
+
+The pilot changed the top cut from $500M to $1B, not the observed target. Both GAO physical figures are retrospective, not a declaration or +72-hour measurement; all ten relevant pilot evidence rows are explicitly uncertified as-of. The GAO three-fire subtotal is not the later two-fire DINS subtotal; editions and coverage differ. Larger physical totals coexisting with lower archived mission-assignment obligation targets are descriptive for these two cases, not a population relationship.
+
+[GAO Table 8](https://www.gao.gov/assets/gao-20-5.pdf#page=51) lists $1,039,949,927 for DR-4344, and [Table 14](https://www.gao.gov/assets/gao-20-5.pdf#page=59) lists $138,098,016 for DR-4407 under its mission-assignment cost headings. Both are as of March 31, 2019, but that is 537 vs 139 days after the respective declarations. Agency subtotals add to each published total. Compared to the archived values, the gaps are $290,736,114.59 and $77,516,044.35; no action-level account chain explains them here. Substituting GAO Table 8 would also push DR-4344 into pilot B6, so the estimand mismatch materially changes a label. Do not replace the archive target, infer signed deobligations from a delta, or equate it to the separate PA/IA tables. Next evidence gate: obtain dated signed action records at common maturity before lower-grain accounting comparisons.
+
+The [typed fixture](case_checks.json) records only these two already examined pre-2025 rows and the public GAO arithmetic. Use `node verify.mjs` for the exact cents, ages and band checks. No FY2025 outcome accessed, no model fit, no new label or candidate promoted.

@@ -1771,3 +1771,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 09:12 UTC: test route checks against a hard service deadline
 
 - **Exact synthetic comparison tested:** [On-time route decision](research/synthetic/route_check_deadline/REPORT.md) separates waiting from utility penalties across 81 fictional laws. Waiting never improved two-hour cases but sometimes improved three-hour cases. No operational or funding claim.
+
+### 2026-12-19 10:12 UTC: reconcile California calendar years, bands and accounting scope
+
+- **Identity and pilot joins verified:** [California fire identity](research/funding_rl/california_fire_identity/REPORT.md) confirms the $749.21M archived target is DR-4344 (October 2017/FY2018), not DR-4407. The two pilot joins are correct; GAO accounting snapshots cannot replace the research labels. No protected data changed.

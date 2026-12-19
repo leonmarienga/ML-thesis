@@ -1,0 +1,53 @@
+{
+  "cohort_ref": "ac0d631f2e130cd7020f1c6d249882afce198d74",
+  "cohort_blob": "1274fa8381abc34032b55bba4d78e71999f515a9",
+  "pilot_sha256": "0c76ed929a395cc9ec10a81ce43b5ea833a3120922c371bb0a2000d777e6f1ba",
+  "pilot_manifest_checks": 7,
+  "gao_cutoff": "2019-03-31",
+  "cases": [
+    {
+      "dr": 4344,
+      "declaration": "2017-10-10",
+      "fy": 2018,
+      "target_cents": 74921381241,
+      "gao": [
+        955702040,
+        81045000,
+        1029000,
+        2173887
+      ],
+      "gao_total_usd": 1039949927,
+      "age_days": 537,
+      "gao_excess_over_archive_cents": 29073611459,
+      "acres": 240138,
+      "structures_destroyed": 8924,
+      "bands": {
+        "frozen": 6,
+        "revised": 5,
+        "invalid_gao_revised": 6
+      }
+    },
+    {
+      "dr": 4407,
+      "declaration": "2018-11-12",
+      "fy": 2019,
+      "target_cents": 6058197165,
+      "gao": [
+        101215000,
+        27067100,
+        6838000,
+        2977916
+      ],
+      "gao_total_usd": 138098016,
+      "age_days": 139,
+      "gao_excess_over_archive_cents": 7751604435,
+      "acres": 254816,
+      "structures_destroyed": 20295,
+      "bands": {
+        "frozen": 4,
+        "revised": 4,
+        "invalid_gao_revised": 4
+      }
+    }
+  ]
+}
