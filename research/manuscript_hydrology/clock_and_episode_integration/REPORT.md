@@ -1,0 +1,9 @@
+# Clock, episode and archive coverage manuscript source
+
+**Drafted and source-verified.** [Six-chapter Markdown](MANUSCRIPT.md) integrates four verified work objects through new Methods §3.42, Results §4.42, Discussion §5.32 and Conclusion §6.9. The same 40 declaration alerts support different direct versus any-member episode coverage. The additions also separate wildfire accounting scope, FCC service state and reported FEMA receipt, and distinguish failed archive support from a negative streamflow skill score. No historical targets or further model fits were needed. The six chapters are preserved; existing tables, mathematical text, figures and appendices are undisturbed.
+
+## Reproduction
+
+From the [pinned 398k-character evidence-support source](https://github.com/leonmarienga/ML-thesis/blob/e268286b6ba91e8fed17e5c5668f082ca8d0825f/research/manuscript_hydrology/evidence_support_integration/MANUSCRIPT.md) (Git blob `9849151a0c0d864742c16be4d0ac4bf11d7eb9a0`), first generate the exact paired-support successor with the [paired-support recipe](https://github.com/leonmarienga/ML-thesis/tree/9e1216979c320e25d856b337522da78c3ed664eb/research/manuscript_hydrology/paired_support_integration). Then run `python build.py PAIRED.md inserts.json rebuilt.md` and compare with the tracked Markdown. During source assembly, two deterministic insert passes matched. Removing exactly the new sections restored the paired source unchanged; section keys appeared once and all six chapter anchors survived. The table was generated from the verified timing JSON. This receipt covers source structure, not native rendering.
+
+The separately staged 104-page review package remains intact. This is not a fresh PDF, package, participant evaluation, funding model, forecast validation, or formal filing. Track A and all 143 reserved FY2025 outcomes remain protected.

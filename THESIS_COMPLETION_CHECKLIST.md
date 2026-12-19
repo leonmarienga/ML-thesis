@@ -1785,3 +1785,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 11:12 UTC: verify rare-funding timing results at the episode level
 
 - **Historical aggregate analysis independently verified:** [Episode coverage](research/funding_rl/timing_episode_review/REPORT.md) holds 40 declaration alerts fixed. At +72h there are two additional direct detections but only one additional positive episode touched under any-member credit. No earlier family linkage, intervention, independent validation, FY2025 access, or release change is implied.
+
+### 2026-12-19 12:12 UTC: integrate clock and episode evidence into six-chapter source
+
+- **Drafted and structurally verified:** [Clock and episode successor](research/manuscript_hydrology/clock_and_episode_integration/REPORT.md) adds four connected sections without altering predecessor material. Native rendering and next release remain separate; the staged 104-page package is unchanged. No FY2025 access.
