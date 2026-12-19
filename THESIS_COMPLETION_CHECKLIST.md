@@ -1725,3 +1725,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-18 23:12 UTC: Helene outage denominator diagnostic
 
 - **Source and arithmetic verification complete:** [DOE edition audit](research/authentic/helene_outage_denominator_audit/REPORT.md) shows North Carolina report #4 is incompatible with the surrounding four editions under a common denominator, even allowing ±1 percentage point. Preserve as printed, do not repair or model the trajectory; source cause and vintage remain unverified. No FY2025 data or modeling.
+
+### 2026-12-19 00:12 UTC: structure-damage denominator admission
+
+- **Metadata verified and fictional stress test independently recomputed:** [Standing-footprint exclusion](research/authentic/structure_assessment_admission/REPORT.md) documents outcome-dependent omission in the post-fire source; do not use as a baseline roster. 307/1,755 constructed reversals, none certified under conservative bounds. FEMA filtered record access unresolved. No features, labels, fittings, or FY2025 data added.
