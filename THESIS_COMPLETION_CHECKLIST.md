@@ -1763,3 +1763,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 07:12 UTC: compare timing arms at matched review workload
 
 - **Recomputed on previously examined records:** [Matched review timing](research/funding_rl/timing_equal_review_budget/REPORT.md) verifies 11/13 at declaration vs 13/13 at +72h proxy at 40 reviews; both increments arise from FY2022. Not a prospective result; no promotion or embargo access.
+
+### 2026-12-19 08:12 UTC: quantify RQ5 nonresponse sensitivity before enrollment
+
+- **Fictional arithmetic implemented and checked:** [Missing outcome bounds](research/followup_20261128/rq5_missing_outcome_bounds/REPORT.md) shows a +27-point complete-case difference can coexist with negative full-denominator effects; feasibility-zero, timeout and missing remain distinct. No participant data, policy effect or institutional approval.

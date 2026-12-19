@@ -1,0 +1,95 @@
+{
+  "scope": "fictional one-case-per-assigned-unit example, no participant data",
+  "arms": [
+    {
+      "name": "Human-only second look",
+      "scores": [
+        [
+          "feasible",
+          60,
+          16
+        ],
+        [
+          "infeasible",
+          0,
+          4
+        ],
+        [
+          "timeout",
+          null,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Human–AI second look",
+      "scores": [
+        [
+          "feasible",
+          75,
+          16
+        ],
+        [
+          "missing",
+          null,
+          2
+        ],
+        [
+          "timeout",
+          null,
+          6
+        ]
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "name": "Human-only second look",
+      "n": 24,
+      "known": 20,
+      "missing": 4,
+      "observed_sum_points": 960,
+      "observed_mean_pct": 48,
+      "assigned_lower_pct": 40,
+      "assigned_upper_pct": 56.666666666666664
+    },
+    {
+      "name": "Human–AI second look",
+      "n": 24,
+      "known": 16,
+      "missing": 8,
+      "observed_sum_points": 1200,
+      "observed_mean_pct": 75,
+      "assigned_lower_pct": 50,
+      "assigned_upper_pct": 83.33333333333333
+    }
+  ],
+  "complete_case_contrast_pp": 27,
+  "assigned_effect_bounds_pp": [
+    -6.666666666666667,
+    43.333333333333336
+  ],
+  "missing_mean_examples": [
+    {
+      "human_missing_mean_pct": 100,
+      "hybrid_missing_mean_pct": 0,
+      "effect_pp": -6.666666666666667
+    },
+    {
+      "human_missing_mean_pct": 60,
+      "hybrid_missing_mean_pct": 0,
+      "effect_pp": 0
+    },
+    {
+      "human_missing_mean_pct": 50,
+      "hybrid_missing_mean_pct": 25,
+      "effect_pp": 10
+    }
+  ],
+  "grid_sign_counts": {
+    "negative": 18408,
+    "zero": 0,
+    "positive": 244122217
+  },
+  "max_grid_assignments": 244140625
+}
