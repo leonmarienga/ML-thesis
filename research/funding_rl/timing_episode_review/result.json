@@ -1,0 +1,52 @@
+{
+  "declarations": 376,
+  "episodes": 325,
+  "positive_declarations": 13,
+  "positive_episodes": 11,
+  "arms": {
+    "fixed_metadata_purged_forward": {
+      "alerts": 40,
+      "positive_declarations": 11,
+      "alerted_episodes": 31,
+      "positive_episode_any_member": 10,
+      "positive_episode_positive_member": 9,
+      "positive_episode_all_positive_members": 9,
+      "negative_episode_alerts": 21,
+      "negative_declaration_alerts_in_positive_episodes": 6
+    },
+    "T0_action_proxy": {
+      "alerts": 40,
+      "positive_declarations": 11,
+      "alerted_episodes": 30,
+      "positive_episode_any_member": 10,
+      "positive_episode_positive_member": 9,
+      "positive_episode_all_positive_members": 9,
+      "negative_episode_alerts": 20,
+      "negative_declaration_alerts_in_positive_episodes": 7
+    },
+    "T72_action_proxy": {
+      "alerts": 40,
+      "positive_declarations": 13,
+      "alerted_episodes": 33,
+      "positive_episode_any_member": 11,
+      "positive_episode_positive_member": 11,
+      "positive_episode_all_positive_members": 11,
+      "negative_episode_alerts": 22,
+      "negative_declaration_alerts_in_positive_episodes": 3
+    }
+  },
+  "overlaps": {
+    "fixed_metadata_purged_forward": {
+      "direct_72_only": 2,
+      "direct_earlier_only": 0,
+      "any_member_72_only": 1,
+      "any_member_earlier_only": 0
+    },
+    "T0_action_proxy": {
+      "direct_72_only": 2,
+      "direct_earlier_only": 0,
+      "any_member_72_only": 1,
+      "any_member_earlier_only": 0
+    }
+  }
+}

@@ -1781,3 +1781,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 - **Public sources and arithmetic verified; not admitted for modeling:** [Puerto Rico clocks and service versus damage](research/authentic/puerto_rico_comm_dpm/REPORT.md) preserves Fiona site counts and differing denominators, and distinguishes the Maria eastern proxy's acquisition, reported FEMA delivery and public catalogue date. No target or FY2025 read.
 
 - **Software data prepared and checked:** [Matched dollars panel](research/software/openfema_evaluation_seed/BAND_COUNT_PANEL.md) preserves eight matched arms and dollar-threshold alerts distinct from timing and frozen Track A. No site deployed.
+
+### 2026-12-19 11:12 UTC: verify rare-funding timing results at the episode level
+
+- **Historical aggregate analysis independently verified:** [Episode coverage](research/funding_rl/timing_episode_review/REPORT.md) holds 40 declaration alerts fixed. At +72h there are two additional direct detections but only one additional positive episode touched under any-member credit. No earlier family linkage, intervention, independent validation, FY2025 access, or release change is implied.
