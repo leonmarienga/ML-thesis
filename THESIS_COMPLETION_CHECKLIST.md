@@ -1751,3 +1751,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19: verify a prototype evaluation seed
 
 - **Aggregate replay and ledger parity:** [Evaluation comparison seed](research/software/openfema_evaluation_seed/REPORT.md) verifies 3,008 archived predictions and five metrics across eight arms. Comparability labels and FY2025 exclusion retained. No site deployed or duplicate private website created.
+
+### 2026-12-19 05:12 UTC: lock a cross-watershed hindcast before subdaily scoring
+
+- **Metadata and pre-value protocol:** [Big Dry Creek September 2013](research/physical/big_dry_creek_2013_transfer/PROTOCOL.md) fixes gauges, leads, coverage and a primary comparison. Verify station epochs and nesting before opening the archive. No observations scored.
