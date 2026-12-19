@@ -1,0 +1,124 @@
+{
+  "base": "https://services1.arcgis.com/jUJYIo9tSA7EHvfZ/ArcGIS/rest/services/POSTFIRE_MASTER_DATA_SHARE/FeatureServer/0",
+  "where": "INCIDENTSTARTDATE >= TIMESTAMP '2018-11-01 00:00:00' AND INCIDENTSTARTDATE < TIMESTAMP '2018-12-01 00:00:00' AND INCIDENTNAME IN ('Camp','Woolsey')",
+  "exactWhere": "INCIDENTSTARTDATE >= TIMESTAMP '2018-11-01 00:00:00' AND INCIDENTSTARTDATE < TIMESTAMP '2018-12-01 00:00:00' AND INCIDENTNAME IN ('Camp','Woolsey') AND INCIDENTNUM IN ('CABTU 016737','CALAC 33891')",
+  "groups": "INCIDENTNAME,INCIDENTNUM,INCIDENTSTARTDATE,COUNTY,DAMAGE",
+  "exactGroups": "INCIDENTNUM",
+  "params": {
+    "outStatistics": "[{\"statisticType\":\"count\",\"onStatisticField\":\"OBJECTID\",\"outStatisticFieldName\":\"N\"}]",
+    "returnGeometry": "false",
+    "f": "pjson"
+  },
+  "dataLastEditDate": 1767736301240,
+  "extract_day_utc": "2026-12-19",
+  "rows": [
+    {
+      "INCIDENTNAME": "Camp",
+      "INCIDENTNUM": "CABTU 016737",
+      "COUNTY": "Butte",
+      "DAMAGE": "Affected (>0-10%)",
+      "N": 626,
+      "INCIDENTSTARTDATE": 1541635200000
+    },
+    {
+      "INCIDENTNAME": "Camp",
+      "INCIDENTNUM": "CABTU 016737",
+      "COUNTY": "Butte",
+      "DAMAGE": "Minor (10-25%)",
+      "N": 101,
+      "INCIDENTSTARTDATE": 1541635200000
+    },
+    {
+      "INCIDENTNAME": "Camp",
+      "INCIDENTNUM": "CABTU 016737",
+      "COUNTY": "Butte",
+      "DAMAGE": "Major (25-50%)",
+      "N": 27,
+      "INCIDENTSTARTDATE": 1541635200000
+    },
+    {
+      "INCIDENTNAME": "Camp",
+      "INCIDENTNUM": "CABTU 016737",
+      "COUNTY": "Butte",
+      "DAMAGE": "Destroyed (>50%)",
+      "N": 18804,
+      "INCIDENTSTARTDATE": 1541635200000
+    },
+    {
+      "INCIDENTNAME": "Camp",
+      "INCIDENTNUM": "CABTU 016737",
+      "COUNTY": "Butte",
+      "DAMAGE": "No Damage",
+      "N": 4066,
+      "INCIDENTSTARTDATE": 1541635200000
+    },
+    {
+      "INCIDENTNAME": "Woolsey",
+      "INCIDENTNUM": "CALAC 33891",
+      "COUNTY": "Los Angeles",
+      "DAMAGE": "Affected (>0-10%)",
+      "N": 165,
+      "INCIDENTSTARTDATE": 1541635200000
+    },
+    {
+      "INCIDENTNAME": "Woolsey",
+      "INCIDENTNUM": "CALAC 33891",
+      "COUNTY": "Los Angeles",
+      "DAMAGE": "Minor (10-25%)",
+      "N": 40,
+      "INCIDENTSTARTDATE": 1541635200000
+    },
+    {
+      "INCIDENTNAME": "Woolsey",
+      "INCIDENTNUM": "CALAC 33891",
+      "COUNTY": "Los Angeles",
+      "DAMAGE": "Major (25-50%)",
+      "N": 45,
+      "INCIDENTSTARTDATE": 1541635200000
+    },
+    {
+      "INCIDENTNAME": "Woolsey",
+      "INCIDENTNUM": "CALAC 33891",
+      "COUNTY": "Los Angeles",
+      "DAMAGE": "Destroyed (>50%)",
+      "N": 1462,
+      "INCIDENTSTARTDATE": 1541635200000
+    },
+    {
+      "INCIDENTNAME": "Woolsey",
+      "INCIDENTNUM": "CALAC 33891",
+      "COUNTY": "Ventura",
+      "DAMAGE": "Affected (>0-10%)",
+      "N": 71,
+      "INCIDENTSTARTDATE": 1541635200000
+    },
+    {
+      "INCIDENTNAME": "Woolsey",
+      "INCIDENTNUM": "CALAC 33891",
+      "COUNTY": "Ventura",
+      "DAMAGE": "Minor (10-25%)",
+      "N": 26,
+      "INCIDENTSTARTDATE": 1541635200000
+    },
+    {
+      "INCIDENTNAME": "Woolsey",
+      "INCIDENTNUM": "CALAC 33891",
+      "COUNTY": "Ventura",
+      "DAMAGE": "Major (25-50%)",
+      "N": 17,
+      "INCIDENTSTARTDATE": 1541635200000
+    },
+    {
+      "INCIDENTNAME": "Woolsey",
+      "INCIDENTNUM": "CALAC 33891",
+      "COUNTY": "Ventura",
+      "DAMAGE": "Destroyed (>50%)",
+      "N": 181,
+      "INCIDENTSTARTDATE": 1541635200000
+    }
+  ],
+  "totals": {
+    "CABTU 016737": 23624,
+    "CALAC 33891": 2007
+  }
+}

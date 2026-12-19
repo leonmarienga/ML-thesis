@@ -1737,3 +1737,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 02:12 UTC: qualify California wildfire field inspections
 
 - **Source and date arithmetic verified:** [DINS measurement and clock gate](research/authentic/california_dins_2018_clock_gate/REPORT.md) separates the 2018 collection break, Camp/Woolsey exposure and final physical damage, and shared declaration scope. Exact field coverage and as-issued release remain required. No model or funding target admitted.
+
+### 2026-12-19 03:12 UTC: cross-check Camp/Woolsey inspection counts
+
+- **Aggregate acquisition and offline verification:** [CAL FIRE DINS results](research/authentic/california_dins_2018_counts/REPORT.md) reproduce both official incident damage subtotals; the absence of a No Damage group for Woolsey blocks a comparable rate. No decision-time feature, funding outcome, or new independent case admitted.
