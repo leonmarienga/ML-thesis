@@ -1,0 +1,141 @@
+{
+  "documents": [
+    {
+      "episode": "Ian",
+      "issue": "2022-09-29",
+      "notice": "2022-10-25",
+      "doc": "Initial",
+      "share": 100,
+      "days_of_coverage": 30,
+      "scope": "incident_start",
+      "issue_days_after_declaration": 0,
+      "register_days_after_issue": 26
+    },
+    {
+      "episode": "Ian",
+      "issue": "2022-10-04",
+      "notice": "2022-10-25",
+      "doc": "Amendment 4",
+      "share": 100,
+      "days_of_coverage": 30,
+      "scope": "extension",
+      "issue_days_after_declaration": 5,
+      "register_days_after_issue": 21
+    },
+    {
+      "episode": "Ian",
+      "issue": "2022-11-28",
+      "notice": "2023-01-09",
+      "doc": "Amendment 13",
+      "share": 100,
+      "days_of_coverage": 15,
+      "scope": "extension_through_2022-12-07",
+      "issue_days_after_declaration": 60,
+      "register_days_after_issue": 42
+    },
+    {
+      "episode": "Maria",
+      "issue": "2017-11-02",
+      "notice": "2017-11-16",
+      "doc": "Amendment 5",
+      "share": 90,
+      "days_of_coverage": null,
+      "scope": "PA_except_previous_100",
+      "issue_days_after_declaration": 43,
+      "register_days_after_issue": 14
+    },
+    {
+      "episode": "Maria",
+      "issue": "2018-05-23",
+      "notice": "2018-06-13",
+      "doc": "Amendment 8",
+      "share": 100,
+      "days_of_coverage": 90,
+      "scope": "emergency_power_restoration_extension",
+      "issue_days_after_declaration": 245,
+      "register_days_after_issue": 21
+    },
+    {
+      "episode": "Maria",
+      "issue": "2018-05-23",
+      "notice": "2018-06-13",
+      "doc": "Amendment 8",
+      "share": 100,
+      "days_of_coverage": 120,
+      "scope": "emergency_temporary_power_and_STEP_extension",
+      "issue_days_after_declaration": 245,
+      "register_days_after_issue": 21
+    }
+  ],
+  "hypothetical_thresholds": [
+    {
+      "threshold_usd": 50000000,
+      "crossings": {
+        "75to90": [
+          55555556,
+          66666666
+        ],
+        "75to100": [
+          50000000,
+          66666666
+        ],
+        "90to100": [
+          50000000,
+          55555555
+        ]
+      }
+    },
+    {
+      "threshold_usd": 200000000,
+      "crossings": {
+        "75to90": [
+          222222223,
+          266666666
+        ],
+        "75to100": [
+          200000000,
+          266666666
+        ],
+        "90to100": [
+          200000000,
+          222222222
+        ]
+      }
+    },
+    {
+      "threshold_usd": 500000000,
+      "crossings": {
+        "75to90": [
+          555555556,
+          666666666
+        ],
+        "75to100": [
+          500000000,
+          666666666
+        ],
+        "90to100": [
+          500000000,
+          555555555
+        ]
+      }
+    },
+    {
+      "threshold_usd": 1000000000,
+      "crossings": {
+        "75to90": [
+          1111111112,
+          1333333333
+        ],
+        "75to100": [
+          1000000000,
+          1333333333
+        ],
+        "90to100": [
+          1000000000,
+          1111111111
+        ]
+      }
+    }
+  ],
+  "enumeration_cells": 240
+}
