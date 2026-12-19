@@ -1,0 +1,28 @@
+{
+  "population": 10,
+  "high_count_grid": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "quantity": [
+    1000,
+    1400
+  ],
+  "unit_price": [
+    6000,
+    8000
+  ],
+  "fixed": 1000000,
+  "threshold": 10000000,
+  "false_alarm": 1,
+  "miss_costs": [
+    1,
+    2,
+    3
+  ]
+}
