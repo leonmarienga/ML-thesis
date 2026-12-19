@@ -1797,3 +1797,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 14:12 UTC: separate assignment prices from declaration funding bands
 
 - **Authentic input and exact non-identification test:** [Ian DFA/FOS granularity](research/funding_rl/ian_mission_type_granularity/REPORT.md) checks category totals and mathematically bounds hypothetical assignment counts; their differing averages do not identify median rankings or a Bands 5–6 cross-tab. No label admission, new experiment fit, or FY2025 access.
+
+### 2026-12-19: collect five engineering-activity workload leads
+
+- **Source-backed physical quantities checked, no specialist fit:** [USACE workload admission](research/authentic/usace_activity_workload/REPORT.md) distinguishes debris, grid, temporary power, roofing and housing activities. All 16 retrospective rows withheld from early modeling; no signed target or embargo read.

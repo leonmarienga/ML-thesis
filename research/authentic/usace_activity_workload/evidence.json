@@ -1,0 +1,203 @@
+{
+  "sources": {
+    "PR": "https://www.sad.usace.army.mil/Media/News-Releases/Article/1359614/",
+    "GRID": "https://www.usace.army.mil/Media/Images/igphoto/2003916864/",
+    "POWER": "https://www.nww.usace.army.mil/Media/News-Releases/Article/1615728/",
+    "ROOF": "https://www.usace.army.mil/Media/News/Article/1423061/",
+    "HOUSING": "https://www.nad.usace.army.mil/Media/News-Stories/Article/1508087/"
+  },
+  "observations": [
+    {
+      "activity": "debris",
+      "source": "PR",
+      "stage": "disposed_lower_bound",
+      "value": 62542,
+      "unit": "cubic_yard",
+      "episode_scope": "Maria context",
+      "edition_day": "2017-10-31",
+      "observation_day": null,
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "debris",
+      "source": "PR",
+      "stage": "municipalities_tasked",
+      "value": 39,
+      "unit": "municipality",
+      "episode_scope": "Maria context",
+      "edition_day": "2017-10-31",
+      "observation_day": null,
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "grid",
+      "source": "GRID",
+      "stage": "received",
+      "value": 52427,
+      "unit": "pole",
+      "episode_scope": "Maria context",
+      "edition_day": null,
+      "observation_day": null,
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "grid",
+      "source": "GRID",
+      "stage": "received",
+      "value": 5795,
+      "unit": "conductor_mile",
+      "episode_scope": "Maria context",
+      "edition_day": null,
+      "observation_day": null,
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "power",
+      "source": "PR",
+      "stage": "reported_installed",
+      "value": 364,
+      "unit": "generator",
+      "episode_scope": "Maria context",
+      "edition_day": "2017-10-31",
+      "observation_day": null,
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "power",
+      "source": "PR",
+      "stage": "installation_in_progress",
+      "value": 41,
+      "unit": "installation",
+      "episode_scope": "Maria context",
+      "edition_day": "2017-10-31",
+      "observation_day": null,
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "power",
+      "source": "POWER",
+      "stage": "active",
+      "value": 98,
+      "unit": "generator",
+      "episode_scope": "Irma and Maria combined",
+      "edition_day": "2018-08-29",
+      "observation_day": "2018-08-27",
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "power",
+      "source": "POWER",
+      "stage": "deinstalled",
+      "value": 1190,
+      "unit": "generator",
+      "episode_scope": "Irma and Maria combined",
+      "edition_day": "2018-08-29",
+      "observation_day": "2018-08-27",
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "power",
+      "source": "POWER",
+      "stage": "released_to_FEMA",
+      "value": 1536,
+      "unit": "generator",
+      "episode_scope": "Irma and Maria combined",
+      "edition_day": "2018-08-29",
+      "observation_day": "2018-08-27",
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "roofing",
+      "source": "PR",
+      "stage": "right_of_entry_lower_bound",
+      "value": 17293,
+      "unit": "form",
+      "episode_scope": "Maria context",
+      "edition_day": "2017-10-31",
+      "observation_day": null,
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "roofing",
+      "source": "PR",
+      "stage": "assessment_approximate",
+      "value": 15380,
+      "unit": "assessment",
+      "episode_scope": "Maria context",
+      "edition_day": "2017-10-31",
+      "observation_day": null,
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "roofing",
+      "source": "PR",
+      "stage": "installed_lower_bound",
+      "value": 3986,
+      "unit": "roof",
+      "episode_scope": "Maria context",
+      "edition_day": "2017-10-31",
+      "observation_day": null,
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "roofing",
+      "source": "ROOF",
+      "stage": "ordinal_milestone",
+      "value": 50000,
+      "unit": "roof",
+      "episode_scope": "Maria context",
+      "edition_day": "2018-01-23",
+      "observation_day": null,
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "housing",
+      "source": "HOUSING",
+      "stage": "candidate_sites_reviewed",
+      "value": 360,
+      "unit": "candidate_site",
+      "episode_scope": "Harvey context",
+      "edition_day": "2018-04-26",
+      "observation_day": null,
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "housing",
+      "source": "HOUSING",
+      "stage": "planned_site_scale_example",
+      "value": 100,
+      "unit": "mobile_home",
+      "episode_scope": "Harvey context",
+      "edition_day": "2018-04-26",
+      "observation_day": null,
+      "received_at": null,
+      "assignment_id": null
+    },
+    {
+      "activity": "housing",
+      "source": "HOUSING",
+      "stage": "intended_at_named_park",
+      "value": 21,
+      "unit": "family",
+      "episode_scope": "Harvey context",
+      "edition_day": "2018-04-26",
+      "observation_day": null,
+      "received_at": null,
+      "assignment_id": null
+    }
+  ]
+}
