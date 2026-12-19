@@ -1775,3 +1775,9 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 10:12 UTC: reconcile California calendar years, bands and accounting scope
 
 - **Identity and pilot joins verified:** [California fire identity](research/funding_rl/california_fire_identity/REPORT.md) confirms the $749.21M archived target is DR-4344 (October 2017/FY2018), not DR-4407. The two pilot joins are correct; GAO accounting snapshots cannot replace the research labels. No protected data changed.
+
+### 2026-12-19: verify Puerto Rico communications and agency delivery evidence
+
+- **Public sources and arithmetic verified; not admitted for modeling:** [Puerto Rico clocks and service versus damage](research/authentic/puerto_rico_comm_dpm/REPORT.md) preserves Fiona site counts and differing denominators, and distinguishes the Maria eastern proxy's acquisition, reported FEMA delivery and public catalogue date. No target or FY2025 read.
+
+- **Software data prepared and checked:** [Matched dollars panel](research/software/openfema_evaluation_seed/BAND_COUNT_PANEL.md) preserves eight matched arms and dollar-threshold alerts distinct from timing and frozen Track A. No site deployed.

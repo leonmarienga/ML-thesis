@@ -1,0 +1,107 @@
+{
+  "study": "Matched band-count sensitivity",
+  "source_commit": "a7bbb1a47da8d7fbd0008b425d444d5991c8e71b",
+  "source_path": "research/funding_rl/BAND_COUNT_RESULTS.md",
+  "cohort": {
+    "held_declarations": 376,
+    "held_fiscal_years": "FY2019–24",
+    "positive_obligations_at_least_50m": 13,
+    "previously_examined": true
+  },
+  "disclaimers": [
+    "Rounded USD errors have source precision of $1,000.",
+    "This fixed-six arm is not the original six-band router or frozen Track A.",
+    "Dollar-threshold alert counts are not band-classification recall, probability-ranked alerts, or independent validation.",
+    "Do not compare pooled MAE numerically with unmatched or outcome-conditioned evidence."
+  ],
+  "rows": [
+    {
+      "arm": "Three fixed",
+      "pooled_mae_usd_at_source_precision": 30118000,
+      "tail_mae_usd_at_source_precision": 534200000,
+      "alerts_at_predicted_50m": {
+        "true_positive": 11,
+        "false_positive": 27,
+        "false_negative": 2,
+        "true_negative": 336
+      }
+    },
+    {
+      "arm": "Four fixed",
+      "pooled_mae_usd_at_source_precision": 30689000,
+      "tail_mae_usd_at_source_precision": 521272000,
+      "alerts_at_predicted_50m": {
+        "true_positive": 10,
+        "false_positive": 29,
+        "false_negative": 3,
+        "true_negative": 334
+      }
+    },
+    {
+      "arm": "Six fixed",
+      "pooled_mae_usd_at_source_precision": 88095000,
+      "tail_mae_usd_at_source_precision": 711866000,
+      "alerts_at_predicted_50m": {
+        "true_positive": 10,
+        "false_positive": 35,
+        "false_negative": 3,
+        "true_negative": 328
+      }
+    },
+    {
+      "arm": "Eight fixed",
+      "pooled_mae_usd_at_source_precision": 86683000,
+      "tail_mae_usd_at_source_precision": 714603000,
+      "alerts_at_predicted_50m": {
+        "true_positive": 9,
+        "false_positive": 35,
+        "false_negative": 4,
+        "true_negative": 328
+      }
+    },
+    {
+      "arm": "Six fold-derived quantile groups",
+      "pooled_mae_usd_at_source_precision": 20583000,
+      "tail_mae_usd_at_source_precision": 510849000,
+      "alerts_at_predicted_50m": {
+        "true_positive": 3,
+        "false_positive": 5,
+        "false_negative": 10,
+        "true_negative": 358
+      }
+    },
+    {
+      "arm": "Unsegmented log Extra Trees",
+      "pooled_mae_usd_at_source_precision": 19728000,
+      "tail_mae_usd_at_source_precision": 548335000,
+      "alerts_at_predicted_50m": {
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 13,
+        "true_negative": 363
+      }
+    },
+    {
+      "arm": "Global training median",
+      "pooled_mae_usd_at_source_precision": 19935000,
+      "tail_mae_usd_at_source_precision": 555079000,
+      "alerts_at_predicted_50m": {
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 13,
+        "true_negative": 363
+      }
+    },
+    {
+      "arm": "Global zero/positive hurdle",
+      "pooled_mae_usd_at_source_precision": 19508000,
+      "tail_mae_usd_at_source_precision": 525012000,
+      "alerts_at_predicted_50m": {
+        "true_positive": 3,
+        "false_positive": 2,
+        "false_negative": 10,
+        "true_negative": 361
+      }
+    }
+  ]
+}
