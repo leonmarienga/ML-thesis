@@ -1767,3 +1767,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 08:12 UTC: quantify RQ5 nonresponse sensitivity before enrollment
 
 - **Fictional arithmetic implemented and checked:** [Missing outcome bounds](research/followup_20261128/rq5_missing_outcome_bounds/REPORT.md) shows a +27-point complete-case difference can coexist with negative full-denominator effects; feasibility-zero, timeout and missing remain distinct. No participant data, policy effect or institutional approval.
+
+### 2026-12-19 09:12 UTC: test route checks against a hard service deadline
+
+- **Exact synthetic comparison tested:** [On-time route decision](research/synthetic/route_check_deadline/REPORT.md) separates waiting from utility penalties across 81 fictional laws. Waiting never improved two-hour cases but sometimes improved three-hour cases. No operational or funding claim.

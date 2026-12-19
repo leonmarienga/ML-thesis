@@ -1,0 +1,2542 @@
+{
+  "denominator": 1000000,
+  "summary": [
+    {
+      "h": 1,
+      "win": 0,
+      "tie": 0,
+      "lose": 27,
+      "min": -800000,
+      "max": -200000
+    },
+    {
+      "h": 2,
+      "win": 0,
+      "tie": 3,
+      "lose": 24,
+      "min": -700000,
+      "max": 0
+    },
+    {
+      "h": 3,
+      "win": 11,
+      "tie": 16,
+      "lose": 0,
+      "min": 0,
+      "max": 70000
+    }
+  ],
+  "rows": [
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 20,
+      "reliability": 55,
+      "horizon": 1,
+      "direct": [
+        200000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 200000,
+      "informed": 0,
+      "delta": -200000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 20,
+      "reliability": 55,
+      "horizon": 2,
+      "direct": [
+        200000,
+        340000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 90000
+        },
+        {
+          "rule": "DM",
+          "score": 110000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 340000,
+      "informed": 200000,
+      "delta": -140000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 20,
+      "reliability": 55,
+      "horizon": 3,
+      "direct": [
+        200000,
+        340000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 261000
+        },
+        {
+          "rule": "DM",
+          "score": 279000
+        },
+        {
+          "rule": "DD",
+          "score": 340000
+        }
+      ],
+      "best": 340000,
+      "informed": 340000,
+      "delta": 0
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 20,
+      "reliability": 75,
+      "horizon": 1,
+      "direct": [
+        200000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 200000,
+      "informed": 0,
+      "delta": -200000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 20,
+      "reliability": 75,
+      "horizon": 2,
+      "direct": [
+        200000,
+        340000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 50000
+        },
+        {
+          "rule": "DM",
+          "score": 150000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 340000,
+      "informed": 200000,
+      "delta": -140000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 20,
+      "reliability": 75,
+      "horizon": 3,
+      "direct": [
+        200000,
+        340000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 225000
+        },
+        {
+          "rule": "DM",
+          "score": 315000
+        },
+        {
+          "rule": "DD",
+          "score": 340000
+        }
+      ],
+      "best": 340000,
+      "informed": 340000,
+      "delta": 0
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 20,
+      "reliability": 95,
+      "horizon": 1,
+      "direct": [
+        200000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 200000,
+      "informed": 0,
+      "delta": -200000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 20,
+      "reliability": 95,
+      "horizon": 2,
+      "direct": [
+        200000,
+        340000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 10000
+        },
+        {
+          "rule": "DM",
+          "score": 190000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 340000,
+      "informed": 200000,
+      "delta": -140000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 20,
+      "reliability": 95,
+      "horizon": 3,
+      "direct": [
+        200000,
+        340000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 189000
+        },
+        {
+          "rule": "DM",
+          "score": 351000
+        },
+        {
+          "rule": "DD",
+          "score": 340000
+        }
+      ],
+      "best": 340000,
+      "informed": 351000,
+      "delta": 11000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 60,
+      "reliability": 55,
+      "horizon": 1,
+      "direct": [
+        200000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 200000,
+      "informed": 0,
+      "delta": -200000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 60,
+      "reliability": 55,
+      "horizon": 2,
+      "direct": [
+        200000,
+        660000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 90000
+        },
+        {
+          "rule": "DM",
+          "score": 110000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 660000,
+      "informed": 200000,
+      "delta": -460000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 60,
+      "reliability": 55,
+      "horizon": 3,
+      "direct": [
+        200000,
+        660000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 405000
+        },
+        {
+          "rule": "DM",
+          "score": 455000
+        },
+        {
+          "rule": "DD",
+          "score": 660000
+        }
+      ],
+      "best": 660000,
+      "informed": 660000,
+      "delta": 0
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 60,
+      "reliability": 75,
+      "horizon": 1,
+      "direct": [
+        200000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 200000,
+      "informed": 0,
+      "delta": -200000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 60,
+      "reliability": 75,
+      "horizon": 2,
+      "direct": [
+        200000,
+        660000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 50000
+        },
+        {
+          "rule": "DM",
+          "score": 150000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 660000,
+      "informed": 200000,
+      "delta": -460000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 60,
+      "reliability": 75,
+      "horizon": 3,
+      "direct": [
+        200000,
+        660000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 305000
+        },
+        {
+          "rule": "DM",
+          "score": 555000
+        },
+        {
+          "rule": "DD",
+          "score": 660000
+        }
+      ],
+      "best": 660000,
+      "informed": 660000,
+      "delta": 0
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 60,
+      "reliability": 95,
+      "horizon": 1,
+      "direct": [
+        200000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 200000,
+      "informed": 0,
+      "delta": -200000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 60,
+      "reliability": 95,
+      "horizon": 2,
+      "direct": [
+        200000,
+        660000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 10000
+        },
+        {
+          "rule": "DM",
+          "score": 190000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 660000,
+      "informed": 200000,
+      "delta": -460000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 60,
+      "reliability": 95,
+      "horizon": 3,
+      "direct": [
+        200000,
+        660000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 205000
+        },
+        {
+          "rule": "DM",
+          "score": 655000
+        },
+        {
+          "rule": "DD",
+          "score": 660000
+        }
+      ],
+      "best": 660000,
+      "informed": 660000,
+      "delta": 0
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 90,
+      "reliability": 55,
+      "horizon": 1,
+      "direct": [
+        200000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 200000,
+      "informed": 0,
+      "delta": -200000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 90,
+      "reliability": 55,
+      "horizon": 2,
+      "direct": [
+        200000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 90000
+        },
+        {
+          "rule": "DM",
+          "score": 110000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 900000,
+      "informed": 200000,
+      "delta": -700000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 90,
+      "reliability": 55,
+      "horizon": 3,
+      "direct": [
+        200000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 513000
+        },
+        {
+          "rule": "DM",
+          "score": 587000
+        },
+        {
+          "rule": "DD",
+          "score": 900000
+        }
+      ],
+      "best": 900000,
+      "informed": 900000,
+      "delta": 0
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 90,
+      "reliability": 75,
+      "horizon": 1,
+      "direct": [
+        200000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 200000,
+      "informed": 0,
+      "delta": -200000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 90,
+      "reliability": 75,
+      "horizon": 2,
+      "direct": [
+        200000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 50000
+        },
+        {
+          "rule": "DM",
+          "score": 150000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 900000,
+      "informed": 200000,
+      "delta": -700000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 90,
+      "reliability": 75,
+      "horizon": 3,
+      "direct": [
+        200000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 365000
+        },
+        {
+          "rule": "DM",
+          "score": 735000
+        },
+        {
+          "rule": "DD",
+          "score": 900000
+        }
+      ],
+      "best": 900000,
+      "informed": 900000,
+      "delta": 0
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 90,
+      "reliability": 95,
+      "horizon": 1,
+      "direct": [
+        200000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 200000,
+      "informed": 0,
+      "delta": -200000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 90,
+      "reliability": 95,
+      "horizon": 2,
+      "direct": [
+        200000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 10000
+        },
+        {
+          "rule": "DM",
+          "score": 190000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 900000,
+      "informed": 200000,
+      "delta": -700000
+    },
+    {
+      "prior": 20,
+      "detourWhenMainClosed": 90,
+      "reliability": 95,
+      "horizon": 3,
+      "direct": [
+        200000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 200000
+        },
+        {
+          "rule": "MD",
+          "score": 217000
+        },
+        {
+          "rule": "DM",
+          "score": 883000
+        },
+        {
+          "rule": "DD",
+          "score": 900000
+        }
+      ],
+      "best": 900000,
+      "informed": 900000,
+      "delta": 0
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 20,
+      "reliability": 55,
+      "horizon": 1,
+      "direct": [
+        500000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 500000,
+      "informed": 0,
+      "delta": -500000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 20,
+      "reliability": 55,
+      "horizon": 2,
+      "direct": [
+        500000,
+        550000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 225000
+        },
+        {
+          "rule": "DM",
+          "score": 275000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 550000,
+      "informed": 500000,
+      "delta": -50000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 20,
+      "reliability": 55,
+      "horizon": 3,
+      "direct": [
+        500000,
+        550000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 517500
+        },
+        {
+          "rule": "DM",
+          "score": 532500
+        },
+        {
+          "rule": "DD",
+          "score": 550000
+        }
+      ],
+      "best": 550000,
+      "informed": 550000,
+      "delta": 0
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 20,
+      "reliability": 75,
+      "horizon": 1,
+      "direct": [
+        500000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 500000,
+      "informed": 0,
+      "delta": -500000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 20,
+      "reliability": 75,
+      "horizon": 2,
+      "direct": [
+        500000,
+        550000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 125000
+        },
+        {
+          "rule": "DM",
+          "score": 375000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 550000,
+      "informed": 500000,
+      "delta": -50000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 20,
+      "reliability": 75,
+      "horizon": 3,
+      "direct": [
+        500000,
+        550000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 487500
+        },
+        {
+          "rule": "DM",
+          "score": 562500
+        },
+        {
+          "rule": "DD",
+          "score": 550000
+        }
+      ],
+      "best": 550000,
+      "informed": 562500,
+      "delta": 12500
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 20,
+      "reliability": 95,
+      "horizon": 1,
+      "direct": [
+        500000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 500000,
+      "informed": 0,
+      "delta": -500000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 20,
+      "reliability": 95,
+      "horizon": 2,
+      "direct": [
+        500000,
+        550000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 25000
+        },
+        {
+          "rule": "DM",
+          "score": 475000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 550000,
+      "informed": 500000,
+      "delta": -50000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 20,
+      "reliability": 95,
+      "horizon": 3,
+      "direct": [
+        500000,
+        550000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 457500
+        },
+        {
+          "rule": "DM",
+          "score": 592500
+        },
+        {
+          "rule": "DD",
+          "score": 550000
+        }
+      ],
+      "best": 550000,
+      "informed": 592500,
+      "delta": 42500
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 60,
+      "reliability": 55,
+      "horizon": 1,
+      "direct": [
+        500000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 500000,
+      "informed": 0,
+      "delta": -500000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 60,
+      "reliability": 55,
+      "horizon": 2,
+      "direct": [
+        500000,
+        750000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 225000
+        },
+        {
+          "rule": "DM",
+          "score": 275000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 750000,
+      "informed": 500000,
+      "delta": -250000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 60,
+      "reliability": 55,
+      "horizon": 3,
+      "direct": [
+        500000,
+        750000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 607500
+        },
+        {
+          "rule": "DM",
+          "score": 642500
+        },
+        {
+          "rule": "DD",
+          "score": 750000
+        }
+      ],
+      "best": 750000,
+      "informed": 750000,
+      "delta": 0
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 60,
+      "reliability": 75,
+      "horizon": 1,
+      "direct": [
+        500000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 500000,
+      "informed": 0,
+      "delta": -500000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 60,
+      "reliability": 75,
+      "horizon": 2,
+      "direct": [
+        500000,
+        750000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 125000
+        },
+        {
+          "rule": "DM",
+          "score": 375000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 750000,
+      "informed": 500000,
+      "delta": -250000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 60,
+      "reliability": 75,
+      "horizon": 3,
+      "direct": [
+        500000,
+        750000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 537500
+        },
+        {
+          "rule": "DM",
+          "score": 712500
+        },
+        {
+          "rule": "DD",
+          "score": 750000
+        }
+      ],
+      "best": 750000,
+      "informed": 750000,
+      "delta": 0
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 60,
+      "reliability": 95,
+      "horizon": 1,
+      "direct": [
+        500000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 500000,
+      "informed": 0,
+      "delta": -500000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 60,
+      "reliability": 95,
+      "horizon": 2,
+      "direct": [
+        500000,
+        750000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 25000
+        },
+        {
+          "rule": "DM",
+          "score": 475000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 750000,
+      "informed": 500000,
+      "delta": -250000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 60,
+      "reliability": 95,
+      "horizon": 3,
+      "direct": [
+        500000,
+        750000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 467500
+        },
+        {
+          "rule": "DM",
+          "score": 782500
+        },
+        {
+          "rule": "DD",
+          "score": 750000
+        }
+      ],
+      "best": 750000,
+      "informed": 782500,
+      "delta": 32500
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 90,
+      "reliability": 55,
+      "horizon": 1,
+      "direct": [
+        500000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 500000,
+      "informed": 0,
+      "delta": -500000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 90,
+      "reliability": 55,
+      "horizon": 2,
+      "direct": [
+        500000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 225000
+        },
+        {
+          "rule": "DM",
+          "score": 275000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 900000,
+      "informed": 500000,
+      "delta": -400000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 90,
+      "reliability": 55,
+      "horizon": 3,
+      "direct": [
+        500000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 675000
+        },
+        {
+          "rule": "DM",
+          "score": 725000
+        },
+        {
+          "rule": "DD",
+          "score": 900000
+        }
+      ],
+      "best": 900000,
+      "informed": 900000,
+      "delta": 0
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 90,
+      "reliability": 75,
+      "horizon": 1,
+      "direct": [
+        500000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 500000,
+      "informed": 0,
+      "delta": -500000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 90,
+      "reliability": 75,
+      "horizon": 2,
+      "direct": [
+        500000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 125000
+        },
+        {
+          "rule": "DM",
+          "score": 375000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 900000,
+      "informed": 500000,
+      "delta": -400000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 90,
+      "reliability": 75,
+      "horizon": 3,
+      "direct": [
+        500000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 575000
+        },
+        {
+          "rule": "DM",
+          "score": 825000
+        },
+        {
+          "rule": "DD",
+          "score": 900000
+        }
+      ],
+      "best": 900000,
+      "informed": 900000,
+      "delta": 0
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 90,
+      "reliability": 95,
+      "horizon": 1,
+      "direct": [
+        500000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 500000,
+      "informed": 0,
+      "delta": -500000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 90,
+      "reliability": 95,
+      "horizon": 2,
+      "direct": [
+        500000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 25000
+        },
+        {
+          "rule": "DM",
+          "score": 475000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 900000,
+      "informed": 500000,
+      "delta": -400000
+    },
+    {
+      "prior": 50,
+      "detourWhenMainClosed": 90,
+      "reliability": 95,
+      "horizon": 3,
+      "direct": [
+        500000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 500000
+        },
+        {
+          "rule": "MD",
+          "score": 475000
+        },
+        {
+          "rule": "DM",
+          "score": 925000
+        },
+        {
+          "rule": "DD",
+          "score": 900000
+        }
+      ],
+      "best": 900000,
+      "informed": 925000,
+      "delta": 25000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 20,
+      "reliability": 55,
+      "horizon": 1,
+      "direct": [
+        800000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 800000,
+      "informed": 0,
+      "delta": -800000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 20,
+      "reliability": 55,
+      "horizon": 2,
+      "direct": [
+        800000,
+        760000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 360000
+        },
+        {
+          "rule": "DM",
+          "score": 440000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 800000,
+      "informed": 800000,
+      "delta": 0
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 20,
+      "reliability": 55,
+      "horizon": 3,
+      "direct": [
+        800000,
+        760000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 774000
+        },
+        {
+          "rule": "DM",
+          "score": 786000
+        },
+        {
+          "rule": "DD",
+          "score": 760000
+        }
+      ],
+      "best": 800000,
+      "informed": 800000,
+      "delta": 0
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 20,
+      "reliability": 75,
+      "horizon": 1,
+      "direct": [
+        800000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 800000,
+      "informed": 0,
+      "delta": -800000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 20,
+      "reliability": 75,
+      "horizon": 2,
+      "direct": [
+        800000,
+        760000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 200000
+        },
+        {
+          "rule": "DM",
+          "score": 600000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 800000,
+      "informed": 800000,
+      "delta": 0
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 20,
+      "reliability": 75,
+      "horizon": 3,
+      "direct": [
+        800000,
+        760000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 750000
+        },
+        {
+          "rule": "DM",
+          "score": 810000
+        },
+        {
+          "rule": "DD",
+          "score": 760000
+        }
+      ],
+      "best": 800000,
+      "informed": 810000,
+      "delta": 10000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 20,
+      "reliability": 95,
+      "horizon": 1,
+      "direct": [
+        800000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 800000,
+      "informed": 0,
+      "delta": -800000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 20,
+      "reliability": 95,
+      "horizon": 2,
+      "direct": [
+        800000,
+        760000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 40000
+        },
+        {
+          "rule": "DM",
+          "score": 760000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 800000,
+      "informed": 800000,
+      "delta": 0
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 20,
+      "reliability": 95,
+      "horizon": 3,
+      "direct": [
+        800000,
+        760000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 726000
+        },
+        {
+          "rule": "DM",
+          "score": 834000
+        },
+        {
+          "rule": "DD",
+          "score": 760000
+        }
+      ],
+      "best": 800000,
+      "informed": 834000,
+      "delta": 34000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 60,
+      "reliability": 55,
+      "horizon": 1,
+      "direct": [
+        800000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 800000,
+      "informed": 0,
+      "delta": -800000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 60,
+      "reliability": 55,
+      "horizon": 2,
+      "direct": [
+        800000,
+        840000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 360000
+        },
+        {
+          "rule": "DM",
+          "score": 440000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 840000,
+      "informed": 800000,
+      "delta": -40000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 60,
+      "reliability": 55,
+      "horizon": 3,
+      "direct": [
+        800000,
+        840000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 810000
+        },
+        {
+          "rule": "DM",
+          "score": 830000
+        },
+        {
+          "rule": "DD",
+          "score": 840000
+        }
+      ],
+      "best": 840000,
+      "informed": 840000,
+      "delta": 0
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 60,
+      "reliability": 75,
+      "horizon": 1,
+      "direct": [
+        800000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 800000,
+      "informed": 0,
+      "delta": -800000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 60,
+      "reliability": 75,
+      "horizon": 2,
+      "direct": [
+        800000,
+        840000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 200000
+        },
+        {
+          "rule": "DM",
+          "score": 600000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 840000,
+      "informed": 800000,
+      "delta": -40000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 60,
+      "reliability": 75,
+      "horizon": 3,
+      "direct": [
+        800000,
+        840000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 770000
+        },
+        {
+          "rule": "DM",
+          "score": 870000
+        },
+        {
+          "rule": "DD",
+          "score": 840000
+        }
+      ],
+      "best": 840000,
+      "informed": 870000,
+      "delta": 30000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 60,
+      "reliability": 95,
+      "horizon": 1,
+      "direct": [
+        800000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 800000,
+      "informed": 0,
+      "delta": -800000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 60,
+      "reliability": 95,
+      "horizon": 2,
+      "direct": [
+        800000,
+        840000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 40000
+        },
+        {
+          "rule": "DM",
+          "score": 760000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 840000,
+      "informed": 800000,
+      "delta": -40000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 60,
+      "reliability": 95,
+      "horizon": 3,
+      "direct": [
+        800000,
+        840000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 730000
+        },
+        {
+          "rule": "DM",
+          "score": 910000
+        },
+        {
+          "rule": "DD",
+          "score": 840000
+        }
+      ],
+      "best": 840000,
+      "informed": 910000,
+      "delta": 70000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 90,
+      "reliability": 55,
+      "horizon": 1,
+      "direct": [
+        800000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 800000,
+      "informed": 0,
+      "delta": -800000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 90,
+      "reliability": 55,
+      "horizon": 2,
+      "direct": [
+        800000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 360000
+        },
+        {
+          "rule": "DM",
+          "score": 440000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 900000,
+      "informed": 800000,
+      "delta": -100000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 90,
+      "reliability": 55,
+      "horizon": 3,
+      "direct": [
+        800000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 837000
+        },
+        {
+          "rule": "DM",
+          "score": 863000
+        },
+        {
+          "rule": "DD",
+          "score": 900000
+        }
+      ],
+      "best": 900000,
+      "informed": 900000,
+      "delta": 0
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 90,
+      "reliability": 75,
+      "horizon": 1,
+      "direct": [
+        800000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 800000,
+      "informed": 0,
+      "delta": -800000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 90,
+      "reliability": 75,
+      "horizon": 2,
+      "direct": [
+        800000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 200000
+        },
+        {
+          "rule": "DM",
+          "score": 600000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 900000,
+      "informed": 800000,
+      "delta": -100000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 90,
+      "reliability": 75,
+      "horizon": 3,
+      "direct": [
+        800000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 785000
+        },
+        {
+          "rule": "DM",
+          "score": 915000
+        },
+        {
+          "rule": "DD",
+          "score": 900000
+        }
+      ],
+      "best": 900000,
+      "informed": 915000,
+      "delta": 15000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 90,
+      "reliability": 95,
+      "horizon": 1,
+      "direct": [
+        800000,
+        0
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 0
+        },
+        {
+          "rule": "MD",
+          "score": 0
+        },
+        {
+          "rule": "DM",
+          "score": 0
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 800000,
+      "informed": 0,
+      "delta": -800000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 90,
+      "reliability": 95,
+      "horizon": 2,
+      "direct": [
+        800000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 40000
+        },
+        {
+          "rule": "DM",
+          "score": 760000
+        },
+        {
+          "rule": "DD",
+          "score": 0
+        }
+      ],
+      "best": 900000,
+      "informed": 800000,
+      "delta": -100000
+    },
+    {
+      "prior": 80,
+      "detourWhenMainClosed": 90,
+      "reliability": 95,
+      "horizon": 3,
+      "direct": [
+        800000,
+        900000
+      ],
+      "wait": [
+        {
+          "rule": "MM",
+          "score": 800000
+        },
+        {
+          "rule": "MD",
+          "score": 733000
+        },
+        {
+          "rule": "DM",
+          "score": 967000
+        },
+        {
+          "rule": "DD",
+          "score": 900000
+        }
+      ],
+      "best": 900000,
+      "informed": 967000,
+      "delta": 67000
+    }
+  ]
+}
