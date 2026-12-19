@@ -1,0 +1,65 @@
+{
+  "declaration": {
+    "id": "DR-4724",
+    "date": "2023-08-10",
+    "source": "https://www.fema.gov/sites/default/files/documents/PDAReport_FEMA4724DRexpedited-HI.pdf#page=1"
+  },
+  "assignment": {
+    "id": "4724DR-HI-COE-POD-09",
+    "reported_task_date": "2023-08-25",
+    "source": "https://sam.gov/opp/2ab14221ea284c7c9d64595e40a92391/view",
+    "original_signed_action_verified": false
+  },
+  "day_fences": [
+    "2023-08-11",
+    "2023-08-14",
+    "2023-08-26"
+  ],
+  "rows": [
+    {
+      "id": "ecc_parent",
+      "party": "ECC Constructors LLC",
+      "instrument": "W912EK22D0004",
+      "edition": "2024-06-04",
+      "action": null,
+      "kind": "retrospective vehicle link",
+      "source": "https://sam.gov/opp/2ab14221ea284c7c9d64595e40a92391/view",
+      "announced_total_usd": null,
+      "unit_rate": null
+    },
+    {
+      "id": "ecc_notice",
+      "party": "ECC Constructors LLC",
+      "instrument": "W9128A24R0027",
+      "edition": "2024-06-04",
+      "original_notice_metadata": "2024-05-21",
+      "action": null,
+      "kind": "intended firm-fixed-price follow-on",
+      "source": "https://sam.gov/opp/2ab14221ea284c7c9d64595e40a92391/view",
+      "announced_total_usd": null,
+      "unit_rate": null
+    },
+    {
+      "id": "aepac",
+      "party": "AEPAC",
+      "instrument": null,
+      "edition": "2023-10-16",
+      "action": "2023-10-16",
+      "kind": "cultural monitoring",
+      "source": "https://www.poh.usace.army.mil/Media/News-Releases/Year/2023/Month/10/",
+      "announced_total_usd": 18700000,
+      "unit_rate": null
+    },
+    {
+      "id": "dawson",
+      "party": "Dawson Solutions, LLC",
+      "instrument": null,
+      "edition": "2023-10-17",
+      "action": "2023-10-16",
+      "kind": "site assessment and hazardous materials work",
+      "source": "https://www.poh.usace.army.mil/Media/News-Releases/Year/2023/Month/10/",
+      "announced_total_usd": 52500000,
+      "unit_rate": null
+    }
+  ]
+}

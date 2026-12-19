@@ -1,0 +1,18 @@
+# Maui debris procurement: early rate and assignment linkage audit
+
+**Result:** Four public procurement records produced **zero authenticated initial unit rates**. One federal notice links an exact FEMA assignment to the debris operation and records the use of a specific USACE procurement vehicle in the same operation. The link is not a signed assignment-to-order-line price join. This is one historical case, not a completed cohort or a classification result.
+
+[FEMA](https://www.fema.gov/sites/default/files/documents/PDAReport_FEMA4724DRexpedited-HI.pdf#page=1) dates DR-4724 to August 10, 2023. A [USACE notice on SAM.gov](https://sam.gov/opp/2ab14221ea284c7c9d64595e40a92391/view) retrospectively places FEMA Region 9's tasking of USACE under **4724DR-HI-COE-POD-09** on August 25, 2023. The tasking is already later than declaration plus 72 hours at day-level resolution; the original signed order and its receipt were not verified.
+
+| Record | What selection evidence supports | Monetary evidence |
+| --- | --- | --- |
+| ECC Constructors LLC, **W912EK22D0004** | USACE Honolulu reports several task orders through its Advanced Contract Initiative single-award vehicle; exact task order and dates not established here | No original price schedule or matching units |
+| ECC intended follow-on **W9128A24R0027** | Original notice metadata May 21, 2024; June 4 edition describes proposed firm-fixed-price storage/debris work, not an executed award | No original price schedule; later proposed scope |
+| AEPAC, October 16, 2023 | Award reported for cultural monitoring; procedure and offers unknown from release | $18.7M announced contract total ($19M in headline), not a unit rate |
+| Dawson Solutions, LLC, October 16 award, October 17 release | Described as an 8(a) contractor in a site-assessment and hazardous-materials award; description alone does not prove the procedure or number of offers | $52.5M announced contract total, not a unit rate |
+
+Source checks: [SAM.gov notice](https://sam.gov/opp/2ab14221ea284c7c9d64595e40a92391/view); [USACE October release archive](https://www.poh.usace.army.mil/Media/News-Releases/Year/2023/Month/10/); [USACE January release identifying the debris contractor by a different public-facing name](https://www.poh.usace.army.mil/Media/News-Releases/Article/3647422/usace-officially-begins-lahaina-wildfire-debris-removal/). Use the contracting notice's legal-name string for the procurement record and do not certify aliases without an identifier. The two aggregate contract amounts cover different tasks and cannot be summed into a FEMA assignment balance or divided by later counts to infer initial rates.
+
+The checked editions postdate even the generous ends of the declaration day, declaration-plus-three-days, and reported task day. Two known October action dates are themselves late; dates of specific ECC orders are unknown, not zeros or assumed late. A pre-existing, in-scope rate schedule may have been available, but a parent vehicle identifier does not prove a valid rate, scope, or availability. In follow-up, require original assignment number and versions, exact order and line identifiers, units, signed scope, valid rate date and authenticated access at the prediction cutoff. Retain separate states for agency, contractor, vehicle, award total, unit price, reimbursable FEMA balance, and expenditure. Cohort membership, coverage and predictive improvement were not tested; no FY2025 outcome was read.
+
+Reproduce with `python3 verify.py`: independent calendar-date arithmetic checks all 12 ledger/cutoff cells against the initial lexical date comparison. The arithmetic does not independently validate the source facts or availability.

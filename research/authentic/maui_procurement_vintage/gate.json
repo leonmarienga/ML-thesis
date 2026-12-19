@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ecc_parent",
+    "fence": "2023-08-11",
+    "edition_late": true,
+    "action_late": null,
+    "rate_admitted": false
+  },
+  {
+    "id": "ecc_parent",
+    "fence": "2023-08-14",
+    "edition_late": true,
+    "action_late": null,
+    "rate_admitted": false
+  },
+  {
+    "id": "ecc_parent",
+    "fence": "2023-08-26",
+    "edition_late": true,
+    "action_late": null,
+    "rate_admitted": false
+  },
+  {
+    "id": "ecc_notice",
+    "fence": "2023-08-11",
+    "edition_late": true,
+    "action_late": null,
+    "rate_admitted": false
+  },
+  {
+    "id": "ecc_notice",
+    "fence": "2023-08-14",
+    "edition_late": true,
+    "action_late": null,
+    "rate_admitted": false
+  },
+  {
+    "id": "ecc_notice",
+    "fence": "2023-08-26",
+    "edition_late": true,
+    "action_late": null,
+    "rate_admitted": false
+  },
+  {
+    "id": "aepac",
+    "fence": "2023-08-11",
+    "edition_late": true,
+    "action_late": true,
+    "rate_admitted": false
+  },
+  {
+    "id": "aepac",
+    "fence": "2023-08-14",
+    "edition_late": true,
+    "action_late": true,
+    "rate_admitted": false
+  },
+  {
+    "id": "aepac",
+    "fence": "2023-08-26",
+    "edition_late": true,
+    "action_late": true,
+    "rate_admitted": false
+  },
+  {
+    "id": "dawson",
+    "fence": "2023-08-11",
+    "edition_late": true,
+    "action_late": true,
+    "rate_admitted": false
+  },
+  {
+    "id": "dawson",
+    "fence": "2023-08-14",
+    "edition_late": true,
+    "action_late": true,
+    "rate_admitted": false
+  },
+  {
+    "id": "dawson",
+    "fence": "2023-08-26",
+    "edition_late": true,
+    "action_late": true,
+    "rate_admitted": false
+  }
+]
