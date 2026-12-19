@@ -1733,3 +1733,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 01:12 UTC: identify and count two pre-fire Maui footprint inventories
 
 - **Source and aggregate acquisition verified:** [Pre-fire roster check](research/authentic/maui_prefire_roster/REPORT.md) confirms 3,144 versus 3,343 intersecting features in a common discovery rectangle. This is not the damage product's coverage or a unique-building match. Exact coverage and original grade vintage remain required; no outcomes or model changed.
+
+### 2026-12-19 02:12 UTC: qualify California wildfire field inspections
+
+- **Source and date arithmetic verified:** [DINS measurement and clock gate](research/authentic/california_dins_2018_clock_gate/REPORT.md) separates the 2018 collection break, Camp/Woolsey exposure and final physical damage, and shared declaration scope. Exact field coverage and as-issued release remain required. No model or funding target admitted.

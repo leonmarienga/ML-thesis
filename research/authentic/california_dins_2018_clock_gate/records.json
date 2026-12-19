@@ -1,0 +1,20 @@
+{
+  "declLocal": "2018-11-12T00:00:00-08:00",
+  "asOf": "2018-11-15T09:14:00-08:00",
+  "earlyBrief": "2018-11-16T00:00:00-08:00",
+  "reported": {
+    "camp": {
+      "population_exposed": 37000,
+      "households_exposed": 16000,
+      "incident_destroyed": 18804,
+      "incident_damaged": 754
+    },
+    "woolsey": {
+      "population_exposed": 61000,
+      "households_exposed": 22000,
+      "incident_destroyed": 1643,
+      "incident_damaged": 364,
+      "redbook_destroyed": 1185
+    }
+  }
+}
