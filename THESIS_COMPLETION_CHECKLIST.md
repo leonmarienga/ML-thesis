@@ -1807,3 +1807,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 - **Official action clocks and fictional arithmetic independently checked:** [Cost-share escalation](research/authentic/formal_cost_share_escalation/REPORT.md) documents dated Ian and Maria notices and ranges where share alone can cross a funding cutoff. No inference about political or media causes, no early use of later rules, and no embargo access.
 
 - **Mission escalation source and arithmetic checked:** [Installment admission](research/funding_rl/mission_installment_admission/REPORT.md) checks two archival crossings without imputing their cause; separates approved installment, revised work, replaced ID and closeout. No participant, prediction, or FY2025 outcome access.
+
+### 2026-12-19: test starting-band movement under initial reporting uncertainty
+
+- **Fictional experiment exactly enumerated and independently checked:** [Initial-band uncertainty](research/synthetic/mission_initial_band_noise/REPORT.md) gives threefold different movement rates at fixed work and equal latent amounts. No historical explanation, fit, promotion, or FY2025 access.
