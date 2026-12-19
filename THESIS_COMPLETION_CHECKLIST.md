@@ -1,5 +1,7 @@
 # Thesis completion checklist
 
+**Current review edition (19 December 2026, 04:12 UTC):** [104-page Paired Evidence and Logistics Review Edition](research/manuscript_hydrology/review_edition_handoff/REPORT.md) passed clean-build, offline and final layout checks and is staged privately. The 100-page predecessor was delivered to the author December 18. Use the edition-specific page maps. Formal submission and independent scientific gates remain open. The older handoff below is retained for traceability.
+
 **Current author handoff (15 December 2026, 18:43 Istanbul):** [Evidence and Timing Revision](research/manuscript_hydrology/post_t42_review_package/RELEASE.md) (T43) was delivered privately to the author as a verified ZIP attachment. Extract it and open `START_HERE.html`. The [supervisor-review crosswalk](research/manuscript_hydrology/review_claim_crosswalk/REVIEW_QUESTIONS.md) separately maps RQ1–RQ5 to verified PDF pages. No supervisor receipt, approval or university filing is implied.
 
 - **Six chapters: drafted, built, visually checked, and ready for supervisor review via the author.** 95-page PDF, editable Word, complete revised Markdown, 11 figures, 46 tables, 175 native math objects. [Final visual audit](research/manuscript_hydrology/post_t42_visual/VISUAL_REPORT.md). Native Windows Office rendering has not been tested.
@@ -1741,3 +1743,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 03:12 UTC: cross-check Camp/Woolsey inspection counts
 
 - **Aggregate acquisition and offline verification:** [CAL FIRE DINS results](research/authentic/california_dins_2018_counts/REPORT.md) reproduce both official incident damage subtotals; the absence of a No Damage group for Woolsey blocks a comparable rate. No decision-time feature, funding outcome, or new independent case admitted.
+
+### 2026-12-19 04:12 UTC: reconcile review edition handoff and question locators
+
+- **Verified against pinned evidence:** [Versioned handoff and five-question crosswalk](research/manuscript_hydrology/review_edition_handoff/REPORT.md) distinguishes the staged 104-page archive from the author-delivered 100-page edition and checks 15 pointers. No change to either archival ZIP.

@@ -1,0 +1,93 @@
+{
+  "pinned_ref": "979117c5a84e8fb6c98de16c4f95ed8562bdb57d",
+  "pdf_sha256": "034eaecbae9c1736b428ac4c30af92e4dd2ceb8945007bae8a7c58ac9ecd7471",
+  "archive_sha256": "36d3dc6819ee2d0b3c00774dbf3df97d55ac823041643ac5df0de07cee188a7d",
+  "pages": 104,
+  "rows": [
+    {
+      "id": "RQ1 · Six funding bands",
+      "anchors": [
+        {
+          "key": "Figure F6. The matrix",
+          "page": 31
+        },
+        {
+          "key": "Table T43.",
+          "page": 56
+        },
+        {
+          "key": "W.4 Obligation maturity after day 180",
+          "page": 104
+        }
+      ]
+    },
+    {
+      "id": "RQ2 · Authentic evidence and synthetic transfer",
+      "anchors": [
+        {
+          "key": "3.41 Paired verification",
+          "page": 30
+        },
+        {
+          "key": "4.41 What survives",
+          "page": 59
+        },
+        {
+          "key": "W.1 Why a finer observation",
+          "page": 103
+        }
+      ]
+    },
+    {
+      "id": "RQ3 · Rare cases and uncertainty",
+      "anchors": [
+        {
+          "key": "4.38 Catastrophic",
+          "page": 58
+        },
+        {
+          "key": "5.31 Separate uncertainty",
+          "page": 70
+        },
+        {
+          "key": "6.8 Claims",
+          "page": 74
+        }
+      ]
+    },
+    {
+      "id": "RQ4 · Allocation and logistics",
+      "anchors": [
+        {
+          "key": "Appendix B Allocation frontier",
+          "page": 78
+        },
+        {
+          "key": "Appendix G Conditional service loss after dispatch",
+          "page": 86
+        },
+        {
+          "key": "W.5 From units delivered to complete household service",
+          "page": 104
+        }
+      ]
+    },
+    {
+      "id": "RQ5 · Prototype and human oversight",
+      "anchors": [
+        {
+          "key": "Appendix C Prospective tabletop evaluation",
+          "page": 78
+        },
+        {
+          "key": "Appendix L Decision-time evidence and allocation under uncertain arrivals",
+          "page": 89
+        },
+        {
+          "key": "Appendix R Episode integrity, transfer sensitivity and scripted evaluation",
+          "page": 98
+        }
+      ]
+    }
+  ]
+}
