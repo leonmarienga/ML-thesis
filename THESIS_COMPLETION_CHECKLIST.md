@@ -1793,3 +1793,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19 13:12 UTC: verify versioned planned mission duration
 
 - **Authentic worked example and date replay checked:** [Planned duration vintage gate](research/authentic/mission_duration_vintage/REPORT.md) confirms 33 versus 263 projected days, with shortening in between. No admissible duration at declaration or +72h, signed target change, new model, or FY2025 access.
+
+### 2026-12-19 14:12 UTC: separate assignment prices from declaration funding bands
+
+- **Authentic input and exact non-identification test:** [Ian DFA/FOS granularity](research/funding_rl/ian_mission_type_granularity/REPORT.md) checks category totals and mathematically bounds hypothetical assignment counts; their differing averages do not identify median rankings or a Bands 5–6 cross-tab. No label admission, new experiment fit, or FY2025 access.

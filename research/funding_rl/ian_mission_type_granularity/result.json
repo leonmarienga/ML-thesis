@@ -1,0 +1,76 @@
+{
+  "units": "published snapshot dollars; hypothetical decompositions",
+  "checks": 520,
+  "types": {
+    "FOS": {
+      "count": 133,
+      "reported_usd": 125163830,
+      "total_divided_by_count_usd": 941081.4285714285,
+      "median_bounds_usd": [
+        0,
+        1868116
+      ],
+      "count_at_or_above": {
+        "100000": [
+          1,
+          133
+        ],
+        "1000000": [
+          0,
+          125
+        ],
+        "50000000": [
+          0,
+          2
+        ],
+        "200000000": [
+          0,
+          0
+        ],
+        "500000000": [
+          0,
+          0
+        ],
+        "1000000000": [
+          0,
+          0
+        ]
+      }
+    },
+    "DFA": {
+      "count": 25,
+      "reported_usd": 195849463,
+      "total_divided_by_count_usd": 7833978.52,
+      "median_bounds_usd": [
+        0,
+        15065343
+      ],
+      "count_at_or_above": {
+        "100000": [
+          1,
+          25
+        ],
+        "1000000": [
+          1,
+          25
+        ],
+        "50000000": [
+          0,
+          3
+        ],
+        "200000000": [
+          0,
+          0
+        ],
+        "500000000": [
+          0,
+          0
+        ],
+        "1000000000": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
