@@ -1811,3 +1811,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19: test starting-band movement under initial reporting uncertainty
 
 - **Fictional experiment exactly enumerated and independently checked:** [Initial-band uncertainty](research/synthetic/mission_initial_band_noise/REPORT.md) gives threefold different movement rates at fixed work and equal latent amounts. No historical explanation, fit, promotion, or FY2025 access.
+
+### 2026-12-19: lock Llano flood cross-watershed transfer case
+
+- **Source-backed protocol frozen before paired subdaily acquisition:** [Llano 2018 evaluation lock](research/physical/llano18_transfer_gate/PROTOCOL.md) fixes exact gauges, common-panel requirements and primary comparator. Distinct geography, purposively selected event. No paired values read, forecast claim, or FY2025 access.

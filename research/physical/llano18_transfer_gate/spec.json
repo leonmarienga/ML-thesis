@@ -1,0 +1,42 @@
+{
+  "status": "locked_before_paired_continuous_values_opened",
+  "case_selected_from_public_event_summaries": true,
+  "timezone": "America/Chicago",
+  "window": {
+    "start": "2018-10-15T05:00:00Z",
+    "end_exclusive": "2018-10-19T05:00:00Z",
+    "fetch_start": "2018-10-14T20:00:00Z",
+    "fetch_end_inclusive": "2018-10-19T11:00:00Z",
+    "step_minutes": 15
+  },
+  "stations": [
+    {
+      "role": "up",
+      "id": "08150700",
+      "area_mi2": 3247,
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=csv&monitoring_location_id=USGS-08150700&parameter_code=00060&datetime=2018-10-14T20%3A00%3A00Z%2F2018-10-19T11%3A00%3A00Z&limit=1000"
+    },
+    {
+      "role": "down",
+      "id": "08151500",
+      "area_mi2": 4197,
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=csv&monitoring_location_id=USGS-08151500&parameter_code=00060&datetime=2018-10-14T20%3A00%3A00Z%2F2018-10-19T11%3A00%3A00Z&limit=1000"
+    }
+  ],
+  "minimum_total": 346,
+  "minimum_per_day": 72,
+  "max_gap_hours": 6,
+  "candidate_slots": 384,
+  "expected_grid_slots_per_site": 445,
+  "leads_h": [
+    1,
+    3,
+    6
+  ],
+  "delays_h": [
+    0,
+    1,
+    3
+  ],
+  "primary": "square-root scaling vs both persistence and local trend at lead 3 h/delay 1 h using common-panel MAE cfs"
+}
