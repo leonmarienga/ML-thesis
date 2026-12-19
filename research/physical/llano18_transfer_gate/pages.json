@@ -1,0 +1,38 @@
+{
+  "up": [
+    {
+      "count": 1000,
+      "first": "2018-10-14T20:00:00+00:00",
+      "last": "2018-10-18T08:45:00+00:00",
+      "json_timestamp": "2026-12-19T19:16:57.494521Z",
+      "request_cursor": null,
+      "next_cursor": "NGJiNjIzZGY1MmM2NDYwYzg5MmUzMzRiMWVlMTIyZDl8MjAxOC0xMC0xOCAwODo0NTowMCswMDowMA"
+    },
+    {
+      "count": 303,
+      "first": "2018-10-18T08:50:00+00:00",
+      "last": "2018-10-19T11:00:00+00:00",
+      "json_timestamp": "2026-12-19T19:17:08.791435Z",
+      "request_cursor": "NGJiNjIzZGY1MmM2NDYwYzg5MmUzMzRiMWVlMTIyZDl8MjAxOC0xMC0xOCAwODo0NTowMCswMDowMA",
+      "next_cursor": null
+    }
+  ],
+  "down": [
+    {
+      "count": 1000,
+      "first": "2018-10-14T20:00:00+00:00",
+      "last": "2018-10-18T07:15:00+00:00",
+      "json_timestamp": "2026-12-19T19:17:03.976736Z",
+      "request_cursor": null,
+      "next_cursor": "ZWM5ZDhjMjNmODM4NDMyZGFkOTAwMGE4ZjUzY2IxY2R8MjAxOC0xMC0xOCAwNzoxNTowMCswMDowMA"
+    },
+    {
+      "count": 333,
+      "first": "2018-10-18T07:20:00+00:00",
+      "last": "2018-10-19T11:00:00+00:00",
+      "json_timestamp": "2026-12-19T19:17:10.185183Z",
+      "request_cursor": "ZWM5ZDhjMjNmODM4NDMyZGFkOTAwMGE4ZjUzY2IxY2R8MjAxOC0xMC0xOCAwNzoxNTowMCswMDowMA",
+      "next_cursor": null
+    }
+  ]
+}

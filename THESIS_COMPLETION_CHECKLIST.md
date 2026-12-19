@@ -1815,3 +1815,5 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-19: lock Llano flood cross-watershed transfer case
 
 - **Source-backed protocol frozen before paired subdaily acquisition:** [Llano 2018 evaluation lock](research/physical/llano18_transfer_gate/PROTOCOL.md) fixes exact gauges, common-panel requirements and primary comparator. Distinct geography, purposively selected event. No paired values read, forecast claim, or FY2025 access.
+
+- **19 December 2026, 19:12 UTC — RQ2 Llano independent-watershed archive case (tested; independent SQL parity; not prospective validation).** [Locked-case results and four archived CSV pages](research/physical/llano18_transfer_gate/RESULTS.md). Coverage 367/384, days 96/96/87/88, longest gap 0.25 h. At lead 3 h / imposed delay 1 h, fixed square-root transfer MAE 17,873.06 cfs vs persistence 23,067.03 and local trend 23,198.42. It lost to persistence at all three 6-hour settings. Purpose-selected single event, no evidence of decision-time receipt or promotion. Frozen Track A and FY2025 outcomes untouched.
