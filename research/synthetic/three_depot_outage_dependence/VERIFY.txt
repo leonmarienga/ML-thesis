@@ -1,0 +1,1 @@
+25920 Concrete world/placement values checked; 810 result rows, all optimal tie sets and identical one- and two-way outage margins.

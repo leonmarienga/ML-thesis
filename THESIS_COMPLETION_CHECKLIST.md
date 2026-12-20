@@ -1861,3 +1861,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-20 09:12 UTC: standalone 108-page review archive
 
 - **Built, clean-tested and privately saved:** [ZIP build and replay record](research/manuscript_hydrology/comparison_review_package/REPORT.md). Exact checksum, 130 hashes, 17 landing targets, 71 page locators, and 21 notebook outputs checked. New funding comparison preview has logic tests only. Ready for private author handoff for supervisor review; not formally submitted or fully retrained. Prior review edition remains unchanged.
+
+### 2026-12-20 10:12 UTC: three-depot joint-outage prepositioning
+
+- **Executed and independently checked, fictional only:** [three-depot stress test](research/synthetic/three_depot_outage_dependence/REPORT.md). Identical marginal and pairwise outage rates are consistent with a 50–75% both-zone floor for the same backup plan versus 62.5% under independence, with equal mean total units across the three capacity-four anchors. 810 exact results; no field inference, model fit, or released-package changes.
