@@ -1841,3 +1841,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-20 04:12 UTC: native 108-page successor
 
 - **Rendered and structurally verified, staged only:** [Native build and receipts](research/manuscript_hydrology/comparison_native_stage/REPORT.md). Twelve new section destinations, three added native tables, 108 folios and corrected §6.9 sequencing. Targeted contact sheet passed; full-resolution layout, reader map, notebook scope and ZIP review pending. Existing 104-page edition not replaced or resent.
+
+### 2026-12-20 05:12 UTC: DFA initial request-link gate
+
+- **Verified from the 95-mission target-free roster:** [resource-request linkage audit](research/authentic/dfa95_request_linkage/REPORT.md). Georgia DR-4338 absent; the Maui debris assignment is not either Maui row. Two in-roster date/scope leads remain unjoined. No signed original request, initial quantity or valid price was admitted; no evaluation members or FY2025 outcomes accessed, and no outreach or model fit.

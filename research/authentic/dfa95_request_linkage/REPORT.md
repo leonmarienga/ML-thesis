@@ -1,0 +1,20 @@
+# Initial mission quantities: 95-assignment roster and source-link gate
+
+**Zero original resource-request forms linked.** The audit opened one allowlisted, target-free roster from the archived initial-resource requirement study, after matching the private archive digest. It verified 95 unique declaration/assignment keys across 28 declarations, FY2013–FY2024. It did not open the monetary evaluation member, predictions, or the full quantity ledger. Declaration fiscal year is not the same as the date of a later assignment action. Neither of the two clearest external leads previously considered qualifies as the corresponding record in this frozen sample.
+
+| Candidate | Roster finding | Document finding and disposition |
+| --- | --- | --- |
+| Georgia Irma, DR-4338 | No row in the selected 95 | [DHS OIG-18-85, p. 17](https://www.oig.dhs.gov/sites/default/files/assets/Mga/2018/oig-18-85-sep18.pdf#page=17) identifies a USACE oversight assignment. It is not a hauling assignment or a substitute for a selected record. |
+| Maui debris, DR-4724/POD-09 | The roster has two other Maui missions; no exact POD-09 key | [Federal procurement notice](https://sam.gov/opp/2ab14221ea284c7c9d64595e40a92391/view) is relevant to a different mission. Its task orders, prices or quantities cannot be joined by declaration alone. |
+| Maui temporary power | One generator-installation candidate on the mobilization date | [USACE testimony, p. 2](https://oversight.house.gov/wp-content/uploads/2024/09/Swenson-Testimony.pdf#page=2) describes August 10 mobilization and 20 generator deployments completed by September 29. It does not identify the request number, original quantity, or exact funding action. |
+| Maui temporary school | One public-facilities candidate with a September 13 receipt-day field | The [Army turnover article](https://www.army.mil/article/274056/usace_transfers_lahaina_temporary_elementary_school_to_hawaii_state_department_of_education) states September 13. A [USACE story](https://www.dvidshub.net/news/458664/usace-progressing-temporary-school-lahaina) gives September 13 in the body and September 30 in the photo caption. It reports October bid evaluation and a November notice to proceed. These are procurement/process leads, not a signed initial quantity, price schedule, or reconciliation of mission editions. |
+
+## Admission rule and next evidence
+
+The [FEMA resource request form, p. 1](https://www.reginfo.gov/public/do/DownloadDocument?objectID=44684201#page=1) distinguishes requestor quantity, delivery needed and tracking/received fields from FEMA's cost estimate. The [assignment template, pp. 1–2](https://department.va.gov/financial-policy-documents/wp-content/uploads/sites/12/2023/10/Vol-XIII-Ch-06-Appendix-B-FEMA-Form-010-0-8_2.pdf#page=1) carries the same resource request number and event code and separately records the amount obligated. Use event/program and exact request number on an original signed assignment or explicit substitute directing record; require agreement on scope, dated request/annex version, unit, and evidence of receipt by the defined initial decision cutoff. A later write-up, a delivered count or a public article date does not verify initial availability. Split ambiguous, missing, late and out-of-roster dispositions; never impute zero.
+
+If the two in-roster Maui candidates can be investigated further, the narrow existing-record scope is the original matched request and requester quantity annex plus the signed initial assignment/version, with any personal contacts removed. Keep the evaluation target separate, mask internal estimates, and do not infer costs from eventual counts. No request was sent or drafted anew. No classifier, authentic labels, validation claim, or change to the 95, Track A or FY2025.
+
+## Reproduction
+
+Run `python3 -B -S audit.py PRIVATE_RESOURCE_REQUIREMENT_ARCHIVE.zip | cmp - receipt.json`. The two clean runs agree, and the script refuses the companion workload ZIP. Only the aggregate receipt and code are published here; neither archive nor any underlying private row is included.
