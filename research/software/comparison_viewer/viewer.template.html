@@ -14,11 +14,15 @@ h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.09;letter-spacing:-.045em;marg
 .controls{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:13px 0}label{display:block;font-weight:700}
 select,input[type=range]{width:100%;margin:5px 0 0}select{font:inherit;color:inherit;min-height:45px;border:1px solid #78988c;border-radius:8px;background:white;padding:7px;min-width:0}
 .controls>div{min-width:0}select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #8b4c1e;outline-offset:3px}
-#rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.card{border:1px solid var(--rule);background:white;border-radius:10px;padding:14px;min-width:0;overflow-wrap:anywhere}
+#rows,#csvRows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.card{border:1px solid var(--rule);background:white;border-radius:10px;padding:14px;min-width:0;overflow-wrap:anywhere}
 .card h3{font-size:1.02rem}.big{font-size:1.68rem;font-weight:760;font-variant-numeric:tabular-nums;margin:.2rem 0}.quiet{color:var(--muted);font-size:.88rem}.missing{font-weight:650;color:var(--amber)}a{color:#145f4d;text-underline-offset:.15em}
 .track{height:12px;background:#e1ede7;border-radius:4px;margin:8px 0;position:relative}.fill{display:block;background:var(--teal);height:100%;border-radius:4px}.goal{display:block;position:absolute;background:var(--amber);width:2px;height:18px;top:-3px;transform:translateX(-1px)}
 #goalBox{max-width:480px}footer{margin-top:18px}[hidden]{display:none!important}
-@media(max-width:650px){#rows,.controls{grid-template-columns:1fr}}
+.csv-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.csv-controls input{max-width:100%;min-height:40px;color:inherit;font:inherit}
+.csv-controls button{padding:.55rem .8rem;background:white;color:inherit;border:1px solid #78988c;border-radius:8px;font:inherit}
+code{overflow-wrap:anywhere}
+@media(max-width:650px){#rows,#csvRows,.controls{grid-template-columns:1fr}}
 </style>
 </head>
 <body><main>
@@ -41,7 +45,20 @@ select,input[type=range]{width:100%;margin:5px 0 0}select{font:inherit;color:inh
 <p>Historical outcome-conditioned routing. It used realized held-out funding for some routing rules. No comparable confusion matrix; not part of a ranking.</p>
 <a id="historicalSource">Pinned archive aggregate (online reference)</a>
 </section>
-<footer class="quiet">This file works offline. Source links require a connection. CSV intake and hosted deployment are not included.</footer>
+<section class="panel" aria-labelledby="csvTitle">
+<h2 id="csvTitle">Unverified aggregate CSV preview</h2>
+<p id="csvLimits">Use only summaries from FY2010–FY2024. Do not select raw, private, case-level or FY2025 data. The file stays on this device and its rows never enter verified comparisons. Metric definitions and fiscal-year claims are not independently checked.</p>
+<details><summary>CSV template</summary>
+<p>One row per model and year range. Use proportions such as 0.70 for accuracy and F1, not percent strings. Leave unreported metrics blank.</p>
+<p><code>model_label,fy_start,fy_end,n,accuracy,macro_f1,mae_usd,r2</code></p>
+<p><code>Illustrative model,2020,2021,20,0.70,0.66,128.50,</code></p>
+</details>
+<label for="csvFile">Choose a UTF-8 aggregate CSV</label>
+<div class="csv-controls"><input id="csvFile" type="file" accept=".csv,text/csv" aria-describedby="csvLimits"><button type="button" id="csvClear">Clear preview</button></div>
+<p id="csvStatus" role="status" aria-live="polite">No preview loaded.</p>
+<div id="csvRows"></div>
+</section>
+<footer class="quiet">This file works offline. Source links require a connection. Hosted deployment is not included.</footer>
 </main>
 <script>
 'use strict';
@@ -106,6 +123,8 @@ panel.addEventListener('change',changePanel);
 metric.addEventListener('change',render);
 goal.addEventListener('input',render);
 changePanel();
+@@CSV_PREVIEW@@
+initComparisonCsvPreview();
 </script>
 </body>
 </html>

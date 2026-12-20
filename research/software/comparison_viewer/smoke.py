@@ -56,6 +56,20 @@ with tempfile.TemporaryDirectory() as d:
             tab.select_option("#panel", "ablation")
             assert tab.locator(".card").count() == 2
             assert "historical:track-a" not in tab.locator("#rows").inner_html()
+            verified_before = tab.locator("#rows").inner_html()
+            tab.locator("#csvFile").set_input_files(ROOT / "fixtures" / "aggregate-demo.csv")
+            tab.get_by_text("Previewed 2 unverified aggregate rows. No ranking.", exact=True).wait_for()
+            assert "Illustrative, North" in tab.locator("#csvRows").inner_text()
+            assert tab.locator("#rows").inner_html() == verified_before
+            tab.locator("#csvFile").set_input_files({"name":"bad.csv","mimeType":"text/csv","buffer":b"bad header"})
+            tab.get_by_text("Preview cleared.", exact=False).wait_for()
+            assert tab.locator("#csvRows article").count() == 0
+            tab.locator("#csvFile").set_input_files(ROOT / "fixtures" / "aggregate-demo.csv")
+            tab.get_by_text("Previewed 2 unverified aggregate rows. No ranking.", exact=True).wait_for()
+            tab.locator("#csvClear").focus()
+            tab.keyboard.press("Enter")
+            assert tab.locator("#csvStatus").inner_text() == "No preview loaded."
+            assert tab.locator("#csvRows article").count() == 0
             overflow = []
             for pane in ["class","quota","argmax","dollars","dollaralerts","ablation"]:
                 tab.select_option("#panel",pane)
@@ -63,7 +77,7 @@ with tempfile.TemporaryDirectory() as d:
                     overflow.append(pane)
             assert not overflow and not errors
             assert len(requests)==1 and requests[0]==target.as_uri()
-            rez.append({"width":width,"cases":"classification, band, goal keyboard, quota, argmax, dollar ranking, missing, ablation, all views no overflow","externalRequests":0,"pageErrors":0})
+            rez.append({"width":width,"cases":"classification, band, goal keyboard, quota, argmax, dollar ranking, missing, ablation, local import, invalid reset, keyboard clear, all views no overflow","externalRequests":0,"pageErrors":0})
             ctx.close()
         browser.close()
     print(json.dumps(rez, indent=2))

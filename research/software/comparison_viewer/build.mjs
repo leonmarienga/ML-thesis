@@ -44,5 +44,8 @@ const fixed={accuracy:historical.values.accuracy,source:historical.source,caveat
 const data=JSON.stringify({panels,historical:fixed}).replace(/</g,'\\u003c');
 const template=readFileSync(new URL('viewer.template.html',import.meta.url),'utf8');
 if(template.split('@@VERIFIED_DATA@@').length!==2) throw Error('template data marker');
-const html=template.replace('@@VERIFIED_DATA@@',()=>data);
+if(template.split('@@CSV_PREVIEW@@').length!==2) throw Error('CSV preview marker');
+const csv=readFileSync(new URL('csv-preview.js',import.meta.url),'utf8');
+if (/<\/script/i.test(csv)) throw Error('Invalid embedded script boundary');
+const html=template.replace('@@VERIFIED_DATA@@',()=>data).replace('@@CSV_PREVIEW@@',()=>csv);
 writeFileSync(process.argv[2]??new URL('Viewer.html',import.meta.url),html,'utf8');
