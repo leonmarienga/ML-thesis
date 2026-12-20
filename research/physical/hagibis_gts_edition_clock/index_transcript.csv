@@ -1,0 +1,8 @@
+reason_number,utc_heading_day_hour_minute,version_suffix,index_clock_as_displayed,delta_minutes_if_index_utc
+17,090000,RRA,01:35,95
+18,090600,RRA,07:25,85
+19,091200,RRA,13:30,90
+20,091800,RRA,19:25,85
+21,100000,RRA,01:50,110
+22,100600,RRA,07:45,105
+24,101800,CCA,20:10,130
