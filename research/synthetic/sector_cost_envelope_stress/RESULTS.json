@@ -1,0 +1,1010 @@
+[
+  {
+    "mix": 1,
+    "offset": -10,
+    "rank": 0,
+    "truth": 750,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": false
+    },
+    "by_sector": {
+      "lo": 850,
+      "hi": 1050,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 750,
+      "hi": 1150,
+      "hit": true
+    }
+  },
+  {
+    "mix": 1,
+    "offset": -10,
+    "rank": 1,
+    "truth": 850,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 850,
+      "hi": 1050,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 750,
+      "hi": 1150,
+      "hit": true
+    }
+  },
+  {
+    "mix": 1,
+    "offset": -10,
+    "rank": 2,
+    "truth": 950,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 850,
+      "hi": 1050,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 750,
+      "hi": 1150,
+      "hit": true
+    }
+  },
+  {
+    "mix": 1,
+    "offset": 0,
+    "rank": 0,
+    "truth": 850,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 850,
+      "hi": 1050,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 750,
+      "hi": 1150,
+      "hit": true
+    }
+  },
+  {
+    "mix": 1,
+    "offset": 0,
+    "rank": 1,
+    "truth": 950,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 850,
+      "hi": 1050,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 750,
+      "hi": 1150,
+      "hit": true
+    }
+  },
+  {
+    "mix": 1,
+    "offset": 0,
+    "rank": 2,
+    "truth": 1050,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 850,
+      "hi": 1050,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 750,
+      "hi": 1150,
+      "hit": true
+    }
+  },
+  {
+    "mix": 1,
+    "offset": 10,
+    "rank": 0,
+    "truth": 950,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 850,
+      "hi": 1050,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 750,
+      "hi": 1150,
+      "hit": true
+    }
+  },
+  {
+    "mix": 1,
+    "offset": 10,
+    "rank": 1,
+    "truth": 1050,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 850,
+      "hi": 1050,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 750,
+      "hi": 1150,
+      "hit": true
+    }
+  },
+  {
+    "mix": 1,
+    "offset": 10,
+    "rank": 2,
+    "truth": 1150,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 850,
+      "hi": 1050,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 750,
+      "hi": 1150,
+      "hit": true
+    }
+  },
+  {
+    "mix": 1,
+    "offset": 20,
+    "rank": 0,
+    "truth": 1050,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 850,
+      "hi": 1050,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 750,
+      "hi": 1150,
+      "hit": true
+    }
+  },
+  {
+    "mix": 1,
+    "offset": 20,
+    "rank": 1,
+    "truth": 1150,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 850,
+      "hi": 1050,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 750,
+      "hi": 1150,
+      "hit": true
+    }
+  },
+  {
+    "mix": 1,
+    "offset": 20,
+    "rank": 2,
+    "truth": 1250,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 850,
+      "hi": 1050,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 750,
+      "hi": 1150,
+      "hit": false
+    }
+  },
+  {
+    "mix": 2,
+    "offset": -10,
+    "rank": 0,
+    "truth": 1030,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 1130,
+      "hi": 1330,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 1030,
+      "hi": 1430,
+      "hit": true
+    }
+  },
+  {
+    "mix": 2,
+    "offset": -10,
+    "rank": 1,
+    "truth": 1130,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 1130,
+      "hi": 1330,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 1030,
+      "hi": 1430,
+      "hit": true
+    }
+  },
+  {
+    "mix": 2,
+    "offset": -10,
+    "rank": 2,
+    "truth": 1230,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 1130,
+      "hi": 1330,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 1030,
+      "hi": 1430,
+      "hit": true
+    }
+  },
+  {
+    "mix": 2,
+    "offset": 0,
+    "rank": 0,
+    "truth": 1130,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 1130,
+      "hi": 1330,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 1030,
+      "hi": 1430,
+      "hit": true
+    }
+  },
+  {
+    "mix": 2,
+    "offset": 0,
+    "rank": 1,
+    "truth": 1230,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 1130,
+      "hi": 1330,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 1030,
+      "hi": 1430,
+      "hit": true
+    }
+  },
+  {
+    "mix": 2,
+    "offset": 0,
+    "rank": 2,
+    "truth": 1330,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 1130,
+      "hi": 1330,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 1030,
+      "hi": 1430,
+      "hit": true
+    }
+  },
+  {
+    "mix": 2,
+    "offset": 10,
+    "rank": 0,
+    "truth": 1230,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 1130,
+      "hi": 1330,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 1030,
+      "hi": 1430,
+      "hit": true
+    }
+  },
+  {
+    "mix": 2,
+    "offset": 10,
+    "rank": 1,
+    "truth": 1330,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 1130,
+      "hi": 1330,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 1030,
+      "hi": 1430,
+      "hit": true
+    }
+  },
+  {
+    "mix": 2,
+    "offset": 10,
+    "rank": 2,
+    "truth": 1430,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": false
+    },
+    "by_sector": {
+      "lo": 1130,
+      "hi": 1330,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 1030,
+      "hi": 1430,
+      "hit": true
+    }
+  },
+  {
+    "mix": 2,
+    "offset": 20,
+    "rank": 0,
+    "truth": 1330,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 1130,
+      "hi": 1330,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 1030,
+      "hi": 1430,
+      "hit": true
+    }
+  },
+  {
+    "mix": 2,
+    "offset": 20,
+    "rank": 1,
+    "truth": 1430,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": false
+    },
+    "by_sector": {
+      "lo": 1130,
+      "hi": 1330,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 1030,
+      "hi": 1430,
+      "hit": true
+    }
+  },
+  {
+    "mix": 2,
+    "offset": 20,
+    "rank": 2,
+    "truth": 1530,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": false
+    },
+    "by_sector": {
+      "lo": 1130,
+      "hi": 1330,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 1030,
+      "hi": 1430,
+      "hit": false
+    }
+  },
+  {
+    "mix": 3,
+    "offset": -10,
+    "rank": 0,
+    "truth": 820,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 920,
+      "hi": 1120,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 820,
+      "hi": 1220,
+      "hit": true
+    }
+  },
+  {
+    "mix": 3,
+    "offset": -10,
+    "rank": 1,
+    "truth": 920,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 920,
+      "hi": 1120,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 820,
+      "hi": 1220,
+      "hit": true
+    }
+  },
+  {
+    "mix": 3,
+    "offset": -10,
+    "rank": 2,
+    "truth": 1020,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 920,
+      "hi": 1120,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 820,
+      "hi": 1220,
+      "hit": true
+    }
+  },
+  {
+    "mix": 3,
+    "offset": 0,
+    "rank": 0,
+    "truth": 920,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 920,
+      "hi": 1120,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 820,
+      "hi": 1220,
+      "hit": true
+    }
+  },
+  {
+    "mix": 3,
+    "offset": 0,
+    "rank": 1,
+    "truth": 1020,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 920,
+      "hi": 1120,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 820,
+      "hi": 1220,
+      "hit": true
+    }
+  },
+  {
+    "mix": 3,
+    "offset": 0,
+    "rank": 2,
+    "truth": 1120,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 920,
+      "hi": 1120,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 820,
+      "hi": 1220,
+      "hit": true
+    }
+  },
+  {
+    "mix": 3,
+    "offset": 10,
+    "rank": 0,
+    "truth": 1020,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 920,
+      "hi": 1120,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 820,
+      "hi": 1220,
+      "hit": true
+    }
+  },
+  {
+    "mix": 3,
+    "offset": 10,
+    "rank": 1,
+    "truth": 1120,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 920,
+      "hi": 1120,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 820,
+      "hi": 1220,
+      "hit": true
+    }
+  },
+  {
+    "mix": 3,
+    "offset": 10,
+    "rank": 2,
+    "truth": 1220,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 920,
+      "hi": 1120,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 820,
+      "hi": 1220,
+      "hit": true
+    }
+  },
+  {
+    "mix": 3,
+    "offset": 20,
+    "rank": 0,
+    "truth": 1120,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 920,
+      "hi": 1120,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 820,
+      "hi": 1220,
+      "hit": true
+    }
+  },
+  {
+    "mix": 3,
+    "offset": 20,
+    "rank": 1,
+    "truth": 1220,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 920,
+      "hi": 1120,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 820,
+      "hi": 1220,
+      "hit": true
+    }
+  },
+  {
+    "mix": 3,
+    "offset": 20,
+    "rank": 2,
+    "truth": 1320,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 920,
+      "hi": 1120,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 820,
+      "hi": 1220,
+      "hit": false
+    }
+  },
+  {
+    "mix": 4,
+    "offset": -10,
+    "rank": 0,
+    "truth": 850,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 950,
+      "hi": 1150,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 850,
+      "hi": 1250,
+      "hit": true
+    }
+  },
+  {
+    "mix": 4,
+    "offset": -10,
+    "rank": 1,
+    "truth": 950,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 950,
+      "hi": 1150,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 850,
+      "hi": 1250,
+      "hit": true
+    }
+  },
+  {
+    "mix": 4,
+    "offset": -10,
+    "rank": 2,
+    "truth": 1050,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 950,
+      "hi": 1150,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 850,
+      "hi": 1250,
+      "hit": true
+    }
+  },
+  {
+    "mix": 4,
+    "offset": 0,
+    "rank": 0,
+    "truth": 950,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 950,
+      "hi": 1150,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 850,
+      "hi": 1250,
+      "hit": true
+    }
+  },
+  {
+    "mix": 4,
+    "offset": 0,
+    "rank": 1,
+    "truth": 1050,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 950,
+      "hi": 1150,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 850,
+      "hi": 1250,
+      "hit": true
+    }
+  },
+  {
+    "mix": 4,
+    "offset": 0,
+    "rank": 2,
+    "truth": 1150,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 950,
+      "hi": 1150,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 850,
+      "hi": 1250,
+      "hit": true
+    }
+  },
+  {
+    "mix": 4,
+    "offset": 10,
+    "rank": 0,
+    "truth": 1050,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 950,
+      "hi": 1150,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 850,
+      "hi": 1250,
+      "hit": true
+    }
+  },
+  {
+    "mix": 4,
+    "offset": 10,
+    "rank": 1,
+    "truth": 1150,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 950,
+      "hi": 1150,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 850,
+      "hi": 1250,
+      "hit": true
+    }
+  },
+  {
+    "mix": 4,
+    "offset": 10,
+    "rank": 2,
+    "truth": 1250,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 950,
+      "hi": 1150,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 850,
+      "hi": 1250,
+      "hit": true
+    }
+  },
+  {
+    "mix": 4,
+    "offset": 20,
+    "rank": 0,
+    "truth": 1150,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 950,
+      "hi": 1150,
+      "hit": true
+    },
+    "by_sector_stress": {
+      "lo": 850,
+      "hi": 1250,
+      "hit": true
+    }
+  },
+  {
+    "mix": 4,
+    "offset": 20,
+    "rank": 1,
+    "truth": 1250,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 950,
+      "hi": 1150,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 850,
+      "hi": 1250,
+      "hit": true
+    }
+  },
+  {
+    "mix": 4,
+    "offset": 20,
+    "rank": 2,
+    "truth": 1350,
+    "pooled": {
+      "lo": 800,
+      "hi": 1400,
+      "hit": true
+    },
+    "by_sector": {
+      "lo": 950,
+      "hi": 1150,
+      "hit": false
+    },
+    "by_sector_stress": {
+      "lo": 850,
+      "hi": 1250,
+      "hit": false
+    }
+  }
+]
