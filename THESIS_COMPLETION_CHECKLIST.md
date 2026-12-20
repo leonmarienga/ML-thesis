@@ -1833,3 +1833,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-20 02:12 UTC: RQ5 common-case register dry run
 
 - **Implemented and independently tested (fictional IDs only):** [case-bank register](research/followup_20261128/rq5_case_bank_register/REPORT.md) admits four reset-per-case rehearsal lineages and matched arm schedules; 16 case-position and 12 directed predecessor cells per arm, four unexecuted AI comparator slots. Ten CLI tests passed. Independent enumeration found 24 of 10,626 schedules balance positions, only six also balance directed adjacency. No actual case payload, controller, participant, effectiveness estimate or institutional permission. Freeze real case payloads, verify reset or register whole trajectories, and complete approved randomization/analysis before any recruitment.
+
+### 2026-12-20 03:12 UTC: evaluation safeguards integrated into manuscript
+
+- **Drafted and exact-source verified:** [six-chapter integration](research/manuscript_hydrology/comparison_and_case_integration/REPORT.md), Methods §3.44, Results §4.44, Discussion §5.34 and Conclusion §6.11. Covers comparison workload and timing, import provenance, case-position plus predecessor balance and the separate AI trajectory unit. Two deterministic builds and inverse check; not a rendered or delivered replacement. Browser acceptance, formal trial approval, and a current Word/PDF review build remain open.

@@ -1,0 +1,7 @@
+# Model comparison and case-register manuscript integration
+
+**Drafted and source-verified.** The [integrated six-chapter manuscript](MANUSCRIPT.md) adds Methods §3.44, Results §4.44, Discussion §5.34 and Conclusion §6.11. It separates matched screening effort from raw alert volume and defines which evidence the offline viewer can compare. It also documents the fictional RQ5 case manifest, the limits of first-order balance and the correct AI-only unit for independent cases versus shared-stock trajectories.
+
+The checked draft has 425170 bytes; SHA-256 e1258f3d13b17b37158e29d3ee39b47a694a5c6cdc4591b1a9a49be692bec6c0. Two isolated Python builds agreed and independently matched the in-memory JavaScript assembly. The inverse recovers the exact prior source, with no change to its chapters, evidence, references or appendices. The input is the [previous integrated manuscript](https://github.com/leonmarienga/ML-thesis/blob/5827f06180e3cb5f4d8f3a7cefc7d508db8ef154/research/manuscript_hydrology/transfer_and_mission_integration/MANUSCRIPT.md), Git blob `288a7ea3651dd1eb0094d45e49996fac264c7324`. Rebuild with `python3 -B -S build.py previous.md inserts.json rebuilt.md && cmp MANUSCRIPT.md rebuilt.md`.
+
+This is a source revision, not a new PDF/Word release, study approval, browser acceptance or deployment. No model was retrained, no comparison was promoted, and no Track A or FY2025 outcome changed.
