@@ -1,0 +1,14 @@
+{
+  "ai_case_replay_slots": 4,
+  "calibration_cases": 3,
+  "case_position_cells_per_arm": 16,
+  "common_cases": 4,
+  "directed_adjacent_pairs_per_arm": 12,
+  "independent_rehearsal_lineages": 4,
+  "register_sha256": "1af7953592412cbe9ca5ada6b007bedad7c9c835d19d0583066e8e27f00950ea",
+  "scope": "fictional_design_rehearsal_only",
+  "scores_generated": false,
+  "scripted_case_exposures": 32,
+  "scripted_pairs": 4,
+  "scripted_slots": 8
+}

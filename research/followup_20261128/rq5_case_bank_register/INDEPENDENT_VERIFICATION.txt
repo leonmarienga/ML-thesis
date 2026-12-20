@@ -1,0 +1,2 @@
+Independent check: 32 position cells and 24 distinct predecessor cells across two arms; a cyclic order fills 16 position cells but only 4 of 12 distinct predecessor cells per arm. Four AI manifest slots, no outcomes.
+Unlabelled four-sequence schedules: 10,626 possible, 24 position-balanced, six also predecessor-balanced.

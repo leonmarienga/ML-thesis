@@ -1,0 +1,149 @@
+{
+  "scope": "fictional_design_rehearsal_only",
+  "decision_state": "fresh_reset_per_case",
+  "scenarios": [
+    {
+      "case_id": "c_a_1",
+      "family_id": "cal_a",
+      "split": "calibration"
+    },
+    {
+      "case_id": "c_a_2",
+      "family_id": "cal_a",
+      "split": "calibration"
+    },
+    {
+      "case_id": "c_b",
+      "family_id": "cal_b",
+      "split": "calibration"
+    },
+    {
+      "case_id": "r_a",
+      "family_id": "eval_a",
+      "split": "rehearsal"
+    },
+    {
+      "case_id": "r_b",
+      "family_id": "eval_b",
+      "split": "rehearsal"
+    },
+    {
+      "case_id": "r_c",
+      "family_id": "eval_c",
+      "split": "rehearsal"
+    },
+    {
+      "case_id": "r_d",
+      "family_id": "eval_d",
+      "split": "rehearsal"
+    }
+  ],
+  "scripted_slots": [
+    {
+      "slot_id": "s1x",
+      "pair_id": "p1",
+      "arm": "scripted_unaided",
+      "ordered_case_ids": [
+        "r_a",
+        "r_b",
+        "r_d",
+        "r_c"
+      ]
+    },
+    {
+      "slot_id": "s1y",
+      "pair_id": "p1",
+      "arm": "scripted_hybrid",
+      "ordered_case_ids": [
+        "r_a",
+        "r_b",
+        "r_d",
+        "r_c"
+      ]
+    },
+    {
+      "slot_id": "s2x",
+      "pair_id": "p2",
+      "arm": "scripted_hybrid",
+      "ordered_case_ids": [
+        "r_b",
+        "r_c",
+        "r_a",
+        "r_d"
+      ]
+    },
+    {
+      "slot_id": "s2y",
+      "pair_id": "p2",
+      "arm": "scripted_unaided",
+      "ordered_case_ids": [
+        "r_b",
+        "r_c",
+        "r_a",
+        "r_d"
+      ]
+    },
+    {
+      "slot_id": "s3x",
+      "pair_id": "p3",
+      "arm": "scripted_unaided",
+      "ordered_case_ids": [
+        "r_c",
+        "r_d",
+        "r_b",
+        "r_a"
+      ]
+    },
+    {
+      "slot_id": "s3y",
+      "pair_id": "p3",
+      "arm": "scripted_hybrid",
+      "ordered_case_ids": [
+        "r_c",
+        "r_d",
+        "r_b",
+        "r_a"
+      ]
+    },
+    {
+      "slot_id": "s4x",
+      "pair_id": "p4",
+      "arm": "scripted_hybrid",
+      "ordered_case_ids": [
+        "r_d",
+        "r_a",
+        "r_c",
+        "r_b"
+      ]
+    },
+    {
+      "slot_id": "s4y",
+      "pair_id": "p4",
+      "arm": "scripted_unaided",
+      "ordered_case_ids": [
+        "r_d",
+        "r_a",
+        "r_c",
+        "r_b"
+      ]
+    }
+  ],
+  "ai_replays": [
+    {
+      "controller_id": "fictional-fixture-controller-v1",
+      "case_id": "r_a"
+    },
+    {
+      "controller_id": "fictional-fixture-controller-v1",
+      "case_id": "r_b"
+    },
+    {
+      "controller_id": "fictional-fixture-controller-v1",
+      "case_id": "r_c"
+    },
+    {
+      "controller_id": "fictional-fixture-controller-v1",
+      "case_id": "r_d"
+    }
+  ]
+}
