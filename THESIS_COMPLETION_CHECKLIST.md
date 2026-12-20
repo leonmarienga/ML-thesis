@@ -1837,3 +1837,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-20 03:12 UTC: evaluation safeguards integrated into manuscript
 
 - **Drafted and exact-source verified:** [six-chapter integration](research/manuscript_hydrology/comparison_and_case_integration/REPORT.md), Methods §3.44, Results §4.44, Discussion §5.34 and Conclusion §6.11. Covers comparison workload and timing, import provenance, case-position plus predecessor balance and the separate AI trajectory unit. Two deterministic builds and inverse check; not a rendered or delivered replacement. Browser acceptance, formal trial approval, and a current Word/PDF review build remain open.
+
+### 2026-12-20 04:12 UTC: native 108-page successor
+
+- **Rendered and structurally verified, staged only:** [Native build and receipts](research/manuscript_hydrology/comparison_native_stage/REPORT.md). Twelve new section destinations, three added native tables, 108 folios and corrected §6.9 sequencing. Targeted contact sheet passed; full-resolution layout, reader map, notebook scope and ZIP review pending. Existing 104-page edition not replaced or resent.

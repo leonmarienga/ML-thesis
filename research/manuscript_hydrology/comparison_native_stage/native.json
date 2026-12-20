@@ -1,0 +1,94 @@
+{
+  "original_nodes": 1292,
+  "added_nodes": 49,
+  "native_equations": 9,
+  "external_urls": [
+    "https://github.com/leonmarienga/ML-thesis/blob/1637dbf76ce57bf4a39c78f0589dd185c58dec69/research/synthetic/mission_initial_band_noise/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/315ba2094d95ba0441c4f76d502a467526b17b4a/research/physical/llano18_transfer_gate/RESULTS.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/354ebb89def36347aa3cfa9726807ac6ac86adfb/research/authentic/mission_duration_vintage/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/472f553fc2dae15dc4f5bb6304f6969d46443c12/research/authentic/puerto_rico_comm_dpm/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/4a1777f66780d9f80e560de5b52f989bda1cb450/research/funding_rl/mission_installment_admission/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/51bc3fae1b989899881876c25df6e989a51d1d48/research/software/comparison_viewer/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/733971ac1787e976fd90a49ba5453c868a06e790/research/funding_rl/timing_episode_review/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/c72882f713b7f26d3772230f05c46ef60c466ec5/research/authentic/usace_activity_workload/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/d0255af1467d227e5abdb172bd71e01d74e46355/research/followup_20261128/rq5_case_bank_register/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/d0fe9464fb5de086a97c22ba319d85421f0e9444/research/physical/big_dry_creek_2013_transfer/RESULTS.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/e8e918d6b23fa075d5f83e864f56d3e974626cfc/research/funding_rl/california_fire_identity/REPORT.md",
+    "https://github.com/leonmarienga/ML-thesis/blob/ff684c90bde6dcf98aaa4c966c5f8ae66c5835f3/research/physical/washita95_transfer_gate/RESULTS.md"
+  ],
+  "sections": [
+    [
+      "3.42 Match review units, data availability and verification support",
+      "ComparisonStage1",
+      "Chapter 4 Results",
+      3
+    ],
+    [
+      "3.43 Cross-watershed transfer and assignment-time evidence",
+      "ComparisonStage2",
+      "Chapter 4 Results",
+      3
+    ],
+    [
+      "3.44 Comparable evidence in model review and human\u2013AI evaluation",
+      "ComparisonStage3",
+      "Chapter 4 Results",
+      3
+    ],
+    [
+      "4.42 Historical review coverage and three limits on evidence admission",
+      "ComparisonStage4",
+      "Chapter 5 Discussion and limitations",
+      6
+    ],
+    [
+      "4.43 Streamflow support and skill, and assignment-source exclusions",
+      "ComparisonStage5",
+      "Chapter 5 Discussion and limitations",
+      5
+    ],
+    [
+      "4.44 Implementation checks for evidence comparison and case registration",
+      "ComparisonStage6",
+      "Chapter 5 Discussion and limitations",
+      3
+    ],
+    [
+      "5.32 An alert can reach an episode without identifying its highest-obligation member",
+      "ComparisonStage7",
+      "Chapter 6 Conclusion",
+      3
+    ],
+    [
+      "5.33 Why the observations do not establish a general transfer or escalation mechanism",
+      "ComparisonStage8",
+      "Chapter 6 Conclusion",
+      3
+    ],
+    [
+      "5.34 Why matching the comparison matters",
+      "ComparisonStage9",
+      "Chapter 6 Conclusion",
+      2
+    ],
+    [
+      "6.9 Evidence retained after the episode and source checks",
+      "ComparisonStage10",
+      "References",
+      2
+    ],
+    [
+      "6.10 What is retained from the new physical and assignment checks",
+      "ComparisonStage11",
+      "References",
+      2
+    ],
+    [
+      "6.11 Readiness of the comparison and evaluation components",
+      "ComparisonStage12",
+      "References",
+      2
+    ]
+  ],
+  "docx_sha256": "e945cd8f864449d816e5759f6104c988e8983b17390c4decf300953f72272e2a"
+}
