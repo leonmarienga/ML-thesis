@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenFEMA research comparison</title>
+<style>
+:root{color-scheme:light;--ink:#182e33;--muted:#475b60;--soil:#f3eee5;--teal:#176653;--rule:#cedeD7;--tile:#fffdf8;--amber:#794319;--alt:#e9f4ef}*{box-sizing:border-box}
+body{margin:0;background:var(--soil);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{width:min(1080px,100%);padding:clamp(16px,4vw,44px);margin:auto}.eyebrow{font-size:.79rem;font-weight:760;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.09;letter-spacing:-.045em;margin:.3rem 0 .8rem}h2,h3{line-height:1.22;margin:0 0 .5rem}p{margin:.33rem 0 .7rem}
+.banner,.panel,.historic{border:1px solid var(--rule);padding:clamp(14px,3vw,26px);border-radius:15px;background:var(--tile);margin-top:18px}
+.banner{background:var(--alt)}.historic{border-color:#d4b99f;background:#fff4e5}.historic .eyebrow{color:var(--amber)}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:13px 0}label{display:block;font-weight:700}
+select,input[type=range]{width:100%;margin:5px 0 0}select{font:inherit;color:inherit;min-height:45px;border:1px solid #78988c;border-radius:8px;background:white;padding:7px;min-width:0}
+.controls>div{min-width:0}select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #8b4c1e;outline-offset:3px}
+#rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.card{border:1px solid var(--rule);background:white;border-radius:10px;padding:14px;min-width:0;overflow-wrap:anywhere}
+.card h3{font-size:1.02rem}.big{font-size:1.68rem;font-weight:760;font-variant-numeric:tabular-nums;margin:.2rem 0}.quiet{color:var(--muted);font-size:.88rem}.missing{font-weight:650;color:var(--amber)}a{color:#145f4d;text-underline-offset:.15em}
+.track{height:12px;background:#e1ede7;border-radius:4px;margin:8px 0;position:relative}.fill{display:block;background:var(--teal);height:100%;border-radius:4px}.goal{display:block;position:absolute;background:var(--amber);width:2px;height:18px;top:-3px;transform:translateX(-1px)}
+#goalBox{max-width:480px}footer{margin-top:18px}[hidden]{display:none!important}
+@media(max-width:650px){#rows,.controls{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<header><span class="eyebrow">Research prototype · aggregate archive</span><h1>OpenFEMA model comparison</h1><p>Explore funding predictions and review rules without ranking results from different studies or evidence clocks.</p></header>
+<div class="banner"><strong>Historical evidence only.</strong> The FY2019–24 archive was already examined. Action dates do not verify the time of receipt. No independent or operational validation is implied. FY2025 outcomes are not included.</div>
+<section class="panel" aria-labelledby="compareTitle">
+<h2 id="compareTitle">Compare archived results</h2>
+<div class="controls">
+<div><label for="panel">Comparison</label><select id="panel"></select></div>
+<div><label for="metric">Metric</label><select id="metric"></select></div>
+</div>
+<p id="context"></p>
+<div id="goalBox" hidden><label for="goal">Recall goal: <output id="goalValue" for="goal">80%</output></label><input id="goal" type="range" min="0" max="100" step="1" value="80"><p class="quiet">The goal line is a reference, not a confidence bound or an independent evaluation.</p></div>
+<p id="meaning" class="quiet" role="status"></p>
+<div id="rows"></div>
+</section>
+<section class="historic" aria-labelledby="archiveTitle">
+<span class="eyebrow">Separate historical evidence</span><h2 id="archiveTitle">Frozen Track A</h2>
+<p class="big" id="historicalValue"></p>
+<p>Historical outcome-conditioned routing. It used realized held-out funding for some routing rules. No comparable confusion matrix; not part of a ranking.</p>
+<a id="historicalSource">Pinned archive aggregate (online reference)</a>
+</section>
+<footer class="quiet">This file works offline. Source links require a connection. CSV intake and hosted deployment are not included.</footer>
+</main>
+<script>
+'use strict';
+const payload = @@VERIFIED_DATA@@;
+const el = id=>document.getElementById(id);
+const panel=el('panel'),metric=el('metric'),goal=el('goal'), out=el('rows');
+const node = (tag,text,cls)=>{
+  const item = document.createElement(tag);
+  if(text!==undefined) item.textContent=text;
+  if(cls) item.className=cls;
+  return item;
+};
+const percentage=x=>new Intl.NumberFormat('en-US',{style:'percent',minimumFractionDigits:2,maximumFractionDigits:2}).format(x);
+const dollar=x=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(x);
+const display=(key,val)=>key.endsWith('mae_usd')?dollar(val):key==='r2'?val.toFixed(4):percentage(val);
+const entry=(text,value)=>{const o=node('option',text);o.value=value;return o;};
+for(const p of payload.panels) panel.append(entry(p.label,p.id));
+const reference=payload.historical.accuracy;
+el('historicalValue').textContent=percentage(reference.value)+' ('+reference.numerator+'/'+reference.denominator+')';
+el('historicalSource').href=payload.historical.source.url;
+const current=()=>payload.panels.find(p=>p.id===panel.value);
+const changePanel=()=>{
+  const p=current();
+  metric.replaceChildren(...p.metrics.map(m=>entry(m.label,m.key)));
+  render();
+};
+const render=()=>{
+  const p=current();
+  const m=p.metrics.find(x=>x.key===metric.value);
+  const recall=m.key.endsWith('_recall');
+  const goalPct=Number(goal.value);
+  el('goalBox').hidden=!recall;
+  el('goalValue').textContent=goalPct+'%';
+  el('context').textContent=p.note;
+  const explanation=m.key==='accuracy'?'Correct exact funding band divided by all held declarations.':m.key==='alert50_recall'?'High-obligation declarations found divided by actual obligations of at least $50M.':m.key==='alert50_precision'?'High-obligation declarations found divided by alerts issued.':/^band[1-6]_recall$/.test(m.key)?'Correctly predicted members divided by actual members of this one band.':m.key.endsWith('mae_usd')?'Lower mean absolute error indicates smaller dollar errors on these archived targets.':'Metrics are scoped to this selected study and evidence type.';
+  el('meaning').textContent=(!m.items.length?'No verified comparison. ':m.ranked?'Matched historical ranking. ':'Descriptive comparison, not a ranking. ')+explanation;
+  out.replaceChildren();
+  for(const [x,missing] of [...m.items.map(x=>[x,false]),...m.missing.map(x=>[x,true])]){
+    const card=node('article',undefined,'card');
+    card.dataset.arm=x.id;
+    card.append(node('h3',x.label));
+    card.append(node('p',missing?'Not available':display(m.key,x.value),missing?'missing':'big'));
+    if(!missing&&x.numerator!==null&&x.denominator!==null)card.append(node('p',x.numerator+'/'+x.denominator,'quiet'));
+    if(!missing&&recall){
+      const track=node('div',undefined,'track'),fill=node('span',undefined,'fill'),line=node('span',undefined,'goal');
+      track.setAttribute('aria-hidden','true');
+      fill.style.width=(x.value*100)+'%';
+      line.style.left=goalPct+'%';
+      track.append(fill,line);
+      card.append(track);
+    }
+    if(x.workload)card.append(node('p','Alerts reviewed: '+x.workload.alerts+' · Actual ≥$50M: '+x.workload.actual,'quiet'));
+    if(x.monetaryPrecisionUsd)card.append(node('p','Reported to nearest '+dollar(x.monetaryPrecisionUsd)+'.','quiet'));
+    card.append(node('p',x.availability,'quiet'));
+    const link=node('a','Pinned aggregate (online reference)','quiet');
+    link.href=x.source.url;
+    card.append(link);
+    out.append(card);
+  }
+};
+panel.addEventListener('change',changePanel);
+metric.addEventListener('change',render);
+goal.addEventListener('input',render);
+changePanel();
+</script>
+</body>
+</html>
