@@ -1,0 +1,77 @@
+# 108-page thesis review candidate: page map
+
+Locators apply only to the layout-checked candidate. This is not a delivered archive.
+
+| Section or exhibit | PDF page |
+| --- | ---: |
+| Chapter 1 Introduction | [p. 5](Comparison_Review_Layout.pdf#page=5) |
+| Chapter 2 Literature and conceptual framework | [p. 6](Comparison_Review_Layout.pdf#page=6) |
+| Chapter 3 Methodology | [p. 9](Comparison_Review_Layout.pdf#page=9) |
+| 3.35 Align | [p. 28](Comparison_Review_Layout.pdf#page=28) |
+| 3.36 Shared deadlines | [p. 28](Comparison_Review_Layout.pdf#page=28) |
+| 3.37 Separating | [p. 29](Comparison_Review_Layout.pdf#page=29) |
+| 3.38 Forward | [p. 29](Comparison_Review_Layout.pdf#page=29) |
+| 3.39 A | [p. 29](Comparison_Review_Layout.pdf#page=29) |
+| 3.40 Match the observation | [p. 29](Comparison_Review_Layout.pdf#page=29) |
+| 3.41 Paired verification | [p. 30](Comparison_Review_Layout.pdf#page=30) |
+| 3.42 Match review units, data availability and verification support | [p. 30](Comparison_Review_Layout.pdf#page=30) |
+| 3.43 Cross-watershed transfer and assignment-time evidence | [p. 30](Comparison_Review_Layout.pdf#page=30) |
+| 3.44 Comparable evidence in model review and human–AI evaluation | [p. 31](Comparison_Review_Layout.pdf#page=31) |
+| Chapter 4 Results | [p. 31](Comparison_Review_Layout.pdf#page=31) |
+| Figure F6. The matrix | [p. 32](Comparison_Review_Layout.pdf#page=32) |
+| Table T42. | [p. 34](Comparison_Review_Layout.pdf#page=34) |
+| 4.36 New evidence | [p. 57](Comparison_Review_Layout.pdf#page=57) |
+| Table T43. | [p. 57](Comparison_Review_Layout.pdf#page=57) |
+| 4.37 Deadline | [p. 58](Comparison_Review_Layout.pdf#page=58) |
+| 4.38 Catastrophic | [p. 59](Comparison_Review_Layout.pdf#page=59) |
+| 4.39 Longer-lead | [p. 59](Comparison_Review_Layout.pdf#page=59) |
+| 4.40 Accounting, cadence | [p. 59](Comparison_Review_Layout.pdf#page=59) |
+| 4.41 What survives | [p. 60](Comparison_Review_Layout.pdf#page=60) |
+| 4.42 Historical review coverage and three limits on evidence admission | [p. 60](Comparison_Review_Layout.pdf#page=60) |
+| 4.43 Streamflow support and skill, and assignment-source exclusions | [p. 61](Comparison_Review_Layout.pdf#page=61) |
+| 4.44 Implementation checks for evidence comparison and case registration | [p. 62](Comparison_Review_Layout.pdf#page=62) |
+| Chapter 5 Discussion and limitations | [p. 62](Comparison_Review_Layout.pdf#page=62) |
+| 5.26 What | [p. 72](Comparison_Review_Layout.pdf#page=72) |
+| 5.27 Report the constraint | [p. 72](Comparison_Review_Layout.pdf#page=72) |
+| 5.28 State | [p. 72](Comparison_Review_Layout.pdf#page=72) |
+| 5.29 The | [p. 73](Comparison_Review_Layout.pdf#page=73) |
+| 5.30 Preserve what aggregation | [p. 73](Comparison_Review_Layout.pdf#page=73) |
+| 5.31 Separate uncertainty | [p. 73](Comparison_Review_Layout.pdf#page=73) |
+| 5.32 An alert can reach an episode without identifying its highest-obligation member | [p. 73](Comparison_Review_Layout.pdf#page=73) |
+| 5.33 Why the observations do not establish a general transfer or escalation mechanism | [p. 74](Comparison_Review_Layout.pdf#page=74) |
+| 5.34 Why matching the comparison matters | [p. 74](Comparison_Review_Layout.pdf#page=74) |
+| Chapter 6 Conclusion | [p. 74](Comparison_Review_Layout.pdf#page=74) |
+| 6.10 What is retained from the new physical and assignment checks | [p. 78](Comparison_Review_Layout.pdf#page=78) |
+| 6.6 Scope | [p. 78](Comparison_Review_Layout.pdf#page=78) |
+| 6.7 Reproducibility | [p. 78](Comparison_Review_Layout.pdf#page=78) |
+| 6.8 Claims | [p. 78](Comparison_Review_Layout.pdf#page=78) |
+| 6.9 Evidence retained after the episode and source checks | [p. 78](Comparison_Review_Layout.pdf#page=78) |
+| 6.11 Readiness of the comparison and evaluation components | [p. 79](Comparison_Review_Layout.pdf#page=79) |
+| References | [p. 79](Comparison_Review_Layout.pdf#page=79) |
+| Appendix A Reproduction and claim tracing | [p. 81](Comparison_Review_Layout.pdf#page=81) |
+| Appendix B Allocation frontier | [p. 83](Comparison_Review_Layout.pdf#page=83) |
+| Appendix C Prospective tabletop evaluation | [p. 83](Comparison_Review_Layout.pdf#page=83) |
+| Appendix D Implemented formulations | [p. 83](Comparison_Review_Layout.pdf#page=83) |
+| Figure B1. The empirical frontier | [p. 83](Comparison_Review_Layout.pdf#page=83) |
+| Appendix E Retrospective physical records and decision-time provenance | [p. 88](Comparison_Review_Layout.pdf#page=88) |
+| Appendix F Incomplete requests and simulated minimum service | [p. 89](Comparison_Review_Layout.pdf#page=89) |
+| Appendix G Conditional service loss after dispatch | [p. 90](Comparison_Review_Layout.pdf#page=90) |
+| Appendix H Archived cyclone rainfall on common land support | [p. 91](Comparison_Review_Layout.pdf#page=91) |
+| Appendix I Funding research evidence map | [p. 92](Comparison_Review_Layout.pdf#page=92) |
+| Appendix J Hydrology and road evidence chain | [p. 92](Comparison_Review_Layout.pdf#page=92) |
+| Appendix K Archived Saint Helena forecasts and clean replay scope | [p. 93](Comparison_Review_Layout.pdf#page=93) |
+| Appendix L Decision-time evidence and allocation under uncertain arrivals | [p. 93](Comparison_Review_Layout.pdf#page=93) |
+| Appendix M Rainfall response and early-action implementation evidence | [p. 96](Comparison_Review_Layout.pdf#page=96) |
+| Appendix N Physical verification: terrain, time and observed quantities | [p. 97](Comparison_Review_Layout.pdf#page=97) |
+| Appendix O Map vintages, rare-event priors and joint route access | [p. 99](Comparison_Review_Layout.pdf#page=99) |
+| Appendix P Decision units and admission | [p. 100](Comparison_Review_Layout.pdf#page=100) |
+| Appendix Q Further evidence on what was available to decide | [p. 101](Comparison_Review_Layout.pdf#page=101) |
+| Appendix R Episode integrity, transfer sensitivity and scripted evaluation | [p. 102](Comparison_Review_Layout.pdf#page=102) |
+| Appendix S Evidence when verification is incomplete | [p. 103](Comparison_Review_Layout.pdf#page=103) |
+| Appendix T Geographic support and service thresholds | [p. 104](Comparison_Review_Layout.pdf#page=104) |
+| Appendix U Joint route disruption and validation boundaries | [p. 105](Comparison_Review_Layout.pdf#page=105) |
+| Appendix V Timing and causal stock safeguards | [p. 106](Comparison_Review_Layout.pdf#page=106) |
+| Appendix W Evidence admission | [p. 107](Comparison_Review_Layout.pdf#page=107) |
+| W.1 Why a finer observation | [p. 107](Comparison_Review_Layout.pdf#page=107) |
+| W.4 Obligation maturity after day 180 | [p. 108](Comparison_Review_Layout.pdf#page=108) |
+| W.5 From units delivered to complete household service | [p. 108](Comparison_Review_Layout.pdf#page=108) |

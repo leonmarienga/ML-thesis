@@ -1849,3 +1849,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-20 06:12 UTC: native table and locators refinement
 
 - **Rendered, checked and still staged:** [Table refinement and 70-anchor reader map](research/manuscript_hydrology/comparison_native_refinement/REPORT.md). New tables are complete on pp. 61 and 62 and visually inspected. 60 inherited page rasters match; targeted inspection is not a full release audit. Review remaining changed pages and reconcile offline evidence before delivery.
+
+### 2026-12-20 07:12 UTC: changed-page layout audit and B1 repair
+
+- **Layout checked, package still staged:** [108-page final layout audit and 71-locator map](research/manuscript_hydrology/comparison_release_layout/REPORT.md). B1 and its caption share p. 83. All 48 changed bodies visually covered, including reinspection after reflow; 60 inherited bodies hash-identical. Reconcile offline notebook and archive before delivery. No result, model, Track A or embargo change.
