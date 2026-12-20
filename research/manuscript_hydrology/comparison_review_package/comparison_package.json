@@ -1,0 +1,13 @@
+{
+  "members": 131,
+  "hashes": 130,
+  "landing_links": 17,
+  "locators": 71,
+  "replay": [
+    "Legacy evidence: 17 cell outputs and transcript replay exactly in isolated Python.",
+    "Additional evidence: four code cells executed; archived notebook and transcript are deterministic."
+  ],
+  "zip_sha256": "76acd2c509dd42b11d1e9090a21aad1c8cba5f6123769b369caa180a32d8c4b6",
+  "current_browser_test": false,
+  "scope": "selected archive replays, not full training"
+}

@@ -1857,3 +1857,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-20 08:12 UTC: 108-page candidate evidence notebook
 
 - **Executed and clean-replay tested:** [companion notebook supplement](research/manuscript_hydrology/comparison_evidence_notebook/REPORT.md). Four new code cells, 11 digest-pinned inputs, and all 17 legacy outputs reproduced in isolated Python. Node guard and fictional case design re-executed; Llano is archive-summary-only. Does not certify Jupyter server, browser, full training or field performance. ZIP reconciliation and new delivery remain open.
+
+### 2026-12-20 09:12 UTC: standalone 108-page review archive
+
+- **Built, clean-tested and privately saved:** [ZIP build and replay record](research/manuscript_hydrology/comparison_review_package/REPORT.md). Exact checksum, 130 hashes, 17 landing targets, 71 page locators, and 21 notebook outputs checked. New funding comparison preview has logic tests only. Ready for private author handoff for supervisor review; not formally submitted or fully retrained. Prior review edition remains unchanged.
