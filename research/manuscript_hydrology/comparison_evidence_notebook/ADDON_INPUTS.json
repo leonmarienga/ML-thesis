@@ -1,0 +1,92 @@
+{
+  "entries": [
+    {
+      "bytes": 10436,
+      "commit": "e0f0c0247660c56b8c86867b26c8648b9f295c80",
+      "git_blob": "f7f2dd6d0675df74fd5f0c78ec4650d80eb24dae",
+      "local": "sources/research/software/comparison_guard/guard.mjs",
+      "path": "research/software/comparison_guard/guard.mjs",
+      "sha256": "09d8febbf6e061eae707f5c5f91c4af931f59b93cb88da9ca366568a05e66b03"
+    },
+    {
+      "bytes": 5911,
+      "commit": "e0f0c0247660c56b8c86867b26c8648b9f295c80",
+      "git_blob": "8baf81b35415b3c2a2aaf37c627c1c5bdbf4291e",
+      "local": "sources/research/software/comparison_guard/guard.test.mjs",
+      "path": "research/software/comparison_guard/guard.test.mjs",
+      "sha256": "825d6e399126061c2ca9c797c138fe7d8472886ddeeffe081c387402fcc8e95d"
+    },
+    {
+      "bytes": 4882,
+      "commit": "e0f0c0247660c56b8c86867b26c8648b9f295c80",
+      "git_blob": "1d598d18fd350004b55a7210b96b70c761c935ba",
+      "local": "sources/research/funding_rl/timing_equal_review_budget/result.json",
+      "path": "research/funding_rl/timing_equal_review_budget/result.json",
+      "sha256": "eaa08ba229d34c80e970a4f6f0de5055aa1590b74aab51a146cfe6acdde2a88c"
+    },
+    {
+      "bytes": 3258,
+      "commit": "e0f0c0247660c56b8c86867b26c8648b9f295c80",
+      "git_blob": "eef0422aa43a3ac91f76964992356a26cd6d0efa",
+      "local": "sources/research/software/openfema_evaluation_seed/band_count_panel.json",
+      "path": "research/software/openfema_evaluation_seed/band_count_panel.json",
+      "sha256": "926b5ef4d95d7b8a8824cfcad1cbecdd201d5d7916ddfbbd91565c0ed97da54e"
+    },
+    {
+      "bytes": 19753,
+      "commit": "e0f0c0247660c56b8c86867b26c8648b9f295c80",
+      "git_blob": "b739f0bd351222a5e0ae339e6abc519815e9d4ed",
+      "local": "sources/research/software/openfema_evaluation_seed/evaluation.json",
+      "path": "research/software/openfema_evaluation_seed/evaluation.json",
+      "sha256": "3dbd0781d98808e2d46d3b89c399d54cb30a81eeb834dc0f92bea36460e444fe"
+    },
+    {
+      "bytes": 5294,
+      "commit": "e0f0c0247660c56b8c86867b26c8648b9f295c80",
+      "git_blob": "865a2daf1004603dc3cb719d4441fd9795f6d61a",
+      "local": "sources/research/followup_20261128/rq5_case_bank_register/case_bank.py",
+      "path": "research/followup_20261128/rq5_case_bank_register/case_bank.py",
+      "sha256": "b9e198e0f76126abe02f9281564433fee788d1f981e5e10f0b238a1f91d9fa4a"
+    },
+    {
+      "bytes": 2696,
+      "commit": "e0f0c0247660c56b8c86867b26c8648b9f295c80",
+      "git_blob": "4241e9300f6038f4afb0aaf764508ba99cbfaba7",
+      "local": "sources/research/followup_20261128/rq5_case_bank_register/fictional_register.json",
+      "path": "research/followup_20261128/rq5_case_bank_register/fictional_register.json",
+      "sha256": "1af7953592412cbe9ca5ada6b007bedad7c9c835d19d0583066e8e27f00950ea"
+    },
+    {
+      "bytes": 439,
+      "commit": "e0f0c0247660c56b8c86867b26c8648b9f295c80",
+      "git_blob": "828e2206604d0a8b45975d465c2b61bbece58191",
+      "local": "sources/research/followup_20261128/rq5_case_bank_register/verified_receipt.json",
+      "path": "research/followup_20261128/rq5_case_bank_register/verified_receipt.json",
+      "sha256": "23372ad1fb51236219f1cd7c3c5b2eaa61c776770bf5d115094717d4bb0f00af"
+    },
+    {
+      "bytes": 3226,
+      "commit": "e0f0c0247660c56b8c86867b26c8648b9f295c80",
+      "git_blob": "02fe84ad73f3842f8ca44abdaeb36b6bd8a95a84",
+      "local": "sources/research/followup_20261128/rq5_case_bank_register/verify_independent.mjs",
+      "path": "research/followup_20261128/rq5_case_bank_register/verify_independent.mjs",
+      "sha256": "1a8e853a5eac21c2bad9bf5c14110a1a00b919b4767707061f209fa70195b8e4"
+    },
+    {
+      "bytes": 323,
+      "commit": "e0f0c0247660c56b8c86867b26c8648b9f295c80",
+      "git_blob": "f280dd435e37049af018123fc1852698882d6157",
+      "local": "sources/research/followup_20261128/rq5_case_bank_register/INDEPENDENT_VERIFICATION.txt",
+      "path": "research/followup_20261128/rq5_case_bank_register/INDEPENDENT_VERIFICATION.txt",
+      "sha256": "8b6b1a0fbd7438b221f0bde300c041a42971fae6a0ebeb0d243849b7dcb0b0c4"
+    },
+    {
+      "bytes": 13983,
+      "commit": "e0f0c0247660c56b8c86867b26c8648b9f295c80",
+      "git_blob": "4fdb9e01de05eb62ac3126ebff0e12f30c0136de",
+      "local": "sources/research/physical/llano18_transfer_gate/result.json",
+      "path": "research/physical/llano18_transfer_gate/result.json",
+      "sha256": "c2220f67c3bef4efb1ac1ebd67b68772bfc85b6127415d4e787e5efb9183ade9"
+    }
+  ]
+}

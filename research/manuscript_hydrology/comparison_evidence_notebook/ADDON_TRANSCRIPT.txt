@@ -1,0 +1,9 @@
+Verified 11 exact archived aggregate, code or fictional inputs; no observation-level FEMA rows.
+Seven byte-pinned comparison-guard tests pass.
+Equal workload of 40 reviews: 11, 11 and 13 of 13 high-obligation declarations; raw alerts are separate.
+Frozen Track A stays outside matched comparisons. No model fit or visual-browser test.
+Independent check: 32 position cells and 24 distinct predecessor cells across two arms; a cyclic order fills 16 position cells but only 4 of 12 distinct predecessor cells per arm. Four AI manifest slots, no outcomes.
+Unlabelled four-sequence schedules: 10,626 possible, 24 position-balanced, six also predecessor-balanced.
+Fictional case IDs/order only; no comparator execution, score or participants.
+Archive summary only: 367 eligible Llano slots; +3h lead and 1h delay MAE 17,873.06 cfs for square-root transfer vs 23,067.03 persistence and 23,198.42 trend.
+Square-root transfer loses to persistence at +6h under all three delay settings. This cell checks reported results, not a fresh hydrology fit or validation.

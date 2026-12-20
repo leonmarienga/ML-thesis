@@ -1853,3 +1853,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-20 07:12 UTC: changed-page layout audit and B1 repair
 
 - **Layout checked, package still staged:** [108-page final layout audit and 71-locator map](research/manuscript_hydrology/comparison_release_layout/REPORT.md). B1 and its caption share p. 83. All 48 changed bodies visually covered, including reinspection after reflow; 60 inherited bodies hash-identical. Reconcile offline notebook and archive before delivery. No result, model, Track A or embargo change.
+
+### 2026-12-20 08:12 UTC: 108-page candidate evidence notebook
+
+- **Executed and clean-replay tested:** [companion notebook supplement](research/manuscript_hydrology/comparison_evidence_notebook/REPORT.md). Four new code cells, 11 digest-pinned inputs, and all 17 legacy outputs reproduced in isolated Python. Node guard and fictional case design re-executed; Llano is archive-summary-only. Does not certify Jupyter server, browser, full training or field performance. ZIP reconciliation and new delivery remain open.
