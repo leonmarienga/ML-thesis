@@ -1,0 +1,9 @@
+# Native notebook and browser acceptance attempt
+
+**December 20, 2026. Partially verified; two gates remain open.** These checks supplement the sealed [108-page build](REPORT.md); no release bytes were changed.
+
+Freshly extracted both notebooks. System Python with nbformat 5.9.1 accepted each under the version 4 schema. The comparison notebook has 9 cells and 4 saved stdout outputs; the companion has 35 cells and 17 such outputs. Each notebook has unique cell IDs, a python3 kernelspec, consecutive execution counts and a nonempty stdout-only saved output for every code cell. This verifies portable document structure and saved outputs, not fresh kernel execution. Inspected two installed Python distributions; neither has ipykernel, jupyter_client, nbclient or zmq. The existing Python/Node logic replay remains the last clean computational check. Do not label schema validation a kernel run.
+
+Extracted only the aggregate Viewer.html and fictional CSV into an isolated directory. A loopback-only server was started; the managed browser reported connection refused and did not load it. The local Chromium wrapper points at an absent browser executable. The server was stopped. No private files were served, no external hosting or tunneling was attempted, and no real-browser acceptance result was inferred from the previous DOM tests.
+
+To close these independently, open the same sealed Viewer.html in a supported browser and actually test mode/metric switching, keyboard slider operation, fixture import/clear, and mobile-size overflow with no upload. With an authorized fee-free Python environment containing the notebook client and kernel, start a fresh kernel per notebook from its unpacked working directory, compare stdout against the sealed outputs, and record versions. No full training, protected outcomes, outreach or software deployment is part of either check.
