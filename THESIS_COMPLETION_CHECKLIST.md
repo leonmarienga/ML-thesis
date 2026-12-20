@@ -1865,3 +1865,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-20 10:12 UTC: three-depot joint-outage prepositioning
 
 - **Executed and independently checked, fictional only:** [three-depot stress test](research/synthetic/three_depot_outage_dependence/REPORT.md). Identical marginal and pairwise outage rates are consistent with a 50–75% both-zone floor for the same backup plan versus 62.5% under independence, with equal mean total units across the three capacity-four anchors. 810 exact results; no field inference, model fit, or released-package changes.
+
+### 2026-12-20 10:24 UTC: initial emergency-power phase pricing guard
+
+- **Primary-source verified and arithmetic tested:** [FTA cost-phase boundary check](research/authentic/emergency_power_phase_cost/REPORT.md). A 31-day Type III bundle straddles $10M depending on whether four early days are additional or replace regular days. No actual mission rates inferred. Next request-link evidence must identify case scope, original/reissue, clock, concurrent team-days and dated facility-quantity annex; existing draft unsent. No fit or changes to any package, embargo or Track A.
