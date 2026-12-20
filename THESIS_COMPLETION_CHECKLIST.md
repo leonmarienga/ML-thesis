@@ -1845,3 +1845,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-20 05:12 UTC: DFA initial request-link gate
 
 - **Verified from the 95-mission target-free roster:** [resource-request linkage audit](research/authentic/dfa95_request_linkage/REPORT.md). Georgia DR-4338 absent; the Maui debris assignment is not either Maui row. Two in-roster date/scope leads remain unjoined. No signed original request, initial quantity or valid price was admitted; no evaluation members or FY2025 outcomes accessed, and no outreach or model fit.
+
+### 2026-12-20 06:12 UTC: native table and locators refinement
+
+- **Rendered, checked and still staged:** [Table refinement and 70-anchor reader map](research/manuscript_hydrology/comparison_native_refinement/REPORT.md). New tables are complete on pp. 61 and 62 and visually inspected. 60 inherited page rasters match; targeted inspection is not a full release audit. Review remaining changed pages and reconcile offline evidence before delivery.

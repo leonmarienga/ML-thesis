@@ -1,0 +1,20 @@
+{
+  "unchanged_body_nodes": 1339,
+  "modified_tables": 2,
+  "table_widths_twips": {
+    "Event and transfer scope": [
+      1750,
+      900,
+      1060,
+      1060,
+      1230,
+      1920
+    ],
+    "Component": [
+      1800,
+      3080,
+      3040
+    ]
+  },
+  "docx_sha256": "6e3e06414df267684b58a927e091228a6df75c71cf0e0f235300813fcf715363"
+}

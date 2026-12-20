@@ -1,0 +1,68 @@
+{
+  "pages": 108,
+  "page_size": "A4",
+  "destinations": {
+    "ComparisonStage1": {
+      "section": "3.42",
+      "contents_page": 2,
+      "body_page": 30
+    },
+    "ComparisonStage2": {
+      "section": "3.43",
+      "contents_page": 2,
+      "body_page": 30
+    },
+    "ComparisonStage3": {
+      "section": "3.44",
+      "contents_page": 2,
+      "body_page": 31
+    },
+    "ComparisonStage4": {
+      "section": "4.42",
+      "contents_page": 2,
+      "body_page": 60
+    },
+    "ComparisonStage5": {
+      "section": "4.43",
+      "contents_page": 2,
+      "body_page": 61
+    },
+    "ComparisonStage6": {
+      "section": "4.44",
+      "contents_page": 2,
+      "body_page": 62
+    },
+    "ComparisonStage7": {
+      "section": "5.32",
+      "contents_page": 2,
+      "body_page": 73
+    },
+    "ComparisonStage8": {
+      "section": "5.33",
+      "contents_page": 2,
+      "body_page": 74
+    },
+    "ComparisonStage9": {
+      "section": "5.34",
+      "contents_page": 2,
+      "body_page": 74
+    },
+    "ComparisonStage10": {
+      "section": "6.9",
+      "contents_page": 3,
+      "body_page": 78
+    },
+    "ComparisonStage11": {
+      "section": "6.10",
+      "contents_page": 3,
+      "body_page": 78
+    },
+    "ComparisonStage12": {
+      "section": "6.11",
+      "contents_page": 3,
+      "body_page": 79
+    }
+  },
+  "external_urls_verified": 12,
+  "pdf_sha256": "0522fa878c07c08e05b97756434d988d00723b39c1626c2feabc57c999ef8208"
+}
