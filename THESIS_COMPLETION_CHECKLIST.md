@@ -1869,3 +1869,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-20 10:24 UTC: initial emergency-power phase pricing guard
 
 - **Primary-source verified and arithmetic tested:** [FTA cost-phase boundary check](research/authentic/emergency_power_phase_cost/REPORT.md). A 31-day Type III bundle straddles $10M depending on whether four early days are additional or replace regular days. No actual mission rates inferred. Next request-link evidence must identify case scope, original/reissue, clock, concurrent team-days and dated facility-quantity annex; existing draft unsent. No fit or changes to any package, embargo or Track A.
+
+### 2026-12-20 11:12 UTC: regulated Lehigh archive candidate
+
+- **Metadata verified and protocol fixed before reading paired continuous values:** [Lehigh Ida transfer admission](research/physical/lehigh_ida_transfer_gate/PROTOCOL.md). Walnutport and Bethlehem instantaneous series verified, but 2021 composite/epoch and 384-slot coverage remain gated. Perkiomen's inundated downstream gauge cannot provide an exact recorded crest. No sample fit, continuous outcome, or validation claim.
