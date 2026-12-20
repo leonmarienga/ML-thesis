@@ -1,0 +1,90 @@
+[
+  {
+    "case": "r_a",
+    "candidate_count": 60,
+    "comparator": {
+      "plan": [
+        3,
+        2,
+        1
+      ],
+      "total": 6,
+      "minimum": "1/2"
+    },
+    "greedy": {
+      "plan": [
+        6,
+        0,
+        0
+      ],
+      "total": 6,
+      "minimum": "0"
+    }
+  },
+  {
+    "case": "r_b",
+    "candidate_count": 25,
+    "comparator": {
+      "plan": [
+        3,
+        3,
+        0
+      ],
+      "total": 6,
+      "minimum": "0"
+    },
+    "greedy": {
+      "plan": [
+        6,
+        0,
+        0
+      ],
+      "total": 6,
+      "minimum": "0"
+    }
+  },
+  {
+    "case": "r_c",
+    "candidate_count": 32,
+    "comparator": {
+      "plan": [
+        1,
+        2,
+        2
+      ],
+      "total": 5,
+      "minimum": "1/5"
+    },
+    "greedy": {
+      "plan": [
+        1,
+        4,
+        0
+      ],
+      "total": 5,
+      "minimum": "0"
+    }
+  },
+  {
+    "case": "r_d",
+    "candidate_count": 79,
+    "comparator": {
+      "plan": [
+        3,
+        3,
+        3
+      ],
+      "total": 9,
+      "minimum": "3/4"
+    },
+    "greedy": {
+      "plan": [
+        4,
+        3,
+        2
+      ],
+      "total": 9,
+      "minimum": "2/3"
+    }
+  }
+]
