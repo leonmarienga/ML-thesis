@@ -1,0 +1,156 @@
+[
+  {
+    "name": "asymmetric_unknowns",
+    "m": 0,
+    "denominator": 8,
+    "lower": 2,
+    "upper": 2
+  },
+  {
+    "name": "asymmetric_unknowns",
+    "m": 1,
+    "denominator": 9,
+    "lower": 1,
+    "upper": 3
+  },
+  {
+    "name": "asymmetric_unknowns",
+    "m": 2,
+    "denominator": 10,
+    "lower": 0,
+    "upper": 3
+  },
+  {
+    "name": "asymmetric_unknowns",
+    "m": 3,
+    "denominator": 11,
+    "lower": -1,
+    "upper": 3
+  },
+  {
+    "name": "asymmetric_unknowns",
+    "m": 4,
+    "denominator": 12,
+    "lower": -1,
+    "upper": 2
+  },
+  {
+    "name": "asymmetric_unknowns",
+    "m": 5,
+    "denominator": 13,
+    "lower": -1,
+    "upper": 1
+  },
+  {
+    "name": "asymmetric_unknowns",
+    "m": 6,
+    "denominator": 14,
+    "lower": 0,
+    "upper": 0
+  },
+  {
+    "name": "no_negative_unknowns",
+    "m": 0,
+    "denominator": 8,
+    "lower": 2,
+    "upper": 2
+  },
+  {
+    "name": "no_negative_unknowns",
+    "m": 1,
+    "denominator": 9,
+    "lower": 2,
+    "upper": 3
+  },
+  {
+    "name": "no_negative_unknowns",
+    "m": 2,
+    "denominator": 10,
+    "lower": 2,
+    "upper": 4
+  },
+  {
+    "name": "no_negative_unknowns",
+    "m": 3,
+    "denominator": 11,
+    "lower": 2,
+    "upper": 4
+  },
+  {
+    "name": "no_negative_unknowns",
+    "m": 4,
+    "denominator": 12,
+    "lower": 2,
+    "upper": 4
+  },
+  {
+    "name": "no_negative_unknowns",
+    "m": 5,
+    "denominator": 13,
+    "lower": 3,
+    "upper": 4
+  },
+  {
+    "name": "no_negative_unknowns",
+    "m": 6,
+    "denominator": 14,
+    "lower": 4,
+    "upper": 4
+  },
+  {
+    "name": "equal_on_verified",
+    "m": 0,
+    "denominator": 7,
+    "lower": 0,
+    "upper": 0
+  },
+  {
+    "name": "equal_on_verified",
+    "m": 1,
+    "denominator": 8,
+    "lower": -1,
+    "upper": 1
+  },
+  {
+    "name": "equal_on_verified",
+    "m": 2,
+    "denominator": 9,
+    "lower": -2,
+    "upper": 2
+  },
+  {
+    "name": "equal_on_verified",
+    "m": 3,
+    "denominator": 10,
+    "lower": -2,
+    "upper": 2
+  },
+  {
+    "name": "equal_on_verified",
+    "m": 4,
+    "denominator": 11,
+    "lower": -2,
+    "upper": 2
+  },
+  {
+    "name": "equal_on_verified",
+    "m": 5,
+    "denominator": 12,
+    "lower": -2,
+    "upper": 2
+  },
+  {
+    "name": "equal_on_verified",
+    "m": 6,
+    "denominator": 13,
+    "lower": -1,
+    "upper": 1
+  },
+  {
+    "name": "equal_on_verified",
+    "m": 7,
+    "denominator": 14,
+    "lower": 0,
+    "upper": 0
+  }
+]

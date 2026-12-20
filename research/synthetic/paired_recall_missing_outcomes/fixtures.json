@@ -1,0 +1,32 @@
+[
+  {
+    "name": "asymmetric_unknowns",
+    "k": 8,
+    "d": 2,
+    "counts": [
+      3,
+      2,
+      1
+    ]
+  },
+  {
+    "name": "no_negative_unknowns",
+    "k": 8,
+    "d": 2,
+    "counts": [
+      0,
+      4,
+      2
+    ]
+  },
+  {
+    "name": "equal_on_verified",
+    "k": 7,
+    "d": 0,
+    "counts": [
+      2,
+      3,
+      2
+    ]
+  }
+]
