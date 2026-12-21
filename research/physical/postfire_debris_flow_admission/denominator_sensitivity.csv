@@ -1,0 +1,4 @@
+interval,reported_rule_order_kept,reported_rule_order_not_kept,unresolved_for_exercise,reported_resolved_fraction,fixed_frame_min,fixed_frame_max
+monthly,17,2,6,0.8947368421052632,0.68,0.92
+seasonal,17,2,6,0.8947368421052632,0.68,0.92
+eight_day,13,6,6,0.6842105263157895,0.52,0.76
