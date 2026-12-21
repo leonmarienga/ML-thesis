@@ -1,0 +1,38 @@
+[
+  {
+    "name": "fixture_a",
+    "direct": false,
+    "descendantLabel": true,
+    "descendantCold": false,
+    "descendantWarm": true,
+    "strictCold": true,
+    "strictPositive": true
+  },
+  {
+    "name": "fixture_b",
+    "direct": false,
+    "descendantLabel": true,
+    "descendantCold": false,
+    "descendantWarm": true,
+    "strictCold": true,
+    "strictPositive": true
+  },
+  {
+    "name": "fixture_c",
+    "direct": false,
+    "descendantLabel": true,
+    "descendantCold": false,
+    "descendantWarm": true,
+    "strictCold": true,
+    "strictPositive": true
+  },
+  {
+    "name": "fixture_d",
+    "direct": false,
+    "descendantLabel": true,
+    "descendantCold": false,
+    "descendantWarm": true,
+    "strictCold": true,
+    "strictPositive": true
+  }
+]
