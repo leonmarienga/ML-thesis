@@ -1,5 +1,7 @@
 # Thesis completion checklist
 
+**Source-only update · 21 December 2026, 12:12 UTC:** [Matched evidence, review time and band resolution](./research/manuscript_hydrology/comparison_scope_revision/REPORT.md), §§3.47, 4.47, 5.37 and 6.14. **Drafted, integrated and structurally verified; not rendered or released.** The [108-page supervisor guide](research/manuscript_hydrology/comparison_review_questions/REVIEW_GUIDE.md) points to the already sealed edition, not this successor. New fictional allocation and sector scripts passed clean native checks; no new Jupyter kernel, browser acceptance, prospective model validation, or ethics clearance. Physical joins and archive access remain open where documented.
+
 **Source-only update · 21 December 2026, 03:12 UTC:** [Independence, specialist transfer and comparator identity](./research/manuscript_hydrology/independence_comparator_revision/REPORT.md), §§3.46, 4.46, 5.36 and 6.13. **Drafted, integrated and structurally verified; not rendered or released.** Incorporates the post-fire overlap, fictional specialist shift and scripted scorer checks. The sealed 108-page review edition and academic gates below remain unchanged.
 
 ## Current review decision · 20 December 2026, 14:12 UTC
