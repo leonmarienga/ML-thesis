@@ -1,0 +1,9 @@
+v24.24.0
+Python 3.12.16
+allocation: 20 recourse optima, 12 first-stage policies, and 6 rescored decisions
+sector: 900 cells, max archived rounding delta 4.997E-10, reversal pooled wins 99/100
+homogeneous 1.138510 1.144853 1.142143
+sector_differences 1.343305 1.144853 1.166258
+sector_shift 1.326233 1.758270 1.642726
+8789a5194181854ab6eb1f96ad833bf87a72e4d97daddc1008a74504541d1794  floor/ledger.json
+f47f9fdffcbf57fce95e004ee514e6a6d2c45cfd65e314a865b1e88ded9e8539  sector/RESULTS.json
