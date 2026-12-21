@@ -1,0 +1,22 @@
+# A candidate US ground source overlapping the NOAA hail radar footprint archive
+
+**Scope:** source discovery and exact station-time fixture; not a physical validation result. The July 20, 2024 Colorado excerpt was selected because the originating observer archive returned it and it lies inside the NOAA hail catalog's historical coverage. It was not selected from radar errors. The subset is not a statistically defined national sample.
+
+## Recovered evidence
+
+The [CoCoRaHS July 20 date index](https://www.cocorahs.org/ViewData/HailReportsByDay.aspx?date=7%2F20%2F2024) displayed 35 overall entries. Its indexed excerpt exposed 15 time-stamped Larimer County entries from 18:53–19:50 local Colorado summer time, plus one separate untimed Larimer record. The 15 transcribed records are in `larimer_excerpt.csv`, attributed to CoCoRaHS under its [stated site license](https://www.cocorahs.org/ViewData/). Only 13 of the 15 have a numeric maximum; one is recorded as rice size and one is missing. Within the 13 numeric reports, 8 report a maximum at least 0.5 inches and 3 at least 1 inch, including exactly equal reports. These are **report counts**, not local hail occurrence rates. The index is cross-regional and the excerpt is not a complete denominator for observer operations or all Larimer reports.
+
+The UTC conversion is 00:53–01:50 on **July 21**, though the observer pages group by July 20. A local-calendar-day join alone can therefore query the wrong footprint file if the footprint partition uses UTC. Verify the exact file partition and hour-window conventions before joining; the [NOAA metadata](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncei%3AC01773) describes daily outputs, and the [product sheet](https://www.ncei.noaa.gov/sites/default/files/2026-08/EFC%20Data%20Information%20Sheet_v6.pdf) describes hourly hail data grouped by day. No exact GeoJSON file was retrieved. The published [bulk route](https://console.cloud.google.com/storage/browser/noaa-ncei-ipg/datasets/event-catalog/) and an anonymous listing attempt were not accessible through the web reader. This is not evidence of file absence or an access restriction on all clients.
+
+| Source report | Local event start | Displayed submission | Elapsed |
+| --- | --- | --- | --- |
+| [CO-LR-500, July 20](https://www.cocorahs.org/ViewData/ViewHailReport.aspx?HailReportID=ed9055f0-54ea-4c70-802a-62383daf52ec) | 19:36 | July 21 07:42 | 726 min |
+| [CO-LR-104, June 13](https://www.cocorahs.org/ViewData/ViewHailReport.aspx?HailReportID=566184fd-98d5-42a8-8188-322fc3ce1322) | 22:25 | June 14 07:11 | 526 min |
+
+The independent arithmetic uses an explicit UTC−06:00 offset on both timestamps and gives the same differences as subtraction in local dates. These records come from indexed copies of the source pages; original HTML and the exact historical first versions were not recovered. Neither displayed submission proves public availability at that time. [CoCoRaHS documents](https://www.cocorahs.org/Content.aspx?page=hailcoco) that observers can edit details and some reports flow to NWS. Treat observation method, edition and provenance as separate fields. A republished CoCoRaHS report in an agency storm log is not a second ground instrument. Report absence is not a monitored zero, and even a reported local maximum is not a radar pixel or a swath maximum.
+
+## Admission for a physical benchmark
+
+Lock a period and independent **episode** groups before viewing matched radar estimates. Confirm station epoch and position at documented precision, whether an observation was made at the registered location, maximum-diameter measurement method, and all target units and clocks. Do not republish precise private observer locations. Predefine same-grid/adjacent-grid sensitivity and the observed hail support window; preserve uncertainty from category sizes. Until separately sampled monitored no-hail windows exist, limit the inference to agreement at positively reported locations and document ascertainment bias. Exclude records used for calibration if lineage proves reuse. Compare radar with an independent ground source, not with another rendering of MRMS or republished reports. Maintain a separate as-of release gate; EFC was first made available in 2026, so present catalog entries do not establish 2024 decision-time availability.
+
+No authentic skill score, FEMA outcomes, funding model or manuscript release changed.
