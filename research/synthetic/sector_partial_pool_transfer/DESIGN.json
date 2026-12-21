@@ -1,0 +1,44 @@
+{
+  "groups": 24,
+  "train": 12,
+  "arms": [
+    "pooled",
+    "by_sector",
+    "partial_pool"
+  ],
+  "shrink": 8,
+  "replicates": 100,
+  "regimes": [
+    "homogeneous",
+    "sector_differences",
+    "sector_shift"
+  ],
+  "fixedMixes": [
+    [
+      8,
+      1,
+      1
+    ],
+    [
+      1,
+      8,
+      1
+    ],
+    [
+      1,
+      1,
+      8
+    ],
+    [
+      4,
+      3,
+      3
+    ]
+  ],
+  "sectorEffects": [
+    -0.15,
+    0.18,
+    0.02
+  ],
+  "designDescription": "Simulated rate = 1 + sector effect + common episode shock + task noise; train counts per episode 4/2/1. Shift held sector effects only in sector_shift by reversing sign. No data or priors fit before fixture."
+}
