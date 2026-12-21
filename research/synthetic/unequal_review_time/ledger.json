@@ -1,0 +1,212 @@
+{
+  "inputs": [
+    {
+      "episode": "E1",
+      "minutes": 6,
+      "nominalHundredths": 90,
+      "shiftedHundredths": 93
+    },
+    {
+      "episode": "E2",
+      "minutes": 5,
+      "nominalHundredths": 80,
+      "shiftedHundredths": 86
+    },
+    {
+      "episode": "E3",
+      "minutes": 4,
+      "nominalHundredths": 65,
+      "shiftedHundredths": 66
+    },
+    {
+      "episode": "E4",
+      "minutes": 3,
+      "nominalHundredths": 48,
+      "shiftedHundredths": 25
+    },
+    {
+      "episode": "E5",
+      "minutes": 3,
+      "nominalHundredths": 44,
+      "shiftedHundredths": 22
+    },
+    {
+      "episode": "E6",
+      "minutes": 2,
+      "nominalHundredths": 32,
+      "shiftedHundredths": 20
+    },
+    {
+      "episode": "E7",
+      "minutes": 2,
+      "nominalHundredths": 28,
+      "shiftedHundredths": 12
+    },
+    {
+      "episode": "E8",
+      "minutes": 1,
+      "nominalHundredths": 8,
+      "shiftedHundredths": 2
+    }
+  ],
+  "feasibleSubsetCounts": [
+    51,
+    82,
+    119
+  ],
+  "rows": [
+    {
+      "budget": 8,
+      "rule": "three_slots",
+      "episodes": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "minutes": 15,
+      "fits": false,
+      "nominalHundredths": 235,
+      "shiftedHundredths": 245
+    },
+    {
+      "budget": 8,
+      "rule": "risk_skip",
+      "episodes": [
+        "E1",
+        "E6"
+      ],
+      "minutes": 8,
+      "fits": true,
+      "nominalHundredths": 122,
+      "shiftedHundredths": 113
+    },
+    {
+      "budget": 8,
+      "rule": "rate_skip",
+      "episodes": [
+        "E3",
+        "E4",
+        "E8"
+      ],
+      "minutes": 8,
+      "fits": true,
+      "nominalHundredths": 121,
+      "shiftedHundredths": 93
+    },
+    {
+      "budget": 8,
+      "rule": "exact",
+      "episodes": [
+        "E2",
+        "E4"
+      ],
+      "minutes": 8,
+      "fits": true,
+      "nominalHundredths": 128,
+      "shiftedHundredths": 111
+    },
+    {
+      "budget": 10,
+      "rule": "three_slots",
+      "episodes": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "minutes": 15,
+      "fits": false,
+      "nominalHundredths": 235,
+      "shiftedHundredths": 245
+    },
+    {
+      "budget": 10,
+      "rule": "risk_skip",
+      "episodes": [
+        "E1",
+        "E3"
+      ],
+      "minutes": 10,
+      "fits": true,
+      "nominalHundredths": 155,
+      "shiftedHundredths": 159
+    },
+    {
+      "budget": 10,
+      "rule": "rate_skip",
+      "episodes": [
+        "E3",
+        "E2",
+        "E8"
+      ],
+      "minutes": 10,
+      "fits": true,
+      "nominalHundredths": 153,
+      "shiftedHundredths": 154
+    },
+    {
+      "budget": 10,
+      "rule": "exact",
+      "episodes": [
+        "E2",
+        "E4",
+        "E6"
+      ],
+      "minutes": 10,
+      "fits": true,
+      "nominalHundredths": 160,
+      "shiftedHundredths": 131
+    },
+    {
+      "budget": 12,
+      "rule": "three_slots",
+      "episodes": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "minutes": 15,
+      "fits": false,
+      "nominalHundredths": 235,
+      "shiftedHundredths": 245
+    },
+    {
+      "budget": 12,
+      "rule": "risk_skip",
+      "episodes": [
+        "E1",
+        "E2",
+        "E8"
+      ],
+      "minutes": 12,
+      "fits": true,
+      "nominalHundredths": 178,
+      "shiftedHundredths": 181
+    },
+    {
+      "budget": 12,
+      "rule": "rate_skip",
+      "episodes": [
+        "E3",
+        "E2",
+        "E4"
+      ],
+      "minutes": 12,
+      "fits": true,
+      "nominalHundredths": 193,
+      "shiftedHundredths": 177
+    },
+    {
+      "budget": 12,
+      "rule": "exact",
+      "episodes": [
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "minutes": 12,
+      "fits": true,
+      "nominalHundredths": 193,
+      "shiftedHundredths": 177
+    }
+  ]
+}
