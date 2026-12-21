@@ -1,0 +1,4 @@
+noaa_peak_date,reported_stage_ft,reported_datum,navd88_stage_ft,peak_cfs,classification_at_current_thresholds
+2017-02-10,12.61,local,4856.21,12700,major
+2019-03-01,9.50,local,4853.10,5650,minor
+2023-03-15,4854.42,NAVD88,4854.42,8290,moderate
