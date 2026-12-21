@@ -1,5 +1,7 @@
 # Thesis completion checklist
 
+**Source-only update · 21 December 2026, 03:12 UTC:** [Independence, specialist transfer and comparator identity](./research/manuscript_hydrology/independence_comparator_revision/REPORT.md), §§3.46, 4.46, 5.36 and 6.13. **Drafted, integrated and structurally verified; not rendered or released.** Incorporates the post-fire overlap, fictional specialist shift and scripted scorer checks. The sealed 108-page review edition and academic gates below remain unchanged.
+
 ## Current review decision · 20 December 2026, 14:12 UTC
 
 **Current sealed edition:** [108-page Model Comparison and Evidence Review Edition](research/manuscript_hydrology/comparison_review_package/REPORT.md), ready for author-mediated supervisor review. The package was built and verified by exact private readback. This is a build state, not a record of delivery, supervisor approval, formal filing, or deployment. The December 19 entry below refers to its predecessor. Use the edition-specific page map; do not cite predecessor page numbers for this release.
