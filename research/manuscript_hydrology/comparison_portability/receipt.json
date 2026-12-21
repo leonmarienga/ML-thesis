@@ -1,0 +1,38 @@
+{
+  "sha256": "76acd2c509dd42b11d1e9090a21aad1c8cba5f6123769b369caa180a32d8c4b6",
+  "python": "3.13.5",
+  "node": "v24.24.0",
+  "checks": [
+    {
+      "scope": "combined",
+      "fixture": "original",
+      "status": 0,
+      "result": "Legacy evidence: 17 cell outputs and transcript replay exactly in isolated Python.\nAdditional evidence: four code cells executed; archived notebook and transcript are deterministic."
+    },
+    {
+      "scope": "legacy",
+      "fixture": "changed",
+      "status": 1,
+      "result": "ValueError: Input changed: inputs/timed/results.json"
+    },
+    {
+      "scope": "legacy",
+      "fixture": "missing",
+      "status": 1,
+      "result": "ValueError: Unexpected or missing input paths"
+    },
+    {
+      "scope": "add_on",
+      "fixture": "changed",
+      "status": 1,
+      "result": "AssertionError"
+    },
+    {
+      "scope": "add_on",
+      "fixture": "missing",
+      "status": 1,
+      "result": "AssertionError"
+    }
+  ],
+  "staged_members": 75
+}

@@ -1,5 +1,7 @@
 # Thesis completion checklist
 
+**Reproduction QA · 21 December 2026, 19:12 UTC:** [Alternate Python acceptance](research/manuscript_hydrology/comparison_portability/REPORT.md) independently checked the sealed 108-page archive on Python 3.13.5. All 21 scoped outputs matched; four invalid inputs were refused. Native Jupyter and browser acceptance remain open.
+
 **Source-only update · 21 December 2026, 18:12 UTC:** [Training vintages, archived bands and hail measurement support](research/manuscript_hydrology/comparison_vintage_revision/REPORT.md), §§3.48, 4.48, 5.38 and 6.15. **Drafted, integrated and structurally verified.** No new rendering, browser or Jupyter acceptance, validated model improvement, or replacement to the sealed 108-page review edition.
 
 **Software QA · 21 December 2026, 14:12 UTC:** [Archived band definitions verified](research/software/comparison_band_contract/REPORT.md): 36 labels and 90 cells, $500M archive versus $1B revision. Static aggregate check only; browser acceptance and revised-tail validation remain open.
