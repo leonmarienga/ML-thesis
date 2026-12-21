@@ -1,0 +1,5 @@
+source,diameter_mm,ge_20_mm,ge_30_mm,ge_50_mm
+HS2_sensor_inference,14,0,0,0
+drone_post_event,39,1,1,0
+author_melt_adjusted,44,1,1,0
+radar_MESHS,63,1,1,1
