@@ -1,0 +1,32 @@
+state,fire_year,fire,release_2023,release_2024,unique_to_2024_year_at_least_2021
+AZ,2017,Pinal,1,0,0
+AZ,2019,Museum,0,1,0
+AZ,2019,Woodbury,1,0,0
+AZ,2021,Flag,0,1,1
+AZ,2022,Pipeline,0,1,1
+CA,2011,Motor,1,0,0
+CA,2014,El Portal,1,0,0
+CA,2014,Silverado,0,1,0
+CA,2015,Butte,1,0,0
+CA,2015,Valley,0,1,0
+CA,2016,Fish (San Gabriel Complex),1,0,0
+CA,2017,Thomas,1,0,0
+CA,2018,Ferguson,1,0,0
+CA,2019,Briceburg,0,1,0
+CA,2020,Apple,1,0,0
+CA,2020,Bond,1,0,0
+CA,2020,Dolan,0,1,0
+CA,2020,El Dorado,1,1,0
+CA,2020,Lake,0,1,0
+CA,2021,Dixie,0,1,1
+CO,2018,Spring Creek,1,0,0
+CO,2020,Cameron Peak,1,1,0
+NM,2012,Whitewater-Baldy,0,1,0
+NM,2018,Buzzard,1,0,0
+NM,2020,Tadpole,0,1,0
+NM,2022,McBride,0,1,1
+UT,2021,Bear,0,1,1
+WA,2021,Cedar Creek,1,1,0
+WA,2021,Cub Creek 2,1,1,0
+WA,2021,Muckamuck,1,0,0
+WA,2021,Twenty-Five Mile,0,1,1
