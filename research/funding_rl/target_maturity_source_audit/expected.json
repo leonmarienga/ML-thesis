@@ -1,0 +1,54 @@
+[
+  {
+    "cutoff": 40,
+    "eventOnly": {
+      "ids": "ABCD",
+      "median": 57.5,
+      "alert": true
+    },
+    "mature": {
+      "ids": "",
+      "median": null,
+      "alert": null
+    }
+  },
+  {
+    "cutoff": 60,
+    "eventOnly": {
+      "ids": "ABCDFH",
+      "median": 62.5,
+      "alert": true
+    },
+    "mature": {
+      "ids": "A",
+      "median": 20,
+      "alert": false
+    }
+  },
+  {
+    "cutoff": 80,
+    "eventOnly": {
+      "ids": "ABCDFH",
+      "median": 62.5,
+      "alert": true
+    },
+    "mature": {
+      "ids": "ABFH",
+      "median": 62.5,
+      "alert": true
+    }
+  },
+  {
+    "cutoff": 100,
+    "eventOnly": {
+      "ids": "ABCDFH",
+      "median": 62.5,
+      "alert": true
+    },
+    "mature": {
+      "ids": "ABDFH",
+      "median": 55,
+      "alert": true
+    }
+  }
+]
