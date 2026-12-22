@@ -1,5 +1,7 @@
 # Thesis completion checklist
 
+**Authentic source QA · 22 December 2026, 04:12 UTC:** [Cape Mendocino tsunami message clock audit](research/physical/mendocino_tsunami_issue_clocks/REPORT.md) checked three archived message editions and six nominal point forecasts. Two official metadata clocks select different warning states at the chosen cutoffs; no actual receipt or observed arrival is established.
+
 **Fictional decision-policy QA · 22 December 2026, 03:12 UTC:** [Review workload and asymmetric loss](research/synthetic/review_loss_capacity/REPORT.md) implemented and exactly checked across 22 feasible sets in two constructed regimes. Review can increase loss under shift and need not exhaust capacity. No human data, authorization, new model result or release change.
 
 **Source-only update · 22 December 2026, 02:12 UTC:** [Evidence replay and delivery](research/manuscript_hydrology/comparison_replay_revision/REPORT.md), §§3.49, 4.49, 5.39 and 6.16. **Drafted, integrated and structurally verified.** Adds one authentic bulletin audit, three bounded fictional checks and one exact alternate-interpreter replay. No replacement to the sealed 108-page release, no fresh browser or Jupyter acceptance, and no independently validated model gain.
