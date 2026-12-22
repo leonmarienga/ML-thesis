@@ -1,5 +1,7 @@
 # Thesis completion checklist
 
+**Source-only update · 22 December 2026, 09:12 UTC:** [Provenance, transfer and limited review](research/manuscript_hydrology/comparison_admission_revision/REPORT.md), §§3.50, 4.50, 5.40 and 6.17. Six recent evidence checks now have scoped interpretations in the integrated manuscript. No new rendering, formal approval, browser or Jupyter acceptance, or model promotion.
+
 **Synthetic transfer test · 22 December 2026, 08:12 UTC:** [Runoff support × source prior](research/synthetic/runoff_transfer_support/REPORT.md) fits four contrasting rules across 40 fictional designs. An omitted high-input mechanism cannot be detected from the shared calibration pairs; source shrinkage helps in just one of four mean comparisons against the matched target-only fit. No authentic skill or promotion.
 
 **Authentic funding source audit · 22 December 2026, 07:12 UTC:** [Joplin DR-1980 scope check](research/funding_rl/joplin_1980_assignment_scope/REPORT.md) rejects an inconsistent emergency declaration cross-reference and separates assignment reports, city costs and USACE contract awards. No signed comparable funding target admitted.
