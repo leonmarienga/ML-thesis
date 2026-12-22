@@ -1,0 +1,19 @@
+# Ian: hourly rainfall update and later quality-controlled record are not interchangeable
+
+**Authentic station-level clock and version check, not a forecast score.** NOAA lists three Florida USCRN sites in its [2022 Hourly02 index](https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2022/). This check uses Sebring 23 SSE as a single inland example ([NOAA station identity, WBAN 92827](https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND%3AUSW00092827/detail)). It is not an independent verification of the areal HRRR/Stage IV Ian evaluation or a substitute for a regional gauge network.
+
+[NOAA's documentation](https://www.ncei.noaa.gov/access/crn/products.html) distinguishes regularly updated annual-quality-controlled files and the archived hourly NOAAPORT updates. The [Hourly02 field spec](https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/readme.txt) defines field 3 as the end of the observed UTC hour and field 13 as P_CALC in mm. Three different clocks therefore appear in each update: nominal filename clock, WMO bulletin heading clock, and per-row observation end.
+
+| Update file clock | WMO heading | Sebring observed end (UTC) | Update P_CALC | Current annual P_CALC |
+| --- | --- | --- | --- | --- |
+| [29 September 00:00](https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209290000.txt) | 29 September 00:40 | 28 September 22:00 | missing sentinel | 0.5 mm |
+| Same update | 29 September 00:40 | 28 September 23:00 | missing sentinel | 1.2 mm |
+| [29 September 12:00](https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209291200.txt) | 29 September 12:40 | 29 September 11:00 | Sebring not found in this bulletin | 0.5 mm |
+
+The first update contains two distinct observation hours for one station. Using the filename as the station time discards that distinction. The heading-time separations for those reported rows are 160 and 100 minutes; those are not confirmed arrival times at any endpoint. The second update still contains valid 11:00 rows for Titusville and Everglades City (5.1 and 0.0 mm), so file availability does not establish every station's availability. Sebring was checked only in these two editions; another edition may have transmitted valid values. Neither the accepted annual value's first release nor why the historical rows lacked it is known.
+
+## Annual point support
+
+The currently served [annual station text](https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2022/CRNH0203-2022-FL_Sebring_23_SSE.txt) had 24 consecutive hourly increments covering just after 12:00 UTC on September 28 through 12:00 UTC on September 29, all nonnegative. Exact integer-tenths addition gives **20.7 mm** (207 tenths). A naive start-labelled row filter, including the first 12:00 row and dropping the last, gives **21.4 mm** in this case. Row-level selected values from the web-readable interval are preserved in `SEBRING_24H.csv`. The selected values were transcribed from source text; original full-file byte hashes and archive history were not acquired. The aggregate is a point observation with retrospective quality control, not a 24-hour sum recoverable in real time from the two checked bulletins. The annual value for 22:00 plus 23:00 is 1.7 mm; replacing contemporaneous unknowns with zeros or with those later values would change the analysis.
+
+Next, use the authoritative spatial roster and fixed areal evaluation interval if attempting a quantitative comparison, acquire all original gauge and forecast files, establish local grid matches, and investigate whether these gauges entered Stage IV. Keep point and areal estimates separate even if clocks agree. This audit adds no forecast skill, FEMA amount, causal interpretation, or independent disaster; FY2025, the frozen baseline and the sealed thesis package were not touched.
