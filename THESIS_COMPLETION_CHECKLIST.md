@@ -1,5 +1,7 @@
 # Thesis completion checklist
 
+**Synthetic transfer test · 22 December 2026, 08:12 UTC:** [Runoff support × source prior](research/synthetic/runoff_transfer_support/REPORT.md) fits four contrasting rules across 40 fictional designs. An omitted high-input mechanism cannot be detected from the shared calibration pairs; source shrinkage helps in just one of four mean comparisons against the matched target-only fit. No authentic skill or promotion.
+
 **Authentic funding source audit · 22 December 2026, 07:12 UTC:** [Joplin DR-1980 scope check](research/funding_rl/joplin_1980_assignment_scope/REPORT.md) rejects an inconsistent emergency declaration cross-reference and separates assignment reports, city costs and USACE contract awards. No signed comparable funding target admitted.
 
 **Authentic precoverage funding audit · 22 December 2026, 06:12 UTC:** [2007 wildfire mission-assignment chains](research/funding_rl/wildfire_2007_assignment_chains/REPORT.md) verifies 11 audit-reproduced entries and separates positive and cancelling actions, billed costs, DFA and federal operations support. No complete comparable declaration target admitted.
