@@ -1,5 +1,7 @@
 # Thesis completion checklist
 
+**Source-only update · 22 December 2026, 02:12 UTC:** [Evidence replay and delivery](research/manuscript_hydrology/comparison_replay_revision/REPORT.md), §§3.49, 4.49, 5.39 and 6.16. **Drafted, integrated and structurally verified.** Adds one authentic bulletin audit, three bounded fictional checks and one exact alternate-interpreter replay. No replacement to the sealed 108-page release, no fresh browser or Jupyter acceptance, and no independently validated model gain.
+
 **Reproduction QA · 21 December 2026, 19:12 UTC:** [Alternate Python acceptance](research/manuscript_hydrology/comparison_portability/REPORT.md) independently checked the sealed 108-page archive on Python 3.13.5. All 21 scoped outputs matched; four invalid inputs were refused. Native Jupyter and browser acceptance remain open.
 
 **Source-only update · 21 December 2026, 18:12 UTC:** [Training vintages, archived bands and hail measurement support](research/manuscript_hydrology/comparison_vintage_revision/REPORT.md), §§3.48, 4.48, 5.38 and 6.15. **Drafted, integrated and structurally verified.** No new rendering, browser or Jupyter acceptance, validated model improvement, or replacement to the sealed 108-page review edition.
