@@ -1920,3 +1920,7 @@ This section belongs to the separate funding research branch. The fixed supervis
 ### 2026-12-20 11:12 UTC: regulated Lehigh archive candidate
 
 - **Metadata verified and protocol fixed before reading paired continuous values:** [Lehigh Ida transfer admission](research/physical/lehigh_ida_transfer_gate/PROTOCOL.md). Walnutport and Bethlehem instantaneous series verified, but 2021 composite/epoch and 384-slot coverage remain gated. Perkiomen's inundated downstream gauge cannot provide an exact recorded crest. No sample fit, continuous outcome, or validation claim.
+
+### 2026-12-22 13:12 UTC: marginal equity and joint failure in dispatch lotteries (RQ4)
+
+- **Implemented and independently certificate-checked (fictional):** [Dispatch lottery fairness](research/synthetic/dispatch_lottery_fairness/REPORT.md). Across 1,072,445 mixtures, the unconstrained optimum reaches 58.15% worst-zone service but risks neither zone served in 41.85% of its worst regime; a 25% cap lowers worst-zone service to 54.89%. Zero-failure local rotation serves both zones in no event. No field or participant validation; retain separately from the sealed review edition.

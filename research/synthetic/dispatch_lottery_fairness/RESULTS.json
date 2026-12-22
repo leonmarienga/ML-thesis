@@ -1,0 +1,68 @@
+{
+  "denominator": 1840,
+  "weightsDenominator": 184,
+  "checked": 1072445,
+  "results": [
+    {
+      "name": "No cap",
+      "score": 1070,
+      "both": 1070,
+      "none": 770,
+      "count": 1,
+      "w": [
+        0,
+        0,
+        67,
+        117
+      ]
+    },
+    {
+      "name": "Neither at most 25%",
+      "score": 1010,
+      "both": 640,
+      "none": 460,
+      "count": 1,
+      "w": [
+        37,
+        37,
+        40,
+        70
+      ]
+    },
+    {
+      "name": "Neither prohibited",
+      "score": 920,
+      "both": 0,
+      "none": 0,
+      "count": 1,
+      "w": [
+        92,
+        92,
+        0,
+        0
+      ]
+    }
+  ],
+  "pure": [
+    {
+      "score": 0,
+      "both": 0,
+      "none": 0
+    },
+    {
+      "score": 0,
+      "both": 0,
+      "none": 0
+    },
+    {
+      "score": 368,
+      "both": 368,
+      "none": 1472
+    },
+    {
+      "score": 736,
+      "both": 736,
+      "none": 1104
+    }
+  ]
+}
