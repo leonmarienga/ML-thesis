@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "issueDay": 15,
+      "hour": 14,
+      "minute": 9,
+      "forecastFt": [
+        26,
+        26
+      ],
+      "leadMinutes": 5811,
+      "errorFt": [
+        -15.5,
+        -15.5
+      ]
+    },
+    {
+      "issueDay": 16,
+      "hour": 9,
+      "minute": 40,
+      "forecastFt": [
+        33,
+        34
+      ],
+      "leadMinutes": 4640,
+      "errorFt": [
+        -8.5,
+        -7.5
+      ]
+    },
+    {
+      "issueDay": 16,
+      "hour": 22,
+      "minute": 4,
+      "forecastFt": [
+        34,
+        34
+      ],
+      "leadMinutes": 3896,
+      "errorFt": [
+        -7.5,
+        -7.5
+      ]
+    },
+    {
+      "issueDay": 17,
+      "hour": 20,
+      "minute": 0,
+      "forecastFt": [
+        38,
+        38
+      ],
+      "leadMinutes": 2580,
+      "errorFt": [
+        -3.5,
+        -3.5
+      ]
+    }
+  ],
+  "records": {
+    "floydPeakCfs": 70600,
+    "floydHighestDailyMeanCfs": 70500,
+    "matthewTableCfs": 41700,
+    "matthewNarrativeCfs": 42500,
+    "matthewStageFt": 36.29,
+    "matthewElevationFtNavd88": 45.61,
+    "currentSiteAltitudeFtNavd88": 9.2
+  },
+  "dailyVsPeakCfs": 100,
+  "reportFlowDisagreementCfs": 800,
+  "impliedOffsetFt": 9.32
+}

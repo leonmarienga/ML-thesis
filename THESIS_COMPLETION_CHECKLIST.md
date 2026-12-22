@@ -1,5 +1,7 @@
 # Thesis completion checklist
 
+**Authentic flood audit · 22 December 2026, 12:12 UTC:** [Tarboro warning and crest provenance](research/physical/tarboro_crest_provenance/REPORT.md) reproduces a four-edition historical stage comparison and identifies conflicting discharge figures for Matthew in a single USGS report. No verified receipt, prospective score or new funding label.
+
 **Authentic logistics source audit · 22 December 2026, 11:12 UTC:** [Baltimore channel reopening](research/followup_20261128/baltimore_channel_admission/REPORT.md) separates staged depth and width restoration from changing escort and access requirements. Eight scheduling cells were exactly checked in a separate fictional model; no observed throughput or relief effectiveness claimed.
 
 **Authentic physical audit · 22 December 2026, 10:12 UTC:** [Fort Myers water-level datum and residual clocks](research/physical/fort_myers_water_level_datum/REPORT.md) checks two archived hurricane episodes at the same NOAA station and preserves source disagreements. No underlying curve, recipient timing, censored-site peak or model score admitted.
