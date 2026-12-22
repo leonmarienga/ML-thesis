@@ -1,0 +1,15 @@
+{
+  "city_parts": [
+    82000000,
+    3000000,
+    9000000
+  ],
+  "city_nominal_total": 94000000,
+  "exact_rates_if_applied_percent": [
+    90,
+    75,
+    75
+  ],
+  "conditional_arithmetic_not_obligation": 82800000,
+  "usable_target": null
+}

@@ -1,5 +1,7 @@
 # Thesis completion checklist
 
+**Authentic funding source audit · 22 December 2026, 07:12 UTC:** [Joplin DR-1980 scope check](research/funding_rl/joplin_1980_assignment_scope/REPORT.md) rejects an inconsistent emergency declaration cross-reference and separates assignment reports, city costs and USACE contract awards. No signed comparable funding target admitted.
+
 **Authentic precoverage funding audit · 22 December 2026, 06:12 UTC:** [2007 wildfire mission-assignment chains](research/funding_rl/wildfire_2007_assignment_chains/REPORT.md) verifies 11 audit-reproduced entries and separates positive and cancelling actions, billed costs, DFA and federal operations support. No complete comparable declaration target admitted.
 
 **Sealed document QA · 22 December 2026, 05:12 UTC:** [Word/PDF navigation](research/manuscript_hydrology/comparison_document_navigation/REPORT.md) tested both exact delivered documents. Two PDF parsers agree on 530 annotations; 67 internal Word links resolve to unique bookmarks, and both formats carry the same 325 distinct HTTPS targets. No URL access, fresh HTML browser acceptance, kernel check, visual re-review or release change.
