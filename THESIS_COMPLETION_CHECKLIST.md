@@ -1,5 +1,7 @@
 # Thesis completion checklist
 
+**Authentic logistics source audit · 22 December 2026, 11:12 UTC:** [Baltimore channel reopening](research/followup_20261128/baltimore_channel_admission/REPORT.md) separates staged depth and width restoration from changing escort and access requirements. Eight scheduling cells were exactly checked in a separate fictional model; no observed throughput or relief effectiveness claimed.
+
 **Authentic physical audit · 22 December 2026, 10:12 UTC:** [Fort Myers water-level datum and residual clocks](research/physical/fort_myers_water_level_datum/REPORT.md) checks two archived hurricane episodes at the same NOAA station and preserves source disagreements. No underlying curve, recipient timing, censored-site peak or model score admitted.
 
 **Source-only update · 22 December 2026, 09:12 UTC:** [Provenance, transfer and limited review](research/manuscript_hydrology/comparison_admission_revision/REPORT.md), §§3.50, 4.50, 5.40 and 6.17. Six recent evidence checks now have scoped interpretations in the integrated manuscript. No new rendering, formal approval, browser or Jupyter acceptance, or model promotion.
