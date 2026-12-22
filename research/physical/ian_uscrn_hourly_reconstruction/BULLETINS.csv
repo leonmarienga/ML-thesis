@@ -1,0 +1,25 @@
+nominal_file_yyyymmddhhmm_utc,heading,station_status,station_rows_observed_end_and_p_calc,source
+202209281400,SXXX91 KWBC 281440,read,202209281300:0.0,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209281400.txt
+202209281500,SXXX91 KWBC 281540,read,202209281400:0.6,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209281500.txt
+202209281600,SXXX91 KWBC 281640,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209281600.txt
+202209281700,SXXX91 KWBC 281740,read,202209281500:2.6;202209281600:9.7,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209281700.txt
+202209281800,SXXX91 KWBC 281840,read,202209281700:0.0,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209281800.txt
+202209281900,SXXX91 KWBC 281940,read,202209281800:0.0,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209281900.txt
+202209282000,SXXX91 KWBC 282040,read,202209281900:0.0,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209282000.txt
+202209282100,SXXX91 KWBC 282140,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209282100.txt
+202209282200,SXXX91 KWBC 282240,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209282200.txt
+202209282300,SXXX91 KWBC 282340,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209282300.txt
+202209290000,SXXX91 KWBC 290040,read,202209282200:-9999.0;202209282300:-9999.0,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209290000.txt
+202209290100,SXXX91 KWBC 290140,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209290100.txt
+202209290200,SXXX91 KWBC 290240,read,202209282300:1.2;202209290000:1.0;202209290100:0.0,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209290200.txt
+202209290300,SXXX91 KWBC 290340,read,202209290200:0.0,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209290300.txt
+202209290400,SXXX91 KWBC 290440,read,202209290300:0.0,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209290400.txt
+202209290500,SXXX91 KWBC 290540,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209290500.txt
+202209290600,SXXX91 KWBC 290640,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209290600.txt
+202209290700,SXXX91 KWBC 290740,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209290700.txt
+202209290800,SXXX91 KWBC 290840,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209290800.txt
+202209290900,SXXX91 KWBC 290940,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209290900.txt
+202209291000,SXXX91 KWBC 291040,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209291000.txt
+202209291100,SXXX91 KWBC 291140,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209291100.txt
+202209291200,SXXX91 KWBC 291240,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209291200.txt
+202209291300,SXXX91 KWBC 291340,station_not_found,,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/updates/2022/CRN60H0203-202209291300.txt
