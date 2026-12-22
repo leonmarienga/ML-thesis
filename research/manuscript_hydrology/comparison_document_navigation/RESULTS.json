@@ -1,0 +1,21 @@
+{
+  "zip_sha256": "76acd2c509dd42b11d1e9090a21aad1c8cba5f6123769b369caa180a32d8c4b6",
+  "pdf_sha256": "580c970cba49055fff99042264b2b90ff294f92397ab70ed2a3dbd5cb9ddc592",
+  "docx_sha256": "33dae484df97245d1148e3cbd5925581bac2f8c56a287391c0d78877371da6f3",
+  "pdf_pages": 108,
+  "pdf_internal_annotations": 67,
+  "pdf_https_annotations": 463,
+  "unique_https_targets": 325,
+  "docx_internal_hyperlinks": 67,
+  "docx_bookmarks": 218,
+  "chapter_pages": [
+    5,
+    6,
+    9,
+    31,
+    62,
+    74
+  ],
+  "pypdf": "6.21.4",
+  "pymupdf": "1.26.6"
+}
