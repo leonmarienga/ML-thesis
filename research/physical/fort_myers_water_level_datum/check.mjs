@@ -1,0 +1,13 @@
+const ft=0.3048, charley={mllwMm:1309,navdMm:991,observedAtResidualMaximumMm:1304,predictedAtResidualMaximumMm:284,residualMm:1020,maxWaterTime:'23:06',residualTimes:['22:54','23:12']};
+const ref={mhhwFromMllwMm:401,navdFromMllwMm:318,mhhwFromMllwFeetHundredths:132,navdFromMllwFeetHundredths:104};
+const ian={tcrNavdFeetHundredths:753,tcrMhhwFeetHundredths:726,tcrResidualFeetHundredths:725,stationMaxMllwFeetHundredths:856};
+const min=t=>Number(t.slice(0,2))*60+Number(t.slice(3));
+const charleyMhhw=charley.mllwMm-ref.mhhwFromMllwMm;
+if(charleyMhhw!==charley.navdMm-(ref.mhhwFromMllwMm-ref.navdFromMllwMm)||charley.observedAtResidualMaximumMm-charley.predictedAtResidualMaximumMm!==charley.residualMm)throw Error('Charley');
+const ianFromMetric=Math.round(ian.tcrNavdFeetHundredths-(ref.mhhwFromMllwMm-ref.navdFromMllwMm)/(10*ft));
+const ianFromRounded=ian.tcrNavdFeetHundredths-(ref.mhhwFromMllwFeetHundredths-ref.navdFromMllwFeetHundredths);
+const ianMetadata=ian.stationMaxMllwFeetHundredths-ref.mhhwFromMllwFeetHundredths;
+const gap=ian.tcrMhhwFeetHundredths-ianMetadata;
+const preliminaryTimes=charley.residualTimes.map(t=>min(t)-min(charley.maxWaterTime));
+if(ianFromMetric!==726||ianFromRounded!==725||ianMetadata!==724||gap!==2||preliminaryTimes.join()!=='-12,6')throw Error('Ian or timing');
+console.log(JSON.stringify({charley,ref,ian,charleyMhhwMm:charleyMhhw,charleyMhhwFt:charleyMhhw/(1000*ft), ianFromMetric,ianFromRounded,ianMetadata,gap,preliminaryTimes},null,2));

@@ -1,0 +1,36 @@
+{
+  "charley": {
+    "mllwMm": 1309,
+    "navdMm": 991,
+    "observedAtResidualMaximumMm": 1304,
+    "predictedAtResidualMaximumMm": 284,
+    "residualMm": 1020,
+    "maxWaterTime": "23:06",
+    "residualTimes": [
+      "22:54",
+      "23:12"
+    ]
+  },
+  "ref": {
+    "mhhwFromMllwMm": 401,
+    "navdFromMllwMm": 318,
+    "mhhwFromMllwFeetHundredths": 132,
+    "navdFromMllwFeetHundredths": 104
+  },
+  "ian": {
+    "tcrNavdFeetHundredths": 753,
+    "tcrMhhwFeetHundredths": 726,
+    "tcrResidualFeetHundredths": 725,
+    "stationMaxMllwFeetHundredths": 856
+  },
+  "charleyMhhwMm": 908,
+  "charleyMhhwFt": 2.979002624671916,
+  "ianFromMetric": 726,
+  "ianFromRounded": 725,
+  "ianMetadata": 724,
+  "gap": 2,
+  "preliminaryTimes": [
+    -12,
+    6
+  ]
+}
