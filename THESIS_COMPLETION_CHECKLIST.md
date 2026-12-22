@@ -1,5 +1,7 @@
 # Thesis completion checklist
 
+**Fictional decision-policy QA · 22 December 2026, 03:12 UTC:** [Review workload and asymmetric loss](research/synthetic/review_loss_capacity/REPORT.md) implemented and exactly checked across 22 feasible sets in two constructed regimes. Review can increase loss under shift and need not exhaust capacity. No human data, authorization, new model result or release change.
+
 **Source-only update · 22 December 2026, 02:12 UTC:** [Evidence replay and delivery](research/manuscript_hydrology/comparison_replay_revision/REPORT.md), §§3.49, 4.49, 5.39 and 6.16. **Drafted, integrated and structurally verified.** Adds one authentic bulletin audit, three bounded fictional checks and one exact alternate-interpreter replay. No replacement to the sealed 108-page release, no fresh browser or Jupyter acceptance, and no independently validated model gain.
 
 **Reproduction QA · 21 December 2026, 19:12 UTC:** [Alternate Python acceptance](research/manuscript_hydrology/comparison_portability/REPORT.md) independently checked the sealed 108-page archive on Python 3.13.5. All 21 scoped outputs matched; four invalid inputs were refused. Native Jupyter and browser acceptance remain open.
