@@ -1,5 +1,7 @@
 # Thesis completion checklist
 
+**Review acceptance index · 22 December 2026, 14:12 UTC:** [Current review and submission decisions](research/manuscript_hydrology/review_acceptance_index/REPORT.md) separates the sealed review copy, newer manuscript source, artifact checks, scientific validation and formal filing. This scoped index supersedes older status descriptions, not their evidence or findings.
+
 **Authentic flood audit · 22 December 2026, 12:12 UTC:** [Tarboro warning and crest provenance](research/physical/tarboro_crest_provenance/REPORT.md) reproduces a four-edition historical stage comparison and identifies conflicting discharge figures for Matthew in a single USGS report. No verified receipt, prospective score or new funding label.
 
 **Authentic logistics source audit · 22 December 2026, 11:12 UTC:** [Baltimore channel reopening](research/followup_20261128/baltimore_channel_admission/REPORT.md) separates staged depth and width restoration from changing escort and access requirements. Eight scheduling cells were exactly checked in a separate fictional model; no observed throughput or relief effectiveness claimed.
